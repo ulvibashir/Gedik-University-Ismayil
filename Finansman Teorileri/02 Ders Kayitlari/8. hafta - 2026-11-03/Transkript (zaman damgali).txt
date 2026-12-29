@@ -1,0 +1,550 @@
+[00:35:56] Hoca: İyi akşamlar.
+[00:36:04] Adishirin Salmanzade: Evet, Atom. Evet. Arkadaşlar, olacaktı da, ben aslında grubumla çok ilişkide olamadım. Bir arkadaşa.
+[00:36:07] Hoca: Adişirin. Adişirin değil mi?
+[00:36:11] Hoca: Telefuzda farklılık yok. Sen varsın. Bir arkadaşların var mı?
+[00:36:24] Hoca: Farhat yok ya zaten.
+[00:36:26] Farhad Orujov: Burdayım, burdayım.
+[00:36:26] Hoca: Cahandar da yok herhalde değil mi?
+[00:36:29] Hoca: Cahandar burada mısın?
+[00:36:33] Hoca: Farhat buradasın.
+[00:36:34] Adishirin Salmanzade: Evet, hocam. Ayrı, ayrı.
+[00:36:35] Hoca: Arkadaş nasıl yaptınız siz? Ödevleri ayrı ayrı mı hazırladınız?
+[00:36:35] Farhad Orujov: Evet, Ayrıca.
+[00:36:41] Hoca: Tamam. Sırayla ayrı ayrı anlatın. Tamam. Sıkıntı yok. Tamam.
+[00:36:45] Hoca: Hadi ben
+[00:36:45] Adishirin Salmanzade: Tamam, hocam.
+[00:36:45] Farhad Orujov: Tamam.
+[00:36:47] Hoca: Adı Şirin sana öncelikle şey veriyorum.
+[00:36:50] Hoca: PDF'e çevirdin mi?
+[00:36:52] Hoca: PDF'e çevir.
+[00:36:54] Adishirin Salmanzade: Sevirdim, hocam. Evet.
+[00:36:54] Hoca: Paylaşım izni verdim.
+[00:36:58] Hoca: Oradan sol alt köşede
+[00:36:59] Hoca: Akşın yanında artı işareti var. Oradan
+[00:37:03] Hoca: Orada bak aşağıdan
+[00:37:04] Adishirin Salmanzade: Evet. Bir dakika, hocam.
+[00:37:08] Hoca: 2. dosya paylaşımı var. Oradan
+[00:37:10] Hoca: Gir.
+[00:37:11] Adishirin Salmanzade: Bir dakika, olbam.
+[00:37:25] Adishirin Salmanzade: Oldu mu, hocam?
+[00:37:25] Hoca: Tamam. Oldu.
+[00:37:28] Hoca: Oldu. Seni dinliyoruz. Evet.
+[00:37:30] Adishirin Salmanzade: Bir dakika, bunu nasıl getireceğim?
+[00:37:33] Adishirin Salmanzade: Ha, tamam.
+[00:37:33] Hoca: Tamam. Oldu. evet.
+[00:37:36] Adishirin Salmanzade: İyi akşamlar bir daha, hocam.
+[00:37:38] Adishirin Salmanzade: Bugünkü sunumumuzun konusu arbitraj fiyatlama teorisi ve varlık fiyatlamasında çok faktörlü modellerdir.
+[00:37:46] Adishirin Salmanzade: Bu sunumda 1976 yılında Ross tarafından ortaya konulan arbitraj fiyatlama teorisini,
+[00:37:52] Adishirin Salmanzade: Fama ve French'in üç faktörlü ve beş faktörlü modellerini ve bu modellerin geçerliğine dair cümle tartışmalara el alacağım.
+[00:38:01] Adishirin Salmanzade: Temel odak noktam ise faktörlerin sayesinden ziyade bu faktörlerin ekonomik temelleri ve farklı piyasalardan ne kadar, ne ölçüde tutarlı sonuçlar verdiği olacaktır.
+[00:38:13] Adishirin Salmanzade: Araştırmanın amacı ve temel araştırma sorusu, temel araştırma sorusu şudur, faktör sayesini artırmak varlık yeterlilerinin açıklanmasında gerçekten daha iyi sonsuar sağlar mı?
+[00:38:28] Adishirin Salmanzade: Bu soruyu üç açıdan incelediğim, birincisi teorik bakış açısıdır, arbitraj fiyatlama teorisi, Fama ve French'in üç faktörlü modeli ve beş faktör modelinin
+[00:38:40] Adishirin Salmanzade: Temel mantığı nedir ve bunlar birbirinden nasıl ayrılır?
+[00:38:44] Adishirin Salmanzade: İkincisi, metodoloji bakış açısıdır.
+[00:38:47] Adishirin Salmanzade: Bu literatürde sıklıkla hayvanat bahçesi faktör olarak adlandırılan aşırı faktör bolluğu,
+[00:38:54] Adishirin Salmanzade: Çok sayda statiksel testin kullanımı ve elde edilen sonuçların tekrarlanabilirdiği meselesini kapsar.
+[00:39:02] Adishirin Salmanzade: Üçüncü bakış açısı ise yerel piyasaya odaklanır ve Borsa İstanbul üzerinde yapılan çalışmalar,
+[00:39:09] Adishirin Salmanzade: beş faktörlü modellerin üstünlüğünü doğruluyor mu?
+[00:39:12] Adishirin Salmanzade: Açısından baktık.
+[00:39:15] Adishirin Salmanzade: Şimdi geçelim.
+[00:39:17] Adishirin Salmanzade: Ross'un arbitraj fiyatlanırma teorisi, Ross tarafından 1976'da ortaya koyulan arbitraj fiyatlanırma teorisinin
+[00:39:27] Adishirin Salmanzade: temel fikri, varlık getirilerinin yalnızca tek bir faktörden değil,
+[00:39:31] Adishirin Salmanzade: teşkildi ortak ekonomik faktörlerden etkilenebileceğidir.
+[00:39:35] Adishirin Salmanzade: Bu modelde her bir varlığın getirisi, beşlinden getiriye ortak faktörlerin etkisi
+[00:39:40] Adishirin Salmanzade: ve firmaya özgü rastgele bir birleşenli toplam olarak ifade edilebilir.
+[00:39:45] Adishirin Salmanzade: Arbitraj başlangıçta hiçbir yatırım yapmadan ve hiçbir risk almadan
+[00:39:51] Adishirin Salmanzade: pozitiv getirir elde etme fırsatı anlamına gelir.
+[00:39:54] Adishirin Salmanzade: Piyasada böyle bir fırsatın kalıcı olması ise mümkün değildir.
+[00:39:58] Adishirin Salmanzade: Bu teoriyaya göre çeşitlendirme firmaya özgü riski azaltırken sistematik riski fiyatlandırır.
+[00:40:04] Adishirin Salmanzade: Arbitraj fiyatlanırma teorisinin temel bir kısıtı teorinin kendisinin
+[00:40:10] Adishirin Salmanzade: modeli hangi faktörlerin dahil edilmesi gerektiğini belirtmemesindedir.
+[00:40:14] Adishirin Salmanzade: CAPM ve APT'nin karşılaştırılması var bu slide'da.
+[00:40:21] Adishirin Salmanzade: Geçen hafta arkadaşımız belirttiği gibi CAPM yalnızca bir varlığın yani betası üzerine açıklama yapar.
+[00:40:30] Adishirin Salmanzade: Lakin APT bir sıra değerlere dokunur ki bu da CAPM ile APT arasındaki temel farkları özetlemektedir.
+[00:40:42] Adishirin Salmanzade: CAPM bir varlığın beklenen getirsin yalnızca piyasa portföyüne olan duyarlılığı yani betası üzerine açıklarken APT birden fazla ortak faktörün varlığına olanak tanıyır.
+[00:40:53] Adishirin Salmanzade: CAPM teorik temeli bir piyasa portföyünün tanımlanmasını gerektiren ortalama varyansı dengesidir.
+[00:41:01] Adishirin Salmanzade: APT ise arbitraj fırsatlarının yokluğu ilkesine dayanır ve bir piyasa portföyü gerektirmez.
+[00:41:06] Adishirin Salmanzade: Ancak APT'de faktörlerin sayısı ve ne oldukları önceden bilinmez.
+[00:41:12] Adishirin Salmanzade: Bu özellik modeli esneklik kazandırsa da ampirik olarak doğrulanmasını güçleştirir.
+[00:41:17] Adishirin Salmanzade: Dolayısıyla iki model arasındaki temel fark risk kaynaklarının sayısı ve bunların nasıl belirlendiği konusundadır.
+[00:41:25] Adishirin Salmanzade: Fama-French'in üç faktörlü modeli.
+[00:41:28] Adishirin Salmanzade: 1993 yılında Fama ve French CAPM'in açıklayamadığı bazı getiri farklılıklarını izah etmek üzere üç faktörlü bir model oynardılar.
+[00:41:38] Adishirin Salmanzade: Bu modeldeki ilk faktör piyasa getirisinin üzerindeki getiridir.
+[00:41:42] Adishirin Salmanzade: Yani piyasa risk priminin üzerinde olan bir getiridir.
+[00:41:46] Adishirin Salmanzade: İkinci faktör olan SMB, küçük ölçekli şirketler ile büyük ölçekli şirketlerin getirileri arasındaki farkı temsil eder.
+[00:41:54] Adishirin Salmanzade: Üçüncü faktör olan HML ise defter değerinin piyasa değerine oranı yüksek olan şirketler ile düşük olan şirketlerin getirileri arasındaki farkı ifade eder.
+[00:42:06] Adishirin Salmanzade: Bu modelin avantajı nisbeten basit olması ve hisse senedi getirilerindeki ortak değişiminin büyük bir kısmını açıklayabilmesidir.
+[00:42:14] Adishirin Salmanzade: Dezavantajları arasında ise momentum etkisi açıklayamaması ve bu faktörlerin gerçek risk primleri de mi?
+[00:42:21] Adishirin Salmanzade: Yoksa sadece şirket özelliklerinin mütecik ettiği konusundaki süre gelen tartışmaları yer alır.
+[00:42:27] Adishirin Salmanzade: Daha sonra 2015 yılında Fama ve French üç faktörlü modeli iki yeni faktör daha işlediler.
+[00:42:35] Adishirin Salmanzade: RMW güclü ve zayıf faaliyet karlılığına sahip şirketlerin getirileri arasındaki farkı temsil eder.
+[00:42:44] Adishirin Salmanzade: CMA muhafazakar ve agresif yatırım politikalarını izleyen şirketlerin getirileri arasındaki farkı temsil eder.
+[00:42:55] Adishirin Salmanzade: Yazarların ABD piyasasına ilişkin bulgularına göre 5 faktörlü model belirli portfey gruplarının ortalama getirilerini 3 faktörlü modele kıyasla daha iyi atıklamaktadır.
+[00:43:06] Adishirin Salmanzade: Ayrıca yeni faktörler eklendiğinde 3 değişenli faktörlerden biri olan HML faktörü bazı durumlarda açıklayıcı gücünü yitirebilir.
+[00:43:19] Adishirin Salmanzade: Modelin sınırlıkları arasında faktörün tanımlanma biçimine ve seçilen örneşleme duyarlı olması ayrıca QFaktör modeli gibi alternatif yaklaşımların varlığı sayılabilir.
+[00:43:34] Adishirin Salmanzade: Sonuç olarak Fama-French 5 faktör modelinin her piyasada kendiliğinin daha üstün olduğunu iddia etmek mümkün değil.
+[00:43:44] Adishirin Salmanzade: Hayvanat bahçesi faktörü ise aşırı faktör bolluğu sorunudur.
+[00:43:49] Adishirin Salmanzade: Hayvanat bahçesi faktörü terimi varlıklarının 5-dən getirilərini açıkladığı iddia edilen faktörlerin aşırı çoğalmasını ifade eder.
+[00:43:58] Adishirin Salmanzade: 2016 yılında Harvey, Liu ve Zhu 313 farklı çalışmada toplam 316 faktör tespit etmişlerdir.
+[00:44:07] Adishirin Salmanzade: Çok saylı faktör aynı veri seti üzerinde test edildiğinde tamamen tesadüf olarak istatiksel açıdan anlamlı sonuçlar elde etme olasılığı artar.
+[00:44:19] Adishirin Salmanzade: Bu nedenle yazarlar yeni faktörlerin kabulü için daha katı bir eşik değer kullanılmasını, yeni standart eşik yerine 3-dən büyük bir T-istatiği değerinin esas alınmasını önermektedirler.
+[00:44:35] Adishirin Salmanzade: Anlamlı bir sonuç bulunana kadar çeşitli spesifikasyonların test edilmesi anlamına gelen p-hacking, yani p-değerinin manipülasyonu və buna eş olarak yayın yanlılığı bu sorunu daha da şiddetlendirmektedir.
+[00:44:51] Adishirin Salmanzade: Təməl soru ise şudur ki, keşfedilən bir faktör gerçək bir risk primi mi, bir fiyatlama hatası mı, yoxsa sadəcə istatiksel bir tesadüfü mü təmsil etmektedir?
+[00:45:05] Adishirin Salmanzade: Daha sonra uluslararası literatürde söz konusu faktörlərin güvenirliliği konusunda bir fikir birliği bulunmamaktadır.
+[00:45:16] Adishirin Salmanzade: McLean ve Pontiff 2016 yılında 97 değişen üzerinde yaptıkları bir çalışmada
+[00:45:22] Adishirin Salmanzade: bu faktörlərlə ilişkili getirirlərin örnəkləm dışı birlərdə yaklaşık %26 yayınlamalarını takip eden dönemdə isə yaklaşık %58 oranda azaldığını göstermişlər.
+[00:45:39] Adishirin Salmanzade: 2020 yılında isə Hou və Zhang 452 anomaliyi incelemiş və bunların yaklaşık %65-inin standart teistatik eşlik değerinin aşmadığını rapor etmişlərdir.
+[00:45:52] Adishirin Salmanzade: Buna karşılık olaraqsə 2023 yılında Jensen, Kelly və Pedersen 93 ülkeyi kapsayan 150 faktör üzərində
+[00:46:00] Adishirin Salmanzade: bayəsən bir yaklaşım kullanarak bu faktörlərin çoğunun təkrarlanabilir olduğu sonucuna varmışlardır.
+[00:46:07] Adishirin Salmanzade: Bu bulgular çelişkili gibi görülsə də söz konusu salışmalar, təkrarlanabilirlik tanımı,
+[00:46:14] Adishirin Salmanzade: kullanılan istatistiksel yöntəmlər və analiz edilən hər hisse sənədi setleri bakımından birbirindən
+[00:46:22] Adishirin Salmanzade: haklılık göstərməkdədir.
+[00:46:23] Adishirin Salmanzade: Dolayısilə bu sonuçları doğrudan birbiri ilə eşliyə tutmaq doğru olmayacaqdır.
+[00:46:30] Adishirin Salmanzade: Türk literatüründə isə Borsa-İstanbul bağlamında arbitraj fiyatlama teorisi üzərində yapılan araşdırmalar
+[00:46:37] Adishirin Salmanzade: öncəlikli olaraq makroekonomik deyişiyonların hisse sənədi getiriləri üzərindəki etkisini inzələməkdədir.
+[00:46:45] Adishirin Salmanzade: Çetin ve Bıtırak adlı yazarlar tarafından 2009 dönemini kapsayan ve IMKB 100 endeksini elə alan bir çalışmada
+[00:46:47] Hoca: O imkb olacak şey adı şey adışır oldu mu ifadesi imkb
+[00:46:58] Adishirin Salmanzade: Altın fiyatlarının ve mevduat faiz oranlarının negativ, geniş tanımlı para arzı ilə kapasite kullanım oranının
+[00:47:25] Adishirin Salmanzade: isə pozitif bir etkiye sahibi bulunmuşdur.
+[00:47:29] Adishirin Salmanzade: Atıcı və diyərləri,
+[00:47:32] Adishirin Salmanzade: Atıcı isimli bir yazar və diyərlərinin 2010 və 2017 yılları arasında Borsa-İstanbul 30 şirketlərini
+[00:47:40] Adishirin Salmanzade: odaklandığı bir çalışmada isə bu etkilerin şirkətə və faktörə görə deyişiyenlik göstərdiyini
+[00:47:47] Adishirin Salmanzade: və inflasyonun önəmli bir dəyişiyen olaraq öne çıxıqdığını ortaya koymaktadır.
+[00:47:47] Hoca: BİST BİST BİST BİST diye okunuyor. BİST diye okunuyor, Borsa İstanbul.
+[00:47:52] Adishirin Salmanzade: Uslu və Uzkaralar,
+[00:47:54] Adishirin Salmanzade: inzələnən hər iki dönəmdə də döviz kurlarının anlamlı olduğunu,
+[00:47:59] Adishirin Salmanzade: 2008 sonrasında
+[00:48:03] Adishirin Salmanzade: VIX endeksinin artışın...
+[00:48:10] Adishirin Salmanzade: VIX endeksindeki artışın isə getirilərdə düşüşə yol açısını belirtmişdirlər.
+[00:48:17] Hoca: Bist.
+[00:48:25] Adishirin Salmanzade: Genəl sonuç olaraq döviz kurları, faiz oranları,
+[00:48:31] Adishirin Salmanzade: para arzı və küresel risk iştahının önəmli faktörlər olabileceği yönündedir.
+[00:48:37] Adishirin Salmanzade: Ancak tüm çalışmalar genəlində geçerli, evrensel bir faktör seti belirlənməmişdir.
+[00:48:44] Adishirin Salmanzade: Daha sonra Fama-French modelleri Borsa-İstanbul bağlamında
+[00:48:47] Hoca: bunu geçebiliriz
+[00:48:50] Adishirin Salmanzade: Fama-French modellerini ilişkin edilmişdir.
+[00:48:53] Hoca: tek tek anlatmaya gerek yok
+[00:48:54] Hoca: literatür zaten
+[00:48:55] Adishirin Salmanzade: Zətən benim araşdırma da daha çox literatür üzərində
+[00:48:56] Hoca: tamam
+[00:48:57] Hoca: çok güzel bu da
+[00:49:03] Adishirin Salmanzade: onların qarşılıklı bağları və sintezi üzərində araşdırma yaptım
+[00:49:08] Adishirin Salmanzade: və bunun üzərində bir sunum hazırlanmışdım.
+[00:49:10] Hoca: herhalde borsa İstanbul'dan alınmış
+[00:49:13] Hoca: sektörler
+[00:49:14] Adishirin Salmanzade: Əvət, əzəm,
+[00:49:15] Hoca: değil mi? tamam
+[00:49:16] Adishirin Salmanzade: hər birinin literatürü və kaynaqcası bulunmaqdadır.
+[00:49:17] Hoca: arayabilirim. Bunları anlatabilirsin.
+[00:49:21] Hoca: Türk Hava Yolları, Aselsan,
+[00:49:23] Hoca: Tüpraş, Şişe, bimaş, Akbank,
+[00:49:25] Adishirin Salmanzade: Əvət, hocam.
+[00:49:27] Hoca: Ereğli.
+[00:49:29] Hoca: Ben okuyayım onların.
+[00:49:31] Hoca: Bazıları harfleri eksiktir.
+[00:49:35] Adishirin Salmanzade: Deməli, bu slaydda arbitraj fiyatlama teorisi mantığından yola çıxaraq,
+[00:49:39] Adishirin Salmanzade: bizdə işləm görən 7 şirkətçin potensiyal faktör kanalları sunulmaktadır.
+[00:49:45] Adishirin Salmanzade: THYAO için döviz kurları ve yakıt fiyatları, ASELS için kamu harcamaları ve döviz kurları, TUPRS için ham petrol fiyatları ve döviz kurları, SİSE için enerji maliyetleri ve döviz kurları, BIMAS için enflasyon ve tüketici talebi, AKBank için faiz oranları, döviz kurları ve kredi büyümesi,
+[00:50:10] Adishirin Salmanzade: EREGL için ise küresel çelik fiyatları, döviz kurları ve enerji maliyetleri ilgili faktörler olabilir. Bunların doğrulanmış amplik bulgular değil, teoriden türetilmiş araştırma hipotezleri olduğunu da vurgulamak önemlidir.
+[00:50:29] Adishirin Salmanzade: Söz konusu hipotezleri doğrulamak için ise bu şirketlerin ayrı getirileriyle ilgili makroekonomik verilerin ayrı ayrı analiz edilmesi gerekmektedir hocam.
+[00:50:40] Adishirin Salmanzade: Daha sonra modellerin genel karşılaştırılması bulunmaktadır.
+[00:50:46] Adishirin Salmanzade: APT, Fama-French 3 faktorli modeli və Fama-French 5 modellerin teorik temelleri, faktör sayları, faktörlerin belirlənməsi, veri gereksinilirleri və kısıtlamaları açısına karşılaştırılmaktadır.
+[00:51:03] Adishirin Salmanzade: APT, arbitrajın yokluğu ilkesinə dayanır və faktör sayısını öncədən belirləməz.
+[00:51:11] Adishirin Salmanzade: Bu durum modeller esneklik kazandırsa da uygun faktörlerin seçilmesini zorlaştırır.
+[00:51:16] Adishirin Salmanzade: Fama-French 3 faktörli modeli ise piyasa, büyüklük və değer faktörlərini kullanır ancak momentumu hesaba katmaz.
+[00:51:29] Adishirin Salmanzade: Fama-French 5 modeli ise bunlara karlılık və yatırım faktörlərini işlər, ancak mühasebe verilərində belirli bir faktör tanımlamalarına daha fazla bağımlıdır.
+[00:51:43] Adishirin Salmanzade: Türkiye piyasası bağlamında, APT'nin makroekonomik yaklaşımı mantıklı görünse de elde edilen sonuçlar tutarsızdır.
+[00:51:52] Adishirin Salmanzade: Fama-French 3 və Fama-French 5 modelleri de uygulanmakla birlikte, 5 faktörlü modelin değerlerine göre üstün olduğuna dair kanıtlar kesin değildir.
+[00:52:04] Adishirin Salmanzade: Dolayısıyla bir model seçilirken yalnızca faktör sayısına değil, teorik gertekilere ve veri kalitesine ve sonuçların istikrarına dikkat edilmelidir.
+[00:52:15] Adishirin Salmanzade: Daha sonra 3 temel çelişişi bulunmaktadır.
+[00:52:21] Adishirin Salmanzade: Birincisi faktör sayısı meselesi.
+[00:52:24] Adishirin Salmanzade: İçse geçmiş modellere yeni bir faktör eklemek örneşlem içi açıklayıcı cüzünü artırabilir.
+[00:52:30] Adishirin Salmanzade: Ancak bu durum örneşlem dışı tahmin performansının mutlaka daha iyi olacağı anlamına gelmez.
+[00:52:37] Adishirin Salmanzade: İkincisi tekrarlanabilirlik sorunudur.
+[00:52:42] Adishirin Salmanzade: Hou, Xue və Zhang faktörlerin büyük bir kısmının tekrarlanamadığını vurgularken,
+[00:52:49] Adishirin Salmanzade: Jensen və meslektaşları isə bayisiyen bir yaklaşım kullanarak daha olumlu sonsulara ulaşmışlardır.
+[00:52:56] Adishirin Salmanzade: Üçüncüsü isə Borsa İstanbul özelində faktör istikrarı konusudur.
+[00:53:03] Adishirin Salmanzade: Faktörlerin işaretleri və istatistiksel anlamlılıkları çalışmadan çalışmaya farklılık göstermektedir.
+[00:53:13] Adishirin Salmanzade: Bu tutarsızlıklar yalnızca modellerin kendisinde deyil,
+[00:53:16] Hoca: Tamam.
+[00:53:17] Adishirin Salmanzade: zaman aralığı, veri frekansı, örneklem seçimi və portfeyi oluşturma gibi
+[00:53:23] Adishirin Salmanzade: metodolojik tercihlerdən də kaynaklanıyor olabilir.
+[00:53:30] Adishirin Salmanzade: Araşdırma boyunca qısa bir sorular hər biri.
+[00:53:36] Adishirin Salmanzade: Şöyle deyim, modeliz birbirə və tamamlıcam.
+[00:53:46] Hoca: Tamam.
+[00:53:47] Adishirin Salmanzade: Bu qədər hocam.
+[00:53:47] Hoca: Tamam. tamam. tamam.
+[00:53:49] Adishirin Salmanzade: Sonuç olaraq faktör sayısını artırmak
+[00:53:52] Adishirin Salmanzade: Bir dəkiklə...
+[00:53:59] Adishirin Salmanzade: otomatik olaraq daha iyi bir model elde edilmesini sağlamaz.
+[00:54:03] Adishirin Salmanzade: Yeni bir faktör eklemek,
+[00:54:05] Adishirin Salmanzade: örneklem içindəki ayrıcılık,
+[00:54:06] Adishirin Salmanzade: açıklayıcılık gücünü artırabilse de,
+[00:54:08] Adishirin Salmanzade: bu faktörün diğer dönemlerdəki və örneklem dışındəki
+[00:54:11] Adishirin Salmanzade: performansı ayrıca doğrulanmalıdır.
+[00:54:15] Adishirin Salmanzade: Faktör seçimi, ekonomik və teorik gerçəklər,
+[00:54:16] Hoca: Sel, istatistiksel, evet.
+[00:54:18] Adishirin Salmanzade: çoxlu test durumları için
+[00:54:22] Adishirin Salmanzade: istatistiksel düzeltmələr
+[00:54:29] Adishirin Salmanzade: və hocam dilib dönməyə də Azərbaycan dilindən
+[00:54:32] Hoca: Olsun, olsun, sıkıntı yok, sıkıntı yok.
+[00:54:32] Adishirin Salmanzade: tültürünü tam olaraq
+[00:54:33] Adishirin Salmanzade: və örneklem dışı testlərin bir kombinasyonuna dayanmalıyız.
+[00:54:40] Adishirin Salmanzade: Borsa İstanbullu ilgilik gələcəkdəki araşdırmalarda
+[00:54:42] Adishirin Salmanzade: portfeyi oluşturma süreci, veri sıklı,
+[00:54:45] Adishirin Salmanzade: və örneklem seçimi net bir şəkildə belirtilməlidir.
+[00:54:46] Hoca: bunu
+[00:54:49] Adishirin Salmanzade: 50 ildən sonra isə
+[00:54:51] Adishirin Salmanzade: aynı metodoloji kullanılarak doğrulanmalıdır.
+[00:54:56] Adishirin Salmanzade: Bu kadar hocam.
+[00:54:58] Adishirin Salmanzade: Təməl qaynaqları da
+[00:54:59] Adishirin Salmanzade: Word olaraq sistemi göndəriyim yoxsa?
+[00:55:03] Hoca: bunun anlattığının hepsini
+[00:55:06] Hoca: anlattıklarına dahil olarak
+[00:55:07] Hoca: tamam mı? Bunu önümüzdeki
+[00:55:10] Hoca: hafta salı günü
+[00:55:11] Hoca: yükleyeceksiniz. Oldu mu?
+[00:55:13] Adishirin Salmanzade: Təməl qəndəriyim yoxsa?
+[00:55:13] Hoca: Vize ödevi
+[00:55:15] Adishirin Salmanzade: Tamam hocam. Bir sorum olacaktı size. Bunu sisteme yüklerken Word file'ın bende daha büyük.
+[00:55:16] Hoca: olarak. Sistemde zaten var.
+[00:55:18] Hoca: Oraya yüklersiniz.
+[00:55:21] Hoca: Bu şeyde ya Whatsapp'tan
+[00:55:24] Hoca: paylaş ya da benim mail
+[00:55:26] Hoca: at. Oldu mu?
+[00:55:34] Hoca: Word veya
+[00:55:35] Hoca: PDF önemli değil.
+[00:55:37] Adishirin Salmanzade: Tamam. Word olarak yüklersem daha etraflı, daha geniş bir yazılım olacak.
+[00:55:41] Hoca: Tamam. Word olarak
+[00:55:43] Hoca: şey yapacaksınız.
+[00:55:45] Adishirin Salmanzade: Tamam.
+[00:55:45] Hoca: Bu PowerPoint'i yüklemenize gerek yok.
+[00:55:48] Hoca: Tamam mı canım?
+[00:55:49] Adishirin Salmanzade: Tamam, tamam hocam. Teşekkür ederim. Çok sağ olun.
+[00:55:51] Hoca: Rica ederim. şimdi şey. diğeri kimdi?
+[00:56:00] Farhad Orujov: Ben olacağım.
+[00:56:03] Hoca: Ferhat'tı. evet Ferhat.
+[00:56:07] Hoca: Orjov. tamam.
+[00:56:09] Hoca: Haydi sana da şey yapıyorum ben.
+[00:56:11] Hoca: Şimdi paylaşım veriyorum.
+[00:56:15] Hoca: Tamam.
+[00:56:19] Hoca: Şey sen Adışır'ın çık şeyden
+[00:56:21] Hoca: tamam mı?
+[00:56:24] Hoca: Sen yükleyebilirsin şimdi.
+[00:56:28] Adishirin Salmanzade: Arıyorum zaten.
+[00:56:30] Hoca: Adışır'ın kapatabilirsin
+[00:56:31] Hoca: sen şeyden çık sistemden.
+[00:56:35] Adishirin Salmanzade: Bir dakika hocam.
+[00:56:37] Adishirin Salmanzade: Bunu kapatma.
+[00:56:39] Adishirin Salmanzade: Onu arıyorum zaten.
+[00:56:45] Hoca: Yok mu?
+[00:56:54] Hoca: Sen girebiliyor musun Ferhat onun üzerine?
+[00:57:00] Farhad Orujov: yok yok
+[00:57:01] Hoca: Akışın yanında bak sol alt köşede bir artı işareti var.
+[00:57:08] Farhad Orujov: geldi mi?
+[00:57:12] Hoca: Artı işaretini buldun mu?
+[00:57:15] Hoca: dosya paylaşımı yap oradan dosya paylaşımı yap yukarıda şey var eee pencere var pencereden
+[00:57:25] Hoca: paylaş bu şey değil ekranı değil kapat burayı bak dosya paylaşımı dediğinde yukarıda
+[00:57:30] Farhad Orujov: Tamam bir dakika.
+[00:57:42] Hoca: gösterine giriyorsun. Pencere yapıyorsun. Gene ekran geldi. Ekranı değil yanlış paylaşıyorsun.
+[00:57:42] Farhad Orujov: Geldi mi?
+[00:57:54] Hoca: Ekranı paylaşıyorsun. Bak iç içe şeyler geçiyor. Görüntüler. Ekran değil orada pencere var. Ekran paylaşımı değil.
+[00:58:00] Farhad Orujov: Bir dakika.
+[00:58:02] Hoca: Sen alttaki şeye girdin mi? Bak o artıya bas buradan çık. Artıyı buldun mu sen?
+[00:58:12] Hoca: Bak akış var
+[00:58:16] Hoca: Sol altta akışın yanında
+[00:58:17] Hoca: Artı işareti var
+[00:58:19] Hoca: Artıya bas
+[00:58:22] Hoca: Aşağıdan ikinci dosya paylaşımı var
+[00:58:25] Hoca: Oradan senin şeyini bulabildin mi?
+[00:58:30] Farhad Orujov: Tamam bir dakika.
+[00:58:34] Hoca: Orayı aç
+[00:58:42] Hoca: Ya da şöyle yap
+[00:58:55] Hoca: Baksana
+[00:58:56] Hoca: Önce şeyini aç sen
+[00:59:00] Farhad Orujov: Evet evet sefirdim.
+[00:59:00] Hoca: Oraya powerpointini aç
+[00:59:02] Hoca: Yalnız pdf'e çevirdin değil mi
+[00:59:05] Hoca: Oradan ekran paylaşımına gir
+[00:59:06] Farhad Orujov: From window entire screen dear.
+[00:59:10] Hoca: Girdiğinde yukarıda pencere var
+[00:59:12] Hoca: ekran paylaşımı tıkla bak
+[00:59:15] Hoca: eee
+[00:59:16] Hoca: krom sekme pencere ve tüm ekran diyor
+[00:59:18] Hoca: ortada
+[00:59:19] Hoca: yukarıda gördün mü orayı
+[00:59:22] Farhad Orujov: "Window entire screen" diyor.
+[00:59:22] Hoca: ya biriniz yardımcı olun arkadaşınıza ya
+[00:59:29] Hoca: ben mi yardımcı olacağım bir çocuklar
+[00:59:30] Hoca: bileniniz yok mu hiç
+[00:59:32] Hoca: şey gitti herhalde
+[00:59:38] Hoca: adı şirin neredesin gitti
+[00:59:40] Hoca: adı Şirin
+[00:59:42] Farid Ahmadli: ekran paylaşarak da yapar. Yani ekran veri, yani ekran paylaşabiliyorsa, ekran açık olarken PowerPoint'e girirse yine de aynı şey olur.
+[00:59:45] Hoca: anlattı gitti kaçtı
+[00:59:46] Hoca: ekran paylaşımı nereye girecek
+[00:59:53] Hoca: olur mu öyle
+[00:59:55] Hoca: ekran paylaştığı an
+[01:00:04] Hoca: orada pencere var
+[01:00:05] Hoca: onu görebiliyor musun
+[01:00:06] Hoca: şey yukarıda
+[01:00:10] Hoca: Ferhat bulamadın mı oğlum
+[01:00:18] Hoca: Sen ne yapıyorsun anlat bak
+[01:00:22] Hoca: Biz burada sana dönüp dönüp aynı şeyi anlatıyoruz
+[01:00:22] Farhad Orujov: Geldi. Bir dakika, bir dakika.
+[01:00:24] Hoca: Geldi tamam
+[01:00:25] Farhad Orujov: Geldi mi?
+[01:00:28] Hoca: Ya sen ne yaptığını söylemeyim biz de sana
+[01:00:28] Farhad Orujov: Tamam.
+[01:00:31] Hoca: Burada tekrar tekrar aynı şeyi söylüyoruz
+[01:00:33] Farhad Orujov: Orada şey var, screen sharing var.
+[01:00:34] Hoca: Tamam
+[01:00:36] Farhad Orujov: Onu oraya hem geçiririm.
+[01:00:39] Farhad Orujov: Orada olmadı zaten.
+[01:00:40] Hoca: Tamam, haydi. başlayabilirsin.
+[01:00:49] Farhad Orujov: Bu sunumda Ross'un APT teorisi, Fama-French modelleri ve factor zoo'yu anlatacağım.
+[01:00:58] Farhad Orujov: Bu yaklaşmalar farklı şirketlerin hisse getirenlerin neden değiştiğini açıklamaya yardımcı olur.
+[01:01:09] Farhad Orujov: Sizin gönderilen World File'ı bildirdiği kimi Borsa İstanbul'dan örnekler yapmamız gerekiyor.
+[01:01:10] Hoca: Bim değil Bim Aş
+[01:01:15] Farhad Orujov: Ve sunumda 5 şirketten kullanacağım.
+[01:01:17] Farhad Orujov: Türk Hava Yolları, TÜPRAŞ, BİM, ASELSAN ve AKBANK.
+[01:01:23] Hoca: O Bim Aş farklı Bim'den
+[01:01:25] Hoca: Bim Aş o şeyle Bim Aş
+[01:01:26] Farhad Orujov: Tamam.
+[01:01:29] Hoca: Onu yukarıda
+[01:01:30] Farhad Orujov: Bir dakika, ben bir şey nasıl geçirdim?
+[01:01:36] Farhad Orujov: Slider, bir dakika.
+[01:01:40] Hoca: Bak şey var
+[01:01:41] Hoca: 1 ile 10 var rakam üstte
+[01:01:43] Hoca: Sağa sola o kısmı var oradan
+[01:01:45] Hoca: Hıh.
+[01:01:46] Farhad Orujov: Tamam, tamam.
+[01:01:51] Farhad Orujov: CAPM modeline göre bir hissenin beklenen yeteriği piyasa riskiyle ilgilidir.
+[01:02:00] Farhad Orujov: Beta piyasa duyarlılığını gösteriyor.
+[01:02:03] Farhad Orujov: Şirketler aynı olaylarda farklı etkilenebilir.
+[01:02:07] Farhad Orujov: Örneğin dolar kurulun yükselmesi bir hava yola şirketinin hem gerilerini hem de giderilerini etkileyebilir.
+[01:02:16] Farhad Orujov: Faiz, enflasyon, kur ve sektor da önemlidir. Bu çalışmalar çok faktörü modelinin Türkiye'deki hisselerin getirenlerine ne kadar açıklayabildiğinize bakıyoruz.
+[01:02:31] Farhad Orujov: Bunun için bilimsel çalışmalar inceliyor ve 5 şirket karşılaştıracak.
+[01:02:38] Farhad Orujov: Ross'un APT teorisine göre hisse getirileri birden fazla ekonomik faktörden etkilenebilir.
+[01:02:47] Farhad Orujov: İlk formül beklenen getiriyi, ekonomik sürprizleri ve şirkete özel olayları içerir.
+[01:02:53] Farhad Orujov: Beta bir hissenin belirli bir faktöre ne kadar duyarlı olduğunu gösteriyor.
+[01:03:00] Farhad Orujov: İkinci formülü de lambda var.
+[01:03:01] Farhad Orujov: Lambda ise riskin fiyatını, yani bu riskini almak için beklenen ve ev getiriyi gösteriyor.
+[01:03:10] Farhad Orujov: Beta ve Lambda farklıdır.
+[01:03:12] Farhad Orujov: Arbitrajın mantığı da basitti.
+[01:03:16] Farhad Orujov: İki portföyün riski aynı fakat beklenen getirisi farklıysa yatırımcılar getirisi yüksek olan alıp düşük olanı satabilir ve böylece fark azalabilir.
+[01:03:31] Farhad Orujov: APT'nin en önemli avantajı esnek olmasıdır.
+[01:03:38] Farhad Orujov: Enflasyon, faiz, oranları, döviz, kuru veya sektöre talep gibi farklı faktörler kullanılabilir.
+[01:03:46] Farhad Orujov: Ancak bütün ülkeler için gerekçikli hazır bir faktör listesi yoktur.
+[01:03:53] Farhad Orujov: Bu yüzden seçilen faktörün neden önemli olduğunu açıklamak gerekiyor.
+[01:03:58] Farhad Orujov: Örneğin gerçekleşen enflasyon ile beklenmeyen enflasyon aynı değildir.
+[01:04:04] Farhad Orujov: Örnek formülde piyasa, dolar kuru faiz ve petro birlikte eline alınıyor.
+[01:04:17] Farhad Orujov: 3 farklı risk kanalı, 3 şirketin farklı riskleri bulunuyor.
+[01:04:23] Farhad Orujov: Türk Hava Yolları için döviz kuru yakıt fiyatları ve uluslararası talip önemlidir.
+[01:04:28] Farhad Orujov: Petrol artarsa yakıt bağlanabilir
+[01:04:33] Farhad Orujov: Tüpraş için petrol fiyatı içtali ve rafineri marjı önemli
+[01:04:39] Farhad Orujov: Rafineri marjı hem madde hem maliyeti ile ürünün satış fiyatının arasındaki farkla ilgilidir
+[01:04:47] Farhad Orujov: Agbank için faiz oranları fonlamanın maliyeti ve kredi riski önüne çıkar
+[01:04:56] Farhad Orujov: Faiz yükseldiğinde banka kredilerden daha fazla gelir elde edebilir fakat giderleri de artabilir.
+[01:05:06] Farhad Orujov: Fama-French'in 3 faktörlü modeli.
+[01:05:10] Farhad Orujov: Fama-French 3 faktörlü modeli 1993 yılında geliştirdi.
+[01:05:15] Farhad Orujov: Modelde MKT, SMB ve HML faktörleri var.
+[01:05:22] Farhad Orujov: MKT piyasa getirisiyle riskli faiz arasındaki farktır da SMB küçük ve büyük şirket portföylerinin getirilerinin arasındaki farkı gösteriyor.
+[01:05:38] Farhad Orujov: HML ise defter değerinin piyasa değerine oranı yüksek ve düşük hissesinin gruplarını karşılaştırıyor.
+[01:05:46] Farhad Orujov: SMB ve HML tek bir şirketin özellikleri değil, bu faktörler farklı bir hisse gruplarının getirilerinin karşılaştırarak hesaplanıyordu.
+[01:05:58] Farhad Orujov: Fama French'in 5 faktörlü modeli. 2015 yılında 3 faktör modeli 2 faktör daha eklendi. RMW karılığı yüksek ve düşük şirketleri karşılaştırıyor ve SME ise daha temkinli ve daha yorgun yatırım yapan şirketleri karşılaştırıyor.
+[01:06:28] Farhad Orujov: 5 faktör bazı durumlarda getirilir. 3 faktörden daha iyi açıklayabilir. Ancak yeni faktörler eklendiğinden elçinmelerin önemi azalabilir.
+[01:06:45] Farhad Orujov: Model bazı küçük şirketlerde de daha zayıf sonuç verebilir. Yani faktör sayesinin artması modelin her zaman daha iyi olduğunu anlamına gelmiyor.
+[01:06:58] Farhad Orujov: Fama French şirketi bazında ne incelenmeli? Bir şirketin özellikleri karşılaştırılıyor. BİM için karlı yatırımlar ve şirketin değerlendirmesi önemli.
+[01:07:13] Farhad Orujov: Aselsan için büyük projeler, sözleşmeler, yatırımlar önüne çıkar. Türk Hava Yoları için genel piyasa riski ve şirketin değerlendirmesi incelenmeli.
+[01:07:27] Farhad Orujov: TÜPRAŞ için piyasa koşulları ve petro sektöründeki değişmeler önemlidir.
+[01:07:34] Farhad Orujov: Akbank ise değerlerinden farklıdır.
+[01:07:37] Farhad Orujov: Banklarda farklı raporlanma nedeniyle özel yaklaşım gerekebilir.
+[01:07:42] Farhad Orujov: Ama tüm Türkiye piyasası için faktör hesaplamak istiyorsak 5 şirket yeterli değil daha geniş bir grup yapmak gerekiyor.
+[01:07:57] Farhad Orujov: Factor zoo hisse getiriyelilerinin açıklama için çok fazla faktor önerilmesini anlatıyor.
+[01:08:13] Farhad Orujov: Test edilen faktor sayısı artık çok iyi bir sonuç bulma ihtimali yükselir.
+[01:08:19] Farhad Orujov: Grafikte basit bir matematik örneği gösterir.
+[01:08:25] Farhad Orujov: Gerçekte etkisi olmayan 20 faktör bağımsız olarak %5 hata düzeyinde test edilirse,
+[01:08:34] Farhad Orujov: en azı bir yanlış anlamlı sonuç bulma olasılığı yaklaşık %60'da da olur.
+[01:08:40] Farhad Orujov: 100 testi bu oral yaklaşık %99'dur.
+[01:08:45] Farhad Orujov: Bu sayılar BIST verilerine gelmiyor, sadece matematik bir örnektir.
+[01:08:55] Farhad Orujov: Tamam. Sonuç olarak bu üç yakışmaların birbirini tamamlıyor.
+[01:09:02] Farhad Orujov: APT hissi getirilerini etkileyebilecek ekonomik bilgileri açıklamaya yardımcı olur.
+[01:09:11] Farhad Orujov: Ancak hazır bir faktör listesi olmaz.
+[01:09:15] Farhad Orujov: Fama-French 3'ün faktörlü modeli piyasa, şirket büyüklüğü ve değer faktörünü kullanılır.
+[01:09:22] Farhad Orujov: 5 faktörlü model bunlara karılık ve ekler. Faktörü ayrı bir getiri modeli değildir. Bununla sonuçların en kadar güvenli olduğunu delendirmeye yardımcı olur.
+[01:09:45] Hoca: Ellerinize sağlık. Güzel olmuş. Bunun metniliğe gelecek hafta siz ve tüm arkadaşlarınız tamam mı yani anlatan ve anlatmayan. Herkes gelecek hafta salı günü sisteme yükleyecek. Sonra anlatan sonra anlatacak.
+[01:09:52] Farhad Orujov: Tamam, tamam.
+[01:10:04] Hoca: Bunu da PowerPoint'i de ya da mail olarak gönder ya da Whatsapp'tan paylaş.
+[01:10:12] Hoca: Oldu mu Ferhat?
+[01:10:14] Hoca: Hemen yapın yalnız unutuyorsunuz.
+[01:10:17] Hoca: Unutursanız eks puan.
+[01:10:19] Hoca: Bunu size söyleyeyim.
+[01:10:20] Hoca: Bunları ben kendime bir şeyime yerleştiriyorum.
+[01:10:23] Hoca: Oldu mu ajandama?
+[01:10:26] Farid Ahmadli: Hocam bir sorum olacaktı izninizle şimdi aynı grupta olan kişiler aynı konuları sıfırdan ayrı ayrı mı sunmak zorunda yani arkadaşların yaptığı ama ayrı ayrı yaparsak olur öyle mi?
+[01:10:26] Hoca: Sorusu olan. şimdi söyleyin.
+[01:10:40] Hoca: Ortak yapabilirsiniz.
+[01:10:42] Hoca: Ayrı ayrı yapsanız.
+[01:10:47] Hoca: Bir araya gelemiyorsanız.
+[01:10:48] Hoca: Ayrı ayrı da yapabilirsiniz.
+[01:10:49] Hoca: Tabii ki. tamam mı?
+[01:10:51] Farid Ahmadli: Tamam ama final projesinde ise şöyle söylersin mesela grupta üç kişiyi ise her kişi farklı hisseler yazıp sonunda birleştiriyor olarak öyle mi olacak?
+[01:10:52] Hoca: Şimdi sizin. pardon. evet.
+[01:10:57] Hoca: Sesin kısık geliyor.
+[01:10:58] Hoca: Hı hı.
+[01:11:01] Hoca: Ben de bir açayım.
+[01:11:02] Hoca: Dur.
+[01:11:03] Hoca: Şuradan sesini açayım.
+[01:11:04] Hoca: Bir saniye. evet. şimdi anlat.
+[01:11:21] Farid Ahmadli: Tabi bütün olarak yükleyeceğiz ama hisselerin kimin yazdığı belli olacak doğru mu?
+[01:11:23] Hoca: Siz ortak nasıl çalışırsınız onu yapın. Tümünü hepiniz tek tek kendi isimlerinizi yazarak sisteme yükleyeceksiniz, oldu mu, aynısını.
+[01:11:37] Hoca: Yok. Başına sadece. Kimin yazdığında da gerek yok. Ferit yazabilirsin. İşte efendim Ruslan yazabilirsin. Ne diyeyim işte Ferhat yazabilirsin. Neyse oraya tek isim yazın. Tek isimli yükleyin. Sanki sınav kağıdıymış gibi. Anladın mı?
+[01:11:41] Farid Ahmadli: Tabi tabi tabi tabi
+[01:11:57] Farid Ahmadli: Tabi
+[01:11:58] Hoca: Ama üçünüz ortak yapacaksınız.
+[01:12:00] Hoca: Üçünüzün ortak yaptığını.
+[01:12:01] Hoca: Beni bilmem lazım.
+[01:12:02] Hoca: Anlatırken. üçünüz.
+[01:12:04] Hoca: Kendi bölümlerinizi anlatacaksınız.
+[01:12:06] Hoca: Tamam mı?
+[01:12:07] Farid Ahmadli: Tamamdır
+[01:12:08] Hoca: Ben de.
+[01:12:09] Hoca: Üçünüzün hazırladığını anlamam lazım.
+[01:12:11] Hoca: Burada.
+[01:12:12] Hoca: Jahandar yok herhalde.
+[01:12:13] Hoca: Gelmedi. yok herhalde. gelmedi.
+[01:12:19] Hoca: Yok herhalde. o gelmedi.
+[01:12:21] Hoca: Başka sorusu olan var mı?
+[01:12:22] Hoca: Ruslan sen misin?
+[01:12:24] Ruslan Muradli: Bir de ben de size söylemiştim geçen haftaya beni Whatsapp'tan ilave ettiler de bende bir grup yok. Ben sonradan katılmıştım derse. Geç katıldığın için. Beni bir Aralık veya Kasım sonu bir gruba ekler misiniz? Evet, evet.
+[01:12:37] Hoca: Yüzünü göreyim Ruslan.
+[01:12:38] Hoca: Sana da altın takacağım.
+[01:12:40] Hoca: Altın takacağım. yüz görümlük.
+[01:12:43] Hoca: Sizde de var mı yüz görümlük?
+[01:12:45] Hoca: Böyle yeni gelinin yüzü açılır bizde.
+[01:12:45] Ruslan Muradli: Var, var hocam. Ona benzer.
+[01:12:51] Hoca: Yeni evlilikte.
+[01:12:52] Hoca: O yüz görümlüğü derler.
+[01:12:54] Hoca: Onu görmek için yüzünü altın takılır bizde.
+[01:12:54] Ruslan Muradli: Gelirim Hocam, İstanbul'a gelirim.
+[01:12:57] Hoca: Ya büyük altın ya böyle sıra sıra.
+[01:13:01] Hoca: Gel sana takayım bir altın.
+[01:13:04] Hoca: Yüzünü göreyim.
+[01:13:06] Ruslan Muradli: Olur Hocam, olur.
+[01:13:06] Hoca: Evet söyle şimdi.
+[01:13:08] Hoca: Söyle canım.
+[01:13:09] Ruslan Muradli: Beni bir gruba ekler misiniz?
+[01:13:12] Hoca: Ya bak hangisini istiyorsan gruba.
+[01:13:17] Hoca: O gruba seni yerleştireyim.
+[01:13:19] Hoca: Whatsapp'tan bana yaz.
+[01:13:19] Ruslan Muradli: Yani şu an, şu an burada yani, çünkü bazı arkadaşlar derse demeyi olarak katılmıyorlar yani.
+[01:13:27] Ruslan Muradli: Bu şu an katılımcılardan varsa onların bir grubuna eklemek isterim yani.
+[01:13:31] Hoca: Grubunuzu almak istediğiniz biri var mı?
+[01:13:34] Hoca: Şey var mı?
+[01:13:35] Hoca: Gruba almak isteyen var mı?
+[01:13:36] Hoca: Arkadaşınızı? ruslan'ı?
+[01:13:38] Hoca: Şöyle bakıyorum.
+[01:13:41] Ruslan Muradli: Şuan kızıl var, altın, seyrek var şuan.
+[01:13:44] Ruslan Muradli: Altın var.
+[01:13:47] Ruslan Muradli: Seyrek aldın, aldın, seyrek.
+[01:13:51] Hoca: Baksana.
+[01:13:53] Hoca: Şuradaki aşağıdaki şeylere bak.
+[01:13:59] Hoca: Konulara bak.
+[01:14:01] Hoca: Ruslan hangisini beğenirsen.
+[01:14:03] Hoca: Sen tek olarak hazırla.
+[01:14:03] Ruslan Muradli: Tamam, ben size yazarım.
+[01:14:05] Hoca: Oldu mu?
+[01:14:06] Ruslan Muradli: Tamam.
+[01:14:06] Hoca: O grupla bir.
+[01:14:07] Hoca: Yani aynı gün anlat.
+[01:14:09] Hoca: Ama onlarla hazırlama.
+[01:14:10] Hoca: Tamam.
+[01:14:11] Hoca: Sen ayrı hazırlan.
+[01:14:12] Hoca: Sen hangisini istersen bana Whatsapp'tan yaz ama.
+[01:14:12] Ruslan Muradli: Tamamdır.
+[01:14:14] Hoca: Oldu mu?
+[01:14:17] Ruslan Muradli: Şimdi o slide'ları ne zaman yüklememiz gerekiyor o zaman?
+[01:14:20] Ruslan Muradli: Anlattıktan sonra mı?
+[01:14:21] Hoca: Hayır.
+[01:14:22] Hoca: Şimdi slide'ları anlattıktan sonra bana gönderiyorsunuz veya Whatsapp'tan paylaşıyorsunuz.
+[01:14:28] Hoca: Ama şimdi önümüzdeki hafta salı gününe kadar hazırlamış bitmiş olması lazım.
+[01:14:33] Hoca: Anlatacağınız bölüm. tamam mı?
+[01:14:36] Ruslan Muradli: Tamam.
+[01:14:37] Hoca: Onu vize ödevi olarak yükleyeceksiniz.
+[01:14:41] Hoca: Tamam mı?
+[01:14:41] Ruslan Muradli: Tamamdır, anlaşıldı hocam.
+[01:14:44] Hoca: Şeyin sonunda da biliyorsunuz makale türü yapacaksınız.
+[01:14:47] Hoca: Onu da finalde hazırlayacaksınız.
+[01:14:48] Ruslan Muradli: Tamamdır, o bilmiyorum, evet.
+[01:14:50] Ruslan Muradli: Teşekkürler hocam.
+[01:14:51] Hoca: Tamam.
+[01:14:52] Hoca: Var mı başka sorusu olan?
+[01:14:53] Ruslan Muradli: Evet.
+[01:14:54] Rovshan Shirinli: Pardon, soru sorabilir miyim?
+[01:14:57] Hoca: Tabii ki.
+[01:14:58] Rovshan Shirinli: Geləcək hafta PDF gönderecek, yoxsa sunumları da göndermeliyiz PowerPoint'i?
+[01:15:04] Hoca: Sunumları bakın.
+[01:15:06] Hoca: Sunumları anlattıktan sonra.
+[01:15:08] Rovshan Shirinli: Yeni Çin'de ne zaman, tamam, aralıq dışı, aralıq öz telefonda.
+[01:15:09] Hoca: Anlattığınızda.
+[01:15:11] Ruslan Muradli: Hocam, hocam.
+[01:15:12] Hoca: Veya şeyde de gönderebilirsiniz.
+[01:15:13] Hoca: Önce de gönderebilirsiniz.
+[01:15:14] Hoca: Yani. hazırsa.
+[01:15:18] Hoca: Beklemeyi gerek yok.
+[01:15:19] Hoca: Gönderebilirsiniz. tamam mı?
+[01:15:21] Rovshan Shirinli: Sistemi ama PDF işlemeliydi. Word veya PDF. Tamam. Sayfa da önemli değil. Sayfa, sorsu. Sayfa sayı da önemli değil de.
+[01:15:23] Hoca: PDF ya Word.
+[01:15:25] Hoca: Önemli değil. yükleyin. tamam.
+[01:15:29] Ruslan Muradli: Pardon.
+[01:15:31] Hoca: Sor Ruslan.
+[01:15:34] Ruslan Muradli: Doğru Ozan, hocam.
+[01:15:34] Hoca: Ruslan sor.
+[01:15:36] Ruslan Muradli: Hocam yani şimdi
+[01:15:36] Ruslan Muradli: vizede de yani sayfa sayı var mıdır ya?
+[01:15:40] Ruslan Muradli: Makalada 15 sayfa var ya.
+[01:15:40] Hoca: Hayır.
+[01:15:42] Hoca: En az 15 Word.
+[01:15:43] Hoca: Bunda yok. Bunda yok. Ne kadar yazarsanız.
+[01:15:45] Ruslan Muradli: Yani en az minimum bir sayı var mı?
+[01:15:47] Hoca: Yok yok yok yok yok.
+[01:15:49] Ruslan Muradli: Tamamdır hocam.
+[01:15:49] Hoca: Tamam mı? Evet Roşan.
+[01:15:50] Ruslan Muradli: Teşekkürler.
+[01:15:50] Rovshan Shirinli: Sordu, soruyor. Sayfa sordu.
+[01:15:55] Rovshan Shirinli: Sağ olun.
+[01:15:55] Hoca: Sıkıntı yok.
+[01:15:58] Hoca: Ya siz aynı şeyleri düşünüyorsunuz. Ne kadar güzel işte birbirinize yardımcı oluyorsunuz.
+[01:16:00] Rovshan Shirinli: Hepimizin kafası aynı.
+[01:16:03] Hoca: Aynı.
+[01:16:04] Ruslan Muradli: Hocam.
+[01:16:04] Hoca: Ama Ruslan altını, çeyrek altını duyunca yüzüğü nasıl gülüyor şuna baksana.
+[01:16:04] Ruslan Muradli: Hocam, gelikte mi vereceksiniz altını yoksa?
+[01:16:12] Hoca: Haydi bakalım. inşallah.
+[01:16:14] Hoca: Var mı başka sorusu olan?
+[01:16:18] Hoca: E artık gel bakalım da düşünelim.
+[01:16:21] Hoca: Oldu mu geldiğimde vereyim.
+[01:16:23] Hoca: E davet et oraya geleyim.
+[01:16:23] Ruslan Muradli: Tamamdır hocam. teşekkürler. iyi akşamlar.
+[01:16:25] Hoca: Orada vereyim sana.
+[01:16:26] Ruslan Muradli: Olur hocam, olur ya.
+[01:16:27] Ruslan Muradli: Bakıya gəlin, siz gəlin.
+[01:16:29] Hoca: Ya Eylül'de gelecektim.
+[01:16:32] Hoca: Geçen haftaki öğrencilerimde hatta birkaçını da söyledim.
+[01:16:36] Hoca: Çok bekliyorlardı.
+[01:16:38] Hoca: Ani bir program değişikliği oldu.
+[01:16:41] Hoca: Gelemedim.
+[01:16:42] Ruslan Muradli: İnşallah gelirsəniz haber edin hocam.
+[01:16:44] Hoca: İnşallah yani inşallah ee gelirsem ee haber edebildiklerimi edeceğim zaten.
+[01:16:50] Rovshan Shirinli: İnşallah ben.
+[01:16:50] Hoca: Görmek istiyorum hepinize.
+[01:16:52] Hoca: Tamam.
+[01:16:52] Ruslan Muradli: İnşallah.
+[01:16:53] Hoca: Sırf oraları ve sizi görmek için geleceğim.
+[01:16:55] Hoca: Tamam.
+[01:16:56] Ruslan Muradli: İnşallah hocam.
+[01:16:58] Hoca: Görüşmek dileğiyle diyorum.
+[01:16:59] Ruslan Muradli: Görüşürüz.
+[01:17:00] Hoca: Hepinizle iyi akşamlar.
+[01:17:00] Ruslan Muradli: İyi akşamlar.

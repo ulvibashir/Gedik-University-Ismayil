@@ -1,0 +1,403 @@
+[00:35:58] Hoca: İyi akşamlar.
+[00:36:05] Nijat Alishov: Ben ve Nizam Aliyev, Grup 7.
+[00:36:15] Hoca: Nijat, sen mi anlatacaksın şimdi?
+[00:36:17] Nizam Aliyev: İyi akşamlar.
+[00:36:20] Hoca: Nizam Aliyev. evet.
+[00:36:23] Nijat Alishov: Aslında ben başlıyorum.
+[00:36:24] Hoca: Önce hanginiz başlıyor?
+[00:36:28] Hoca: Tamam.
+[00:36:30] Hoca: Nijat, sana da paylaşım izni veriyorum.
+[00:36:33] Nijat Alishov: Ben de...
+[00:36:38] Hoca: Verdim Nijat.
+[00:36:41] Hoca: Nizam sana da verdim.
+[00:36:47] Nizam Aliyev: - Bu da ben işlem tuttum da, bilgisayarın iş bilgisayarı, onun zaman onu açamadım. Ben arkevolu bir telefonla açtım.
+[00:36:55] Hoca: Nizam niye telefondan arıyorsun?
+[00:36:59] Hoca: Bilgisayarın yok mu senin?
+[00:37:07] Hoca: Bir dakika sesini açayım bir saniye ben ses açayım.
+[00:37:08] Nizam Aliyev: İçten çıktım da, şimdi sana yazdığınız iş laptopu var, ondan da direkt...
+[00:37:11] Hoca: Söyle.
+[00:37:16] Hoca: Sesin çok az geliyor ama çok az geliyor.
+[00:37:18] Nizam Aliyev: Şimdi... şimdi geleceğim.
+[00:37:24] Hoca: Şimdi biraz öyle iyi geliyor da.
+[00:37:24] Nizam Aliyev: Şey, diyorum ki işten çıktım. Üstümde iş laptopu vardı, oradan giremedim.
+[00:37:27] Hoca: Neyse nasıl?
+[00:37:32] Hoca: Tamam, tamam. sıkıntı yok. tamam.
+[00:37:36] Hoca: Evet Nijat girdin mi sen?
+[00:37:39] Hoca: Yüklemeyi yapmayı biliyorsun.
+[00:37:43] Nijat Alishov: Evet, evet.
+[00:37:44] Hoca: Tamam.
+[00:37:44] Nijat Alishov: Evet, bence görüyorsunuz değil mi hocam?
+[00:37:45] Hoca: Tamam.
+[00:37:46] Hoca: Evet. tamam. görünüyor.
+[00:37:51] Nijat Alishov: Evet, şimdi bizim selam bir daha herkese, selam hocam bir daha.
+[00:37:57] Nijat Alishov: Biz grup 7 olaraq, ben, Nijat Alishov və Nizam Aliyev bugün temettü politikası teorilerini işləyəcəz.
+[00:38:05] Nijat Alishov: Bu üzrə sunum yapacağız.
+[00:38:07] Nijat Alishov: Çox da zamanınızı almadan növbəti sahibə geçelim.
+[00:38:13] Nijat Alishov: Şimdi burda birinci biz giriş başləyəcəz.
+[00:38:14] Hoca: Tamam.
+[00:38:17] Nijat Alishov: Bu ne demek?
+[00:38:18] Nijat Alishov: Yani birincisi temettü ne demek?
+[00:38:20] Nijat Alishov: Temettü bilmecəsi ne demek?
+[00:38:21] Nijat Alishov: Və həm də biz bizdən bazı örnəçlər fələn verəcəz.
+[00:38:25] Nijat Alishov: Bu biz neden örnəç verəcəz?
+[00:38:27] Nijat Alishov: Biz, yani borsa İstanbul nə qədər farklı digər borsalardan və nə qədər ilginç olabilər?
+[00:38:34] Nijat Alishov: Sonra bu yazılan teorilər, yani Miller ve Modigliani, Lintner, sinyal teorisi, temsil teorisi hər bir haqqında konuşacağız.
+[00:38:49] Nijat Alishov: Və onlar hər bir üzrədə bizdən bazı örnəklər verəcəz.
+[00:38:54] Nijat Alishov: Və sonra da bu teoriləri karşılaşdırıcaz və bir sonuca gələcəz.
+[00:39:00] Nijat Alishov: Təmettü bilmecəsi ne?
+[00:39:04] Nijat Alishov: Təmettü bilmecəsi bir şirketlə, təmettü dağıtan bir şirkətlə, təmettü dağıtmayan bir şirkətin dəyərləri arasında hər hər həngi bir farkın olub-olmadığını anlatan bir bilmecə, böyle söyləyəsək.
+[00:39:20] Nijat Alishov: Yəni teoridə aslında təmettü uyğun koşullar altında həm təmettü dağıtanla dağıtmayan şirkətlərin dəyərləri əşkilənməməli.
+[00:39:29] Nijat Alishov: Yani onların dəyərləri əynə olmalı.
+[00:39:31] Nijat Alishov: Amma uygulamada biz bunun biraz farklı olduğunu görəbiliyoruz.
+[00:39:34] Nijat Alishov: Bunun da nedeni mesela bilgi asimetrisi olabilir.
+[00:39:37] Nijat Alishov: Yani mesela yöneticilerle hissedarlar, yatırımcılar arasında farklı bilgiler var.
+[00:39:42] Nijat Alishov: Mesela ihraç ve alış-satış işlemlərində bazı komisyonlar var veya vergiler var.
+[00:39:50] Nijat Alishov: Mesela hangisi bu şirkətlerin dəyərini veya yatırımcıların fikirlərində bazı farklılıklara getirip çıxarıyor.
+[00:40:01] Nijat Alishov: Ve bu farklılıklarla tartışan, bu dört söylediğim modeller, şimdi bir bir olar üzerinden geçeceğiz.
+[00:40:09] Nijat Alishov: Az önce söylediğimiz gibi Borsa İstanbul'da bazı örnekler vereceğiz.
+[00:40:14] Nijat Alishov: Bunun da bazı nedenleri var tabi ki.
+[00:40:18] Nijat Alishov: Bunlardan bazıları birincisi sık değişen düzenlenmeler.
+[00:40:22] Nijat Alishov: Yani Borsa İstanbul'da işlemcörün şirkətler için 1995'e kadar mesela dağıtabilir çarın en az 50%'i nakit olarak dağıtılmak zorundaydı.
+[00:40:33] Nijat Alishov: Sonra bu şey değişti.
+[00:40:38] Nijat Alishov: SPK yani Sermaye Piyasası Kurulu her yıl bir oran belirledi ve bu şirkətlerden bu orana göre dağıtım yapmalarını istedi.
+[00:40:48] Nijat Alishov: Sonra ise sonra olan kanuna asasən ise herhangi bir askerli oran olmadı.
+[00:40:54] Nijat Alishov: Yani şirkətler istediği gibi kapabildirerek kendi dağıtımlarını yapabilirlerdi.
+[00:41:00] Nijat Alishov: Sonra değişen verkilendirme diye bir şey var.
+[00:41:02] Nijat Alishov: Yani bu stopaj oranları.
+[00:41:04] Nijat Alishov: Yani mesela kimliğin bir öncesine kadar her bir gerçek kişilere ödenen temettüde stopaj oranı 15% idi.
+[00:41:12] Nijat Alishov: Yani mesela stopaj oranı ne diye sorsanız stopaj oranı temettü verildiği zaman,
+[00:41:18] Nijat Alishov: bu gerçek kişilerden tutulan bir verici gibi.
+[00:41:21] Nijat Alishov: Aralık 2021'de bu 10% indirildi.
+[00:41:23] Nijat Alishov: Ama 2024'dan itibaren yeniden 15%'a çıkarıldı.
+[00:41:26] Nijat Alishov: Və bir də bizdə işləm görən şirkətlərə bakdığımız zaman biz görebiliriz ki şirkətlerin çoğu aile holdikleri.
+[00:41:35] Nijat Alishov: Yani mesela bunlara biz koçu, sabancıyı, rönesansı söyleyebiliriz.
+[00:41:39] Nijat Alishov: Və ya yabancı ortaklar çox fazla olan şirkətlər var.
+[00:41:43] Nijat Alishov: Məsələ bu Garanti BBVA olsun.
+[00:41:45] Nijat Alishov: Məsələ Garanti BBVA və başqa şirkətlər olabilir.
+[00:41:49] Nijat Alishov: Və bazı şirkətlər isə çoğunlukla dəvrət tarafından idarə ediliyor.
+[00:41:55] Nijat Alishov: Bunlar da mesela Ziraat Bank, Vakıf Bank veya Türk Hava Yolları vs. gibi şirkətlərə gösterebiliriz.
+[00:42:02] Nijat Alishov: Örnək gösterebiliriz.
+[00:42:05] Nijat Alishov: Şimdi Miller ve Modigliani teoriətlərə geldiğimiz zaman bu teorinin asıl ilçesi aslında teməttünün dağıtılıp dağıtılmadığından aslı olmayı, bağımsız olarak şirkətin değerinin aynı olmasını görüşündür.
+[00:42:23] Nijat Alishov: Yani şirkətlərə, şirkətlərə, o nəttünün dağıtıp dağıtmasından değil, ne kadar nakit yaratabilmesinden emelicəliyyə söyləşik.
+[00:42:33] Nijat Alishov: Şimdi teməttü sadəti onun son yatırımcıya nasıl geldiğinin sağlıyor.
+[00:42:39] Nijat Alishov: O bu yıl olabilir, celzeç yıl olabilir.
+[00:42:41] Nijat Alishov: Bunun çok farkı yok ve şirkətin teməttü ve bağımsızlı olarak değer aynı.
+[00:42:48] Nijat Alishov: Ve bunun olması için ise dört koşul veriyor.
+[00:42:51] Nijat Alishov: Birincisi kusursuz sermaye piyasaları.
+[00:42:54] Nijat Alishov: Yani bu ne demek?
+[00:42:55] Nijat Alishov: Sen hisseni sattığın zaman da, aldığın zaman da herhangi bir maliyetin yok senin.
+[00:43:00] Nijat Alishov: Ve yatırımcılarla yöneticiler aynı bilciğe sahip.
+[00:43:03] Nijat Alishov: Verci yok.
+[00:43:05] Nijat Alishov: Yani sen teməttüyü aldığın zaman, celzeç sahibi olarak sen herhangi bir verci ödemiyosun.
+[00:43:11] Nijat Alishov: Ve yatırımcılar çok rasyonel.
+[00:43:13] Nijat Alishov: Yani onlar sonunda servetle ilgilenenler.
+[00:43:16] Nijat Alishov: Olar için çok farklı değil.
+[00:43:17] Nijat Alishov: Mesela o teməttü formatında mı aldı yoksa hissesini satarak mı bu nakiti aldı?
+[00:43:22] Nijat Alishov: Ve sabit yatırım politikası.
+[00:43:24] Nijat Alishov: Bu aslında en kritik varsayım.
+[00:43:26] Nijat Alishov: Bu ne demek?
+[00:43:27] Nijat Alishov: Yani şirket, gelirli, getirisi olan bir projeyi sırf teməttü için harcamamalı.
+[00:43:34] Nijat Alishov: Yani senin projen varsa o projeyi yapmalısın.
+[00:43:37] Nijat Alishov: Ve sonunda getirin olmalı.
+[00:43:40] Nijat Alishov: Nakitin daha fazla olmalı.
+[00:43:41] Nijat Alishov: Ve bu senin değerine çok iyi etkisi olmalı.
+[00:43:45] Nijat Alishov: Böyle söyleyeyim.
+[00:43:49] Nijat Alishov: Bundan sonra biz burada formülü görebiliriz.
+[00:43:53] Nijat Alishov: Bir bir bu formülün içeriği hakkında konuşmayacağım.
+[00:43:55] Nijat Alishov: Kısacası az önce söylediğimiz gibi şirketin değeri ve onun mesela...
+[00:44:12] Hoca: kesiliyor. Kesildi.
+[00:44:15] Nijat Alishov: Geldi mi hocam?
+[00:44:15] Hoca: Geldi.
+[00:44:19] Nijat Alishov: Homemade Dividend yani ev yapımı temettü diye bir şey var.
+[00:44:23] Nijat Alishov: Yani mesela sen bir nakiti yatırımcı olarak, temettü olarak da alabilirsin.
+[00:44:29] Nijat Alishov: Sen onu hisselin satarak da alabilirsin.
+[00:44:32] Nijat Alishov: Yani mesela tablo 1'e bakarsak bu hipotik bir yaklaşım.
+[00:44:36] Nijat Alishov: Mesela min hisseli, bin hisseli yatırımcı başlangıç fiyatı 50 olduğu zaman mesela 2 lira, çiçek 2 lira temettü öderse de
+[00:44:44] Nijat Alishov: sonda toplam serveti 50 bin lira olur.
+[00:44:48] Nijat Alishov: Çiçek temettü ödemezse de sonda toplam serveti 50 bin lira olur.
+[00:44:52] Nijat Alishov: Çünkü o nasıl yapar?
+[00:44:53] Nijat Alishov: Mesela şiçek temettü ödemiyor.
+[00:44:55] Nijat Alishov: Onun hisse başı 50 liradan bin hissesi var.
+[00:44:59] Nijat Alishov: Onun kırkını satabilir.
+[00:45:01] Nijat Alishov: 2 bin lira nakiti olabilir.
+[00:45:03] Nijat Alishov: Ve sonda yine toplam serveti 50 bin lira olarak gösterilebilir.
+[00:45:11] Nijat Alishov: Buna tabi ki başlıca eleştiriler de var.
+[00:45:14] Nijat Alishov: Az önce söylediğimiz gibi mesela şey şimdi herkes için bence paranın yarın alınması çok daha değerli olur.
+[00:45:24] Nijat Alishov: Neyin ki 2 yıl 5 yıl sonra alması.
+[00:45:26] Nijat Alishov: Bu eldeki kuş teorisi Gordon ve Lintner tarafından ayrıca işlenildi.
+[00:45:30] Nijat Alishov: az önce söylediğimiz gibi vericiler var.
+[00:45:33] Nijat Alishov: Mesela stopaj oranı 15 faiz vs. gibi.
+[00:45:37] Nijat Alishov: Ve bu tabi ki temettünün son miktarında önemli farklılıklara getirip çıkarıyor.
+[00:45:43] Nijat Alishov: Ve işlem ve ihraç maliyetleri.
+[00:45:44] Nijat Alishov: Şimdi siz BİS'te mesela o zaman siz belki şey yapıyorsunuz orada.
+[00:45:49] Nijat Alishov: Orada yaptığınız zaman sizde broker var.
+[00:45:50] Nijat Alishov: O sizden komisyonlar alıyor.
+[00:45:52] Nijat Alishov: Bu da tabi ki senin her defasında satış ve alış yaptığın zaman son elde kalan çağrına etkisi oluyor.
+[00:46:01] Nijat Alishov: Ve örtük tam dağıtım bu aslında ne?
+[00:46:03] Nijat Alishov: Yani burada böyle bir teori var ki Modigliani'de şirket sonda bütün getirisinin, bütün nakdini yatırımcılarına dağıtacak.
+[00:46:14] Nijat Alishov: Böyle bir şey.
+[00:46:17] Nijat Alishov: Ama bir şey de söylemek gerekiyor ki makalenin asıl amacı yani Modigliani ve Miller makalesinin asıl amacı
+[00:46:23] Nijat Alishov: temettünün önemli olmadığını söylemek değil.
+[00:46:27] Nijat Alishov: Onun asıl amacı bu dört koşulda az önce söylediğimiz dört koşulun her birinin olduğu zaman bu temettünün önemli olup olmadığı.
+[00:46:36] Nijat Alishov: Yani bunlardan biri mesela bozuluyorsa temettü önemli ve bunu şimdi biz növbəti bundan sonraki teorilerde daha iyi göreceğiz.
+[00:46:48] Nijat Alishov: Evet ve söylediğimiz gibi şimdi her teori zamanı biz her teoriyi söylediğimiz zaman BİS'ten bir örnek vereceğiz.
+[00:46:56] Nijat Alishov: Mesela temettünün önemli olmadığını söylüyordu mesela dört koşul olduğu zaman önemli olmadığını söylüyordu.
+[00:47:03] Nijat Alishov: Ama mesela biz 2025. yılda Ford Otosan'a baktığımız zaman Ford Otosan her hisseye 9 yeni hisse payladı.
+[00:47:10] Nijat Alishov: Ve toplamda baktığımız zaman 2026. yılda BİS'te 57 şirket bedelsiz artırım yaptı.
+[00:47:17] Nijat Alishov: Bu MM teorisine göre çok da önemli değil.
+[00:47:20] Nijat Alishov: Ama baktığımız zaman bu çok fazla izlenildi haberlerde.
+[00:47:24] Nijat Alishov: Çok büyük bir şey oldu.
+[00:47:27] Nijat Alishov: Çünkü birdenbire çok büyük bir değişiklik yaptı Ford Otosan.
+[00:47:32] Nijat Alishov: Ve mesela verciler üze söyledi az önce.
+[00:47:37] Nijat Alishov: Mesela ama verciler üze baktığımız zaman mesela Ford Otosan 2025 çağrından brüt 3.64 lira temettü payladı.
+[00:47:45] Nijat Alishov: Ve baktığımız zaman bunun farklı yatırımcılara farklı etkisi oldu.
+[00:47:51] Nijat Alishov: Mesela halk açık olanlarda 15 faiz stopaj oranı alındıysa.
+[00:47:55] Nijat Alishov: Koç Holding'den 0 faiz.
+[00:47:57] Nijat Alishov: Ford'un çentisinden ise 5 faiz stopaj oranı alındı.
+[00:48:02] Nijat Alishov: Ve bu da aslında MM teorisinin aslında biraz daha yani vercinin olduğunu, aslında uygulamada verci olduğunu ve her bir yatırımcı grupuna göre değiştiğini söylüyor.
+[00:48:13] Nijat Alishov: Ve Ünal 2025 yılında bir araştırma yaptı.
+[00:48:19] Nijat Alishov: Ve o 2007-2024 yılları arasında temettü ödeyen ve ödemeyen şirketler arasında bir karşılaştırma yaptı.
+[00:48:26] Nijat Alishov: Ve gördük ki ama değer kısmında temettü ödeyen ve ödemeyen bir şirketlerin bir getir farkı yok.
+[00:48:34] Nijat Alishov: Arlıkta baktığımız zaman olabilir ama total BİS'te baktığımız zaman bu şirketler arasında herhangi bir fark görmedi.
+[00:48:40] Nijat Alishov: Şimdi nöbeti sonraki teori Lintner'ın teorisi.
+[00:48:49] Nijat Alishov: Lintner'ın teorisi aslında biraz daha farklı.
+[00:48:55] Nijat Alishov: Yani MM teorik olarak temettünün önemli olup olmadığı kısmında kalmıştı.
+[00:49:02] Nijat Alishov: Ama Lintner buna nasıl karar verildiğini anlatıyor daha çok.
+[00:49:06] Nijat Alishov: Yani temettü varsa buna nasıl karar veriliyor.
+[00:49:11] Nijat Alishov: O 5 süreçli 5 adımdan ibaret bir süreç söylüyor.
+[00:49:16] Nijat Alishov: Birincisi her bir şirket temettü ödediği zaman bu yıl mesela temettü ödeyecek.
+[00:49:22] Nijat Alishov: O geçen yıl ne kadar ödediğine bakıyor.
+[00:49:26] Nijat Alishov: Sonra onların her birinin uzun vadeli bir dağıtım oranı oluyor.
+[00:49:29] Nijat Alishov: Mesela söylüyor ki ben çağrımın 50 faizi kadar temettü dağıtacağım.
+[00:49:34] Nijat Alishov: Onlar hep temettü kesmeçten katılırlar.
+[00:49:37] Nijat Alishov: Çünkü bu pazara, sermaye piyasasında çok kötü bir haber olarak görülüyor.
+[00:49:41] Nijat Alishov: O yüzden kesintiyi katıyorlar.
+[00:49:45] Nijat Alishov: Artış yapacaklarsa da sürdürülebilir bir artış yapmaya çalışıyorlar.
+[00:49:49] Nijat Alishov: Ve bu yüzden de temettüler kazançsızdan yavaş hareket eder.
+[00:49:54] Nijat Alishov: Şimdi bundan sonra biz formülü anlatacağım.
+[00:49:57] Nijat Alishov: Burada göreceğiz ki mesela daha fazla temettü dağıtabilir şirket ama dağıtmıyor.
+[00:50:03] Nijat Alishov: Çünkü bunu sürdürebilir olmasını istiyor.
+[00:50:07] Nijat Alishov: Ve tabii ki önce temettüye karar veriliyorlar.
+[00:50:10] Nijat Alishov: Aslında bu modiglian ne söylediğinden biraz farklı.
+[00:50:13] Nijat Alishov: Yani modiglian söylüyor ki sen birinci diğer şeylere mesela projeye falan bakmalısın.
+[00:50:19] Nijat Alishov: Sonra temettüye bakmalısın.
+[00:50:21] Nijat Alishov: Ama burada söylüyor ki temettüye önce karar veriyor.
+[00:50:23] Nijat Alishov: Yani temettü bu kadar olacak.
+[00:50:25] Nijat Alishov: Ve bu kadar temettü olduğu zaman bana ne kadar borç gerektirecek vesaire.
+[00:50:32] Nijat Alishov: Model dediğim bu.
+[00:50:33] Nijat Alishov: Burada formül görüyoruz.
+[00:50:35] Nijat Alishov: Yukarıda hedef temettü.
+[00:50:36] Nijat Alishov: Burada onun dağıtım oranı yani kendinin hedef dağıtım oranı ve ne kadar kararın
+[00:50:42] Nijat Alishov: olduğunu kısımına bakarsak görülebilir.
+[00:50:45] Nijat Alishov: Mesela 10 lira hisse başına kar varsa ve 50 faal dağıtım oranı varsa onun temettü
+[00:50:52] Nijat Alishov: oranı, temettü neredeyse 5 lira falan olacak.
+[00:50:56] Nijat Alishov: Aşağıdaysa bizim o yumuşatma dediğimiz bir kısma geliyoruz.
+[00:50:59] Nijat Alishov: Yani kısmı yum.
+[00:51:00] Nijat Alishov: Yani mesela geçen yılda var hisse başına kar bu yılda var.
+[00:51:04] Nijat Alishov: Sen ne kadar artırmalı veya azaltmalısın temettünü.
+[00:51:09] Nijat Alishov: Ve sağda aslında biz burada gördüğümüz C en önemli yumuşatma şeyi o.
+[00:51:15] Nijat Alishov: Yani C ne kadar az olsa bu o kadar güçlü yumuşatma demek.
+[00:51:19] Nijat Alishov: Yani C 1 olsa mesela bu senin karın kadar temettü dağıtma isteğini gösteriyor.
+[00:51:27] Nijat Alishov: Mesela sağda sayısal bir örneş veriyoruz.
+[00:51:29] Nijat Alishov: 50 faiz dağıtma oranıyla, hedef oranıyla 0.3'siyle yani yumuşatma şeyle 2 liradan
+[00:51:37] Nijat Alishov: 3 liraya senin hisse başına çarın atsa ne kadar temettü ödersin.
+[00:51:42] Nijat Alishov: Burada görüyoruz ki geçen yıl temettü 1 lira ise bu yıl mesela hedef temettü 1.5 lira
+[00:51:47] Nijat Alishov: ama sen 1.15 lira temettü ödüyorsun.
+[00:51:51] Nijat Alishov: Niye?
+[00:51:52] Nijat Alishov: Çünkü söylediğimiz gibi sen bunu sürdürebilir olmasını istiyorsun.
+[00:51:55] Nijat Alishov: Sonra bakarsak solda bazı araştırmazlar tarafından olan bazı bulgular var.
+[00:52:07] Nijat Alishov: Burada biz bu modelin Lintner modelinin ABD örneşlerinde genellikle doğrulandığını görebiliriz.
+[00:52:16] Nijat Alishov: Ve Brav ve diğerleri tarafından 2005. yılda araştırmaya göre mesela biz görebiliriz ki
+[00:52:22] Nijat Alishov: yöneticiler temettüyü korumayı neredeyse yatırım kadar önemli görüyor.
+[00:52:27] Nijat Alishov: Ve geri alımları kısmen esnek yapıyor.
+[00:52:32] Nijat Alishov: Ve burada mesela yumuşatma modelinin ABD gibi çok gelişmiş piyasalarda olduğunu görebiliriz.
+[00:52:39] Nijat Alishov: Yani mesela Türkçeye baktığı zaman mesela Adaoglu'nun 2000. yılda biraz eski tamam ama
+[00:52:44] Nijat Alishov: 2000. yılda da bir araştırması var.
+[00:52:47] Nijat Alishov: O burada mesela Türkçey gibi biz gibi yerlerde yumuşatmanın çok daha az olduğunu sergiliyor.
+[00:52:56] Nijat Alishov: Yani yumuşatma çok daha az.
+[00:52:57] Nijat Alishov: Mesela sahada TÜPRAŞ modeline baktığımız zaman o 2024 karından ve 2005 karından olan şeylere baktığımız zaman
+[00:53:05] Nijat Alishov: rafineri marjalarında dalgalanma daha az.
+[00:53:09] Nijat Alishov: Dalgalanma çok olmasına rağmen onlar kendi temettüde olan artımlarını hep izlediler.
+[00:53:16] Nijat Alishov: Çünkü bunu onlara çok da etki etmemesi için çalışdılar.
+[00:53:24] Nijat Alishov: Ve burada Türk Telekom diye bir örneş de vereceğiz biz.
+[00:53:29] Nijat Alishov: Bu aslında bu söylediğimiz Lintner yumuşatma modelinin tam aksi.
+[00:53:33] Nijat Alishov: Yani burada onlar yumuşatılmış taahhüt değil, kalan nakita daha da şey yapıyorlar.
+[00:53:39] Nijat Alishov: Yani söylediğimiz ne?
+[00:53:40] Nijat Alishov: Baktığımız zaman görebiliriz ki mesela 2008-2016. yıllarında neredeyse 100%'den fazla bile onlar temettü dağıttılar.
+[00:53:49] Nijat Alishov: Ama 17-19 yılında neredeyse dağıtım yoktu.
+[00:53:53] Nijat Alishov: Sonra biraz az, 2022'de biraz 100%'e yeniden yakın.
+[00:53:57] Nijat Alishov: Sonra 23-26 yılında ise neredeyse temettü yok.
+[00:54:00] Nijat Alishov: Bunun da asıl nedeni onların borcu şimdi bu dediğimiz bu birçok farklı harçlarına göre bu temettü demiyorlar ki dağıtmadılar.
+[00:54:14] Nijat Alishov: Ve bu bildiğimiz Lintner'ın yumuşatma modeline çok da fazla uygun değil tabii ki.
+[00:54:19] Nijat Alishov: Çünkü onlar artık ve yatırımcılar da artık beklemiyor ki mesela bu yıl kar daha fazla oldu, daha fazla temettü alacağız.
+[00:54:28] Nijat Alishov: Ve böyle bir beklenti yok artık.
+[00:54:30] Nijat Alishov: Şimdi Nizam devam edecek.
+[00:54:34] Nizam Aliyev: Tamam. Şimdi sinyal temelde sıfamaları geçiyorum.
+[00:54:35] Nijat Alishov: Ben çevireceğim hocam sunum sayfalarını.
+[00:54:41] Nizam Aliyev: Sinyal teorisi Miller ve Modigliani'nin varsaymalı dışarıda bırakıyor. Bir gerçekte yola çıkıyor.
+[00:54:42] Hoca: Mikrofonu yanaştır biraz Nizam.
+[00:54:45] Nizam Aliyev: Dışarıda bıraktığı bilgi gerçekten yola çıkar.
+[00:54:49] Nizam Aliyev: Yöneticiler şirketin geleceği hakkında dışarıdaki atılışlardan daha fazla bilir.
+[00:54:54] Nizam Aliyev: Buna isə bilgi asimetrisi denir.
+[00:54:59] Nizam Aliyev: Bir dakika.
+[00:55:08] Nizam Aliyev: Duyuyor musunuz beni şimdi?
+[00:55:10] Hoca: Buyuruz.
+[00:55:14] Nizam Aliyev: Şimdi küçük bir şirketin yöneticileri yatırımcıların şirketinin gelesinin iyi olduğunu bilməsini istəyir.
+[00:55:20] Nizam Aliyev: Ancak bunu yalnız söyləmək yetəri deyilir.
+[00:55:22] Nizam Aliyev: Çünki zayıf şirketlerin yöneticilerinin de aynı şeyi söyləmək için her türlü bir nədəni vardır.
+[00:55:30] Nizam Aliyev: Bu yüzden yatırımcıların zayıf bir şirketin kolayca taklit edemeyəcəyini bir sinyalı ihtiyacı vardır.
+[00:55:36] Nizam Aliyev: Temettü artışı da bu rolu üstlənə bilir.
+[00:55:39] Nizam Aliyev: Çünkü bunun temahtalar için taklit edilmesi daha böyle maliyet edilir.
+[00:55:45] Nizam Aliyev: Bir şirket temettüsünü arttırdığında yatırımcılar en az bu tutarı ödemeye devam etmesini ister, yani beklerler.
+[00:55:52] Nizam Aliyev: Çünki güclü
+[00:55:54] Nizam Aliyev: geləcək nakid artışlarına sahip bir şirkət
+[00:55:56] Nizam Aliyev: bunu kolayca yapabilir.
+[00:55:58] Nizam Aliyev: Daha sonra
+[00:56:00] Nizam Aliyev: sinyal teorisi bulgularına
+[00:56:02] Nizam Aliyev: Geçmek istiyorum diğer slide'a.
+[00:56:06] Nizam Aliyev: Şimdi peki bu bulgular bizim teoriyi destekliyor mu?
+[00:56:11] Nizam Aliyev: Bu fiyat tepkileri açısından evet, ama hisse fiyatları təmiyyediklerinde yüksəlir, kesintilerde ise düşer.
+[00:56:21] Nizam Aliyev: Bunu da Pettit ile iki tane alim var, Aharony ve Swary göstermiştir.
+[00:56:28] Nizam Aliyev: Bir daha şey var. Michaely, Thaler ve Womack çalışmasında ortalama anormal getirir. İlk kez temüttü ödeme duyurlarında yaklaşık %3-4 temüttü ödemesinin durdurulmuş duyurlarında isə yaklaşık %7-1.
+[00:56:48] Nizam Aliyev: Yani piyasa kötü haberi, iyi haberlerden iki kat daha sert cezalandırıyor.
+[00:56:54] Nizam Aliyev: Mesela bu, ben kendi başıma da geldi, SanDisk diye bir şirket var idi Amerikanın.
+[00:56:59] Nizam Aliyev: Bu şirket verilerini, yəni datalarını, gelirlerini falan açıkladığında beklenin üstündən daha çok haber geldi.
+[00:57:10] Nizam Aliyev: Lakin insanlar korku nedeniyle yeniden işe satmaya başladı
+[00:57:14] Nizam Aliyev: ve stokun fiyatları aşağıya geriledi.
+[00:57:20] Nizam Aliyev: Bir de Nvidia, Meta gibi büyük şirketler de beklenen gelirler falan
+[00:57:26] Nizam Aliyev: yani gerçek verirler, beklenen gelirlerden biraz olsa az gelirse
+[00:57:32] Nizam Aliyev: yani piyasa bunu çok sert cezalandırıyor.
+[00:57:36] Nizam Aliyev: Amza, mesela bu gelesekindeki kazanslarla bağlandı daha zayıfdır.
+[00:57:41] Nizam Aliyev: Mesela Benartzi, Michaely, Thaler temettü değişikliklerinin gelesekindeki büyümüyü öngörmüktən çoğu geçmiş və cari kazansları yansıttığını bulmuştur.
+[00:57:52] Nizam Aliyev: Yani dolayısıyla böyle deyelim, sinyal teorisi fiyat tepkilerini iyi açmıyor, ama gelesekindeki kazansları öngörme ihtiyası zayıf kalıyor burada.
+[00:58:02] Nizam Aliyev: Sonra diğer slide geçelim lütfen.
+[00:58:04] Nizam Aliyev: BİS örneği. Şimdi bunu Bors İstanbul'a görelim. Bors İstanbul'da kırbaş 2009 ila 2014 arasında 136 BİS firmasının yaptığı 548 nakit temetli duyurusunu izlenmiştir.
+[00:58:21] Nizam Aliyev: Temetli verimiyle ilişkili yaklaşık 15 gün sürer anlamlı pozitif anormal getirilir tespit etmiştir ve hisse şeklinde dağıtılan temetliler ise herhangi bir tepki yaratmamıştır.
+[00:58:31] Nizam Aliyev: Bu da yavaş uyumun önemli. Çünkü bireysel yatırımcı tabanı geniş ve daha az etkin bir piyasaya işaret ediyor.
+[00:58:42] Nizam Aliyev: Yani haber fiyata tek kümle yansımıyor. Yaklaşık mesela en az 3 hafta boyunca bu devam ediyor. Yani yansıyor da.
+[00:58:52] Nizam Aliyev: İkinci örneğimiz Ford Otosan. 2025'e kadar bu pistin en zömer temetli ödeyen şirketlerinden biriydi.
+[00:58:59] Nizam Aliyev: Böyle bir söyleyelim.
+[00:59:01] Nizam Aliyev: Şubat 2026-ı ise 2025 karından hisse başına 3,64 TL brüt temettü önerildi.
+[00:59:07] Nizam Aliyev: Bu tutarda yaklaşık 34 milyar TL'lik net karın.
+[00:59:12] Nizam Aliyev: Önceki yıl net kardı.
+[00:59:14] Nizam Aliyev: Yəni bu da öncəki yıl bu rakam 50,8 milyar TL idi.
+[00:59:18] Nizam Aliyev: Yəni yaklaşık %38 falan böyle şey karşılık geliyordu.
+[00:59:25] Nizam Aliyev: Bu da yine aracı kurum tahmininin altında kaldı.
+[00:59:29] Nizam Aliyev: Daha önce söylediğim gibi, yâni, rezalandırıldı.
+[00:59:33] Nizam Aliyev: Bu düşük ödeme yatırımcılara şunu anlatıyor.
+[00:59:36] Nizam Aliyev: Yönetim, karlar düşerken öncedeki səviyyəleri taahhüt etmeyecek hiçbir zaman.
+[00:59:42] Nizam Aliyev: Yâni, Ford Otosan burada temüttüyü bir, nicad da söylediği gibi, bir mesaj aracı olarak kullandı.
+[00:59:51] Nizam Aliyev: Yâni, kullanıyordu.
+[00:59:52] Nizam Aliyev: Türk telefonu tam tersini gösteriyor burada.
+[00:59:54] Nizam Aliyev: Az önce tablo da gördüğümüz gibi de temehtüsü çok sık açılıp kapandığı için temehtüden ödənmemesi artık şirketin durumu hakkında hiçbir şey söylemiyor.
+[01:00:04] Nizam Aliyev: Yani sinyalin bir değeri, bir tutarlığı yok.
+[01:00:07] Nizam Aliyev: Diyar bir slide geçelim lütfen.
+[01:00:09] Nizam Aliyev: Temsil teorisi, yani temel fikirlere, temel teoriyaya geliyorum.
+[01:00:14] Nizam Aliyev: Bu teori sağlanmayan bir başka varsayımdan yola çıkart.
+[01:00:18] Nizam Aliyev: Yani yöneticilerin her zaman hissedarların çıkarını hareket etdiği varsayım.
+[01:00:22] Nizam Aliyev: Mesela, şirketin sahibi hissederlerdir, lakin şirketi yöneticiler yönetir.
+[01:00:28] Nizam Aliyev: Ama burada iki taraflarında her zaman hedefleri örtüşmözler.
+[01:00:32] Nizam Aliyev: Bu da Jensen ve Meckling'in temel alınmanlarıdır.
+[01:00:36] Nizam Aliyev: Mesela, yöneticiler hissederler için bir değer yaratmasa bile daha büyük bir şirketi prestijli satın almaları ya da rahat bir nakit tamponunu tercih edilir.
+[01:00:48] Nizam Aliyev: Yani sorun çok nakit üreten, ancak elinde az sayıda iyi proje kalmış olduğu şirketlerde bu çok daha ciddi boyuttadır bu sorun.
+[01:01:01] Nizam Aliyev: Yani Jensen'de buna serbest nakit akışları, cash flow, yani tüm karlı yatırımlar finansi elde edildikten sonra geri kalan nakit.
+[01:01:12] Nizam Aliyev: Yani cash flow buna deniyor.
+[01:01:15] Nizam Aliyev: Temehtliler burada iki şekilde fayda sağlar.
+[01:01:17] Nizam Aliyev: Birincisi, atıl nakdi yöneticilerin elindən alır.
+[01:01:21] Nizam Aliyev: Böylece de boşu harcılabilecek kaynak daha azalıyor.
+[01:01:24] Nizam Aliyev: İkincisi de ki, düzenli temehtli ödeyen şirkette bankalardan veya yatırımcılardan daha sık fon toplamak zorunda kalır.
+[01:01:32] Nizam Aliyev: Ve her seferinde de bu taraflar şirketti daha yakından incelelmek zorunda kalır.
+[01:01:37] Nizam Aliyev: Bu da bireysel işsadarların kendi başlarına sağlayabilmeyceği bir denetim işleri görür.
+[01:01:44] Nizam Aliyev: Bu fikir de Easterbrook'a aittir.
+[01:01:47] Nizam Aliyev: Türkiye misalinde ise Türkiye'de şirketlerden çoğu daha çok aile ya da iş grubu falan tarafından kontrol ediliyor.
+[01:01:56] Nizam Aliyev: Dolayısıyla burada asıl satışma daha farklı boyutdadır.
+[01:01:59] Nizam Aliyev: Satışma kontrol edilen ortaq ile azınlık hissedarlar arasındadır daha çok.
+[01:02:03] Nizam Aliyev: Yəni risk kontrol edilen ortağı örneğin grup şirketlere yapılan işlemler aracılığı ile şirketlerden değer aktarmasıdır.
+[01:02:14] Nizam Aliyev: Bu ortamda da düzenli temettülür, azamlık hissedarlarının da kardan paylarını almasını güvence altına alır.
+[01:02:21] Nizam Aliyev: Geğer slide'da, mesela ben bulgulara bakalım.
+[01:02:24] Nizam Aliyev: Rozeff içeriden ortakların payının düşük ve sahibliğin dağını kolduğu şirkətlerdə dağım orantılarının daha yüksek olduğunu bulmuştur.
+[01:02:32] Nizam Aliyev: Burada da bir daha şey var. La Porta ve arkadaşları 2000-ci ilde, 2000-ci ilde 33 ülkeye kapsayan çalışmalarında da iki hipotez tesis etkildi.
+[01:02:43] Nizam Aliyev: Hakk 1, yəni hipotez 1'de ikame modeli der ki, zayıf koruma olan yerdə firmalar itibar kazanmak için daha fazla ödemeye məcbu kalır.
+[01:02:52] Nizam Aliyev: Bu da sonuç modeli, yəni ikinci model isə sonuç modeli adlanıyor.
+[01:02:58] Nizam Aliyev: Bu sonuç model isə azınlığın daha iyi korunduğu yerlerdə daha fazla ödənməsini öngörür.
+[01:03:05] Nizam Aliyev: Bulğumuz ise buna ibarattir ki, bu bulgu, yəni bizim ikinci modeli, yəni hipotez 2 sonuç modelini dəstəklədi.
+[01:03:15] Nizam Aliyev: Faccio, Lang ve Young isə grup şirkətlerindəki təməkliləri azınlıq aleyhinə değer aktarımı risk ile ilişkiləndirir.
+[01:03:23] Nizam Aliyev: Yəni bu da dediğim gibi sonuç modeli ile ilişkili bir şeydir.
+[01:03:28] Nizam Aliyev: Amma burada teorinin sınırlılığı da vardır.
+[01:03:34] Nizam Aliyev: Yani bu teoride neden nakit dağıldığını açıklanıyor ama neden bu hisse geri alımı yerine temehtüyle yaptıklarını o kadar da iyi açıklamıyor bizim bu teori.
+[01:03:47] Nizam Aliyev: Örnek olarak da mesela Türk Telekom ve OTAŞ'ı verebilirim ki özelleştirmeyen ardından şirketin %55'ine sahip olan Otaş yani Oger grubu adı bölgeci.
+[01:03:58] Nizam Aliyev: Satın almayı bölgeyi üçü de borsla finans etdi.
+[01:04:02] Nizam Aliyev: Ve şirket 10 yıl boyunca karının büyük kısmını dağıtdı.
+[01:04:07] Nizam Aliyev: OTAŞ kredilerini ödeme zorunda kalınca da 2017-ci ilde karı şirketi bıraktı.
+[01:04:14] Nizam Aliyev: Yani basında da öncesi dağıtımların esas olarak kontrol eden ortağımı hizmet etdiyi sorgulandı.
+[01:04:20] Nizam Aliyev: Şirket bu iddialarda reddetti.
+[01:04:23] Nizam Aliyev: Bundan sonra da hisseler daha sonra kredi veren bankların kurduğu bir şirketa geçti.
+[01:04:28] Nizam Aliyev: Bu örneğin bize de bunu gösteriyor ki, dağıtım kararları şirketin ihtiyaçları kadar kontrol eden ortağın ihtiyaçlarını da yansıta bilir.
+[01:04:39] Nizam Aliyev: Burada ortağın da ihtiyaçları yansıyor.
+[01:04:44] Nizam Aliyev: Ve diğer slant ise bu döktörü yan-yana koyuyoruz, karşılaştırıyoruz.
+[01:04:49] Nizam Aliyev: Miller ve Modigliani'nin mükemmel piyasalar altında normal bir referans noktasıdır.
+[01:04:54] Nizam Aliyev: Bu, yani hiçbir varsamı gevşetmez.
+[01:04:57] Nizam Aliyev: Daha çok trend noktası, yani referans noktasını tanımlar ve temetli politikası değeri etkilemez.
+[01:05:04] Nizam Aliyev: İkinci de, Lintner görüşmelere dayalı, betimleyici bir savaşmalı.
+[01:05:09] Nizam Aliyev: Yani birinci modeli, birinci teoriyadan farklı olarak varsaymanın üzerine kurulu değildir.
+[01:05:14] Nizam Aliyev: Yani değer sorusunu doğrudan burada el almıyor.
+[01:05:17] Nizam Aliyev: Temel öngörüsü de odur ki, temetlilerin katı olduğu ve kazancı gezikmeyle izlediğidir.
+[01:05:22] Nizam Aliyev: Sinyal teorisi ise eşit bilgi varsaymanı gevşetir.
+[01:05:27] Nizam Aliyev: Daha önce söylediğim gibi bazen orada informasiya asimetrisi vardır, information asimetrisi de geçiyor.
+[01:05:35] Nizam Aliyev: Temüttü verdiği bilgi aracılığıyla değeri etkilər, duyuru etkilər için gücüdür.
+[01:05:43] Nizam Aliyev: Gelecəkdeki kazançlar için bu çok zayıf kalıyor.
+[01:05:46] Nizam Aliyev: Temüttü teorisindeki sahiblere sahibler adına hareket etdiği var samimi gevşedir.
+[01:05:52] Nizam Aliyev: Yeni temekti mesela israfı azaltarak veya daha iyi denetim sağlayarak şirketin değerin daha da etkiler.
+[01:06:01] Nizam Aliyev: Akışını da yüksek veya yatırımcı korumasının güçlü olduğu yerlerde daha yüksek dağıtma görülür.
+[01:06:08] Nizam Aliyev: Bizde de örneklerinde en alttaki safhada görüyorsunuz.
+[01:06:12] Nizam Aliyev: Orada mesela bedelsiz artırımlar ve Ford Otosan'daki stopaj grupları.
+[01:06:18] Nizam Aliyev: MM'ye, Türk Telekom, Lintner'a, Kırbaş'a ve Ford otosah'ın 2005'deki temeddüsü sinyallara karşılık geliyor.
+[01:06:27] Nizam Aliyev: Sonuç olarak da, konklusion, bu dört teori birbirine rakip olmaktan, biz düşünüyoruz ki, bunlar diğer slide, bu dört teori birbirine rakip olmaktan dolayı yana.
+[01:06:39] Nizam Aliyev: Yeni çok da üstü üstü de binen katmanlar olarak daha benzer, bizde daha iyi işler.
+[01:06:45] Nizam Aliyev: Yeni Miller ve Modigliani referans noktası olarak koyabiliriz, en aşağıya.
+[01:06:48] Nizam Aliyev: Daha sonra Lintner fiili davranışı tanımlar, sinyal ve temsil teoriyası katı,
+[01:06:54] Nizam Aliyev: yəni kolay değiştirilənməyən temüktülülerin neden dəyərli olabileceğini açıqlar.
+[01:07:00] Nizam Aliyev: Sonra burada da tek bir teori tüm bulguları açıqlamıyor.
+[01:07:04] Nizam Aliyev: İlgisizlik doğru referans noktası olmaya devam ediyor.
+[01:07:08] Nizam Aliyev: Məsələn, Lintner'ın yumuşatma bulgusu finansdaki en sağlam bulgulardan biridir.
+[01:07:11] Nizam Aliyev: Ama sinyal teorisi da fiyat tepkilerini gerizdeki kazançlardan daha iyi açıqlıyor.
+[01:07:16] Nizam Aliyev: Bunun da onun üzerine bazı şeyler var ki, sinyal teorisi daha iyi açıklıyor.
+[01:07:21] Nizam Aliyev: Bunları üst üste koyabiliriz.
+[01:07:23] Nizam Aliyev: Temsil teorisi ise burada sahipliğin yoğunlaştığı bir piyasalara en iyi uyan bir teoridir.
+[01:07:31] Nizam Aliyev: Bu yüzden de biz düşündük ki bunu en üst üste koyalım.
+[01:07:34] Nizam Aliyev: Bu esas da biz için çok özellikle anlamlı buluyoruz.
+[01:07:41] Nizam Aliyev: Kullandığımız kaynaklar da sırayta listelilmiştir.
+[01:07:42] Hoca: Elinize sağlık
+[01:07:46] Nizam Aliyev: Tam liste yazılı çalışmamızda yer almaktadır.
+[01:07:48] Nizam Aliyev: Dinlediğiniz için teşekkür ederiz.
+[01:07:52] Nijat Alishov: Teşekkürler hocam.
+[01:07:52] Hoca: Ağzınıza sağlık ikinizin de
+[01:07:54] Nizam Aliyev: Çok sağ olun.
+[01:07:54] Hoca: Sorusu olan var mı
+[01:07:57] Hoca: Dinleyenlerden
+[01:07:58] Hoca: O bir arkadaşınız yok herhalde
+[01:08:05] Hoca: Değil mi şey
+[01:08:06] Hoca: Nijat Abduramanov
+[01:08:07] Nijat Alishov: Hayır hocam, biz ulaşamadık ona.
+[01:08:11] Hoca: Yok herhalde tamam
+[01:08:11] Hoca: Tamam. tamam.
+[01:08:12] Nijat Alishov: Hayır.
+[01:08:13] Hoca: Sıkıntı yok.
+[01:08:14] Hoca: Siz ikiniz devam edeceksiniz.
+[01:08:15] Hoca: Tamam.
+[01:08:16] Nizam Aliyev: Hayır, bence sorum yapmayayım.
+[01:08:16] Hoca: Sorusu da yok kimsenin herhalde.
+[01:08:19] Hoca: Sizin var mı bana söyleyeceğiniz bir şey.
+[01:08:22] Nijat Alishov: Hayır hocam, benim de yok.
+[01:08:22] Hoca: Benden soracağınız bir şey.
+[01:08:28] Nizam Aliyev: Çatın varsa.
+[01:08:32] Nijat Alishov: Teşekkürler dinlediğiniz için.
+[01:08:34] Hoca: Çok teşekkür ediyorum.
+[01:08:35] Nijat Alishov: Görüşürüz hocam.
+[01:08:36] Nizam Aliyev: Teşekkür ederiz.
+[01:08:36] Hoca: Hepinize iyi akşamlar.
+[01:08:37] Nizam Aliyev: Sağ olun.
+[01:08:37] Hoca: Gelecek hafta buluşmak dileğiyle.
+[01:08:38] Nizam Aliyev: Size de sağ olun.
+[01:08:39] Nizam Aliyev: Teşekkür ederiz.
+[01:08:41] Nijat Alishov: İyi akşamlar.

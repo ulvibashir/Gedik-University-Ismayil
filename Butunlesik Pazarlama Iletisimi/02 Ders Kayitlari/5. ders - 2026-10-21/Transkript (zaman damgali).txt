@@ -1,0 +1,855 @@
+[00:09:43] Hoca: Merhaba arkadaşlar.
+[00:09:48] Farid Ahmadli: Hocam, nasılsınız?
+[00:09:53] Hoca: İyi günler. Teşekkür ederim Ferit. Sen nasılsın?
+[00:09:57] Farid Ahmadli: Çok sağ olun, ben de iyiyim.
+[00:09:59] Hoca: Allah iyilik versin.
+[00:10:06] Hoca: Arkadaşlarım hoş geldiniz. Bugün 5. dersimizdeyiz.
+[00:10:13] Hoca: Öncelikle her zaman yaptığımız gibi dönemlik dersizlencemize bir kontrol edelim, bir bakalım.
+[00:10:23] Hoca: İlk haftalarda danışma, iletişime giriş, iletişim sürecinin devamı 2. hafta.
+[00:10:32] Hoca: 3. haftamızda pazarlama iletişimi ve etkili iletişim geliştirme, bütünleşik pazarlama iletişimi, kavram ve temeller.
+[00:10:41] Hoca: Geçen hafta bu 4 önemli konu başlığına başladık, ayın 14'ünde.
+[00:10:49] Hoca: Fakat 4 konu başlığı bir arada olduğu için yetişmedi.
+[00:10:55] Hoca: Bugün buradan devam edeceğiz.
+[00:10:58] Hoca: En son dijital çağda, bütünleşik pazarlama iletişiminde verinin rolüne bakmıştık, orada kalmıştık.
+[00:11:07] Hoca: Oradan devam edeceğiz.
+[00:11:09] Hoca: Tabi bugün biraz daha reklam ve kişisel satışta olduğundan dolayı,
+[00:11:16] Hoca: muhtemelen bugün 5. haftadayız ama bu konuyu anca bitiririz.
+[00:11:23] Hoca: Sonraki hafta, 6. hafta satış tutundurmayla şeyi birlikte anlatırım.
+[00:11:32] Hoca: Pazarlama halkla ilişkiler, sponsorluk ve etkinlik pazarlaması konu başlıklarına değiniriz.
+[00:11:39] Hoca: Ara sınavdan bir hafta önce, kriz zamanlarında pazarlama iletişimi konu başlığımızı anlatırız.
+[00:11:47] Hoca: Doğrudan pazarlama yönetimi ve bütünleşik pazarlama iletişiminin entegre bir şekilde nasıl çalışacağıyla ilgili konularımızı anlatırız.
+[00:11:57] Hoca: Ara sınava gelmiş oluruz arkadaşlar.
+[00:12:01] Hoca: Her zaman söylediğim gibi ara sınavda sizler için atanan konu başlıkları vardı.
+[00:12:09] Hoca: O konu başlığında hazırlamış olduğumuz 10 sayfalık Word formatındaki ödevi ara sınavda yüklememiz yeterli olacaktı.
+[00:12:19] Hoca: Tekrar hatırlatmak gerekirse, 10 sayfanın içerisinde kapak içindekiler ve kaynakça olmayacak.
+[00:12:30] Hoca: Yani bir sayfa kapak, bir sayfa içindekiler, bir sayfada kaynakça olduğunu düşünürsek, 13 sayfa gibi, 14 sayfa gibi düşünebiliriz.
+[00:12:41] Hoca: Tabi 10 sayfa olacak denince arkadaşlar 9 sayfa ya da 11 sayfa olabilir.
+[00:12:48] Hoca: Ama mesela 5 sayfa ya da 20 sayfa olmaması gerekiyor.
+[00:12:52] Hoca: Buradaki amaç sizi akademik anlamda yazma özgürlüğünüzü kısıtlamak değil,
+[00:12:59] Hoca: sizi belirli kalıplara girebilmenizi sağlamak ve belirli kalıplara uygun, esnek hale getirebilmek.
+[00:13:09] Hoca: Bundan dolayı arkadaşlar bu tarz bir sınırlılık getiriyoruz.
+[00:13:14] Hoca: Aynı sınırlılık sunumumuzda da var örneğin.
+[00:13:18] Hoca: 11 Kasım'da ara sınavımızı gerçekleştirebilirsek, akademik takvimimizde herhangi bir değişiklik olmaz ise dersin gününde ve saatinde oluyor genellikle vizeler biliyorsunuz.
+[00:13:32] Hoca: Sonraki hafta sunum serimiz başlıyor.
+[00:13:37] Hoca: Sayımız fazla olduğundan dolayı değerli arkadaşlarım sunumlarımızı 10 dakikayla sınırladık.
+[00:13:44] Hoca: 10 dakika sunumdan sonra 5 dakikada katkı sunma ve soru cevapla geçecek.
+[00:13:54] Hoca: Sunumlarımız final sınavı yerine geçecek.
+[00:13:57] Hoca: Bir örnek vermem gerekirse,
+[00:14:00] Hoca: Ferit arkadaşımız örneğin 9. hafta sunumunu yaptı.
+[00:14:04] Hoca: 9. hafta bitti.
+[00:14:07] Hoca: Şu doğru,
+[00:14:08] Hoca: Ferit ara sınavını ve final sınavını olmuş oldu.
+[00:14:12] Hoca: Bitti.
+[00:14:13] Hoca: Ama Ferit final sonucunu ne zaman öğrenecek biliyor musunuz?
+[00:14:18] Hoca: 14 hafta bittikten sonra.
+[00:14:20] Hoca: Yani Ferit,
+[00:14:22] Hoca: Derste yapmış olduğu powerpoint sunumunu PDF'e çevirecek.
+[00:14:28] Hoca: Final sınavı tarihinde
+[00:14:30] Hoca: Üniversitemizin sistemine,
+[00:14:32] Hoca: Final sınavına tıklayacak.
+[00:14:34] Hoca: Ödevi yükle butonunu basacak.
+[00:14:36] Hoca: Derste yapmış olduğu sunumu
+[00:14:38] Hoca: Final sınavı olarak yükleyip çıkacak.
+[00:14:42] Hoca: Ama Ferit aslında
+[00:14:44] Hoca: 9. hafta bittiğinde
+[00:14:47] Hoca: Yani 18 Kasım'da
+[00:14:49] Hoca: Ferit'in final puanı zaten benim elimde olacak.
+[00:14:51] Hoca: Çünkü Ferit sunumunu yaparken
+[00:14:54] Hoca: Ben onu değerlendiriyor olacağım.
+[00:14:57] Hoca: Neye göre değerlendiriyor olacağım?
+[00:15:00] Hoca: Size göndermiş olduğum
+[00:15:01] Hoca: PDF formatındaki sunum kitabında
+[00:15:04] Hoca: Yazan öğelere göre değerlendiriyor olacağım.
+[00:15:10] Hoca: Bu sınavda da
+[00:15:11] Hoca: Üniversitemizin kılavuzuna göre
+[00:15:15] Hoca: Ve size anlattığım ölçüde
+[00:15:18] Hoca: Akademik çalışma nasıl yazılır?
+[00:15:21] Hoca: İlgili bir iki hafta
+[00:15:24] Hoca: İşi tanımlamış olduk.
+[00:15:27] Hoca: Bunlara göre
+[00:15:28] Hoca: Gerekli değerlendirmeleri yapıyor.
+[00:15:30] Hoca: Olacağız arkadaşlar.
+[00:15:33] Hoca: 9. hafta
+[00:15:34] Hoca: 3-7 arkadaşımız var.
+[00:15:38] Hoca: 10. hafta
+[00:15:40] Hoca: 6 arkadaşımız var.
+[00:15:45] Hoca: 14. hafta bitene kadar bu şekilde sunumlar var.
+[00:15:49] Hoca: Tabi derse daha hiç katılım göstermemiş arkadaşlarımız var.
+[00:15:52] Hoca: Bu geçen dönemlerde de olmuştu değerli arkadaşlarım.
+[00:15:57] Hoca: Bazı arkadaşlarımız dersi bıraktılar.
+[00:16:00] Hoca: Ya da devamsızlıktan kaldılar.
+[00:16:03] Hoca: Bundan dolayı bu şu anda sayımız tam 40 kişi.
+[00:16:08] Hoca: Bu 40 sayısından kimlerin sunum yapıp yapmayacağı ne zaman belli olacak biliyor musunuz?
+[00:16:13] Hoca: Ara sınav tarihinde.
+[00:16:15] Hoca: Yani ara sınava girebilmek için devam probleminin olmaması gerekiyor.
+[00:16:20] Hoca: Devam problemi olan ara sınava giremiyor.
+[00:16:25] Hoca: Bundan dolayı ara sınava girmeyen arkadaşlarım,
+[00:16:29] Hoca: Devamsızlıktan kalan arkadaşlarım
+[00:16:31] Hoca: Belli olacak.
+[00:16:35] Hoca: Yani ayın 18'ine geldiğimizde,
+[00:16:37] Hoca: 18'indeki ders izlencemizde
+[00:16:39] Farid Ahmadli:  altyazı M.K.
+[00:16:40] Hoca: Buradaki sayıların bir miktar azaldığını görebiliriz.
+[00:16:41] Farid Ahmadli:  altyazı M.K.
+[00:16:45] Hoca: Bundan dolayı arkadaşlarım
+[00:16:47] Hoca: Buradaki tarihler değişebilir.
+[00:16:50] Hoca: Bu tamamen kişi sayısına uygun.
+[00:16:53] Hoca: Yani 9. hafta 1 kişi sunup da
+[00:16:56] Hoca: 12. hafta 7 kişi sunacak sayı.
+[00:17:00] Hoca: Ben bu dağılımı
+[00:17:02] Hoca: Derse göre düzenli bir şekilde yapmak zorundayım.
+[00:17:06] Hoca: Bunları ayarlıyor olacağız değerli arkadaşlarım.
+[00:17:10] Hoca: Şu anda OBS'de devamsız görünüyor olabilirsiniz.
+[00:17:12] Farid Ahmadli:  altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K.
+[00:17:15] Hoca: Yani derse katılmayıp
+[00:17:17] Hoca: Sonradan arşiv kaydından izliyor olabilirsiniz.
+[00:17:17] Farid Ahmadli:  altyazı M.K. altyazı M.K. altyazı M.K.
+[00:17:20] Hoca: Ve kendinizi devamsız olarak görüyor olabilirsiniz.
+[00:17:26] Hoca: Ben genellikle dersin olduğu akşam yoklamaları giriyorum.
+[00:17:30] Hoca: Siz arşiv kaydından izlediyseniz hiç endişe etmeyin.
+[00:17:34] Hoca: Ben ara sınav olana kadar yani ayın 10 Kasım'a kadar arkadaşlar ben bekliyorum ara sınavdan bir gün önce bütün arşiv kayıtları izlendi mi izlenmedi mi bunları kontrol ediyorum.
+[00:17:49] Hoca: İzleyen arkadaşlarım zaten orada belli oluyor.
+[00:17:52] Hoca: OBS'ye hemen giriyorum.
+[00:17:53] Hoca: İlgili haftanın arşiv kaydı izlenmişse o arkadaşım tarafından o arkadaşımın yoklamasını düzeltiyorum.
+[00:17:53] Farid Ahmadli:  altyazı M.K.
+[00:18:02] Hoca: Sıkıntı olan arkadaşlarımı da WhatsApp grubundan paylaşıyorum.
+[00:18:07] Hoca: Şu arkadaşlarımın devamsızlık problemi var.
+[00:18:10] Hoca: Halletmeleri gerekiyor diye.
+[00:18:11] Hoca: Bunu da ara sınava bir iki gün kala yapıyorum ki o zamana kadar izlemeyen arkadaşlarım izlemiş olur diye arkadaşlar.
+[00:18:18] Hoca: Bu şekilde her dönem dersimi götürüyorum.
+[00:18:25] Hoca: Çarşambalara sizinleyim.
+[00:18:26] Hoca: Pazartesi günleri de yüksek lisansta işletme seminerleri dersine giriyorum.
+[00:18:32] Hoca: O derste de aynı sistemi yürütüyorum değerli arkadaşlarım.
+[00:18:37] Hoca: Ödevle ilgili, sunumla ilgili, dersin gidişatıyla ilgili derse başlamadan önce bana sorusu olan var mı arkadaşlarım?
+[00:18:45] Hoca: Derse başlamadan önce.
+[00:18:49] Hoca: Tabii ki buyurun.
+[00:18:52] Farid Ahmadli: Arif Hocam bir sorum olacaktı. Slaytların sayısıyla ilgili bir kısıtlama var.
+[00:18:53] Hoca: Yok, yok.
+[00:18:56] Hoca: Orada sadece önem vermemiz gereken Ferit 10 dakikaya sığacak şekilde.
+[00:19:01] Hoca: Bu 9 dakika olur, 12 dakika olur fark etmez.
+[00:19:05] Hoca: Prova yapmanızı ciddi şekilde tavsiye ediyorum.
+[00:19:09] Hoca: Yani kimisi 20 slide'ı 10 dakikada anlatır, kimisi 7 slide'ı 10 dakikada anlatır.
+[00:19:14] Hoca: Bundan dolayı eğer prova yapmazsanız, slide sayısı da 30'sa bunu 10 dakikada anlatmanız zor olabilir.
+[00:19:24] Hoca: Bundan dolayı eskiden biz aynanın karşısında yapardık, kitapta da var.
+[00:19:29] Hoca: Aynanın karşısında sunardık ya da arkadaşlarımıza sunardık.
+[00:19:32] Hoca: Şimdi artık akıllı telefonlar, tabletler, bilgisayarlar çok teknolojik.
+[00:19:39] Hoca: Ben patronlara çok önemli bir sunum yapacağım zaman ya da geçen Ulusal Pazarlama Kongresi'ne gittik işte.
+[00:19:46] Hoca: İki tane bildiri sunduk orada.
+[00:19:50] Hoca: Bu tarz önemli yerlerle ilgili sıkıntı yaşamamak için genellikle videoya kaydedip hem süre tutuyoruz hem de eksikliklerimizi görme şansımız oluyor.
+[00:20:01] Hoca: Bundan dolayı prova yapmanızı ciddi şekilde önemsiyorum bu duruma düşmemek için.
+[00:20:08] Hoca: Bundan dolayı herhangi bir slide sayı kısıtlaması yok.
+[00:20:12] Hoca: Sadece süre kısıtlaması var.
+[00:20:14] Hoca: Yani 10 dakikaya geldiğimizde eğer 20 slide'dan daha 11. slide'daysak ben 10 dakika olduğunda 10 dakikamız doldu toparlayalım diye sizlere uyarıyor olacağım.
+[00:20:28] Hoca: Tabii bu sürenin içinde kalma süreyi sığdırma olayı da tabii sunumda puana etki eden bir kriter olarak karşımıza çıkıyor.
+[00:20:39] Hoca: Ben önümüzdeki hafta hem ödevdeki puanlama kriterlerini hem de sunumdaki puanlama kriterlerini sizlerle ben tek tek paylaşayım.
+[00:20:51] Hoca: Ona göre gerekli tedbirlerinizi alırsınız arkadaşlar.
+[00:20:54] Hoca: Şu önemli arkadaşlarım öyle motomot kritik bir şekilde oturup da şeye bakmıyorum yani.
+[00:21:04] Hoca: Eğer ödeve özenilmişse bu ben de olsam siz de olsanız bir ödeve özenilip özenilmediği belli oluyor ilk bakışta zaten.
+[00:21:14] Hoca: Bu sunum için de geçerli aynı şekilde arkadaşlar.
+[00:21:17] Hoca: Yani kopyala yapıştırı olup olmadığı, yapay zeka tarafından tamamen hazırlanıp hazırlanmadığı, o ödev ya da sunuma emek verilip verilmediği inanın artık belli bir süre sonra hocalar çok fazla ödevle ve sunumla karşılaştığı için arkadaşlar yıllarında getirdiği tecrübeyle anlaşılabiliyor.
+[00:21:38] Hoca: Eğer özenirseniz şey yaparsanız korkacak bir taraf olmaz gerekli puanı alırsınız arkadaşlarım.
+[00:21:45] Hoca: Ama dönemin başında da sizlere ifade ettiğim gibi arkadaşlar.
+[00:21:51] Hoca: Hocam ben dereceye oynuyorum, ben derece yapmak istiyorum 4.00'la mezun olacağım ya da 3.5 üzerinde bir puanla mezun olacağım diyen arkadaşım varsa ne olur?
+[00:22:02] Hoca: Titiz olsunlar.
+[00:22:04] Hoca: Çünkü test, klasik sınav yapmadığım için arkadaşlar sizlerin oradaki harcayacağınız enerjiyi ödeve ve sunumaya ısıtmanızı bekliyor olacağım.
+[00:22:09] Bashir Hatamov: Hocam sunumlarda benim adım yok ki.
+[00:22:19] Hoca: Beşir, efendim?
+[00:22:25] Bashir Hatamov: Özür dilerim.
+[00:22:27] Bashir Hatamov: Sunumlarda benim adım yok.
+[00:22:28] Hoca: Sonradan mı kayıt oldun Beşir?
+[00:22:32] Hoca: Sonradan mı kayıt olmuştun?
+[00:22:40] Hoca: Beşir?
+[00:22:44] Hoca: Beşir, Beşir burada ismin var senin.
+[00:22:49] Hoca: Beşir söyledi gitti.
+[00:22:56] Bashir Hatamov: İnternetim biraz... Gördüm efendim, gördüm, gördüm, özür dilerim.
+[00:22:56] Hoca: 9. haftadasın Beşir.
+[00:22:58] Hoca: Bak buradasın.
+[00:23:01] Hoca: Yok estağfurullah ya ne özrü.
+[00:23:05] Hoca: Şey de var arkadaşlar.
+[00:23:08] Hoca: Eğer derste, arşiv kaydında falan görmekle güçlük çekerseniz, uzaktan eğitim sistemine girdiğinizde duyuru olarak şeyi attım sizlere.
+[00:23:18] Hoca: WhatsApp grubunda yoksanız da dosya olarak ilettim.
+[00:23:24] Hoca: Yine de eğer görmeyen arkadaşım olursa ben şöyle tekrardan iletişim bilgilerimi paylaşayım.
+[00:23:33] Hoca: Hocam benim konu başlığım ne?
+[00:23:35] Hoca: Ben hangi gün sunuyorum diye sorarsanız, ben buradan size hem telefondan hem mail olarak da seve seve cevap veririm arkadaşlar.
+[00:23:45] Hoca: Durum bu şekilde bütünleşik pazarlama iletişimi konuşmaya başlayalım.
+[00:23:52] Hoca: Şimdi geçen haftaki konular her konu çok önemli de şu dördü arkadaşlar gerçekten iskelet, omurga yapılar olduğu için bu hafta biraz daha özümsemek istedim bunları işin aslı.
+[00:24:08] Hoca: Konular kaydı ama olsun her türlü yetiştireceğiz inşallah.
+[00:24:14] Hoca: Şöyle nelere değindiğimize bir bakalım geçen hafta ve toparlayalım bu haftayı.
+[00:24:23] Hoca: Şimdi bütünleşik pazarlama iletişiminin stratejik temellerine değindik geçen hafta.
+[00:24:30] Hoca: 4C ve 4E yaklaşımları vardı.
+[00:24:32] Hoca: Bunlar çok önemliydi ve aralarında farklar vardı.
+[00:24:36] Hoca: Karşılaştırmalı analizlerini yaptık.
+[00:24:38] Hoca: Bütünleşik pazarlama iletişiminin uygulamasının uygulanmasının önündeki engellere değindik ve yolumuza devam ederken bütünleşik pazarlama iletişimi araçları ve sinerji konu başına değindik arkadaşlar.
+[00:24:56] Hoca: BPI'nin neden var olduğunu, 1990'lı yıllara dayanan bir süreç olduğunu, Don Schultz ve meslektaşları tarafından bunun 1993 yılı itibariyle Integrated Marketing Communications adı altında bir çalışmayla literatüre kazandırıldığını ve
+[00:25:18] Hoca: O süreçten itibaren de artık sistematik bir şekilde hem akademik hayatta hem de sektörel anlamda, real sektörde ciddi anlamda kullanılan bir konu başlığını olduğunu ve önemine yüksek gitgide artarak devam ettiğini söyledik.
+[00:25:37] Hoca: Bütünleşik pazarlama iletişimi bundan dolayı da uzun vadeye yayılan ve rekabette bizi öne geçirecek bir işletme felsefesi olduğundan bahsetmiştik.
+[00:26:01] Hoca: Marka nedir, iletişim nedir, bunların tanımını yaptık ve bunların neden ayrılmaz bir ikili olduğunu, neden bütünleşik şekilde çalışmaları gerektiğini söyledik arkadaşlarım.
+[00:26:16] Hoca: Her markanın tıpkı bizler gibi bir kimliği olduğundan bahsettik, bir kişiliği olduğundan bahsettik ve marka kimliği ile marka imajının aynı şeyler olmadığını, birbirinden farklı kavramlar olduğuna değindik.
+[00:26:31] Hoca: Marka mesajlarında bütünlük ve tutarlılık olması gerektiğini söyledik.
+[00:26:40] Hoca: Eğer bütünlük ve tutarlılık yok ise olan firmalar yatay ve dikey anlamda bütünlük ve tutarlılığa sahip olan firmaların yüksek bir mesaj iletme kapasitesi olduğunu ve çağrışım gücünü %28'e kadar arttırabildiğini söyledik.
+[00:27:03] Hoca: Keller'ın bununla ilgili 2016'ta yapmış olduğu çalışmaya atıfta bulunduk. Bu gerçekten çok önemli bir yüzdesel orandı.
+[00:27:12] Hoca: Gerçek vaka analizinde Coca-Cola'ya değindik. 130 yıldır aynı mesajı tutarlı bir şekilde tüketicilerle, sektörle, rakiplerle paylaştığını gördük.
+[00:27:22] Farid Ahmadli:  altyazı M.K.
+[00:27:28] Hoca: Yani Coca-Cola hangi kültüre giderse değerli arkadaşlarım, bütün bütünleşik kanallarından, bütün reklam mecralarından, tüketicilere iletmiş olduğu mesaj, rakiplere vermiş olduğu sinyal,
+[00:27:47] Hoca: kodladığı bütün mesajlarda arkadaşlar mutluluk ön plana çıkıyordu.
+[00:27:52] Farid Ahmadli:  altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K.
+[00:27:55] Hoca: Hatırlarsanız örnek vermiştik işte Ramazan aylarında bir ailenin iftar sofrasının etrafında toplandığı reklamları ön plana alıyordu.
+[00:28:06] Hoca: Aynı durumu yurt dışında, Christmas'ta, Noel'de yapıyor.
+[00:28:11] Hoca: Burada ön plana koyduğu şey hep mutluluktu arkadaşlar.
+[00:28:16] Hoca: Ve 130 yıldır bu mesaj tutarlılığından asla vazgeçmeyen, bütünleşik pazarlama iletişimini dünyada etkili olarak kullanabilen uluslararası camiada gerçekten güçlü şirketlerden bir tanesi olduğunu söyledik.
+[00:28:24] Farid Ahmadli:  altyazı M.K. altyazı M.K.
+[00:28:35] Hoca: 4C ve 4E modeline değinmiştik arkadaşlar.
+[00:28:40] Hoca: Bunlar 4C modelinin Schultz ve Kitchen tarafından geliştirildiğinden bahsetmiştik.
+[00:28:46] Hoca: Bunların tıpkı pazarlamanın 4P'si gibi, pazarlama karması unsurları gibi, bütünleşik pazarlama iletişiminin de 4C ve 4E karmaları vardı.
+[00:29:00] Hoca: Bunlardan bahsettik detaylı olarak, işte 4C'nin Consumer, Cost, Convenience ve Communication olduğundan bahsettik.
+[00:29:09] Hoca: Bunlar neydi?
+[00:29:10] Hoca: Tüketici, maliyet, kolaylık ve iletişim faktörleriydi arkadaşlar.
+[00:29:17] Hoca: 4C'nin unsurları.
+[00:29:18] Hoca: Daha sonra Amazon'un 4C'yi çok iyi uyguladığı, 4C karmasını çok iyi bir şekilde uygulayan bir şirket olduğundan bahsettik.
+[00:29:33] Hoca: Bu da tüketici anlamında kişiselleştirilmiş öneri algoritmalarını kullandığından,
+[00:29:41] Hoca: maliyet anlamında prime üyeliğiyle zaman ve teslimat maliyetini sıfırladığından,
+[00:29:47] Hoca: tek tıkla işlem gerçekleştirilebildiği için kolaylıktan ve
+[00:29:51] Hoca: iletişim anlamında ise müşteri yorumları, chatbotlar, kişiselleştirilmiş elektronik postalar ile
+[00:29:54] Farid Ahmadli:  altyazı M.K.
+[00:29:58] Hoca: 4C'yi Nirvana'ya taşıyan bir şirket olduğundan bahsetmiştik.
+[00:30:04] Hoca: Sonra 4E'ye geldi sıra.
+[00:30:07] Hoca: 4E'de ise biraz daha experience, exchange, every place ve evangelizm vardı.
+[00:30:16] Hoca: Özellikle evangelizmi sizlere aranızda eğer doktora tezinde pazarlama çalışmayı düşünen varsa
+[00:30:24] Farid Ahmadli:  altyazı M.K.
+[00:30:25] Hoca: kesinlikle çalışılabilecek bir konu başlığı olarak önermiştik.
+[00:30:31] Hoca: Yani tüketici savunuculuğu arkadaşlar.
+[00:30:33] Hoca: Burada experience'dan kastımız deneyimde, ürün değil, deneyim sat, tecrübe sat.
+[00:30:40] Hoca: Bunu tüketici her temas noktasında hissedebilmeli demiştik.
+[00:30:45] Hoca: Bütünleşik pazarlama iletişiminin olmazsa olmaz karma unsurlarından bir tanesiydi experience.
+[00:30:52] Hoca: Exchange değişim, fiyat yerine değer takası, tüketici ne veriyor, karşılığında ne alıyor.
+[00:30:54] Farid Ahmadli:  altyazı M.K.
+[00:30:59] Hoca: Bu stratejinin çok iyi yönetilmesini gerektiğinden bahsettik.
+[00:31:04] Hoca: Everyplace, tüketicinin bulunduğu her mecrada varlık göster, her masada ol tabiri caizse, her masada ol.
+[00:31:12] Hoca: Burada da Omnichannel yaklaşımının son yıllarda özellikle pandemi sonrasında, COVID-19 pandemisi sonrasında Omnichannel yaklaşımının ciddi şekilde firmalar tarafından benimsendiğinden bahsettik arkadaşlar.
+[00:31:31] Hoca: Evangelizm, marka savunuculuğu, her müşteriyi kazanmaya ve ona bir şeyler satmaya çalışma, her müşteriyi kendi markanın yılmaz bir savunucusuna dönüştür tabiri caizse.
+[00:31:46] Hoca: Burada bir topluluk inşa et ve sadık müşteriler senin artık birer savunucun, birer avukatın konumuna gelsin ve seni önersin, senin pazarlamanı yapsın.
+[00:31:59] Hoca: Çünkü artık hepimiz sosyal medyadayız, her tüketici, hepimiz de birer tüketiciyiz.
+[00:32:05] Hoca: Hoşumuza giden şeyleri de gitmeyen şeyleri de anlık olarak puanlandırabiliyoruz ve o ürünlerle ilgili anlık olarak yorumlar yapabiliyoruz arkadaşlar.
+[00:32:18] Hoca: 4E'nin unsurları da bu şekildeydi ve her biri birbirinden önemliydi.
+[00:32:23] Hoca: Tıpkı 4C'yi Amazon'un çok iyi kullandığı gibi, 4E'yi de Starbucks'ın çok iyi kullandığından bahsettik.
+[00:32:32] Hoca: Sadece bir kahveci olmaktan çok, daha çok insanların hayatına sirayet eden bir marka olmayı başarmıştı Starbucks.
+[00:32:42] Hoca: Burada 4E'de Starbucks için düşündüğümüzde, bir kahve zinciri için düşündüğümüzde, deneyim olarak arkadaşlar,
+[00:32:53] Hoca: kahve değil, üçüncü bir yer satıyor, daha doğrusu kiralıyordu.
+[00:32:58] Hoca: Bir evimiz vardı, yaşadığımız, hayatımızı geçirdiğimiz, bir de o hayatı yaşayabilmek için para kazanmamız gereken işimiz vardı.
+[00:33:08] Hoca: İnsanların, genellikle yetişkin insanların hayatını idam ettirebilmesi için iş ve ev arasında mekik dokuduğunu biliyoruz.
+[00:33:17] Hoca: Bir de bizim gibi okul alternatifini araya sokan akademik insanlar var.
+[00:33:25] Hoca: Tabii bu arada kaçabilecek, insanların kaçabileceği bir model geliştirdi Starbucks.
+[00:33:32] Hoca: İnsanların işini yapabildiği, dersini çalışabildiği ve kendini entelektüel olarak hissedebildiği bir yer, bir deneyim satıyor aslında kahve yerine.
+[00:33:45] Hoca: Starbucks kendi kafelerinde daha doğrusu bunu amaçlıyor.
+[00:33:50] Hoca: Daha çok da hedefinde beyaz yakalılar, orta ve üst segmente hitap eden bir hedef pazar segmentasyonu da söz konusu.
+[00:34:00] Hoca: Değişimden kastımız işte müşteri sadakat programları aracılığıyla yıldız biriktirme ritüeli var.
+[00:34:08] Hoca: Her yer Everyplace olarak 4E'nin bir unsuru olarak da mobil uygulama, mağaza içi satış, drive-through'u, arabadan iç inmeden teslimat yapabiliyor.
+[00:34:19] Hoca: Böyle değişik ve her yerde bulunabilen bir yaygın teslimat entegrasyonuna sahip.
+[00:34:28] Hoca: Savunuculuktan kastımız da işte sizin isminizi bardağın üzerine yazıyor ve bu bardakla gün boyu dolaşmanızı sağlayabiliyor.
+[00:34:37] Hoca: Veya masada o bardağın üzerinde isminizi koyduğunuzda sizi orada kişiselleştirilmiş bir marka elçisine dönüştürüyor.
+[00:34:46] Hoca: Burada da evangelist bir pazarlama yaklaşımı, bütünleşik pazarlama iletişimi yaklaşımı yatıyor arkadaşlar.
+[00:34:55] Hoca: 4E'yi iyi uygulan bir firma Starbucks demiştik.
+[00:35:00] Hoca: 4C ve 4E'yi kıyaslamıştık, karşılaştırmıştık arkadaşlar.
+[00:35:07] Hoca: Burada da biraz 4C'nin ilişki pazarlamasının erken dönemlerine ait olduğunu,
+[00:35:14] Hoca: 4E'nin ise dijital çağın etkileşim ekonomisini modellediğinden bahsetmiştik.
+[00:35:21] Hoca: Bu şekilde bir ince çizgi aralarında bulunuyordu ama her ikisi de bütünleşik pazarlama iletişimi için çok önemli birer karma unsuru idi arkadaşlar.
+[00:35:34] Hoca: Hangisinin ne zaman kullanılması gerektiğiyle ilgili ufak bir tanımlama yapmıştık ama çağdaş işletmecilikte, modern işletmecilikte ki durumsallık yaklaşımına burada örnek vermiştik.
+[00:35:49] Hoca: Yani bir doğruyu yapmanın, bir kararı vermenin sadece bir tek etkili yolu yoktu.
+[00:35:57] Hoca: Farklı durumlara göre farklı doğru kararlar alınabilirdi.
+[00:36:02] Hoca: Burada da hangisini, hangi karma unsurunu, 4C'yi mi, 4E'yi mi bütünleşik pazarlama iletişimi açısından kullanacağımıza içerisinde bulunduğumuz duruma göre karar verebileceğimizi söylemiştik arkadaşlar.
+[00:36:19] Hoca: Bundan dolayı ne zaman kullanılması gerektiğiyle ilgili sorunun doğru cevabı duruma göre değişebilmekteydi.
+[00:36:28] Hoca: Bütünleşik pazarlama iletişiminin önünde, her güzel sistem gibi, bütünleşik pazarlama iletişimi sisteminin önünde de elbette engeller bulunabilecekti.
+[00:36:40] Hoca: Burada Schultz ve Kitchen'ın 2000 yılından itibaren gerçekleştirdiği kapsamlı araştırmalar, 3 temel engel grubunu arkadaşlar belgelemişti.
+[00:36:53] Hoca: Burada engel kategorileri olarak örgütsel engellerimiz vardı, iletişimsel engellerimiz ve yönetimsel engellerimiz vardı.
+[00:37:04] Hoca: Örgütsel engellerden kastımız silolaşmış yapılar, yani nedir?
+[00:37:09] Hoca: Birbirinden ayrı bulunan ve iletişime sınırlı olan yapılar BPI açısından örgütsel engellere örnek gösterilebiliyordu.
+[00:37:21] Hoca: Departmanlar arasındaki rekabetler, bütçeye hangi birimin daha fazla erişebileceği gibi konular örgütsel manada bütünleşik pazarlama iletişimini olumsuz olarak engelleyen bazı faktörler olarak karşımıza çıkabilmekteydi.
+[00:37:38] Hoca: İletişimsel engellere baktığımızda mesajların parçalanması, farklı kanallarda farklı tondan mesaj iletmeler, çoklu ajans koordinasyon problemlerinin olması iletişimsel engeller olarak BPI açısından karşımıza çıktı.
+[00:37:57] Hoca: Yönetimsel olarak ise bütünleşik pazarlama iletişimini biz stratejik bir yönetim yaklaşma olarak pazarlama açısından tanımladık ve iletişim açısından tanımladık.
+[00:38:08] Hoca: Ama bazı yöneticilerin, bazı üst yönetimlerin bunu kısa vadeli bir işletme formülasyonu gibi görmesi, bütünleşik pazarlama iletişiminin açısından okuma yazma engellinin eksikliğinin olması ve liderlerin daha çok lider olması gerekenlerin liderlik yerine müdürlük yapmasından kaynaklı yönetsel engeller,
+[00:38:33] Hoca: Bütünleşik pazarlama iletişiminin ruhuna aykırı olduğundan 3 farklı engel kategorisi olarak önümüze konuldu.
+[00:38:43] Hoca: Kim tarafından? 2000 yılından itibaren Schultz ve Kitchen tarafından arkadaşlar.
+[00:38:49] Hoca: Burada tabii yöneticilerin %70'inden fazlasının BPI'ye çok önemli bir işletme fonksiyonu, pazarlama fonksiyonu ve iletişim fonksiyonu olarak kabul ettiğinden bahsetmiştik.
+[00:39:02] Hoca: Ama gerçek manada işleyişte onu sadece günübirlik bir düşünce yapısı olarak ortaya koyduklarını ve bunu gerçekten işletmenin ruhuna ve iş akış diagramına yerleştirmediklerini gerçekte gördük.
+[00:39:22] Hoca: Yani birazcık Schultz ve Kitchen'a göre yöneticiler, üst yönetimler tarafından BPI'nin lafta kaldığından bir hava atma mekanizması olarak kaldığından bahsetmiştik.
+[00:39:37] Hoca: Temel BPİ araçlarına baktık.
+[00:39:46] Hoca: Burada hatırlarsanız tüketiciye bir şekilde mesajımızı iletmemiz gerekiyordu ve bunu farklı kanallardan ama tutarlı bir şekilde ve bütünleşik bir şekilde yapmamız gerekiyordu.
+[00:40:01] Hoca: İntegre edilmiş bir sistem olarak yapmamız gerekiyordu arkadaşlar.
+[00:40:10] Hoca: Burada tabii önemli olan reklamların, geniş kitlelere ulaşan reklamların, satış geliştirme süreçlerinin, doğrudan yapılan pazarlama, halkla ilişkiler faaliyetlerinin,
+[00:40:22] Hoca: dijital ve sosyal medya kanallarının ve kişisel satış kanallarının temel birer BPI aracı olarak hepsinde tutarlı bir mesajla ve doğru orantılı bir şekilde birbirleriyle tutarlı bir şekilde tüketiciye şirketimizin mesajını, markamızın mesajını doğru şekilde iletmesi gerekiyordu.
+[00:40:46] Hoca: Burada kanal orkestrasyonundan bahsetmiştik, bir orkestraya benzetmiştik bütünleşik pazarlama iletişim sürecimizi.
+[00:40:57] Hoca: Burada ilk evrede bir farkındalık kavramımız var.
+[00:41:03] Hoca: Burada reklam, PR ve sosyal medyaya önem vermemiz gerektiğinden bahsettik.
+[00:41:08] Hoca: Bir değerlendirme sürecinden geçirildiğini, burada içerik pazarlaması yapılmasının, elektronik postaların ve incelemelerin öneminden bahsetmiştik.
+[00:41:19] Hoca: Sonra farkında olduktan sonra ve değerlendirme sürecinden sonra bir satın alma kararı verildiğini anlattık.
+[00:41:30] Hoca: Burada promosyon ve kişisel satışın önemine değindik.
+[00:41:35] Hoca: Sonrasındaysa arkadaşlarım, CRM yani müşteri ilişkileri yönetimiyle bir topluluk oluşturma ve evangelist müşteriler elde etme,
+[00:41:46] Hoca: savunuculuğa sahip olan sadık müşteriler elde etme süreciyle birlikte de araçları birlikte kullanarak bu kanal orkestrasyonunu sağlamayı amaçladığımızı söylemiştik arkadaşlarım.
+[00:42:01] Hoca: Bu araç integrasyonunun ve orkestrasyonun önemli şekilde yürütüldüğü bir firma vardı.
+[00:42:11] Hoca: Bu da Nike'tı.
+[00:42:14] Hoca: Gördüğümüz gibi Just Do It'i artık tüm dünyaya anlatmayı başarmışlardı.
+[00:42:19] Hoca: Fakat bu sefer 2018 yılında Dream Crazy diye bir kampanya başlattılar arkadaşlar.
+[00:42:27] Hoca: Bu Dream Crazy kampanyasının BPİ araçlarını entegre bir şekilde kullanmada çok başarılı olduğunu söylemiştik ve bunu bir örnek olarak vermiştik.
+[00:42:40] Hoca: Televizyon reklamlarıyla ciddi bir farkındalık yaratıldı 2018'de Dream Crazy'de.
+[00:42:46] Hoca: Sosyal medyada Just Do It hashtag'i viral olarak yayıldı.
+[00:42:52] Hoca: Nike.com'da ise arkadaşlar ürün satışları Dream Crazy kampanyasından sonra %31 arttı.
+[00:43:01] Hoca: çok güzel bir oran buldu arkadaşlarım.
+[00:43:03] Hoca: Yani tüm BPİ araçlarını tek bir mesaj etrafında toplamayı başardılar ve planlanmış bir artış mantıkla çalıştırdılar.
+[00:43:14] Hoca: Buradan da %31 gibi ciddi bir artışa arkadaşlar imza satış artışına imza attılar Nike firmasının üst yönetimdeki insanlar arkadaşlar.
+[00:43:32] Hoca: Entegrasyon nedir, sinerji nedir dedik.
+[00:43:35] Hoca: Entegrasyonun farklı iletişim kanallarının ve mesajların tutarlı bir tonla koordinevi bir şekilde çalışmasından bahsetmiştik.
+[00:43:45] Hoca: İşte sinerjinin de entegrasyonun çıktısı olduğundan bahsetmiştik arkadaşlar.
+[00:43:51] Hoca: Burada sinerjiyi örnek olarak da 1 artı 1 2 değil 1 artı 1 3 nasıl yaparız bu mantıkla çalıştığını,
+[00:44:00] Hoca: sinerjinin bütünleşik pazarlama iletişiminin nihai hedeflerinden bir tanesi olduğundan bahsetmiştik.
+[00:44:09] Hoca: Sinerjinin nasıl ölçüleceğine değindik.
+[00:44:12] Hoca: Burada Hanken ve Murphy'nin 2011 yılındaki 4 sinerji göstergesinin önemli olduğuna değindik.
+[00:44:20] Hoca: İşte marka tutarlılığı skoru, kanal etkileşim kat sayısı, çapraz kanal dönüşüm oranı ve marka çağrışım gücü ölçümünü arkadaşlar Hanken ve Murphy tarafından tanımlandığını ve bu şekilde sinerji ölçümünün mümkün olduğundan bahsettik.
+[00:44:38] Hoca: Entegre kampanyalarda sinerji ile tek kanallı kampanyalara kıyaslı marka hatırlandırılığının %23 daha fazla olduğunu,
+[00:44:50] Hoca: Naik ve Raman'ın 2003 yılında yapmış olduğu çalışmada tutarlı çoklu kanal temasının tekliğe göre satın alma niyetini %18 arttırdığını
+[00:45:02] Hoca: ve koordineli BPI stratejilerinde gözlemlenen ortalama ROI çarpanının, Nielsen'in 2018 yılındaki çalışmasına göre 2,5 katı daha fazla olduğundan bahsettik.
+[00:45:16] Hoca: ROI'nin ne olduğunu tanımlamıştık arkadaşlarım sizlerle, Return on Investment yani kampanyanın geri dönüşü.
+[00:45:26] Hoca: Bu da nedir bütçeyle alakalı bir konudur arkadaşlar.
+[00:45:30] Hoca: Bütçeye göre bu kampanyaya yatırdığımız parayı ne kadar zamanda aldığımızla alakalı bir konu.
+[00:45:36] Hoca: İşte koordineli ve tutarlı BPI stratejilerinin %2,5 kat yatırımı daha hızlı döndürdüğüne bahsettik arkadaşlar.
+[00:45:48] Hoca: Ve dijital çağda bütünleşik pazarlama iletişimi verinin rolünü burada irdelemeye başlamıştık ki dersimiz sona etmişti.
+[00:46:00] Hoca: Bu hafta da buradan devam edeceğimizi söylemiştik arkadaşlar.
+[00:46:06] Hoca: Şimdi dijital çağda bütünleşik pazarlama iletişimi verinin rolü.
+[00:46:12] Hoca: Arkadaşlarım dijital dönüşüm endüstri 4.0 artık günümüzde teknoloji hayatın her alanında söz konusu her alanında önemini gitgide arttıran bir seviyede.
+[00:46:27] Hoca: Bütünleşik pazarlama iletişimi açısından da bu durum bu şekilde arkadaşlar.
+[00:46:33] Hoca: Yani günümüzde BPI teknolojiyi dijital dönüşümü çok iyi kullanan bir pazarlama ve iletişim enstrümanı haline geldi.
+[00:46:42] Hoca: Fakat arkadaşlarım bunu kulaktan dolma bilgilerle ve yorumlarla yapmıyor BPI tabi ki.
+[00:46:50] Hoca: Elinde sağlam bir veri olması gerekiyor.
+[00:46:53] Hoca: Veri olmadan herhangi bir şey yapması söz konusu değil.
+[00:46:57] Hoca: Yaparsa da zaten başarılı olamayacağı aşikar arkadaşlar.
+[00:47:02] Hoca: Burada birinci taraf verilerden, ikinci taraf verilerden, üçüncü taraf verilerden söz etmemiz mümkün.
+[00:47:16] Hoca: Birinci taraf verilerden kastımız arkadaşlarım müşteri ilişkileri yönetimi ile CRM ile elde edilen veriler ve web analitik olarak elde etmiş olduğumuz veriler, doğrudan almış olduğumuz veriler bizim birinci taraf verilerimizi ortaya koyuyor.
+[00:47:37] Hoca: İkinci taraf verilerden kastımız ise partner paylaşımlarımız arkadaşlar, partnerlarımızın bizimle yapmış olduğu paylaşımlar.
+[00:47:46] Hoca: Üçüncü taraf veriler ise panel araştırmalarının bize vermiş olduğu verileri gösteriyor.
+[00:47:53] Hoca: Burada bu verilerin tamamını entegre bir şekilde arkadaşlarım işlemeye hazır hale getirilerek bir hammadde olarak, input olarak, bir girdi olarak bütünleşik pazarlama iletişiminin besin kaynağı olduğunu söylememiz mümkündür arkadaşlarım.
+[00:48:16] Hoca: Veri bütünleşik pazarlama iletişimi için tüm diğer pazarlama fonksiyonlarında olduğu gibi bütünleşik pazarlama iletişiminde de çok büyük bir öneme sahip.
+[00:48:27] Hoca: Burada omnichannel kavramından bahsetmiştik yani 4E BPI'nin 4E karmasının every place yani her yer unsurunda omnichannel kanalından bahsetmiştik.
+[00:48:42] Hoca: Yani her kanalda var olma kavramına değinmiştik arkadaşlarım.
+[00:48:47] Hoca: Burada omnichannel'dan kastımızı şu şekilde ifade etmemiz mümkündür.
+[00:48:54] Hoca: Yani fiziksel bir mağazamız var.
+[00:48:58] Hoca: Kendi sektörünü ele alalım.
+[00:49:00] Hoca: Örneğin Türkiye'den bir markadan örnek verecek olursak LC Waikiki arkadaşlar.
+[00:49:06] Hoca: Bir fiziksel mağaza var.
+[00:49:09] Hoca: Fiziksel mağaza üzerinden gerekli satın almaları yapabiliyorsunuz.
+[00:49:15] Hoca: Tecrübe edinebiliyorsunuz.
+[00:49:16] Hoca: Güven inşa edebiliyorsunuz.
+[00:49:18] Hoca: Burada bir birincil alandan söz ediyoruz.
+[00:49:21] Hoca: Fakat dijitalle entegreli çalışması gereken bir alan.
+[00:49:26] Hoca: Omnichannel çünkü bunu gerektiriyor arkadaşlar.
+[00:49:29] Hoca: E-ticaret platformu.
+[00:49:32] Hoca: Bir internet siteniz ve bir e-ticaret platformunuz var.
+[00:49:36] Hoca: Buradan kişiselleştirilmiş şekilde mağaza deneyimini elektronik anlamda da tüketicilerinizle oluşturabiliyorsunuz arkadaşlarım.
+[00:49:48] Hoca: Mobil uygulama yapabiliyorsunuz.
+[00:49:50] Hoca: Buradan anlık iletişimde bulunmanız müşterilerinizle tüketicilerle mümkün.
+[00:49:57] Hoca: Push bildirimi ve sadakat entegrasyonunun olduğu bir durumdan söz ediyoruz.
+[00:50:03] Hoca: Ve sosyal medya burada da arkadaşlarım topluluk yönetimi ve gerçek zamanlı marka sesini aynı anda entegre bir şekilde çalıştırabiliyoruz.
+[00:50:15] Hoca: Omnichannel bunu ifade ediyor.
+[00:50:18] Hoca: Örneğin pandemiden sonra arkadaşlarım biz alışveriş merkezi ve perakende sektöründe olduğumuz için pandemi sonrasında bayağı bir zorluk çektik.
+[00:50:29] Hoca: Pandemi döneminde zaten hatırlarsınız kapandık.
+[00:50:32] Hoca: birçok firma batma tehlikesi yaşadı.
+[00:50:37] Hoca: Bir çoğu da battı, iflas etti ya da konkordato sürecine başvurmak zorunda kaldı arkadaşlar.
+[00:50:47] Hoca: Sonrasında pandemiden sonra insanlar artık tehlikeyi sezdi ve daha fazla kanaldan müşteriyle buluşmaları gerektiğine karar verdiler.
+[00:50:59] Hoca: Sadece fiziksel mağaza örneğin fiziksel mağazalar pandemi zamanında kapandı ve kapandıktan sonra ne şekilde yola devam edeceklerini bilemediler bir an.
+[00:51:13] Hoca: Çünkü hiç kimse böyle bir pandemi bekleyip de mağazalarının, dükkanlarının kapanacağına asla ve asla tasavvur edemiyordu.
+[00:51:29] Hoca: Pandemiden sonra fiziksel mağazacılığın, fiziksel perakendeciliğin risk altında olma ihtimaline karşılık bütün markalar e-ticaret sitelerini, e-ticaret uygulamalarını hızlandırmaya başladılar.
+[00:51:45] Hoca: Ve sadece kendi online satışlarını değil arkadaşlarım, Trendyol gibi, Hepsiburada gibi uygulamalar üzerinden tüketicilere alışveriş deneyimi sunan firmalarla da entegre şekilde çalıştılar.
+[00:52:01] Hoca: Yani Arif işletmesi, LC Waikiki'nin mallarını satabilecek duruma geldi artık.
+[00:52:08] Hoca: Farklı alt kanallara da bölündüler.
+[00:52:11] Hoca: Bu şekilde omnichannel uygulamalarıyla arkadaşlar Everyplace yani bütünleşik pazarlama iletişimini 4E karmasındaki Everyplace her yer unsurunu firmalar pandemiden sonra hızlı bir şekilde yaşamlarına entegre etmeyi başardılar.
+[00:52:33] Hoca: Zara bu mağazalardan bir tanesiydi.
+[00:52:35] Hoca: Tıpkı LC Waikiki örneğinde olduğu gibi arkadaşlar.
+[00:52:39] Hoca: Zara da biliyorsunuz hem alışveriş merkezlerinde hem de alışveriş merkezlerinden bağımsız olarak mağazacılığı güçlü şekilde yapan bir İspanyol firması.
+[00:52:53] Hoca: Burada arkadaşlarım az önce tıpkı LC Waikiki'de anlattığım gibi tüm kanalları entegre etmeyi başardı Zara'da.
+[00:53:03] Hoca: Hızlı, kaliteli, makul ve erişimi kolay bir moda tekstil ürünlerini tüketicilerine sunmayı başardı arkadaşlar.
+[00:53:15] Hoca: İspanyol devi, Zara.
+[00:53:19] Hoca: Bir diğer konu başlığımız bütünleşik pazarlama iletişimi planlamasında hedef kitle segmentasyonu.
+[00:53:31] Hoca: Burada arkadaşlar kimi hedeflediğimiz, hangi tüketici kitlesini hedeflediğimiz, hangi sosyo-kültürel grubu hedeflediğimiz,
+[00:53:43] Hoca: hangi ekonomik grubu hedeflediğimiz gerçekten çok önemli, çok büyük önem arz ediyor arkadaşlar.
+[00:53:51] Hoca: Yani BPI iletişim planlamasında herkese aynı mesajı göndermek, her kitleye, her tüketici kitlesine aynı mesajı göndermek değil.
+[00:54:01] Hoca: Doğru kitleye doğru mesajı iletmek bizim ana amacımız BPI olarak BPI süreçlerinde bu.
+[00:54:12] Hoca: Ancak bu kişiselleştirmemiz arkadaşlarım markanın ana tutarlılığından, ana çatısından, ana omurgasından ödün vermeden yapılmalı.
+[00:54:22] Hoca: Burada mesajımızın tonu, mesajımızın görseli, kanalları değişebiliyor mesajımızı iletirken tüketiciye.
+[00:54:35] Hoca: Fakat arkadaşlarım mesajımızın özü asla değişmiyor.
+[00:54:40] Hoca: Az önce de ifade ettiğimiz gibi Coca-Cola'da hangi kanaldan gidersek gidelim, hangi reklamı yaparsak yapalım, hangi iletişim kanalını tercih edersek edelim.
+[00:54:50] Hoca: Vermiş olduğumuz mesaj, kola içince mutlu olmak yönünde oluyor.
+[00:54:56] Hoca: Burada hedef kitlelerimiz var.
+[00:55:00] Hoca: Birincil hedef kitlemiz, ikincil hedef kitlemiz ve paydaş kitlelerimiz var arkadaşlar.
+[00:55:07] Hoca: Birincil hedef kitlemizde doğrudan satın alma kararı veren müşteriler var.
+[00:55:14] Hoca: İletişimimizin en ağırlıklı, en yüksek payını bu grup alıyor.
+[00:55:20] Hoca: Yani birincil hedef kitlesi, hedef kitle grubu alıyor.
+[00:55:24] Hoca: İkincil hedef kitlemizde tamamen satın alma kararını etkileyen kanaat önderleri, aile üyeleri veya iş arkadaşları var arkadaşlar.
+[00:55:38] Hoca: Burada işte teknolojik dönüşüm burada devreye giriyor.
+[00:55:45] Hoca: Eskiden arkadaşlarımız, iş arkadaşlarımız, aile üyelerimiz, akrabalarımız, çevremiz, komşularımız bizi daha çok satın alma kararını da etkilerdi.
+[00:55:59] Hoca: Bir ürün alırlardı, onu kullanırlardı ve ondan duydukları memnuniyeti bizlerle paylaşırlardı.
+[00:56:06] Hoca: Bizler de o memnuniyetin üzerine gidip o ürünü ya da o ürünün türevlerini alma gayreti içerisinde olurduk.
+[00:56:14] Hoca: Fakat artık günümüzde kimler var arkadaşlar, influencerlar var değil mi?
+[00:56:21] Hoca: Hepimizin elinde cep telefonu var, sosyal medyaya giriyoruz ve bizi etkileyen influencerlarla karşılaşıyoruz.
+[00:56:31] Hoca: Akışımıza düşüyor çünkü lokasyon bazlı, sponsorlu paylaşım yapıyorlar firmalar.
+[00:56:39] Hoca: Burada da işte artık kanaat önderi olarak nitelendirilen kişiler, influencerlar olmaya başladı günümüzde arkadaşlarım.
+[00:56:52] Hoca: Ne yapıyorlar? Oradan ürün tanıtımı yapılıyor.
+[00:56:56] Hoca: Zaten influencer İngilizce bir kavram olduğu için Türkçe'ye çevrildiğinde de zaten birçok literatürde, birçok kaynakta sosyal medya etkileyicileri olarak çevriliyor.
+[00:57:08] Hoca: Yüzde yüz karşılamasa da kavramı anlayabilmemiz açısından bu şekilde nitelendirebiliriz.
+[00:57:16] Hoca: Yani sosyal medya etkileyicileri.
+[00:57:19] Hoca: İşte artık günümüzdeki kanaat önderleri ikinci hedef kitle bu.
+[00:57:23] Hoca: Yani firmalar artık satın alma kararımızı etkileyen influencerlarla iletişime geçiyorlar.
+[00:57:31] Hoca: Diyorlar ki bizim için bir sponsorlu paylaşım yapar mısın, bir tanıtım yapar mısın arkadaşlar?
+[00:57:39] Hoca: İşte bu dijital sponsorluk günümüzde ikinci hedef kitlesini doğru bir şekilde tanımlayan unsurlardan birisi oluyor.
+[00:57:48] Hoca: Bir de paydaş kitlemiz var.
+[00:57:51] Hoca: Paydaş kitlemizi de yatırımcılar, çalışanlar, düzenleyici kurumlar olarak yani kurumsal iletişimin adresi olarak tanımlama imkanına sahibiz arkadaşlar.
+[00:58:06] Hoca: Kullanıcı üretimi içerik ve bütünleşik pazarlama iletişimi.
+[00:58:10] Hoca: İşte burada kullanıcı tarafından üretilen içerik user generated content olarak geçiyor.
+[00:58:17] Hoca: Birçok literatür de kaynakta.
+[00:58:21] Hoca: Burada 4E karmasındaki evangelizm boyutunun en somut, en önemli dışa vurumu olarak burayı gözlemliyoruz arkadaşlar.
+[00:58:34] Hoca: Bunu da en iyi yapan firmalardan bir tanesi görüntüleme cihazları yani kameraya yatırım yapan GoPro arkadaşlar.
+[00:58:43] Hoca: Biliyorsunuz bu firmanın Red Bull'la vesaire ciddi işbirlikleri oluyor.
+[00:58:52] Hoca: Gerçekten evangelist tüketici yaratma noktasında çok başarılılar.
+[00:58:59] Hoca: Yıllık reklam bütçelerinin büyük bir bölümünü, çok büyük bir bölümünü kullanıcılarının çektiği videolarla karşılıyor arkadaşlar GoPro.
+[00:59:08] Hoca: Herkes elinde GoPro'yla işte dalma faaliyeti ya dalgıçlık olsun ondan sonra motor sporları olsun, ekstrim sporları olsun tamamında artık.
+[00:59:24] Hoca: GoPro'nun o titreşime engel olan görüntüleme cihazlarına, video kameralarının olduğunu görüyoruz.
+[00:59:33] Hoca: Toza, suya, çamura dayanıklı, darbeye dayanıklı cihazlar olarak arkadaşlar.
+[00:59:39] Hoca: Tabii bu durum yalnızca GoPro'nun reklam bütçesinin karşılanması anlamına gelmiyor.
+[00:59:49] Hoca: Yani bir maliyet minimizasyonu sağlamıyor.
+[00:59:52] Hoca: Aynı zamanda da arkadaşlar markanın kendi mesajına özgünlük ve güvenilirlik katıyor.
+[00:59:59] Hoca: Kim sayesinde? müşterileri sayesinde.
+[01:00:03] Hoca: Bu müşteriler ne yapıyor?
+[01:00:05] Hoca: Evangelist faaliyet yapıyor.
+[01:00:07] Hoca: Yani beğenmiş oldukları bir ürünü, kullanıp memnun oldukları bir ürünün artık bir temsilcisi gibi davranıyorlar arkadaşlar.
+[01:00:15] Hoca: Ve çekmiş oldukları videoda, sosyal medyada viral bir şekilde yayılan videolarda herhangi bir GoPro'dan yatırım desteği almadan, onun reklamını, markasını kapatmadan videolar çekiyorlar arkadaşlar.
+[01:00:38] Hoca: Reklam ve bütünleşik pazarlama iletişimi içerisindeki rolüne değinecek olur isek değerli arkadaşlarım.
+[01:00:47] Hoca: Reklam nedir?
+[01:00:49] Hoca: Kavramsal bir başlangıç yaparak bunu yapmamız mümkün.
+[01:00:54] Hoca: Reklam, kimliği belirlenebilir bir sponsor tarafından.
+[01:00:58] Hoca: Burayı bilerek koyu harflerine yazdım.
+[01:01:01] Hoca: Kimliği belirlenebilir bir yatırımcı, bir sponsor tarafından.
+[01:01:05] Hoca: Ücret karşılığı satın alınan medya kanalları aracılığıyla iletilen, bakın burada hangi kanalın tercih edildiği de yer alıyor.
+[01:01:15] Hoca: Medya kanalları aracılığıyla iletilen, kitlesel ya da hedefli bir iletişim biçimidir.
+[01:01:22] Hoca: Basit bir şekilde reklamı bu şekilde tanımlayabiliriz.
+[01:01:28] Hoca: Tabi yine pazarlamada Kotler ve Armstrong birer öncü.
+[01:01:35] Hoca: Onlar da reklamı tanımlamışlar.
+[01:01:38] Hoca: Burada onların spesifik tanımına da göz atacak olur isek değerli arkadaşlarım.
+[01:01:43] Hoca: Kotler ve Armstrong reklamı şöyle tanımlıyor.
+[01:01:45] Hoca: Belirli bir ürün, belirli bir hizmet ya da fikir hakkında hedef kitleyi bilgilendirmek.
+[01:01:55] Hoca: Bakın hedef pazar segmentasyonunu yaptığından bahsediyor.
+[01:02:01] Hoca: Hedef kitleyi bilgilendirmek, bu kitleyi bir şekilde ikna etmek veya hatırlatmak amacıyla.
+[01:02:09] Hoca: Yani siz sadık bir kitle yaratmış olabilirsiniz, ikna etmiş olabilirsiniz ama markanızın vermiş olduğunuz hizmetin, satmış olduğunuz ürünün hatırlanmaya ihtiyacı var.
+[01:02:24] Hoca: Hatırlatmak amacıyla tasarlanmış, ücretli ve kişisel olmayan bir iletişimdir diyor arkadaşlar Kotler ve Armstrong.
+[01:02:36] Hoca: Yani burada baktığımızda reklamın özünde gerek buradaki sponsor kelimesi olsun gerek buradaki ücretli kelimesi olsun reklamın para karşılığı satın alınan bir hatırlatma aracı olduğunu görebiliyoruz.
+[01:02:55] Hoca: Kim tarafından değerli arkadaşlarım? Markalar tarafından, kim tarafından? Kişiler tarafından.
+[01:03:02] Hoca: Kişi derken şahsi PR da önemli. Mesela politikacılara ele alın. Mesela şarkıcılara ele alın. Mesela sinema sanatçılarına ele alın. Arkadaşlar, dizi oyuncularına ele alın.
+[01:03:16] Hoca: Şimdi ben Arif Tuncer'ım. Bu benim ismim. Ben bir öğretim üyesiyim ya da şirket yöneticisiyim. Bunun topluma mal olan bir kısmı var mı? Bu sınırlı.
+[01:03:33] Hoca: Neden? Yapmış olduğum iş çevresi ve öğrencilerim, önüm okulum açısından evet. Bu şahsi bir, bunun bir karşılığı var.
+[01:03:44] Hoca: Ama bir sanatçı olduğunuzda ya da bir politikacı olduğunuzda tüm ulusa ya da uluslararası platforma hitap eden bir pazarlama sürecine artık dahil oluyorsunuz.
+[01:03:57] Hoca: Yani isminiz artık bir marka oluyor. Örneğin Türk sanatçılardan Tarkan. Tarkan artık bir sanatçı.
+[01:04:07] Hoca: Evet bu bir isim ama aynı zamanda bir marka olmuş arkadaşlar. Ne yapıyor? Reklamını yaptırıyor. Bu reklamı ne şekilde yapıyor arkadaşlar? Parayla yapıyor.
+[01:04:18] Hoca: Yani markalar derken sadece şirketler ve şirketlerin tasarladığı ürünleri anlamamamız gerekiyor. Her anlamda düşünmemiz gerekiyor arkadaşlar.
+[01:04:30] Hoca: Bakın tanımın 3 unsuru kritik. Para ödenmiş olması gerekiyor, kişisel olmaması gerekiyor ve kaynağın bilinirliği gerekiyor arkadaşlar.
+[01:04:42] Hoca: Bu 3 unsur reklamın tanımlanması açısından, kavramsal açıdan çok önemli bir başlangıç yaptık. Reklamın temel özelliğini saydık zaten.
+[01:04:55] Hoca: Burada tekrardan değinmeye çok fazla gerek yok.
+[01:05:00] Hoca: 4 özellik var. Ücretli bir iletişim olduğundan bahsettik.
+[01:05:05] Hoca: Kitlesel bir iletişim, büyük kitlelere hitap eden bir iletişim olduğundan bahsettik.
+[01:05:10] Hoca: Tanımlanmış bir kaynak olduğundan bahsettik ve kontrollü bir mesaj ilettiğinden bahsettik.
+[01:05:16] Hoca: Reklamın arkadaşlarım.
+[01:05:17] Hoca: Vaka analizimizde Coca Cola'nın zaman ötesi reklam dili var.
+[01:05:26] Hoca: Yine arkadaşlarım 1886'da gazete ilanlarıyla başlayan sürecin bugün günümüzde artık yapay zeka destekli tüketiciye özel dijital içeriklere evrildiğini gözlemlemekteyiz.
+[01:05:40] Hoca: Her zaman olduğu gibi yine günümüzde yapay zeka destekli araçlarla da Open Happiness, mutluluğu aç, Taste the Feeling, bunu hisset, tadı hisset şeklinde mutluluğu hisset şeklinde bir duygusal küresel ölçekte konumlandırma yaptığını görebilmekteyiz arkadaşlarım.
+[01:06:05] Hoca: Bütünleşik pazarlama iletişimi sürecinde reklamın stratejik rolü ne şekilde gerçekleşiyor ona bakacak olur isek burada farkındalık ön plana çıkıyor.
+[01:06:22] Hoca: Yani bizim markamızı ne şekilde rakiplere göre daha farkında bir şekilde tüketiciye sunulması gerekiyor.
+[01:06:32] Hoca: Reklam bu iş için uğraşıyor.
+[01:06:35] Hoca: İşte beni hangi lokasyona, hangi konuma pozisyonlayacağı müşterinin zihninde, tüketicilerin zihninde BPİ açısından çok önemli hale geliyor.
+[01:06:47] Hoca: Satın alım noktasında tüketicilerin benim markamı tercih etmesi için, benim markamı satın alma kararı verebilmesi için reklam hangi rolleri üstleniyor arkadaşlar?
+[01:07:02] Hoca: Ve sadık müşteri yaratabilmek için ve benim markamın birer savunucusu olan evangelist tüketici yaratabilmek için reklamın stratejik rolü hangi boyutlarda oluyor?
+[01:07:20] Hoca: İşte reklamla uğraşan reklam firmaları PR ajansları, kast ajansları tamamen arkadaşlarım BPI açısından buna kafa yoruyorlar.
+[01:07:34] Hoca: Şimdi reklam ile diğer BPİ araçları arasında da bir ilişki var.
+[01:07:41] Hoca: Hatırlarsanız bu işin bütünleşik olduğundan bahsetmiştik.
+[01:07:47] Hoca: Yani tüm kanalların birbiriyle entegre ve tutarlı bir şekilde çalışması gerektiğinden bahsetmiştik.
+[01:07:54] Hoca: İşte burada reklamın diğer araçlarla ne gibi bir ilişkisi var bu tabloda buna bakabileceğiz.
+[01:08:03] Hoca: Bütünleşik pazarlama iletişimi araçlarına baktığımızda halkla ilişkiler var ilk sırada.
+[01:08:10] Hoca: Halkla ilişkilerin reklamla nasıl bir ilişkisi var?
+[01:08:14] Hoca: Reklamın yarattığı imajı PR haberleriyle halkla ilişkiler pekiştiriyor arkadaşlarım.
+[01:08:21] Hoca: Buna bir örnek verecek olursak Nike'ın yapmış olduğu sponsorluklar ve TV reklamı olarak örnek vermemiz mümkündür.
+[01:08:31] Hoca: Diğer bir BPI aracı satış tutundurma.
+[01:08:35] Hoca: Satış tutundurmanın reklamla ilişkisi ise reklam talebi oluşturması ve satışa çevirmesi.
+[01:08:43] Hoca: Bunu arkadaşlar satış tutundurmayı satışa çevirmesi reklam açısından önem arz ediyor.
+[01:08:50] Hoca: Buradaki bizim örneğimiz McDonald's'ın reklamları ve kupon kampanyaları olarak örnek verebiliyoruz.
+[01:09:00] Hoca: Dijital pazarlama BPI aracımızın reklamla ilişkisi ise reklam mesajı dijital kanalda kişiselleştiriyor değerli arkadaşlarım.
+[01:09:13] Hoca: Böyle bir ilişki var dijital pazarlama ile aralarında reklamın.
+[01:09:17] Hoca: Buna örnek olarak da Netflix'in TV reklamları ve re-targeting yeniden hedefleme olarak
+[01:09:26] Hoca: Netflix'in dijital pazarlama ve reklam uyumunu gözlemleyebiliyoruz.
+[01:09:32] Hoca: Bir de bugünkü dersimizde değineceğimiz kişisel satış unsuru var.
+[01:09:36] Hoca: Reklam satış görüşmesini kolaylaştıran bir unsur olarak özellikle B2B teknoloji şirketleri açısından çok önemli bir yer sağlıyor arkadaşlar.
+[01:09:51] Hoca: Reklamın temel faydaları ve sınırlılıklarına değinecek olursak BPI açısından evet temel faydaları kamuoyunu bilgilendirebiliyoruz.
+[01:10:01] Hoca: Çok geniş kitlelere ücreti karşılığında mesajlarımızı iletebiliyoruz.
+[01:10:08] Hoca: Ücreti ve kaynağı belli bir iletişim kanalı olduğundan dolayı markamızı güvenilebilir bir marka olduğuna dair yine kamuoyunu bilgilendirmiş oluyoruz.
+[01:10:21] Hoca: Yaratıcı anlam inşası reklamın bir diğer temel faydalarından arkadaşlar.
+[01:10:28] Hoca: Burada da ürünlere işlevsel özelliklerinin yani fonksiyonlarının ötesinde sembolik duygusal bazı anlamlar yüklemesini tüketicilerin reklam sayesinde sağlıyoruz değerli arkadaşlarım.
+[01:10:43] Hoca: Bir diğeri ise uzun dönemli yani neydi stratejik değer yaratıyor.
+[01:10:50] Hoca: Burada eğer tutarlı reklamcılık yapılırsa tüm kanallardan tutarlı bir şekilde reklamlar tüketiciyle buluşturulursa marka değerimiz zaman içerisinde inşa ediliyor ve marka değerimiz artıyor.
+[01:11:03] Hoca: Buna da ingilizce brand equity diyoruz arkadaşlar.
+[01:11:08] Hoca: Burada sizlere bir nüans söylemek istiyorum.
+[01:11:12] Hoca: Marka değerini iki türlü çalışıyoruz biz pazarlamacılar.
+[01:11:16] Hoca: Marka değerini tüketici tarafından ele alacak olur isek yani tüketicilerin markamız hakkında ne düşündüğü ve benzeri nitel açıdan ele aldığımızda marka değerini brand equity olarak ele alıyoruz.
+[01:11:36] Hoca: Bir de marka değerini sayısal verilerle ve finansal muhasebesel argümanlarla açıklamış olduğumuz ele aldığımız bir marka değeri hesaplama yöntemleri var.
+[01:11:56] Hoca: Buradaki marka değerini ise arkadaşlarım brand value diyoruz.
+[01:12:01] Hoca: Brand value olarak ele aldığımız marka değeri kavrama biraz daha işin finansal ve sayısal boyutuna giriyor.
+[01:12:10] Hoca: Brand equity dediğimiz marka değeri kavramı ise işin tüketici ayağını oluşturuyor arkadaşlar.
+[01:12:20] Hoca: Reklamın sınırlılıklarına baktığımızda tabi hiçbir şey bedava olmuyor arkadaşlar.
+[01:12:25] Hoca: Televizyonlardaki reklamların prime time sürecinde özellikle yani tüketici kitlesinin en çok izlediği saatlerde saniyesi çok yüksek bedellere reklam yapılıyor.
+[01:12:42] Hoca: Ölçme güçlüğü var.
+[01:12:44] Hoca: Kaç kişiye hitap ettik?
+[01:12:46] Hoca: Ne kadar bunun bize geri dönüşü oldu?
+[01:12:49] Hoca: Ölçemediğimiz şeyi değerlendiremeyiz demiştik.
+[01:12:52] Hoca: Burada bir ölçme güçlüğünden söz edebiliyoruz.
+[01:12:56] Hoca: Kalabalık rekabet.
+[01:12:58] Hoca: Burada arkadaşlarım ortalama bir tüketici günde 4000 ile 10.000 reklam mesajına maruz kalıyor.
+[01:13:06] Hoca: Simpson'ın 2017 yılındaki çalışmasına göre.
+[01:13:09] Hoca: Bu da arkadaşlar fark edilmeyi giderek zorlaştırıyor.
+[01:13:13] Hoca: Reklam kaçınma.
+[01:13:15] Hoca: Burada da ad blocker kullanımı, zappingler, reklam körlüğü reklamın etkinliğini azaltıyor.
+[01:13:22] Hoca: Örneğin bir şey izliyoruz.
+[01:13:24] Hoca: Ne yapıyoruz?
+[01:13:25] Hoca: Reklam çıkar çıkmaz hemen kanalı değiştiriyoruz.
+[01:13:27] Hoca: Bu bir kısıt reklam için.
+[01:13:31] Hoca: Güvenilirlik sorunu var.
+[01:13:33] Hoca: Tüketiciler işte reklamların ticari motivasyonunu biliyor.
+[01:13:38] Hoca: Bunun parayla yapılan bir şey olduğunu biliyor.
+[01:13:40] Hoca: Acaba gerçekten bu fonksiyonlara sahip değil mi?
+[01:13:44] Hoca: Bu ürün bu işlere sahip değil mi?
+[01:13:46] Hoca: Acaba parayla şişirilen bir ürün olarak mı bizim karşımıza çıkarılıyor diye
+[01:13:52] Hoca: bazı tüketiciler tarafından güven problemi olabiliyor.
+[01:13:56] Hoca: Bir de kısa dönem odağı var.
+[01:13:59] Hoca: Bütçe baskısı sebebiyle arkadaşlar reklam yayınlanıyor.
+[01:14:03] Hoca: Farklı kanallardan bu işe para basılıyor ama kısa vadeli oluyor.
+[01:14:08] Hoca: Bunun devamlılığı olmayabiliyor.
+[01:14:11] Hoca: Bütçede kısa dönem olarak reklama kısıtlayan bir kavram olarak karşımıza çıkıyor.
+[01:14:18] Hoca: Türleri var reklamın arkadaşlar.
+[01:14:22] Hoca: Farklı iletişim kanallarından bir tanesinin reklam olduğunu söyledik.
+[01:14:27] Hoca: Bu reklamın da bir mesaj ilettiğinden bahsettik.
+[01:14:31] Hoca: Bunu da farklı kanallardan iletiyor.
+[01:14:34] Hoca: Hangi kanallardan ilettiğini de az önce sizlerle saydık.
+[01:14:38] Hoca: İşte televizyon reklamları arkadaşlar, internet üzerinden yapılan reklamlar, SEO'lar, radyo reklamları gibi
+[01:14:49] Hoca: farklı kanallardan bu reklamları, bu mesajları iletebildiğimizi tüketicilere ifade ettik.
+[01:14:59] Hoca: Marka farkındalığı konu başlığımız var.
+[01:15:04] Hoca: Geçtiğimiz dersimizde de ilettiğimiz marka değeri çalışan önemli bir akademisyen, önemli bir düşünür David Aaker var arkadaşlarım.
+[01:15:16] Hoca: Burada da bir marka değeri piramidi var.
+[01:15:19] Hoca: Bu marka değeri piramidini oluşturan en önemli kavramın marka farkındalığı olduğunu söyleyebiliyoruz.
+[01:15:29] Hoca: Burada tüketicinin belirli bir ürün kategorisiyle karşılaştığında markayı tanıması, bizim markamızı tanıması ya da tanıdığı markamızı hatırlaması.
+[01:15:42] Hoca: Buna da recognition ve recall diyoruz.
+[01:15:46] Hoca: Kapasitesi olarak ortaya koyuyor Aaker marka farkındalığını.
+[01:15:52] Hoca: İşte reklam farkındalık oluşturmanın en güçlü ve hızlı aracı olarak karşımıza çıkıyor.
+[01:16:00] Hoca: Her ne kadar pahalı ve bütçesel açıdan bizi zorlasadı arkadaşlarım.
+[01:16:05] Hoca: Eğer öyle olmasaydı markalar sürekli olarak televizyonlarda primetime dönemlerinde milyonlarca lira verip reklam yapmazlardı.
+[01:16:18] Hoca: Burada bunun bir tanıma farkındalığı olduğunu oluşturduğunu, bir hatırlama farkındalığı oluşturduğunu ifade edebiliyoruz arkadaşlarım.
+[01:16:34] Hoca: Şimdi reklam farkındalığı var.
+[01:16:38] Hoca: Ne kadar tekrar edersek bir reklamı, tüketici ne kadar bizim markamızın farkında olur ya da farkındaysa bizi hatırlar.
+[01:16:49] Hoca: Bu tamamen bilimsel bir şekilde ortaya konulabiliyor arkadaşlarım.
+[01:16:56] Hoca: Burada bunu ortaya koymanın zor olduğundan bahsedebiliriz.
+[01:17:03] Hoca: Çünkü reklamın farkındalık üzerindeki etkisinin doğrusal olmadığını söyleyebiliriz.
+[01:17:11] Hoca: Burada koyu harflerle yazdığımız etkili sıklık kavramı var.
+[01:17:17] Hoca: Effective Frequency olarak tanımlayabiliyoruz.
+[01:17:21] Hoca: Etkili sıklık teorisine göre 1979 yılında Michael Naples tarafından ortaya konulmuş etkili sıklık teorisine göre bir tüketicinin reklama en az 3 kez maruz kalmasının optimum ikna olması için ve satın alma kararı verebilmesi için gerekli olduğunu söylüyor.
+[01:17:46] Hoca: Yani biz tüketici olarak bir reklama 3 kez en az maruz kalmalıyız ki o markaya olan bağlılığımız, o markaya olan tanım, tanımamıza yönelik olan süreç sağlıklı olsun.
+[01:18:01] Hoca: Fakat aşırı tekrarında bir olumsuzluğu var arkadaşlar.
+[01:18:07] Hoca: Aşırı tekrar etkisi burada da aşınma etkisi olarak karşımıza çıkıyor.
+[01:18:12] Hoca: Burada mesajın sıradanlaşması, dikkatin azalması ve satın alma kararı verilecek olan tüketiciler tarafından bunun negatif olarak karşılanması, bıktırması artık söz konusu olabiliyor arkadaşlarım.
+[01:18:29] Hoca: Bir iki maruz kalmada farkındalık düşük oluyor.
+[01:18:33] Hoca: Mesaj işlenmemiş oluyor henüz.
+[01:18:35] Hoca: Üç ile beş maruz kalma arasında optimum bölge tıpkı Michael Naples'in söylediği optimum bölgedeyiz.
+[01:18:44] Hoca: Üç beş maruz kalmada.
+[01:18:46] Hoca: Burada farkında oluyoruz ve ikna olma durumumuz yüksek oluyor.
+[01:18:52] Hoca: Altıdan fazla maruz kalmada artık reklamın bizim için olan marjinal faydası artık azalıyor ve azalan bir getiri olası aşınma etkisi söz konusu oluyor değerli arkadaşlarım.
+[01:19:09] Hoca: Nike'ın farkındalık stratejisi size daha önceki derslerinde de söylediğim gibi arkadaşlarım biraz dünya devi olanlar üzerinden gitmeye çalışarak o markanın BPI açısından tüm yönlerini size farklı konu başlıklarında göstermeye çalışıyorum.
+[01:19:29] Hoca: Bu bilinçli bir tasarım.
+[01:19:31] Hoca: Bunu sizlere ifade etmek istiyorum.
+[01:19:34] Hoca: Just do it sloganı var arkadaşlar.
+[01:19:37] Hoca: 1988'den bu yana aynı slogan.
+[01:19:41] Hoca: Fakat içerikler gördüğünüz gibi billboardlar, reklamlar, sosyal medya, mağazalardaki yani omnichannel açısından tüm kanallarda arkadaşlar slogan aynı.
+[01:19:54] Hoca: Fakat görseller, renk tonları değişebiliyor arkadaşlar.
+[01:20:00] Hoca: Burada Nike'ın stratejisinin mesaj tutarlığı olduğunu görebiliyoruz.
+[01:20:07] Hoca: Yıllık reklam bütçelerinin ise 3 milyar doları aştığını söyleyebiliyoruz arkadaşlar.
+[01:20:14] Hoca: Şimdi Nike'ın baktığımızda 3 milyar dolarlık belki reklam yapmaya ihtiyacı yoktur ya da Coca Cola'nın Amazon'un fakat arkadaşlar hatırlanma oranını arttırmak için bu güçlü markalar, bu büyük markalar bu reklamları yapıyorlar ve bu paralara kıyıyorlar arkadaşlar.
+[01:20:34] Hoca: Reklamın bir yönetim süreci var, reklam yönetiminin aşamaları var.
+[01:20:40] Hoca: Bu aşamalar durum analizi, hedef belirleme, bütçe kararı alma ve yaratıcı strateji üretme arkadaşlarım reklam yönetiminin aşamalarını oluşturuyor.
+[01:20:55] Hoca: Reklam bütçesi belirleme yöntemleri var.
+[01:20:59] Hoca: Bu yöntemlerden ilki satış yüzdesi yöntemi, bir diğeri rakip parite yöntemi, üçüncü yöntem amaç görevi yöntemi ve dördüncü yöntem karşılanabilir bütçe yöntemi.
+[01:21:15] Hoca: Şimdi biz bir reklama para harcayacağız.
+[01:21:18] Hoca: Bu parayı harcamak için de ne kadar harcayacağımızı kararlaştırmak için de çeşitli yöntemlere başvuruyoruz.
+[01:21:27] Hoca: Gördüğümüz gibi birden fazla yöntem var.
+[01:21:30] Hoca: Burada sayılmayan dörtten fazla da yöntem söz konusu değerli arkadaşlarım.
+[01:21:36] Hoca: Ama biz en fazla kullanılan yöntemlere burada yer vermeye çalışmaktayız.
+[01:21:42] Hoca: Satış yüzdesi yönteminde mevcut veya öngörmüş olduğumuz satış rakamının belirli bir yüzdesinin bütçe olarak ayrılması.
+[01:21:56] Hoca: Yani diyebiliriz ki bu işlem, bu kampanyadan bizim getirimiz bu kadar olacak.
+[01:22:02] Hoca: Biz bunun yüzde onunu reklama ayıralım diyebiliriz.
+[01:22:06] Hoca: Bu pratik bir yöntem.
+[01:22:09] Hoca: Buna satış yüzdesi yöntemi diyoruz.
+[01:22:13] Hoca: Rakip parite yönteminde değerli arkadaşlarım.
+[01:22:17] Hoca: Rakip bu işe bu reklama ne kadar para harcamış biz de o kadar harcayalım şeklinde bir kıyas yöntemi söz konusu.
+[01:22:29] Hoca: Amaç görev yönteminde reklam amaçları belirleniyor öncelikle.
+[01:22:35] Hoca: Sonra bu amaçlara ulaşabilmek için o göreve harcanacak olan maliyet tutar belirleniyor arkadaşlar.
+[01:22:43] Hoca: Bu amaç görev yönteminin diğer yöntemlere göre akademik ve stratejik anlamda pratik anlamda en ayakları yere basan yöntem olduğunu söylememiz mümkündür değerli arkadaşlarım.
+[01:22:59] Hoca: Bir de karşılanabilir bütçe yaklaşımı var.
+[01:23:03] Hoca: Burada da diğer giderler karşılandıktan sonra kalan bütün kaynağın reklama ayrılması gibi bir süreç söz konusu.
+[01:23:13] Hoca: Bu da küçük ve orta boylu orta bütçeli ve hacimli işletmelerde etkili olduğunu gözlemleyebiliyoruz.
+[01:23:21] Hoca: Fakat bunun stratejik planlamayı devre dışı bıraktığı açısından da eleştirilebilir bir bütçe belirleme yöntemi olduğunu da sizlerle paylaşmalıyım.
+[01:23:35] Hoca: Reklam etkinliğinin ölçülmesinin çok zor olduğunu az önce söyledik.
+[01:23:40] Hoca: Çok zor olabilir ama mümkünatı olmadığını da söylememiştik.
+[01:23:46] Hoca: Burada farklı bazı kavramlardan bahsedebiliriz.
+[01:23:50] Hoca: Reklam etkinliğinin ölçülebilmesi için.
+[01:23:53] Hoca: Bunlardan ilki iletişim etkinliği.
+[01:23:56] Hoca: İşte reklamımızı yaptık.
+[01:23:59] Hoca: Farkındalık arttı mı tüketicide?
+[01:24:01] Hoca: Mesaj hatırlanma oranı nedir?
+[01:24:03] Hoca: Markaya olan tüketicilerin tutum değişikliği nasıldır?
+[01:24:07] Hoca: Bunlar.
+[01:24:08] Hoca: Bunu ne şekilde ölçebiliriz?
+[01:24:11] Hoca: Anket yapabiliriz tüketicilere ve panel araştırmalarıyla ölçüp bir fikir sahibi olabiliriz değerli arkadaşlarım.
+[01:24:21] Hoca: Bir diğeri satış etkinliği.
+[01:24:23] Hoca: İşte kampanya öncesi, reklam kampanyası öncesi ben ne kadarlık satış yapıyordum?
+[01:24:29] Hoca: Ne kadar ciro elde ediyordum?
+[01:24:31] Hoca: Satıştan, kampanyadan sonra ne kadar sattım?
+[01:24:34] Hoca: Buradaki pazar payı değişimim ne oldu?
+[01:24:38] Hoca: Bunu ölçebiliyoruz satışla.
+[01:24:41] Hoca: Dijital metriklere baktığımızda işte CTR, dönüşüm oranları, sosyal medya mecralarından çekebildiğimiz raporlarla, işte görüntüleme başına maliyet ne kadar oldu?
+[01:24:56] Hoca: Instagram'dan, Facebook'tan bunu metadan yapabiliyoruz.
+[01:24:59] Hoca: Etkileşim oranları nedir?
+[01:25:01] Hoca: Bu dijital metrikleri kullanabiliyoruz.
+[01:25:04] Hoca: Reklamın etkili olup olmadığıyla alakalı.
+[01:25:07] Hoca: Bir de marka değeri ölçümü var.
+[01:25:10] Hoca: Burada az önce de size ifade ettiğim gibi tüketici tarafından bakılan bir marka değeri ölçümünden bahsediyoruz.
+[01:25:19] Hoca: Yani burada Brand Equity'den bahsediyoruz, Brand Value'dan bahsetmiyoruz.
+[01:25:25] Hoca: Burada da Brand tarzında, Brand Index gibi uzun dönemli etki takibi sağlayan firmalar, aracılar var arkadaşlar.
+[01:25:36] Hoca: Bu şekilde reklam etkinliğinin farklı birçok kanaldan ölçülmesi söz konusu olabiliyor.
+[01:25:44] Hoca: Dijital dönüşüm ve reklamın geleceği şu şekilde bir kronolojik süreçten bahsetmemiz mümkün değerli arkadaşlarım.
+[01:25:58] Hoca: 1450'lerden itibaren basılı reklamlar olduğunu biliyoruz.
+[01:26:05] Hoca: 1900'lü yılların ilk dönemlerine gelindiğinde burada radyo frekanslarıyla radyo reklamlarının, sesli hikaye anlatımlarının, marka mesajlarının 1900'lerin başında bu şekilde radyo aracılığıyla yapıldığını biliyoruz.
+[01:26:23] Hoca: Çünkü basılı materyaller çok pahalı ve günümüz itibariyle internet var.
+[01:26:30] Hoca: O zaman internetin olmadığını da biliyoruz.
+[01:26:35] Hoca: 1950'li yıllara gelindiğinde radyodan görüntülü süreçler başlıyor, televizyonlar artık yaygınlaşmaya başlıyor.
+[01:26:46] Hoca: Burada da kitlesel anlamda arkadaşlar görsel ve işitsel reklamların, görsel ve işitsel medyanın artık reklam filmleri aracılığıyla tüketicilere sunulmaya başladığı bir dönem olarak görüyoruz.
+[01:27:04] Hoca: 90'lara gelindiğinde internet yaygınlaşıyor, banner reklamları, arama motoru pazarlaması başlıyor.
+[01:27:11] Hoca: 2010'lara gelindiğinde sosyal medya popüleritesi artıyor.
+[01:27:18] Hoca: Hedefli etkileşimli reklamlar burada devreye giriyor, hayatımıza giriyor arkadaşlarım.
+[01:27:23] Hoca: Ve 2020 yılından itibaren ise programatik ve yapay zeka ile kişiselleştirilmiş kişiye özgü gerçek zamanlı açık arttırma ve dijital reklamcılık süreçleri söz konusu oluyor.
+[01:27:42] Hoca: Gördüğünüz gibi arkadaşlarım teknolojinin gelişmesiyle birlikte dijital reklamcılığın, reklamcılığın gelmiş olduğu adımlar, yaşamış olduğu adımlar bunlar.
+[01:27:55] Hoca: Burada Dove'dan bahsedebiliriz.
+[01:27:57] Hoca: Burada da farklı bir reklamcılık süreci söz konusu.
+[01:28:03] Hoca: Dove, Gerçek Güzellik adı altında bir kampanya düzenliyor arkadaşlar.
+[01:28:08] Hoca: Burada mesaj çok açık aslında.
+[01:28:12] Hoca: Mankenleri, erkek ya da kadın mankenleri burada kampanyalarına dahil etmiyorlar.
+[01:28:19] Hoca: Her yaş grubundan ve her ırka mensup insanları gerçek arkadaşlar zamanlı şekilde reklamlarında oynatıyorlar, görsellerinde paylaşıyorlar.
+[01:28:32] Hoca: Burada herkesin güzel olabildiğini, bakımlı olması gerektiğini kampanyalarında söyleyerek kendilerini ön plana çıkarıyorlar.
+[01:28:44] Hoca: Ne zaman?
+[01:28:45] Hoca: 2004 yılından itibaren bunu yapmaya başlıyorlar.
+[01:28:50] Hoca: Mesaj açık, güzellik yeniden tanımlanıyor.
+[01:28:55] Hoca: Yani güzel olmak için illa belli vücut özelliklerine sahip olmak zorunda olmadığımızı, her insanın kadın ya da erkek güzel olduğunu söylüyor.
+[01:29:09] Hoca: Ünilever burada kendi verilerine göre arkadaşlarım, Real Beauty kampanyasından sonra küresel satışlarını 2,5 milyar dolardan arkadaşlarım, 4 milyar dolara yükseltme başarısı elde ediyor arkadaşlar.
+[01:29:28] Hoca: Real Beauty yani gerçek güzellik kampanyasıyla.
+[01:29:34] Hoca: Bir diğer reklamcılık açısından önemli konuyu yine Netflix başarıyor.
+[01:29:40] Hoca: Frekans optimizasyon yaparak bunu sağlıyor.
+[01:29:44] Hoca: İşte dijital kampanyalarında arkadaşlarım, kişi başı frekans sınırı belirliyor Netflix.
+[01:29:52] Hoca: Aynı kullanıcıya, aynı reklamı 3 defadan fazla göndermiyor.
+[01:29:57] Hoca: Az önce de ifade ettiğimiz gibi 3 kere görmek bizim için yeterliydi.
+[01:30:02] Hoca: 3 ile 5 arası, 3 ile 6 arası optimum seviyeydi.
+[01:30:06] Hoca: 6'dan fazlası zaten bizi bunaltıyordu, sıkıyordu.
+[01:30:11] Hoca: 3'den azı da yetersiz kalıyordu.
+[01:30:14] Hoca: Markanın reklamın farkındalığına elde etmemizi engelliyordu biliyorsunuz.
+[01:30:20] Hoca: Netflix o bilimsel çalışmaları kendine düstur edinmiş ve 3 defadan fazla bize aynı reklamı göstermemek için çabalıyor.
+[01:30:32] Hoca: Bizi bunaltmamaya çalışıyor arkadaşlar.
+[01:30:34] Hoca: Gördüğünüz gibi bu da gerçek bir vaka analizi.
+[01:30:38] Hoca: Medya türlerine baktık.
+[01:30:40] Hoca: Reklam evet medya aracılığıyla tüketicilerine buluşturulan bir üründü.
+[01:30:47] Hoca: Hangi kanallardan iletiyoruz reklamı bu önemliydi.
+[01:30:52] Hoca: Az önce bahsetmiştik işte prime time zamanında en fazla etkileşim olduğundan dolayı en pahalı o dakikalarda o saatlerde reklam verilebiliyordu.
+[01:31:05] Hoca: Yani nerede verilebiliyordu?
+[01:31:08] Hoca: Televizyonda verilebiliyordu.
+[01:31:10] Hoca: Medya türleri olarak televizyon reklamlarına ekstra da saymamız yanlış olmayacaktır.
+[01:31:17] Hoca: Televizyon artık günümüzde herkesin evinde olan uydu aracılığıyla da artık köy, dağ, bayır demeden çölün ortasında dahi izlenebilen bir medya aracı olarak karşımıza çıkıyor.
+[01:31:34] Hoca: Ve en güçlü geleneksel mecra olmaya devam ediyor değerli arkadaşlarım.
+[01:31:40] Hoca: Televizyon reklamları.
+[01:31:42] Hoca: Televizyon reklamlarının avantajları ve dezavantajları var.
+[01:31:47] Hoca: Avantajlarından bir tanesi kamuoyuna, geniş kitlelere, milyonlara, bir saniye içerisinde aynı anda ulaşabiliyorsunuz.
+[01:31:57] Hoca: Birden fazla duyu organı anlayıyorsunuz.
+[01:32:02] Hoca: Görsel ve işitsel anlamda hem görme duyusuna hem işitme duyusuna hitap edebildiğimiz için akılda kalınırlığı yüksek.
+[01:32:12] Hoca: Marka televizyonda reklam verebiliyorsa güçlü ve güvenilir bir his ve bir prestij algısı yaratabiliyor tüketicinin zihninde.
+[01:32:22] Hoca: Ve demografik hedefleme yani nüfusa bağlı hedefleme anlamında kanal ve program seçimiyle hedef kitle segmentasyonumuzu optimize etmiş oluyoruz arkadaşlarım.
+[01:32:35] Hoca: Dezavantajları da var.
+[01:32:38] Hoca: Yüksek üretim ve yayın maliyetleri söz konusu yani çok ciddi paranızın olması gerekiyor.
+[01:32:44] Hoca: Zapping yani kanal değiştirme ve reklam atlama riski yüksek.
+[01:32:50] Hoca: Doğrusal olmayan izleme alışkanlıklar var.
+[01:32:53] Hoca: Streaming deniliyor.
+[01:32:55] Hoca: Bu da TV izlenme oranlarını, televizyon izlenme oranlarını düşüren bir izleme alışkanlığı şekli.
+[01:33:02] Hoca: Bir de interaktif olma anlamında sınırlı ve anlık ölçüm güçlüğü sağlıyor arkadaşlar televizyon bizler için.
+[01:33:14] Hoca: Türkiye verilerine bakıldığında reklam harcamalarında dijital medya arkadaşlarım ilk sıraya geçmiş olsa da az önce de ifade ettiğimiz gibi en güçlü geleneksel kanal olarak televizyon reklamcılığı.
+[01:33:30] Hoca: İkinci sırada bütçedeki yerini almaya devam ediyor.
+[01:33:35] Hoca: Televizyon reklamcılığından sonra bir diğeri basılı reklamlar.
+[01:33:42] Hoca: Dergi ve gazete televizyon kadar güçlü olmasa da halen insanların bir şeyleri dokunarak okuma, onun kokusunu alma, hışırtısını hissetme ihtiyacı devam ediyor.
+[01:33:54] Hoca: Ve geleneksel kanallardan dergi ve gazete de halen stratejik önemini medya türü olarak koruyor.
+[01:34:03] Hoca: Basılı reklamcılığın güçlü ve zayıf yönleri var değerli arkadaşlarım.
+[01:34:08] Hoca: Burada hedef kitle seçiciliği var.
+[01:34:12] Hoca: Mesleki dergiler belirli bir demografik ve psikografik profillere hassas erişim sağlayabiliyor.
+[01:34:20] Hoca: Uzun raf ömrüne sahip yani dijital olan kaynaklar silinip gidebiliyor.
+[01:34:25] Hoca: Televizyon birden yayın kesilebiliyor ama uzun raf ömrüyle dergiler haftalarca, aylarca, belki yıllarca tüketiciye hitap etmeye devam edebiliyor.
+[01:34:39] Hoca: Güvenilirlik transferi var.
+[01:34:41] Hoca: Saygın bir yayın organındaki ilan markaya olan güveni aktarıyor değerli arkadaşlarım.
+[01:34:48] Hoca: Sınırlı etkileşime sahip fakat televizyon gibi herkes açtığında karşısında bulamıyor.
+[01:34:54] Hoca: Burada tek yönlü bir reklamcılık söz konusu okuyucu herhangi bir şeye tıklayıp kapsamını genişletemiyor.
+[01:35:04] Hoca: Marka ne paylaştıysa reklam ile basılı reklam ile tüketici onu alabiliyor arkadaşlar.
+[01:35:13] Hoca: Görünmez ama çok güçlü olan radyo reklamları var.
+[01:35:17] Hoca: Halen daha aracımıza bindiğimizde ya da araçla gidip gelmiyorsa toplu taşıma araçlarında ya da iş yerinin servislerinde okul servislerinde değerli arkadaşlarım.
+[01:35:31] Hoca: Radyo halen daha dinleniyor ve ciddi şekilde de bulunduğunuz yerde güçlü çeken frekans o radyoya ortama egemen olabiliyor.
+[01:35:43] Hoca: Halen trafikte vesaire yüksek dinleyici kitlesine sahip olan bir medya türü görsellik olmadığından sadece işitme duyusuna hitap ettiğinden dolayı kapsamı biraz sınırlı.
+[01:35:59] Hoca: Fakat halen daha günümüzde önemli bir medya türü olmaya devam ediyor.
+[01:36:05] Hoca: Vatajları ve dezavantajları var.
+[01:36:10] Hoca: Televizyona göre çok daha düşük reklam maliyetleri var.
+[01:36:15] Hoca: Bölgesel frekanslar lokal işletmeler için iyi fakat tüm ülkeye genellemek için ya da dünyaya genellemek için iyi değil.
+[01:36:25] Hoca: Burada ses ile yaratılan bir dünya var.
+[01:36:30] Hoca: Bu markaya kişilik katıyor, hayal gücünü besliyor ve sürücü kitlesi ekrana bakamayan kitlenin bu şekilde dinleyerek belirli reklamları öğrenmesi, bünyesini alması sağlanabiliyor.
+[01:36:46] Hoca: Dediğimiz gibi sadece işitme duyusuna hitap ediyor.
+[01:36:50] Hoca: Görsellik yok, geçici bir içerik söz konusu, dağınık bir dinleyici kitlesi var.
+[01:36:57] Hoca: Yani trafikte insan yola mı odaklanacak ya da dinlediği şeye mi odaklanacak?
+[01:37:03] Hoca: Reklamı sağlıklı olarak iletememe durumu söz konusu olabiliyor ve kitlesel ölçüm güçlüğü oluyor.
+[01:37:11] Hoca: Televizyona kıyasla daha güç ölçüm süreçleri söz konusu oluyor.
+[01:37:22] Hoca: İnternet reklamları var, dijital devrim.
+[01:37:25] Hoca: Bundan az önce detaylı bir şekilde bahsettik arkadaşlar.
+[01:37:30] Hoca: Viral anlamda artık televizyona göre de, dergi, gazeteye göre de, radyoya göre de günümüzde çok daha önemli bir reklam aracı olarak karşımıza çıkıyor internet reklamları.
+[01:37:45] Hoca: Bunun avantajları var, diğerlerine göre fazlaca sayıda arkadaşlar.
+[01:37:51] Hoca: İşte 2023 yılında toplanan reklam harcamaları içerisinde dijital medyanın payının Türkiye'de %73 olduğu ortaya çıkıyor.
+[01:38:01] Hoca: Ölçülebilirlik anlamında size müthiş raporlar verebiliyor.
+[01:38:05] Hoca: Az önce de ifade ettiğim gibi örneğin biz alışveriş merkezinde bir kampanya düzenlediğimizde Meta'dan Instagram ve Facebook'tan arkadaşlarım tek tuşla ve bu verilerle yatırmış olduğumuz paranın ne kadarlık bir tüketiciyle bizleri etkileşim içerisinde geçirdiğini görebiliyoruz.
+[01:38:27] Hoca: Kaç kişinin beğeni attığını, kaç kişinin takip yani bu iş sonucunda, bu reklam sonucunda ne kadar takipçi sayımızın arttığını vesaire gayet güzel metriklerle ölçebiliyoruz.
+[01:38:41] Hoca: Ölçülebilirlik anlamında bütün medya türlerine göre dijital reklamcılık mükemmel bir seviyede.
+[01:38:49] Hoca: Bir de kişiselleştirme var.
+[01:38:50] Hoca: Burada programatik sistemler reklamcılıkta aynı bütçeyle çok daha hassas hedef kitle segmentasyonu yapmanıza sebebiyet verebiliyor arkadaşlarım.
+[01:39:05] Hoca: Dijital reklamcılığın bu şekilde avantajları var.
+[01:39:09] Hoca: Medya türlerini saydıktan sonra bir de karşılaştırmasını yapalım, bir de karşılaştırmasına bakalım.
+[01:39:18] Hoca: Ölçüm ve maliyet anlamında hangisi daha işlevsel bunu görmeye çalışalım.
+[01:39:23] Hoca: Medya, televizyon, maliyet had safhada, ölçüm orta düzeyde.
+[01:39:31] Hoca: Yani ölçmesi zor.
+[01:39:34] Hoca: Dijital ve sosyal medya reklamcılığında maliyet esnek yani pahalıya da var, ucuza da var.
+[01:39:42] Hoca: Ama ölçüm oranı, raporlama çok çok yüksek.
+[01:39:46] Hoca: Tek tuşla anında ulaşabiliyorsunuz.
+[01:39:49] Hoca: Gazete ve dergiye baktığımızda maliyet orta seviyede fakat ölçüm düşük.
+[01:39:55] Hoca: Yani dergiden gazeteden insanların reklamı okuduğunda ne anlamasını beklemek zor.
+[01:40:03] Hoca: Bunun için anketler yapmak gerekecektir.
+[01:40:07] Hoca: Radyoda maliyet çok düşük oluyor ama ölçüm de gazete ve dergiye göre iyi.
+[01:40:14] Hoca: Fakat tıpkı televizyon gibi dijital mecralına bakıldığında nispeten düşük.
+[01:40:21] Hoca: Outdoor reklamlarından kastımız işte billboardlar, mega light'lar, lightbox'lar,
+[01:40:27] Hoca: kamuoyunun caddede, sokakta görebileceği yerlerdeki reklamlar arkadaşlarım.
+[01:40:33] Hoca: Burada da maliyet, baskı maliyetleri ve reklam mecrası kiralama maliyetleri
+[01:40:39] Hoca: orta seviyede değerlendirebiliriz.
+[01:40:42] Hoca: Yerine göre ölçüm olarak da düşük.
+[01:40:45] Hoca: Çünkü sokaktan caddeden geçen insanı çevirip o billboarddan ne anladığını herkese sormak gerekecektir.
+[01:40:54] Hoca: Bu şekilde medyatürlerinin bir karşılaştırmasını yapmamız mümkündür arkadaşlarım.
+[01:41:00] Hoca: Peki hocam, medyatürlerini anlattığınız hepsinin avantajları var, dezavantajları var.
+[01:41:06] Hoca: Hangisine ne kadarlık bütçe tahsis edilecek?
+[01:41:10] Hoca: Hangisine ne kadarlık yer verilecek?
+[01:41:12] Hoca: Hangi kanal kullanılacak ağırlıkla, hangisi daha az kullanılacak?
+[01:41:17] Hoca: Burada bunun bir doğrusu yok.
+[01:41:21] Hoca: Burada yine durumsallık yaklaşımı ön plana çıkacaktır değerli arkadaşlarım.
+[01:41:26] Hoca: Markamızın, ürünümüzün ne olduğu, hangi hedef segmentasyonuna hitap ettiği burada önemli.
+[01:41:33] Hoca: Bu hedef pazar segmentasyonuna göre de hangi medya tahsisine ağırlık vereceğimiz
+[01:41:40] Hoca: ya da daha az ağırlık vereceğimiz bizim tercihimize kalmış oluyor.
+[01:41:45] Hoca: Burada bir bütçeleme örneği verebilirim sizler için.
+[01:41:50] Hoca: bir markamız var, biz bu markayla ilgili çağın gerekliliklerine uygun olacak şekilde yüzde kırkını dijital, sosyal medyada sponsorluk anlamında harcadık.
+[01:42:05] Hoca: Birden fazla duyu organına hitap ettiği için ve çok yüksek kitlelere hitap ettiği için yüzde otuzunu televizyon reklamcılarına harcadık.
+[01:42:16] Hoca: Otobüste dolmuşta trafikte yürürken herkes bizi görsün diye outdoor reklamlarına yüzde on beş, gazete ve dergilere yüzde on harcadık.
+[01:42:27] Hoca: Radyoya da ise yüzde beş harcadık.
+[01:42:31] Hoca: Bu şekilde bir bölümlendirme yapılması örnek vermek gerekirse arkadaşlar çağımızda mümkündür.
+[01:42:41] Hoca: Bütünleşik medya karmasının mantığına baktığımızda ise değerli arkadaşlarım, az önce saymış olduğumuz mecralara göre bazı şeyler söylememiz mümkün olabilir.
+[01:42:54] Hoca: Televizyona baktığımızda burada bilinirlik ve duygusal bağın ön plana çıktığını söyleyebiliriz.
+[01:43:02] Hoca: Dijital mecralara baktığımızda ve sosyal mecralara baktığımızda burada hedefleme ve bunun geri dönüşümünün ne şekilde olduğunu net bir şekilde görebiliriz.
+[01:43:14] Hoca: Sosyal medyaya baktığımızda biraz daha yayılma ve etkileşim anlamında ne şekilde reklamcılığın etkili olduğunu görebiliyoruz.
+[01:43:24] Hoca: Bütünleşik bir şekilde outdoor reklamcılığa baktığımızda ise coğrafi bir varlık olarak belirli lokasyonlarda marka görünürlüğümüzün pekiştiğine yer verebiliyoruz.
+[01:43:38] Hoca: Tabi bunların hepsini bir araya getirmek ve entegre bir şekilde kullanmak da bütünleşik pazarlama iletişiminin ana varlık sebeplerinden bir tanesi olarak karşımıza çıkıyor değerli arkadaşlarım.
+[01:43:54] Hoca: Kişisel satışa da değinelim.
+[01:43:57] Hoca: Benim ilk mesleğim aslında ilaç sektöründe işe başlamıştım ilk olarak.
+[01:44:03] Hoca: Kişisel satışta bir tutundurma aracı olarak pazarlamanın içerisinde ve bütünleşik pazarlama iletişiminin içerisinde olmazsa olmaz bir kanal.
+[01:44:15] Hoca: Birçok kanal saydık arkadaşlar.
+[01:44:18] Hoca: Duyu organlarına hitap eden, işte dijital olanlar, basılı olanlar, televizyon reklamcılığı şeklinde.
+[01:44:25] Hoca: Bir de kişisel olarak insanlar tarafından yapılan doğrudan yüz yüze birebir ve kişiselleştirilmiş çok güçlü bir pazarlama aracından bahsedebiliyoruz arkadaşlar.
+[01:44:39] Hoca: O da kişisel satıştır.
+[01:44:43] Hoca: Amerikan Pazarlama Birliği tarafından gerçekten dünyada pazarlama literatüründe çok önemli bir çatı örgüt, çok önemli bir çatı organizasyon.
+[01:44:56] Hoca: AMA'nın tanımına göre kişisel satış şu, satın almayı teşvik etmek amacıyla bir satıcı ile bir veya daha fazla potansiyel alıcı arasındaki sözlü sunum arkadaşlar.
+[01:45:15] Hoca: Burada da bilerek ilaç sektöründen bir örnek verdim.
+[01:45:20] Hoca: Bakın burada bir mümessil var.
+[01:45:22] Hoca: Doktora yeni çıkmış bir klinik çalışmayı anlatıyor ve kendi pazarlamış oldukları ilacın bu klinik çalışmayla desteklendiğinden bahsediyor.
+[01:45:34] Hoca: Baktığımızda burada ne oluyor?
+[01:45:36] Hoca: Doktorun reçete etmesini sağlamaya yönelik bir faaliyet.
+[01:45:41] Hoca: Kişisel satış temsilcisi tarafından potansiyel bir şekilde sözlü bir sunumla ele alınıyor arkadaşlar.
+[01:45:51] Hoca: Tabi bu kişisel satışı yapmak için bir planlama ve örgütleme gerekiyor.
+[01:45:56] Hoca: Yani işletmenin yönetim fonksiyonunun ön plana çıkması gerekiyor burada.
+[01:46:01] Hoca: Ne şekilde yapılıyor?
+[01:46:03] Hoca: Satış bölgesi tasarlanıyor.
+[01:46:05] Hoca: Yani içerisinde bulunduğumuz coğrafya çeşitli bölgelere, briklere bölünüyor arkadaşlar.
+[01:46:13] Hoca: Her kişiye, her kişisel satış temsilcisine ve bölge müdürlüğüne çeşitli satış kotaları veriliyor.
+[01:46:19] Hoca: Bu kutu bazlı olabiliyor arkadaşlarım.
+[01:46:22] Hoca: Ya da ürünümüzün fiziksel yapısının neyse olabilir, şişe olabilir arkadaşlar.
+[01:46:33] Hoca: Adet olabilir, fark etmez.
+[01:46:35] Hoca: Fakat kişisel satışta önemli olan bir unsurun o da kotalar.
+[01:46:40] Hoca: Her kişisel satış temsilcisine belirli kotalar, belirli dönemler için veriliyor.
+[01:46:45] Hoca: Satış gücü büyüklüğü burada müşteri ziyaretlerinin gereksinimi ne ölçüde ve ne şekilde kaç ideal personelle bu modelleme yapılıyor.
+[01:47:01] Hoca: Bu çok önemli ve örgütsel yapılar, satış gücünün, kişisel satış temsilcilerinin coğrafi, ürün veya müşteri bazlı arkadaşlar yapılandırılması ve pazara bölümlendirilmesi, dağıtılması, satış gücü planlaması ve örgütlenmesi konu başlığını oluşturuyor.
+[01:47:23] Hoca: Kişisel satış temsilciler çalışıyor, sözlü sunumlar yapılıyor, müşterileri, tüketicileri ikna etmeye çalışıyorlar satın alma kararı vermediği için.
+[01:47:33] Hoca: Burada da şu önem çıkıyor, her zaman olduğu gibi ölçemediğimiz şeyi değerlendiremediğimiz için bu satışlardan kişisel satış temsilcilerinin ve bölgelerinin performansının ölçülmesine geliyor iş ve dayanıyor.
+[01:47:52] Hoca: Burada KPI denilen temel performans göstergeleri ele alınıyor.
+[01:47:58] Hoca: İşte bunlar ne kadar ciroluk satış yapıldı, satışın hacmi ne, ne kadar pazar payı elde ettik, müşteri sayımızı ne kadar arttırdık bu birincisi.
+[01:48:09] Hoca: Bir diğeri 360 derece değerlendirme, yöneticiler, astlar, üstler tamamen birbirini kendi düşünceleriyle değerlendirebiliyor.
+[01:48:22] Hoca: Bunun önünde bir engel olmuyor.
+[01:48:25] Hoca: Satış performansı bu şekilde de ölçüleniyor.
+[01:48:27] Hoca: Bir de dengeli skor kartlar, balanced scorecard yaklaşımı dediğimiz gerek finansal ölçümlerle, gerek müşterilere sorulamak, gerek iç denetim süreçleriyle arkadaşlar çeşitli farklı açılardan dengelenmiş skor kartlarıyla kişisel satış temsilcileri ve süreçleri değerlendirilebiliyor, ölçülebiliyor arkadaşlar.
+[01:48:54] Hoca: Bunlar ayrı ayrı kullanılabildiği gibi değerli arkadaşlarım, bütünleşik bir şekilde hepsi bir arada da kullanılabiliyor.
+[01:49:06] Hoca: Bütünleşik pazarlama iletişimi içerisinde kişisel satış çok önemli bir role sahip arkadaşlar.
+[01:49:14] Hoca: Burada hiçbir şey yüz yüze, insandan insana bir mesajın aktarılması kadar etkili olamayabiliyor zaman zaman.
+[01:49:24] Hoca: Aksi takdirde ne olurdu?
+[01:49:28] Hoca: Nasıl olsa ben dijital mecraları çok iyi kullanıyorum diye arkadaşlar, hiç kimse, hiçbir firmanın kişisel satış temsilcisi olmazdı.
+[01:49:37] Hoca: Herkes dijital kanallardan ve sosyal medyadan televizyondan reklamını yapardı.
+[01:49:43] Hoca: Örnek vermek gerekirse bir araba galerisinde.
+[01:49:46] Hoca: Neden satış temsilcileri var?
+[01:49:49] Hoca: Dijital mecradan otomobilin reklamını yaparım.
+[01:49:54] Hoca: İnternet sisteminde zaten otomobilin her türlü özellikleri ve fiyat bilgileri yer alıyor.
+[01:50:00] Hoca: Omnichannel olarak da Everyplace anlamında da müşteriyi test sürüşüne çağırırım.
+[01:50:08] Hoca: Test sürüşünde de arabayı alır gider sürer.
+[01:50:12] Hoca: Peki burada showroomda o müşteri geldiğinde neden kişisel satış temsilcisi çok iyi bildiği arabayı bir daha ona anlatma ve çeşitli özelliklerini gösterme ihtiyacı duyar?
+[01:50:26] Hoca: Burada işte kişisel satışın önemi, insandan insana yüz yüze olan anlatımın önemi ve duyguların önemi, jestler, mimikler, vücut dili bunların önemi burada değerli arkadaşlarım ön plana çıkıyor.
+[01:50:43] Hoca: Reklam ile farkı reklam büyük kitlelere, kişisel satış ise küçük kitlelere hitap ediyor.
+[01:50:51] Hoca: İlişki pazarlaması, kişisel satış süreci içerisinde müşteriyle arkadaşlar uzun vadeli bir ilişki, bazen arkadaşlığa, dostluğa dönüşen ilişkiler söz konusu olabiliyor.
+[01:51:04] Hoca: Bu da sadık müşteri yaratma açısından önemli bir süreç olarak karşımıza çıkıyor.
+[01:51:11] Hoca: Geri bildirim kanalı olarak burada kişisel satış temsilcileri arkadaşlar ciddi köprüler olarak karşımıza çıkıyor markalarla müşteriler arasında.
+[01:51:24] Hoca: Doğrudan müşterinin, tüketicinin ne düşündüğünü markaya, şirket yönetimine yansıtabiliyorlar.
+[01:51:31] Hoca: Bir de entegrasyon noktası olarak arkadaşlar işte pazarlama kampanyaları olsun, fuarlarda alınan görevler olsun, satış sonrası müşteri ilişkileri yönetimi açısından olsun arkadaşlar burada bir entegrasyon ve sinerji patlaması söz konusu olabiliyor.
+[01:51:53] Hoca: Sizleri bugün yordum biraz ama bitiriyorum değerli arkadaşlarım.
+[01:51:57] Hoca: Kişisel satışında türleri var.
+[01:52:00] Hoca: İlla böyle yüz yüze'den kastım fiziksel anlamda yüz yüze gelmek değil.
+[01:52:05] Hoca: Bir saha satışı var.
+[01:52:07] Hoca: Burada satış temsilcisi kişisel satışını sahada yüz yüze müşteriyle kendi ortamında ziyaret ederek yapıyor.
+[01:52:18] Hoca: Bir diğeri içeriden satış.
+[01:52:21] Hoca: Bu telefonla olabiliyor, video konferans ve dijital araçlarla da olabiliyor.
+[01:52:28] Hoca: Bir diğeri danışmanlık satışı.
+[01:52:31] Hoca: Burada müşterinin sorununu teşhis edip çözüm üreten bir yaklaşım söz konusu oluyor.
+[01:52:38] Hoca: Bir diğeri ise arkadaşlar karmaşık kompleks B2B yapılarda takım anlamında birden fazla uzmanın yer aldığı ekiple birlikte şirkette şirkete yapılan kişisel satış süreçlerinden bahsedebiliyoruz değerli arkadaşlarım.
+[01:53:01] Hoca: Son olarak kişisel satışta bir süreç söz konusu.
+[01:53:06] Hoca: Burada ilk etapta ilk aşamada bir prospeksiyon, sonrasında bir ön hazırlık süreci söz konusu.
+[01:53:15] Hoca: Kişisel satış temsilcileri müşteriye yaklaşıyor dikkat ederseniz.
+[01:53:20] Hoca: İlk temas ve yaklaşma, sonrasında ürünle ilgili müşteriye sunum yapma ve sonrasında ürünle ilgili soruları ve katkıları alabildiğimiz son süreç satış kapama da diyebiliriz buna.
+[01:53:39] Hoca: Burada müşterilerden gelecek çeşitli itirazlar olabilecektir.
+[01:53:44] Hoca: Bunları yönetme ve ikna etme süreci olarak kişisel satış sürecini bu döngüde ele alıp noktalayabiliyoruz.
+[01:53:53] Hoca: Etkili yaptığımızda bütünleşik pazarlama iletişimi içerisinde mükemmel bir yere sahip olduğunu söyleyebilirim.
+[01:54:00] Hoca: Kişisel satışın ama etkili yapılmazsa, diğer bütüncül kanallardan farklı mesajlar verilmeye kalkarsa,
+[01:54:10] Hoca: kişisel satış temsilcisi marka ve ürünün ortak değerlerine aykırı hareket ederse arkadaşlar,
+[01:54:19] Hoca: diğer kanallar ne kadar başarılı olursa olsun, burada başarısız olma ve şirketin o lokasyonda hezimete uğraması söz konusu olacaktır diyebiliyoruz.
+[01:54:32] Hoca: Kişisel satış, tutundurma karması elemanlarından birisi olarak ana pazarlama çatısı içerisinde,
+[01:54:40] Hoca: bütünleşik pazarlama iletişiminde yönlendiren, tıpkı diğer kanallar gibi çok önemli olan bir mesaj iletme kanalı olarak,
+[01:54:50] Hoca: bütünleşik pazarlama iletişimi içerisindeki yerini günümüz itibariyle de koruyor diyebiliriz değerli arkadaşlarım.
+[01:55:00] Hoca: Bana sorusu olan var mı bu dersimizle ilgili?
+[01:55:08] Hoca: Sorusu, katkısı olan var mı değerli arkadaşlarım?
+[01:55:14] Hoca: Tamamdır.
+[01:55:16] Hoca: O zaman bugünlük dersimi kapatıyorum.
+[01:55:19] Hoca: Önümüzdeki hafta çarşambaya kadar kendinize çok iyi bakın değerli arkadaşlarım.
+[01:55:24] Hoca: Hepinize iyi akşamlar diliyorum.
+[01:55:27] Hoca: Görüşmek üzere.
+[01:55:28] Rafig Orujov: İyi akşamlar hocam.
+[01:55:30] Hoca: Sağ olun.
+[01:55:30] Rafig Orujov: Sağ ol.

@@ -1,0 +1,1040 @@
+[00:09:53] Hoca: Merhaba değerli arkadaşlarım, iyi akşamlar.
+[00:10:04] Gulam Mammadov: Merhabalar. Nasılsın?
+[00:10:06] Hoca: Merhaba, iyilerim. Sen nasılsın Gulam?
+[00:10:09] Gulam Mammadov: İyiyim hocam, teşekkür ederim. Demin mesajınızı gördüm de kayıtlarla alakalı. İzleyeli çıktım, artık hepsini bitireceğim. Ne zaman kadar zamanınız vardı?
+[00:10:18] Hoca: Sınava kadar, haftaya, çarşambaya kadar. Ara sınavda şey oluyor, devamsızlık problemi olunca sorun olabiliyor.
+[00:10:20] Gulam Mammadov: Tamam bitireceğim.
+[00:10:29] Hoca: Ben de işte arkadaşlar çok fazla sorunca aslında ben salı günü bakacaktım.
+[00:10:32] Gulam Mammadov: Tamam.
+[00:10:36] Hoca: Çünkü şimdi mesela bakıp sizlerle sonuçları paylaştım ya, şimdi paylaştıktan sonra yeniden izleyen arkadaşlarım olacak.
+[00:10:43] Hoca: İki bölüm var, bütünleşik pazarlama, iletişim, doktora dersi alan mesela.
+[00:10:50] Hoca: Bu sefer 8 haftalık dersi tekrardan 42 kişi için tek tek birinci haftadan arasına vaftasına kadar tek tek bakmam gerekecek.
+[00:11:03] Hoca: Salı günü bunu tekrardan yapacağım.
+[00:11:05] Hoca: Ama arkadaşlarım çok merak ettiği için ve endişelendikleri için önceden bakmak istedim.
+[00:11:13] Hoca: Bugün de biraz fırsatım vardı.
+[00:11:15] Hoca: Hallettim işin aslı.
+[00:11:16] Hoca: İyi de oldu bence.
+[00:11:18] Hoca: Devamsızlığı görünen arkadaşlarım var dersle ilgili.
+[00:11:22] Hoca: Bugüne kadar hiç derse girmemiş arkadaşlarım var.
+[00:11:27] Hoca: Geç kaydolan arkadaşlarım var, onları biliyorum.
+[00:11:30] Hoca: Onların arasına hiç devamsızlığı olmayanlar da var.
+[00:11:35] Hoca: Daha henüz derse hiç girmemiş olanlar da var.
+[00:11:40] Hoca: Artık ara sınavdan önceki son dersteyiz.
+[00:11:44] Hoca: Haftaya, çarşambaya kadar.
+[00:11:46] Hoca: Ben dediğim gibi salı günü hatta çarşamba sabahı tekrardan bakarım.
+[00:11:52] Hoca: OBS'den devamsızlıklarımızı kontrol edelim.
+[00:11:56] Hoca: Ve arşiv kayıtlarını izlemeye çalışalım.
+[00:11:59] Hoca: Ben ona göre düzeltirim.
+[00:12:01] Hoca: Sorun yaşayan olursa üniversitemize de bana da ulaşabilir değerli arkadaşlarım.
+[00:12:07] Hoca: Başlamadan önce sorusu olan var mı?
+[00:12:10] Hoca: Ara sınavla ilgili olsun.
+[00:12:13] Hoca: Dersin geneliyle ilgili olsun.
+[00:12:16] Hoca: Tamam.
+[00:12:16] Hoca: Şimdi geçen aslında yedinci çarşamba gününü yedinci hafta dersimizi yapmıştık.
+[00:12:24] Hoca: Bugün de geçen hafta yapamadığımız altıncı hafta dersimizin telafisini yapmış oluyoruz.
+[00:12:31] Hoca: Ama konu başlıklarımız tabi akması gerektiği gibi akıyor arkadaşlarım.
+[00:12:38] Hoca: Geçen haftadan pazarlama, pazarlama halkla ilişkileri konu başlığımıza değinmiştik.
+[00:12:46] Hoca: Ve orada yarıda kalmıştık.
+[00:12:50] Hoca: Bugün o dersimizi tamamlayacağız.
+[00:12:53] Hoca: Sonra da kriz zamanlarında pazarlama iletişimiyle doğrudan pazarlama yönetimini ele alacağız.
+[00:12:59] Hoca: Ve bugün inşallah bu iki konu başlığını da bitirmiş olacağız.
+[00:13:04] Hoca: Haftaya 11.11'de ara sınavımız var.
+[00:13:08] Hoca: Dersimizi, konumuzu bitirdikten sonra fırsatımız olursa ki fırsatı yaratmaya çalışacağım biraz hızlı olacağım.
+[00:13:17] Hoca: Tekrardan bir örnek doktora tezini açacağım.
+[00:13:21] Hoca: Tekrardan bir ödev konusundan nerelere dikkat ettiğimi sizlerle hızlı bir şekilde paylaşacağım değerli arkadaşlarım.
+[00:13:28] Hoca: Size şeyin de sözünü vermiştim.
+[00:13:31] Hoca: Ara sınavı neye göre değerlendiriyorum?
+[00:13:34] Hoca: Onu hemen sizlere izah etmek isterim.
+[00:13:37] Hoca: Değerlendirme kriterlerim var.
+[00:13:40] Hoca: Bu kriterler analitik.
+[00:13:42] Hoca: Yani bir tablom var.
+[00:13:43] Hoca: Puanlandırma tablom var.
+[00:13:45] Hoca: Bu tablo iki bölümden oluşuyor.
+[00:13:48] Hoca: Bir bölüm 15 puan.
+[00:13:50] Hoca: İkinci bölüm ise 85 puandan oluşuyor.
+[00:13:55] Hoca: 15 puanlık kısımda 3 farklı parametre var.
+[00:13:59] Hoca: Bunların her biri 5'er puan getiriyor.
+[00:14:03] Hoca: Bunlardan ilki metnin yazım kurallarına uyumu.
+[00:14:07] Hoca: Bir diğeri şekil ve tablo yazıları.
+[00:14:09] Hoca: Metin içine yerleştirme ve gereklilikler.
+[00:14:12] Hoca: Üçüncüsü kaynakların yazım kurallarına uyumu arkadaşlarım.
+[00:14:16] Hoca: Bunların 3'ü toplamda 15 puan.
+[00:14:19] Hoca: Bu 5 puanlık maddelerde iyi yapmamıza ve kötü yapmamıza göre 0 ile 5 arası bir puan alıyoruz.
+[00:14:27] Hoca: İkinci bölümde ödev içeriğinin değerlendirilmesi bölümü.
+[00:14:31] Hoca: Burada da 85 toplam puanımız.
+[00:14:34] Hoca: İlki 10 puan değerinde program çıktılarının karşılanması.
+[00:14:39] Hoca: İkinci bölüm 7,5 puanlık temel kavramlar.
+[00:14:43] Hoca: Üçüncü bölüm yine 7,5 puanlık yayın taraması.
+[00:14:48] Hoca: 15 puanlık konuların sıralanması.
+[00:14:50] Hoca: 15 puanlık kavramsal bütünlük.
+[00:14:52] Hoca: 10 puanlık uygulama sonuçlarının değerlendirilmesi ve irdelenmesi.
+[00:14:58] Hoca: 10 puanlık projenin genel değerlendirilmesi ve 10 puan da sonuç ve öneriler bölümü olmak üzere.
+[00:15:04] Hoca: İkinci bölümde toplam 8 parametrede 85 puana ulaşmaya çalışıyoruz.
+[00:15:12] Hoca: Her ikisinden de tam yapan arkadaşlarım 100 tam puan alabiliyorlar arkadaşlar.
+[00:15:19] Hoca: Değerlendirme kriterlerimiz ödevle ilgili bu şekilde olacak.
+[00:15:22] Hoca: Yine sunumlarla ilgili de buna benzer bir şekilde sizlerle şeyi paylaşacağım.
+[00:15:30] Hoca: Neye göre değerlendirdiğimizi paylaşacağım.
+[00:15:33] Hoca: Orada zaten bir sunum kitabı yollamıştım.
+[00:15:37] Hoca: O kitaba göre hazırlığınızı yaparsanız gayet güzel sonuçlar alırsınız.
+[00:15:43] Hoca: Önümüzdeki hafta sınavımız var.
+[00:15:45] Hoca: Sınav olduğu hafta dersimiz olmuyor.
+[00:15:50] Hoca: Çarşamba günü saat 19 itibariyle sistemimiz aktif olacak.
+[00:15:56] Hoca: Ertesi gün yani 12 Kasım Perşembe günü saat 19'a kadar yükleme yapabilirsiniz arkadaşlar.
+[00:16:04] Hoca: Ondan sonraki hafta yani 18 Kasım'da artık sizler sunmaya başlıyorsunuz.
+[00:16:13] Hoca: Ferit arkadaşımız, Ulvi arkadaşımız, Nihat, Ali, Urfan, Beşir ve Ali arkadaşlarımız sunumlarını yapacak.
+[00:16:24] Hoca: Ara sınavdan sonra her dönem oluyor.
+[00:16:29] Hoca: Bu dönem olur mu bilmiyorum.
+[00:16:32] Hoca: Dersi bırakan arkadaşlarımız oluyor.
+[00:16:34] Hoca: Geçen derste de belki söylemişimdir.
+[00:16:37] Hoca: Bu 42 kişiden sayımız azalırsa eğer ve bir haftaya 7 kişi, bir haftaya çok daha az kişi düşerse,
+[00:16:45] Hoca: ben bu haftalık programlarda ufak tefek değişiklikler yapıyorum.
+[00:16:49] Hoca: Geçen de size söylemiştim.
+[00:16:51] Hoca: Ama yine söylemek isterim.
+[00:16:52] Hoca: Mesela buradan bir arkadaşımızı alıp 14. haftaya, 13. haftadan bir arkadaşımızı tutup
+[00:16:58] Hoca: 9. haftaya çekmiyorum.
+[00:17:02] Hoca: 9. haftada eksilme olduysa 10. haftadan kayıyor.
+[00:17:06] Hoca: 10. haftadaki eksiklik 11 ile dolduruluyor.
+[00:17:09] Hoca: Yani mümkün olduğu kadar.
+[00:17:11] Hoca: Sonraki haftadan önceki haftaya doğru kaydırma yapıyorum.
+[00:17:14] Hoca: O da birer hafta oluyor zaten.
+[00:17:16] Hoca: Çok ciddi bir boşalma olursa onu o zaman konuşuyor oluruz değerli arkadaşlarım.
+[00:17:23] Hoca: İşi olan arkadaşlarım için şunu özellikle rica ediyorum.
+[00:17:26] Hoca: 42 kişi olduğu için ders bu dönem çok kalabalık.
+[00:17:31] Hoca: Düzenleme yapmak gerçekten zor oluyor gördüğünüz gibi.
+[00:17:36] Hoca: Birinci önceliğim arkadaşlarınızla, sınıf arkadaşlarınızla konuşarak onunla yer değiştirmeye çalışırsa
+[00:17:42] Hoca: işi olan arkadaşlarım, ben hemen burada gerekli değişikliği yaparım.
+[00:17:47] Hoca: Ama olmazsa da, ara sınavdan sonra dediğim gibi boşalmaları olursa
+[00:17:53] Hoca: işi olan arkadaşımı dilediği bir tarihe ertelemeye çalışırım elimden geldiği kadar değerli arkadaşlarım.
+[00:18:03] Hoca: Şimdi en son, bakıyorum.
+[00:18:08] Hoca: En son, çarşamba günü pazarlama halkla ilişkileri süreçlerine değinmiştik.
+[00:18:16] Hoca: Tam pazarlama halkla ilişkileri sürecinin aşamalarına geldiğimizde dersimiz bitmişti.
+[00:18:22] Hoca: Bugün pazarlama halkla ilişkileri sürecinin aşamalarıyla dersimize devam edelim arkadaşlarım.
+[00:18:30] Hoca: Sonra da dediğim gibi dersi kapatmadan önce de ödevle ilgili yine sizlere küçük ipuçları vermeye çalışacağım.
+[00:18:38] Hoca: Şimdi pazarlama halkla ilişkilerinde arkadaşlar bir karar süreci, sonuçta bir yönetim süreci söz konusu.
+[00:18:49] Hoca: Burada bir strateji belirlemeden önce bir hedef kitle analizi yapmak gerekiyor.
+[00:18:58] Hoca: Medya araştırması ve rekabet analizi yapmak gerekiyor.
+[00:19:01] Hoca: İşte rakipler ne yapıyor?
+[00:19:04] Hoca: Ben hangi kitleye odaklanıyorum, hangi kitleyi hedefliyorum tarzında bir araştırma yapıyoruz.
+[00:19:09] Hoca: Sonra bu araştırmalar neticesinde amaçlarımızı farklı kanallardan, tutarlı, bütünleşik kanallardan iletmek istediğimiz mesajları ve öncelikli paydaşlarımızın kimler olduğunu burada belirliyoruz.
+[00:19:25] Hoca: Bunları veriverken aslında strateji üretmiş oluyoruz pazarlama halkla ilişkileri açısından.
+[00:19:32] Hoca: Sonrasında bu stratejiler doğrultusunda uygulama aşamamıza geçiyoruz.
+[00:19:37] Hoca: Uygulama aşamamızda çeşitli basın bültenleri, etkinlikler ve kanaat önderleri konumundaki influencerlarla ilgili çalışmaları dikkate alıyoruz.
+[00:19:49] Hoca: Sonrasında da uygulamamızı ve süreçlerimizi değerlendirdiğimiz bir aşamamız oldu son aşamada.
+[00:19:57] Hoca: Burada medya kapsama nedeni oldu, duygu geçirebildik mi ve markalarla ilgili, markamızla ilgili metriklerimiz nasıl?
+[00:20:07] Hoca: Bunları analiz ediyoruz, bu analiz tekrardan döngü olarak başa dönüyor ve pazarlama halkla ilişkileri süreçlerini bu şekilde dizayn ediyoruz değerli arkadaşlar.
+[00:20:19] Hoca: Her sistemde olduğu gibi avantajlı yanları var, dezavantajlı yanları var.
+[00:20:25] Hoca: Bunlara değinecek olur isek, pazarlama halkla ilişkilerinin üstünlüklerinde kazanılmış bir medya var.
+[00:20:32] Hoca: Burada yüksek güvenirlik söz konusu.
+[00:20:37] Hoca: Reklama kıyasla daha düşük bir maliyet var.
+[00:20:41] Hoca: Çünkü reklamlar biliyorsunuz, televizyon reklamlarında özellikle o prime time zamanlarında vesaire vermiş olduğumuz reklamların saniyesi çok yüksek bedellere satılıyor.
+[00:20:55] Hoca: Bundan dolayı reklama kıyasla pazarlama halkla ilişkilerinin daha düşük bir maliyeti, bütçesi var.
+[00:21:02] Hoca: Reklam körlüğünü aşma kapasitesi var pazarlama halkla ilişkilerinin.
+[00:21:07] Hoca: Sürekli aynı reklamları gördüğümüz için tüketici olarak hızlılaşıyoruz biliyorsunuz.
+[00:21:13] Hoca: Marka itibarını güçlendirme olayımız söz konusu burada biraz daha.
+[00:21:17] Hoca: Ve kriz döneminde markamızın itibarını korumaya yönelik bir süreç, halkla ilişkiler süreci, pazarlama açısından.
+[00:21:27] Hoca: Tabii her sürecin iyi yönleri olduğu gibi kısıtları da var, sınırlılıkları da var.
+[00:21:35] Hoca: Nedir?
+[00:21:36] Hoca: Mesaj üzerinde biraz daha reklama kıyasla sınırlı bir kontrol durumumuz söz konusu arkadaşlarım.
+[00:21:43] Hoca: Medya gündeminin belirsizliğinden dolayı araya sıkışma gibi durumlar arası olabiliyor.
+[00:21:52] Hoca: Burada etkinin ölçümünün güçlüğü var.
+[00:21:55] Hoca: İşte halkla ilişkiler faaliyeti yapıyoruz net olarak.
+[00:21:59] Hoca: Bazen yapmış olduğumuz faaliyetin çıktılarını akademik olarak ya da analitik olarak ölçemeyebiliriz.
+[00:22:08] Hoca: Ölçemediğimiz şeyleri değerlendirmemiz güç olur biliyorsunuz.
+[00:22:12] Hoca: Sonuçlar gecikmeli olarak görünüyor ve kriz yönetiminde hızlı olmamız yönünde ciddi bir kamuoyu baskısıyla karşı karşıya kalabiliyoruz arkadaşlar pazarlama halkla ilişkilerinde.
+[00:22:28] Hoca: Etkinliği ne şekilde ölçülüyor?
+[00:22:32] Hoca: Pazarlama halkla ilişkilerinin ölçümü mümkün.
+[00:22:38] Hoca: Üç farklı düzey var pazarlama halkla ilişkilerinde.
+[00:22:42] Hoca: Bu da Uluslararası Ölçüm ve Değerlendirme Derneği tarafından Barcelona ilkeleri olarak deklar edilen kamuoyuna, dünya toplumlarına bir düzey.
+[00:22:56] Hoca: 2010 yılında işlerlik kazandı.
+[00:23:01] Hoca: 2020 yılında ufak bir revize, revizyon geçirdi arkadaşlar.
+[00:23:07] Hoca: Sektörün benimsediği çerçeveyi, standart çerçeveyi uluslararası düzeyde sunan bir etkinlik ölçme düzeyi arkadaşlar.
+[00:23:17] Hoca: Bu üç düzey burada çıktılara bakabiliyoruz.
+[00:23:22] Hoca: Output dediğimiz üretim çıktılarına bakabiliyoruz.
+[00:23:25] Hoca: İşte medyada ne kadar yer aldık, basın bülteni kaç adet dağıtıldı, kaç adet basın bülteni çıkıldı, sosyal medyada kaç adet paylaşım yapıldı gibi program çıktıları burada bizim için önemli oluyor.
+[00:23:44] Hoca: Çıkarımlar, outtake dediğimiz çıkarımlar, farkındalık artışı ne kadar oldu, tüketicilerin tutumu nasıl değişti?
+[00:23:52] Hoca: Burada tabii anket ve benzeri tutum ve davranışları ölçen araçlar mevcut arkadaşlarım.
+[00:24:01] Hoca: Biz pazarlamacılarda genellikle çalışmalarımızda tabii farklı yöntemler de kullanıyoruz.
+[00:24:09] Hoca: nitel yöntemleri de kullanıyoruz halik olarak ama nicel yöntemler tarafında anketlerin yapılması ve istatistiksel araçlarla ileri düzey sonuçlarının ortaya konulması akademik anlamda da, sektör anlamda da elbette mümkün.
+[00:24:29] Hoca: Bir diğeri mesajın hedef kitleye ulaşma oranı, bu da aynı şekilde arkadaşlar, tüketicilere sorularak anlaşılabilen çeşitli durumlar.
+[00:24:40] Hoca: Bir de outcome dediğimiz sonuç var.
+[00:24:43] Hoca: Burada davranışsal değişim ne şekilde oldu, tüketici davranışı, burada ne şekilde yapmış olduğumuz pazarlama halkla ilişkileri neticesinde değişti buna bakıyoruz.
+[00:24:55] Hoca: En önemli sonuçlardan bir tanesi de tabii ki satın alma niyeti.
+[00:24:59] Hoca: Satın alma niyeti beraberinde pozitif anlamda satın almayı etkiliyor.
+[00:25:05] Hoca: Satın alma arttığında da zaten bunu cirolarınızdan görebiliyorsunuz.
+[00:25:12] Hoca: Sadık müşteri noktasında da arkadaşlar, zaten o ciro artışı tek seferlik değilse, sonraki ayda da ve ondan sonraki aylarda da cironuzda bu pazarlama halkla ilişkilerini yapmadan önceki cirolara göre yükselme söz konusuysa,
+[00:25:29] Hoca: Demek ki satışlarımız oturuyor, sadık müşteri yaratma ihtimalimiz yükseliyor anlamına geliyor değerli arkadaşlarım.
+[00:25:38] Hoca: Bu üç farklı düzeyle ölçüm yapmamız mümkün olabiliyor.
+[00:25:45] Hoca: Şimdi sponsorluk konu başlığımız var.
+[00:25:48] Hoca: Sponsorluk deyince tabii akla direkt futbol takımları geliyor.
+[00:25:53] Hoca: Ben de bundan dolayı bir stadyum paylaşmayı uygun görsel olarak.
+[00:26:01] Hoca: Meenaghan var.
+[00:26:03] Hoca: Yanılmıyorsam Dublin Üniversitesi'nden bir profesör.
+[00:26:08] Hoca: 1991 yılında sponsorluğu tanımlamış.
+[00:26:11] Hoca: Bu tanım biz pazarlamacılar açısından sponsorlukla ilgili en iyi tanımlardan birisi olarak kabul ediliyor.
+[00:26:19] Hoca: Sponsorluk bir organizasyonun ticari amaçla ilişkilendirilebilmek için bir etkinliğe, faaliyete, kuruluşa ya da kişiye nakdi veya ayni kaynak sağlamasıdır.
+[00:26:34] Hoca: Nakit ya da ayni ya da bunu şöyle dediler, nakdi ya da ayni kaynak sağlamasıdır.
+[00:26:42] Hoca: Yani şimdi bu tanımın içinde bazı şifreler var ve bu şifreleri aşağıda sizler için çözümledim arkadaşlar.
+[00:26:53] Hoca: Öncelikle ayni kelimesini sizlere açıklamak isterim.
+[00:26:58] Hoca: Nakdi veya ayni denildiğinde nakit zaten bildiğiniz gibi parasal yardım doğrudan paranın sponsorluk kapsamında verilmesi.
+[00:27:09] Hoca: Aynı yardım ise arkadaşlarım para olarak değil, mal olarak, hizmet olarak destek olunmasını içeriyor.
+[00:27:21] Hoca: Örnek vermek gerekirse işte Adidas'ın reklamını yapıyorsunuz, koşucusunuz.
+[00:27:27] Hoca: Koşucusunuz, Adidas sizin bütün kıyafetlerinizi, havlunuzu, çantanızı vs. veya işte bindiğiniz arabayı sağlıyor.
+[00:27:38] Hoca: Bunlara ayni kaynak diyoruz.
+[00:27:40] Hoca: Yani size araba tahsis edilmesi, size spor ayakkabı verilmesi, size forma dikilmesi ve bunlardan ücret alınmaması.
+[00:27:48] Hoca: Veya işte bir üniversite güneş enerjisiyle çalışan otomobil yapıyor, işte Tesla geliyor, reklamını yapmak için güneş enerjisi üreten üniversiteye belli bir kaynak sağlamak yerine ne yapıyor arkadaşlar?
+[00:28:08] Hoca: Bir tane Model 3 araba veriyor, Tesla Model 3 veriyor ki hani öğrenciler onu incelesinler, parçalarını ayırabilsinler, kendileri onu prototip kabul edip farklı bir modelde, farklı bir araç tasarlayabilsinler.
+[00:28:26] Hoca: Yani çalışma mekanizmasını öğrenebilsinler diye araç bağışında bulunuyor.
+[00:28:31] Hoca: Bu işte nakit bağışı, nakit sponsorluk değil, ayni sponsorluk anlamına geliyor.
+[00:28:38] Hoca: Sponsorlukta 3 kritik kod var.
+[00:28:41] Hoca: Bunlardan bir tanesi karşılıklılık.
+[00:28:44] Hoca: Ne demek?
+[00:28:45] Hoca: Sponsorlardan alıcı olan kişilere, kullanıcılara kaynak, alıcıdan sponsora imaj.
+[00:28:53] Hoca: Yani win-win söz konusu burada.
+[00:28:55] Hoca: Para veriyor.
+[00:28:57] Hoca: O da yapmış olduğu başarılar ve tanınırlık sayesinde sizin markanızı temsil ediyor, imajınızı güçlendiriyor.
+[00:29:05] Hoca: Ticari bir niyet var.
+[00:29:07] Hoca: Sosyal sorumluluk değil buradaki olay.
+[00:29:09] Hoca: Sponsorlukta sosyal sorumluluk değil olay arkadaşlar.
+[00:29:14] Hoca: Kesinlikle bir pazarlama hedefi ve ticari niyet söz konusu her iki taraf içinde.
+[00:29:20] Hoca: Bir de ilişkilendirme değeri var.
+[00:29:22] Hoca: İşte marka ile etkinlik arasındaki anlam transferi var burada arkadaşlar.
+[00:29:30] Hoca: Tabii ki bu üç kod, tanımdaki bu üç kodlama hayır kurumuna yapılan bir bağışla yapılan sponsorluk uygulamasını birbirinden tam manasıyla ayırmış oluyor değerli arkadaşlar.
+[00:29:47] Hoca: Sponsorluğun pazarlama içerisinde de bütünleşik pazarlama iletişimi içerisinde de bir rolü elbette var.
+[00:29:55] Hoca: Ama sponsorluk başlı başına bağımsız bir pazarlama aracı değil arkadaşlar.
+[00:30:04] Hoca: Ama pazarlama karmasını güçlendiren bir tutundurma stratejisi, tutundurma faaliyeti diyebiliriz arkadaşlarım.
+[00:30:14] Hoca: Bütünleşik pazarlama iletişimi karmasını da güçlendiren bütünleştirici bir unsur.
+[00:30:22] Hoca: Yani bizim için BPI yapan ve buna değer veren işletmeler için bütünleştirici ve tutarlı mesaj iletilmesini sağlayan kanallardan bir tanesi sponsorluk arkadaşlar.
+[00:30:39] Hoca: Reklam, sosyal medya gibi, halkla ilişkiler gibi, satış promosyonu gibi faktörlerle doğrudan koordinel çalıştığında BPI açısından mükemmel sonuçlar elde edilebiliyor.
+[00:30:55] Hoca: Spor, eğlence dünyası gibi, sanat ve kültürel etkinlikler gibi alanlar şeyin başını çekiyor.
+[00:31:03] Hoca: Sponsorluğun en büyük hacimli olduğu alanların başını çekiyor değerli arkadaşlarım.
+[00:31:11] Hoca: Çeşitli sponsorluk türlerinden bahsedebiliyoruz.
+[00:31:14] Hoca: Spor sponsorluğu, en büyük payı bunlar alıyor.
+[00:31:18] Hoca: Müzik ve eğlence sponsorluğu, sanat ve kültür sponsorluğu ve eğitim ve sosyal sponsorluklar, farklı sponsorluk çeşitleri olarak karşımıza çıkıyor değerli arkadaşlarım.
+[00:31:35] Hoca: Bunu bir somut örnekle zihninizde biraz daha canlandırmak isterim arkadaşlarım.
+[00:31:42] Hoca: Visa, hepimizin kredi kartının üstünde Visa yazıyor.
+[00:31:46] Hoca: Visa, 1986'dan beri arkadaşlar, FIFA'nın resmi ödeme ortağı olarak her dünya kupasında küresel anlamda tüketicilerle bir araya geliyor FIFA uygulamalarında.
+[00:32:02] Hoca: Burada stadyum brandingleri olsun, televizyon reklamları olsun, dijital aktivasyonlar olsun ve yeni pazar açılışlarıyla vermeye çalıştığı mesajları bütünleşik bir şekilde entegre eden ciddi bir firma Visa arkadaşlar.
+[00:32:21] Hoca: Burada anahtar mesaj barasına bakarsanız, FIFA dünya kupasında sadece Visa kabul eder, Visa geçerlidir şeklinde.
+[00:32:30] Hoca: Hani böyle restoranların kapısında vesaire yazar ya işte Mastercard geçerlidir, American Express geçerlidir, Visa geçerlidir, Troy geçerlidir tarzında.
+[00:32:39] Hoca: İşte Visa, FIFA'nın FIFA dünya kupasında sadece Visa kart geçerlidir gibi bir sloganla, anahtar mesajla tüketicileri etkileme noktasına gidiyor değerli arkadaşlar.
+[00:32:58] Hoca: Sponsorluğun bazı amaçları var, az önce aslında kodlama yaparken de buna biraz ucundan kıyısından değindik ama
+[00:33:07] Hoca: marka farkındalığı sponsorluğun ana amaçlarından bir tanesi.
+[00:33:14] Hoca: Yani burada önemli olan logonun insanların zihnine, tüketicilerin zihnine kazanması söz konusu oluyor.
+[00:33:22] Hoca: İşte stadyum düşünün, hem stadın kenarında reklamı görüyorsunuz, hem futbolcuların göğsünde o reklamı görüyorsunuz ve 90 dakika boyunca böyle uzatmaları saymıyorum.
+[00:33:36] Hoca: Pür dikkat izlediğinizde, uzak çekim, artık zihninizde belleğinize şey yerleşiyor, o marka yerleşiyor ve markayı fark ediyorsunuz isteyerek veya istemeyerek.
+[00:33:49] Hoca: İmaç transferi söz konusu, işte etkinliğin değerlerini markayla ilişkilendiriyor.
+[00:33:55] Hoca: Visa işte, FIFA en önemli, en güvenilir dünyadaki spor organizasyonlarından bir tanesi.
+[00:34:04] Hoca: Burada benimle ödeme yapabilmeniz sadece, benimle ne kadar güvenilir bir ödeme aracı olduğumu gösteriyor demeye çalışıyor.
+[00:34:13] Hoca: Yani FIFA ile Visa, birbirlerine imaj transferi yapıyorlar değerli arkadaşlarım.
+[00:34:20] Hoca: İlişki inşası var, burada işte misafirperverlikler, VIP localarındaki deneyimler, B2B ağları, ilişki inşası açısından kartvizitlerin alınıp verilmesi orada sponsorluğun amaçlarından bir tanesi olarak görüyor.
+[00:34:39] Hoca: Yani bir nevi fuara gidiyormuşsunuz gibi düşünebilirsiniz.
+[00:34:43] Hoca: Maça gidiyorsunuz, VIP tribününe giriyorsunuz, bir fuara gidiyorsunuz.
+[00:34:50] Hoca: Ha fuardaki insanlarla ticari alışveriş yapmışsınız, bilgi alışverişi ve randevulaşma.
+[00:34:56] Hoca: Ha gitmiş olduğunuz spor organizasyonunda hiçbir farkı yok arkadaşlarım.
+[00:35:02] Hoca: Burada.
+[00:35:05] Hoca: Ciddi bir şey var, itibar var, itibar riski var, itibarın aslında yerle yeksan oluşu var.
+[00:35:14] Hoca: Biz üniversitede yeksandrom, uzun yıllar önce, Lance Armstrong.
+[00:35:23] Hoca: Herkes bileğine, bilmiyorum hatırlayan arkadaşlarım var mı?
+[00:35:27] Hoca: Herkes bileğine sarı bir plastik şey takardı, bileklik takardı.
+[00:35:32] Hoca: Bu entelektüelitenin o zamanlar bir sembolü olmuştu yani.
+[00:35:37] Hoca: Onu takanlar, Lance Armstrong'a destek olanlar, orijinalini kullananlar sonradan replikaları üretilmeye başlandı.
+[00:35:49] Hoca: O kadar çok artık toplumda yer edindi ki.
+[00:35:55] Hoca: Yıl 2012'ye geldiğinde herkesin o sevdiği, değer verdiği, bilekliğini taşımış olduğu Lance Armstrong,
+[00:36:03] Hoca: 2012'de doping itirafları ile tüm sponsorluklarını bir gecede kaybetti.
+[00:36:12] Hoca: İşte bakın, başındaki başlıktan giymiş olduğu formaya, bisiklete, katılım ücretlerine arkadaşlar,
+[00:36:25] Hoca: bunların hepsi firmalar tarafından karşılanıyordu.
+[00:36:28] Hoca: Nike gibi, RadioShack gibi, Trek gibi çok çok önemli firmalar,
+[00:36:35] Hoca: aynı gün, itiraflarla birlikte aynı gün sponsorluk sözleşmelerini fesh ettiler derhal.
+[00:36:43] Hoca: Buradaki Lance Armstrong ve tabii yönetmiş olduğu portföy,
+[00:36:50] Hoca: 75 milyon dolar gibi bir sponsorluk bedeli kaybetti arkadaşlar.
+[00:36:55] Hoca: Bu vaka, bu olay bize aslında şunu gösterdi.
+[00:37:01] Hoca: Daha önce hiç mi sponsorluk kaybeden olmadı? Elbette oldu.
+[00:37:05] Hoca: İşte tüzel kişilikler, yani kulüpler, firmalar, organizasyonlar, evet.
+[00:37:13] Hoca: Arkadaşlar bu bireyselde belki bir organizasyon sponsorluk kaybeder,
+[00:37:18] Hoca: sonra durumları toparlar ve tekrardan sponsorluklar elde etmeye başlar.
+[00:37:23] Hoca: Ama bu birey tarafında arkadaşlar sizin bitmeniz anlamına geliyor.
+[00:37:28] Hoca: Zaten o süreçten sonra bir daha Lance Armstrong'a sponsor kimse olmadı.
+[00:37:36] Hoca: Çünkü bu yüz kızartıcı bir hareketti.
+[00:37:41] Hoca: Aslında burada Lance Armstrong sponsorlukla ilgili dünyaya da bir ders vermiş oldu.
+[00:37:46] Hoca: Lens bile olsan artık yanıltıcı davranışlarda bulunabiliyorsun.
+[00:37:54] Hoca: Ahlaki davranışların dışına çıkabiliyorsun.
+[00:37:57] Hoca: Bundan dolayı o tarihten sonra sponsorluk anlaşması, sözleşmelerinin tamamında
+[00:38:05] Hoca: ahlaki davranış maddeleri konuldu.
+[00:38:08] Hoca: Hukukçular tarafından bir şey yaparsan sponsorluk biter.
+[00:38:15] Hoca: Almış olduğun paraları ya da ayni destekleri, altına araba mı çektik geri verirsin falan tarzında
+[00:38:22] Hoca: maddeler konulmaya başlandı arkadaşlar.
+[00:38:27] Hoca: Etkinlik pazarlaması, deneyimin gücü.
+[00:38:30] Hoca: Etkinlik pazarlamasını da tanımlayalım.
+[00:38:34] Hoca: Burada Pine ve Gilmore tarafından, 1999'dan etkinlik pazarlaması,
+[00:38:42] Hoca: tüketiciye pasif mesaj almak yerine aktif deneyim yaşatmayı amaçlayan davranışlar bütünü olarak tanımlıyor etkinlik pazarlamasından.
+[00:38:54] Hoca: İşte burada etkinlikler, markayla olan fiziksel, duygusal ve sosyal bağlar kurma imkanını sağlıyor tüketicilere arkadaşlarım
+[00:39:05] Hoca: ve markalara da tüketicilerle aynı şekilde.
+[00:39:09] Hoca: Farklı unsurları var.
+[00:39:10] Hoca: İşte burada katılımcıların deneyim, tecrübe kazanması ve o olaya katılım göstermesi önemli.
+[00:39:18] Hoca: Konser organizasyonları gibi işte festivaller gibi, rock festivalleri gibi festivalleri burada düşünebilirsiniz.
+[00:39:29] Hoca: Duygusal bir bağ oluyor arkadaşlar.
+[00:39:32] Hoca: İşte ortak bir hatıra anı oluşuyor.
+[00:39:36] Hoca: Marka bağlılığı burada derinleşiyor.
+[00:39:38] Hoca: Yani insanlar sosyal medyadan paylaşıyor.
+[00:39:41] Hoca: Geçen Şebnem Ferah konseri vardı mesela.
+[00:39:44] Hoca: Türkiye'de uzun yıllardır Şebnem Ferah konser vermiyordu.
+[00:39:47] Hoca: Konser verdi. ortalık yıkıldı.
+[00:39:51] Hoca: Trafikler felç oldu.
+[00:39:53] Hoca: Stadyumlar insanları almadı.
+[00:39:54] Hoca: Ama insanlar paylaştı onu.
+[00:39:57] Hoca: Şebnem'le bir hatıra olarak böyle.
+[00:40:00] Hoca: Çocuklarına, çocuklarına gösterecekleri belki bir anı niye?
+[00:40:03] Hoca: O sanatçıya değer verdikleri için.
+[00:40:06] Hoca: Onu bir kanaat benimsedikleri için arkadaşlar.
+[00:40:10] Hoca: Duygusal bir bağ kuruyorlar.
+[00:40:12] Hoca: Bir de sosyal yayılım var.
+[00:40:14] Hoca: Burada da kullanıcı içerikleri organik olarak dijitalde yayılıyor.
+[00:40:19] Hoca: Ve viral olarak arkadaşlar ciddi bir tanıtım, ciddi bir pazarlama söz konusu oluyor arkadaşlar.
+[00:40:27] Hoca: Bakın ben konsere gitmedim.
+[00:40:29] Hoca: Konserde neler olduğunu anlatabiliyorum mesela.
+[00:40:33] Hoca: Nereden bunu edindim?
+[00:40:35] Hoca: Sosyal medyada akışıma düşen insanların yaşamış oldukları anılardan anladım ve size anlatıyorum mesela.
+[00:40:42] Hoca: Mesela reklamın iyisi kötüsü olmaz derler ya.
+[00:40:45] Hoca: İşte dijitalin gücü buradan geliyor arkadaşlar.
+[00:40:48] Hoca: Hiç kimse benimle bir şey paylaşmamış ama ben kendiliğimden gördüğüm şeyleri derste öğrencilerime anlatıyorum.
+[00:40:56] Hoca: Dijital bu şekilde güçlü bir unsur işte.
+[00:40:59] Hoca: Etkinlik pazarlamasında çeşitli özellikleri var.
+[00:41:03] Hoca: Anlık ve geçici olması.
+[00:41:05] Hoca: Sınırlı bir süre için oluyor.
+[00:41:07] Hoca: Katılıyorsunuz ve bitiyor.
+[00:41:10] Hoca: Topluluk yaratma özelliği var.
+[00:41:12] Hoca: Ortak deneyim yaşamak isteyen insanlar bir araya geliyorlar ve bir topluluk oluşturuyorlar.
+[00:41:17] Hoca: Çok duyulu işte görsel, işitsel, dokunma duyusuna yönelik bir marka hafızası oluşabiliyor burada.
+[00:41:28] Hoca: Ve içerik üretici bir pazarlama tekniği.
+[00:41:32] Hoca: Katılımcılar burada organik içerikler üretiyorlar.
+[00:41:36] Hoca: Eğer kendini yapay zeka ile Şebnem Ferah konserinde kalabalığın içine eklemeliyseniz sentetik olarak katılımcıların organik içerikleri üreterek mesajları, buradaki mesajları dijitale taşıdığını rahatlıkla söyleyebiliriz.
+[00:41:52] Hoca: Bir örnek vermek gerekirse, yine BPI'yi iyi uygulayan firmalardan biri demiştik Ikea için Sleepover etkinliği.
+[00:42:02] Hoca: 2011 yılında İngiltere'deki İkea mağazasında Facebook üzerinden, o zaman tabi Facebook çok rebaştı, Facebook üzerinden hayranlar mağazaya davet edildi ve mağazada bir gece geçirmeleri istendi.
+[00:42:18] Hoca: Tabi yüz binden kişi, fazla kişi başvuru yaptı orada sabaha etmek için, uyumak için.
+[00:42:26] Hoca: Seçilen yüz kişi masaj, saç bakımı, ücretsiz ürün gibi ayrıcalıklardan yararlandı arkadaşlar.
+[00:42:35] Hoca: Burada etkinlik belli bir lokasyondaydı ve sınırlıydı ama vermiş olduğu mesaj ve iletmeye çalıştığı kodlar küresel çapta organik bir yayılım sağladı.
+[00:42:52] Hoca: Sleepover etkinliğinin arkadaşlar.
+[00:42:55] Hoca: Burada mesela ürün satmadılar, deneyim satarak marka cazibesini arttırdılar.
+[00:43:00] Hoca: Yani hiç kimse orada İkea'da pazarlanan hangi marka ve model yatağında yattığını, yastığında yattığını, hangi nevresim takımını kullandığını bilmedi ve sorgulamadı.
+[00:43:17] Hoca: Bunun reklamı da yapılmadı.
+[00:43:19] Hoca: Yani katılacak yüz kişi şu yatakta yatacaktır denmedi.
+[00:43:23] Hoca: Burada şu söylendi yani.
+[00:43:25] Hoca: İkea'dan kaliteli yataklar alıp,
+[00:43:30] Hoca: rahatça uyuyabilirsiniz.
+[00:43:33] Hoca: Yani biz aslında bir, nasıl söyleyeyim, uyku uzmanıyız aslında.
+[00:43:40] Hoca: Doğrudan biliyorsunuz uykuyla ilgili şirketler var.
+[00:43:45] Hoca: İşte Türkiye'de mesela Yataş var.
+[00:43:47] Hoca: Yataş gibi sadece uykuya yönelik şirketler, yatak ve döşek üretmene göre yönelen şirketler var.
+[00:43:58] Hoca: Burada İkea şunu diyor, ben diyor binlerce, on binlerce ürün satabilirim ama ben diyor sizleri rahat uyuturun diyor arkadaşlar.
+[00:44:12] Hoca: Bunu da o etkinlikte gözlemlemiş olduk.
+[00:44:17] Hoca: Amaca yönelik pazarlama var.
+[00:44:20] Hoca: Değerler üzerinden bir bağ kurmak mümkün.
+[00:44:24] Hoca: Bir de amaca yönelik pazarlama'nın ne olduğunu öğrenmek birlikte değerli arkadaşlarım.
+[00:44:30] Hoca: Kotler, pazarlamanın artık akademisyenler için babalarının bir tanesi.
+[00:44:37] Hoca: Li ile birlikte 2005 yılında yaptığı çalışmada amaca yönelik pazarlamayı şu şekilde tanımamış.
+[00:44:44] Hoca: Bir markanın belirli bir sosyal ya da çevresel amaçla özdeşleşerek hem iş sonuçlarına hem toplumsal faydaya ulaşmayı hedeflediği stratejik yaklaşımdır demiş arkadaşlar.
+[00:45:01] Hoca: Burada da çeşitli kodlar var.
+[00:45:05] Hoca: Tüketici davranışı araştırmaları, bizim yapmış olduğumuz araştırmaları.
+[00:45:09] Hoca: Ben pazarlama akademisyeniyim.
+[00:45:12] Hoca: Pazarlamanın da içinde farklı bölümler var.
+[00:45:15] Hoca: İşte dijital pazarlama var, tüketici davranışları var, nöromarketing var.
+[00:45:20] Hoca: Birçok alt anahtar kelime var.
+[00:45:26] Hoca: Benim alanım da tüketici davranışları ve dijital pazarlama.
+[00:45:31] Hoca: Tüketici davranışı araştırmaları, yapmış olduğumuz araştırmalar özellikle Y ve Z kuşaklarının değerleriyle örtüşen markalar tercihleri tutarlı bir biçimde gösteriyor.
+[00:45:46] Hoca: Bir Y kuşağı olarak bunu bu şekilde olduğunu şahsım adına bir tüketici olarak söyleyebilirim arkadaşlar.
+[00:45:57] Hoca: Burada Edelman tarafından da 2022 yılında yine bir araştırma var.
+[00:46:03] Hoca: Diyor ki tüketicilerin %58'i yaklaşık %60'ı değer uyumu gördükleri markayı aktif olarak savunmaktadır.
+[00:46:14] Hoca: Yani kendi değerleriyle örtüşüyorsa bir marka, 100 tüketiciden 58 tanesi o markayı savunuyor.
+[00:46:23] Hoca: Yani ne oluyor?
+[00:46:24] Hoca: Evangelist oluyor arkadaşlar.
+[00:46:28] Hoca: Marka evangelizmi burada söz konusu oluyor.
+[00:46:33] Hoca: Amaca yönelik pazarlamanın da özellikleri var.
+[00:46:37] Hoca: Burada özgünlüğün bir şart olduğunu görüyoruz.
+[00:46:41] Hoca: Amaç markanın temel değerleriyle mutlaka örtüşmeli.
+[00:46:46] Hoca: Uzun vadeli bir taahhüt söz konusu.
+[00:46:49] Hoca: Bu da amaca yönelik pazarlamayı stratejik bir iş haline getiriyor.
+[00:46:54] Hoca: Uzun vadeli taahhütler veriliyor.
+[00:46:57] Hoca: Tek seferlik kampanyalarla değil de sistematik olarak sosyal taahhütlerle önümüzdeki yıllara, önümüzdeki 3-5 yıla varan amaçlar ortaya konuluyor.
+[00:47:10] Hoca: Ölçülebilir bir sosyal etki söz konusu.
+[00:47:14] Hoca: Bu sosyal etkinin raporlanması şeffaflık sağlıyor arkadaşlar.
+[00:47:18] Hoca: Bir de ticari ve sosyal denge var.
+[00:47:21] Hoca: Burada hem iş hedefleri tutturuluyor hem de aynı zamanda sosyal sorumluluk gibi toplumsal değerler yaratılabiliyor arkadaşlar.
+[00:47:34] Hoca: Sponsorluk ve etkinliğin BPİ içerisindeki rolüne de baktığımızda ciddi bir biçimde farkındalık yaratılıyor.
+[00:47:44] Hoca: Deneme ve örnekleme mümkün.
+[00:47:48] Hoca: Bir de arkadaşlar sadık müşteriler, sadık tüketiciler, markamızı benimsemiş evangelist tüketiciler yaratma imkanına sahip olabiliyoruz.
+[00:48:00] Hoca: Sponsorluk ve etkinlik pazarlaması araçları ile.
+[00:48:06] Hoca: Tabi bunların bağımsız olarak değil, BPİ içerisinde bütünleşik olarak tutarlı mesajlar vermesi şartıyla.
+[00:48:16] Hoca: Yine bir FIFA aktivasyonu.
+[00:48:19] Hoca: Budweiser markası burada.
+[00:48:22] Hoca: Yine FIFA Dünya Kupası'nda sponsorluğu var.
+[00:48:27] Hoca: Reklam şu, Light Up the FIFA World Cup diye bir TV kampanyası çıkıyorlar.
+[00:48:34] Hoca: Burada pazarlama halkla ilişkilerinde Büyükelçi sporcu hikayeleri ve medya brifingleri yer alıyor.
+[00:48:42] Hoca: Etkinlikte stat içi özel bölgeler var ve fan zone aktivasyonları var.
+[00:48:48] Hoca: Yani özel olarak oluşturulmuş alanlar var.
+[00:48:53] Hoca: Dijitalde hashtag kampanyaları var.
+[00:48:56] Hoca: İşte Light Up the FIFA World Cup gibi.
+[00:48:58] Hoca: Bunu hashtag yaparak sosyal medyada ve dijital mecralarda.
+[00:49:04] Hoca: Bazı kullanıcılarla ilgili yarışmalar vesaireler yapılıyor.
+[00:49:10] Hoca: Promosyon özel turnuva edisyonu ambalajları var arkadaşlar.
+[00:49:16] Hoca: Bakın gördüğünüz gibi farklı kanallardan Budweiser tıpkı Visa gibi FIFA aktivasyonunu ciddi şekilde değerlendiren markalardan bir tanesi olarak karşımıza çıkıyor.
+[00:49:31] Hoca: Bakın kupayı da ürününün üstüne resmetmiş.
+[00:49:34] Hoca: Tamamen kendini bütünleştirmiş durumda oluyor.
+[00:49:38] Hoca: Yani FIFA iyi bir organizasyon.
+[00:49:41] Hoca: FIFA'nın ödeme aracı da iyidir.
+[00:49:42] Hoca: FIFA iyi bir organizasyon.
+[00:49:44] Hoca: FIFA'da reklamı yapılan ürün de iyi bir üründür.
+[00:49:49] Hoca: Olayına gidiyor iş.
+[00:49:52] Hoca: Bir vakada 2019'dan Gillette The Best Men Can Be kampanyası arkadaşlar var.
+[00:50:01] Hoca: Burada Gillette 30 yıllık The Best a Man Can Get sloganını terk ediyor.
+[00:50:10] Hoca: Erkeklik normlarını sorgulatan bir kampanya başlatıyor 2019'da.
+[00:50:16] Hoca: Tepki ikiye bölünüyor burada arkadaşlar.
+[00:50:19] Hoca: İşte destekleyenler markayı çok özgün buluyor ve alkışlıyor.
+[00:50:23] Hoca: Karşı çıkanlar ürünü boykot ediyor.
+[00:50:25] Hoca: Kampanya 72 saatte 31 milyon YouTube görüntülemesi alıyor arkadaşlar.
+[00:50:32] Hoca: Burada hem kazanılmış medyada hem de sosyal medya eleştiride zirve yapıyor arkadaşlar.
+[00:50:39] Hoca: Kısa vadede satış kaybı yaşanıyor.
+[00:50:43] Hoca: Uzun vadeli marka değeriyle gerilim akademik tartışmalara konu oluyor arkadaşlar.
+[00:50:50] Hoca: Yani yapılan her türlü konumlandırma yüzde yüz değerini bulmayabiliyor.
+[00:50:59] Hoca: Hemen arkadaşlarım diğer dersimizden devam ediyorum.
+[00:51:06] Hoca: Bu haftaki asıl konumuz sınavdan bir önceki haftanın konusu doğrudan pazarlamanın temelleriydi arkadaşlar.
+[00:51:16] Hoca: Doğrudan pazarlamanın bir tanımı var.
+[00:51:20] Hoca: Bu tanımlardan bir tanesi doğrudan pazarlama derneği tarafından yapılmış olan bir klasik tanım.
+[00:51:28] Hoca: Bir diğeri ise yine Kotler ve Armstrong ile birlikte yapmış olduğu çalışmaya istinaden yapılmış bir akademik perspektif arkadaşlar.
+[00:51:40] Hoca: Klasik tanıma göre doğrudan pazarlama herhangi bir yerde tüketiciler ya da işletmelerle doğrudan iletişim kuran,
+[00:51:51] Hoca: ölçülebilir bir hat veya işlem yaratan etkili bir pazarlama sistemi.
+[00:51:58] Hoca: Akademik perspektife baktığımızda arkadaşlar doğrudan pazarlamayı aracılık alacılar olmaksızın hedeflenmiş bireysel tüketicilerle doğrudan iletişim kurma süreci olarak tanımlıyorlar.
+[00:52:12] Hoca: Buradaki temel ayrım arkadaşlarım kişiselleştirme ve ölçülebilir tepki beklentisi olarak karşımıza çıkıyor arkadaşlar.
+[00:52:24] Hoca: Kriz zamanlarında ise bu özellikler kritik, stratejik avantajlar haline geliyor doğrudan pazarlama açısından.
+[00:52:35] Hoca: Doğrudan pazarlamanın temel dört tane arkadaşların özelliği var.
+[00:52:41] Hoca: Bundan bir tanesi ölçülebilir olması, bir tanesi etkileşimli olması ve bir diğeri anlık yanıtlara imkan veriyor olması.
+[00:52:52] Hoca: Hedeflik kapsamında belirli bireyler, belirli tüketiciler ya da belirli segmentasyona doğrudan özelliği söz konusu.
+[00:53:05] Hoca: Ölçülebilirlik açısından her kampanyanın sonucu sayısal olarak takip edilebiliyor, değerlendirme yapabiliyoruz.
+[00:53:15] Hoca: Etkileşim tek yönlü değil, diyalog temelli arkadaşlar, bir iletişim söz konusu ve anlık yanıtta da tüketicilerden hemen aksiyon olması bekleniyor ve anlık yanıt alabiliyoruz arkadaşlar.
+[00:53:32] Hoca: Bu dört temel özellik doğrudan pazarlamanın unsurları oluyor arkadaşlar.
+[00:53:38] Hoca: Gelişimi etkileyen bazı faktörler var.
+[00:53:42] Hoca: Yani doğrudan pazarlamanın özelliği varıyor ama üç farklı faktör grubu bunu yönlendiriyor arkadaşlar.
+[00:53:53] Hoca: Bu gruplarda da birbirini, süreçlerini besleyen, birbiriyle etkileşim içerisinde olan bir sistem, bir süreçler bütünü söz konusu.
+[00:54:03] Hoca: Burada itme faktörleri, çekme faktörleri ve kolaylaştırıcı faktörler var.
+[00:54:10] Hoca: İtme faktörlerine baktığımızda yüksek medya maliyetleri olduğunu görüyoruz.
+[00:54:18] Hoca: Kitle iletişimi, kamuoyuna genel bir şekilde yapılan iletişimin verimsiz olduğunu görüyoruz.
+[00:54:24] Hoca: Ve rakiplerin yer içerisinde olduğumuzu görüyoruz.
+[00:54:30] Hoca: Çekme faktörleri açısından bir kişiselleştirme, bir nokta atışı yapma talebi bizi zorlayabiliyor.
+[00:54:40] Hoca: Zamanımız çok az, hemen harekete geçmemiz gerekiyor.
+[00:54:43] Hoca: Bir de online'daki alışveriş alışkanlıkları artık fiziksel satışlarda zorlayıcı olabiliyor.
+[00:54:53] Hoca: Bir de bu gelişimi etkileyen kolaylaştırıcı faktörler var.
+[00:54:58] Hoca: Bu faktörlerde de teknolojik altyapının olması, büyük verinin kullanılabiliyor olması,
+[00:55:05] Hoca: yapay zekanın artık çok gelişmiş olması ve ödeme sistemlerinin gelişmiş olması bizim işimizi kolaylaştıran dört faktör olarak görülüyor arkadaşlar.
+[00:55:18] Hoca: İtme faktörlerinde geleneksel reklamın sınırlarına bahsedebiliriz arkadaşlar.
+[00:55:25] Hoca: Nielsen verilerine göre bir tüketici, yani bizler günde 4.000 ile 10.000 reklam mesajına maruz kalıyoruz.
+[00:55:36] Hoca: Hani belki şunu diyebiliriz, hocam biz 4.000 reklamı nereden görelim diye arkadaşlar.
+[00:55:43] Hoca: Yolda gezerken bile, arabayla giderken bile, otobüste seyahat ederken bile
+[00:55:47] Hoca: görmüş olduğunuz dükkanların tabelası, billboardlar vesaireler, cep telefonunuza düşen her şey
+[00:55:53] Hoca: aslına bakarsanız bir reklam olarak karşımıza çıkıyor arkadaşlar.
+[00:55:58] Hoca: İşte bu reklam kirliliği de geleneksel kanalların ölçümünü, şeyini,
+[00:56:04] Hoca: geneleksel kanalların tüketici nezdindeki etkinliğini ciddi şekilde olumsuz etkiliyor.
+[00:56:12] Hoca: Reklam körlüğü de bunlarla beraber geliyor.
+[00:56:17] Hoca: Gerçek dünyadan bir örnek vermek gerekirse,
+[00:56:20] Hoca: Procter & Gamble 2017 yılında dijital reklam harcaması 200 milyon dolar azaltıyor.
+[00:56:36] Hoca: Ve tamamen büyük verinin kullanıldığı veri odaklı kanallara yöneliyor arkadaşlar.
+[00:56:45] Hoca: Procter & Gamble 2017 yılında herhangi bir kayıp yaşamıyor.
+[00:56:51] Hoca: Bu kararla kitlesel reklamın marjinal getirilmesinin düşük ortaya koyuyor.
+[00:56:58] Hoca: Ve o süreden sonra olan pazarlama tekniklerini geliştirme yoluna gidiyor arkadaşlar.
+[00:57:07] Hoca: Çekme faktörlerinde az önce de ifade ettik.
+[00:57:11] Hoca: Kişiselleştirme talebi var.
+[00:57:14] Hoca: McKinsey tarafından yapılan bir araştırmaya göre tüketicilerin yani bizlerin %71'i şahsına özel bir deneyim bekliyor.
+[00:57:24] Hoca: Kişiselleştirilmiş bir deneyim bekliyor arkadaşlar.
+[00:57:28] Hoca: Bunların da %76'ı sunamayan hayal kırığı duyduğunu ifade ediyor arkadaşlarım.
+[00:57:39] Hoca: Bir diğeri zaman kıtlığı.
+[00:57:41] Hoca: İşte çalışan bireyler, artan zaman baskısı, eve teslim süreçleri, abonelik kutuları gibi süreçler,
+[00:57:51] Hoca: tek tıkla satın alma süreçleri vs. doğrudan kanalı daha cazip kılıyor.
+[00:57:58] Hoca: Dijital alışkanlıklara baktığımızda da özellikle koronavirüs süreci sonrasında,
+[00:58:07] Hoca: covid süreci sonrasında elektronik ticaret ciddi olarak yükseliyor.
+[00:58:12] Hoca: Bu anlık bir yükseliş olarak görülse de, bir iki yıllık bir yükseliş olarak görülse de
+[00:58:18] Hoca: artık hayatımıza doğrudan yerleşiyor ve tüm pazarlarda kalıcı bir hale geliyor.
+[00:58:26] Hoca: Kolaylaştırıcı faktörler, Endüstri 4.0'ın bizlere getirmiş olduğu, geliştirmiş olduğu, büyük veri ve analitik.
+[00:58:36] Hoca: Burada veriye hakim olduğumuz için daha rahat çalışabiliyoruz, daha analitik çalışabiliyoruz ve nokta atışı ilerleyebiliyoruz.
+[00:58:44] Hoca: Yapay zeka ve makine öğrenmesi, bunu özellikle Netflix gibi, Spotify gibi, Amazon gibi şirketler ciddi şekilde kullanıyorlar.
+[00:58:54] Hoca: Yapay zeka ve makine öğrenmesi ile birlikte.
+[00:58:57] Hoca: Yazılıma 10 yıllık kullanım bilgileri veriliyor.
+[00:59:04] Hoca: Sonraki 10 yılda ilgili tahminde bulunmasını istiyorlar makinelerden.
+[00:59:10] Hoca: Makine öğrendiği bu veriler sonucunda öğrendiği süreçlerle doğrudan tahminler yapıp sizi yönlendirebiliyor.
+[00:59:18] Hoca: Ödeme ve lojistik sistemlerine değinmemiz gerekirse de, sorunsuz bir ödeme altyapısı var.
+[00:59:27] Hoca: Apple Pay gibi şirketler, Apple'ın ödeme sistemleri var, güvenilir.
+[00:59:33] Hoca: Anlık teslimat ağları var, Amazon'da olduğu gibi ve iade süreçlerinin artık tek tıkla yapılabiliyor olması, gelip sizin kapınızdan alınıp götürülüyor olması, ücretsiz.
+[00:59:44] Hoca: Bunlar tabii kolaylaştırıcı faktörler oluyor doğrudan pazarlama açısından arkadaşlarım.
+[00:59:52] Hoca: Bir vaka analizimiz var.
+[00:59:55] Hoca: Burada da bilgisayar ve elektronik devi Dell'den bahsedeceğiz.
+[01:00:02] Hoca: Aracısız satışın gücü, 84 yılında kuruluyor Dell.
+[01:00:09] Hoca: Kurulduğu günden itibaren arkadaşlar, aracılar yerine doğrudan satış modelini benimsiyor.
+[01:00:15] Hoca: İşte müşteri olarak bizler sipariş veriyoruz Dell'e, sipariş sonrası üretiliyor ve sizlere teslim ediliyor arkadaşlar.
+[01:00:27] Hoca: Bu şekilde stoplama maliyeti %75 azalıyor.
+[01:00:32] Hoca: Yani sürekli olarak aracılar için ürün üretmek yerine müşteriden gelen taleple doğrudan karşı karşıya kalmayı yeğliyorlar.
+[01:00:44] Hoca: Müşteri verilerine, rakiplerine kıyasla çok daha ayrıntılı şekilde hakim, büyük veriyi çok daha iyi kullanabiliyor ve 90'larda bilgisayar sektöründe fiyat performans liderliğini ele geçiriyor.
+[01:00:59] Hoca: Aracılara ödeme yapmadığı için üretmiş olduğu cihazların fiyatını düşürüyor ve yüksek etkili cihazları rakipleriyle aynı fiyata, hatta daha düşük fiyata pazara sunma, pazara arz etme imkanları oluyor.
+[01:01:19] Hoca: Burada akademik olarak bizim çıkarmamız gereken bu vakadan şu, doğrudan pazarlamanın sadece bir iletişim kanalı değil,
+[01:01:30] Hoca: bütünleşik, bütünsel bir iş modeli olabileceğini bu açıdan görmüş oluyoruz arkadaşlar.
+[01:01:37] Hoca: Ve delin yapmış olduğu bu uygulama, bütünleşik pazarlama iletişimi literatüründe de sıklıkla referans alınan ve tartışılan bir konu olarak günümüze kadar geliyor arkadaşlar.
+[01:01:53] Hoca: Veri tabanları çok önemli, doğrudan pazarlama yapmanın omurgası, bütün sinir uçları burada yer alıyor tıpkı vücudumuzda olduğu gibi arkadaşlar.
+[01:02:06] Hoca: Veri tabanının doğrudan pazarlamadaki önemine değinecek olup isek burada dört soru sormamız gerekiyor arkadaşlar.
+[01:02:18] Hoca: Bu dört unsur doğrudan pazarlama açısından çok önemli ve veri tabanının doğrudan pazarlama açısından önemi için de çok önemli.
+[01:02:27] Hoca: Burada ulaşmaya çalıştığımız şey kim sorusu yani doğru kişiye mi doğrudan pazarlama yapıyoruz.
+[01:02:36] Hoca: Burada nüfusla ilgili demografik veriler ve psikografik profillere bakıyoruz.
+[01:02:42] Hoca: İşte kim, neyi satın aldı, burada işlemsel geçmiş ürün tercihlerine bakıyoruz.
+[01:02:49] Hoca: Ne zaman satın aldı, satın alma sıklığı nedir, hangi mevsimde satın alınıyor, bu veriler toplanıyor ve hangi kanalı tercih etmiş iletişim için ve satın alma için.
+[01:03:02] Hoca: Online'dan mı satın almış, mağazadan mı satın almış, ne şekilde iletişim kurmuş markayla bunu öğrenmeye çalışıyor.
+[01:03:12] Hoca: Bu dördü birleştiğinde size çok ciddi bir tüketici verisi ortaya koyuyor.
+[01:03:18] Hoca: Sonraki yapacağınız çalışmalar için, sonraki kampanyalar için ve piyasaya sunacağınız ürünler için, ürünlerin fiyatlandırma stratejileri için bu bilgiler hayati öneme sahip oluyor.
+[01:03:35] Hoca: RFM analizi diye bir analiz var.
+[01:03:39] Hoca: Bu analiz ile veri tabanını çalıştırmak çok daha etkili sonuçlar veriyor.
+[01:03:45] Hoca: Bu RFM bazı İngilizce kelimeleri, kavramların baş harflerinden oluşuyor tahmin edebileceğiniz gibi.
+[01:03:54] Hoca: Recency, güncellik yani.
+[01:03:57] Hoca: Müşteri en son ne zaman satın aldı?
+[01:04:01] Hoca: Frequency, sıklık.
+[01:04:03] Hoca: Ne sıklıkla satın alıyor?
+[01:04:05] Hoca: Bir de monetary var, parasal değer.
+[01:04:08] Hoca: Yani ne harcıyor, ne kadar harcıyor?
+[01:04:10] Hoca: Bu üç boyut arkadaşlarım müşteriyle ilgili sizlere tahmin etmenin yollarını, onun ne düşündüğünü, nasıl tutum ve davranış geliştirdiğinin yollarını doğrudan pazarlama açısından sunuyor.
+[01:04:25] Hoca: İşte bu bilgileri o müşteriyle ilgili yıllar içeren bilgileri girdiğinizde cihaza, makine öğrenmesi dediğimiz platformlar, yazılımlar sizlere ilerleyen süreçte o müşteriyle ilgili bazı fikirler veriyor.
+[01:04:41] Hoca: Sizde bu fikirlere göre pazar payınızın artıp artmayacağını, müşterinin ne istediğini, hangi ürünü öne çıkarıp hangi ürünü öne çıkartmamanız gerektiğini ve fiyatlandırma konusunda ne şekilde çalışmanız gerektiğini rakiplerinizle de kıyaslamalı bir şekilde masaya yatırma imkanına sahip oluyorsunuz.
+[01:05:02] Hoca: Sephora, kozmetik devi Sephora bunu çok iyi yapan şirketlerden, markalardan bir tanesi.
+[01:05:11] Hoca: Beauty Insider diye bir program geliştirdi.
+[01:05:15] Hoca: Burada RFM analizlerini kullanarak müşterilerini çeşitli katmanlara, çeşitli sınıflandırmalara ayırdı.
+[01:05:23] Hoca: Buradaki her katman farklı iletişim sıklığını, içeriklerin tonunu ve tekliflerin yapısını inceliyordu.
+[01:05:33] Hoca: Kriz dönemlerinde özellikle Rouge müşterileri ayrıcalıklı erken erişim teklifleri aldı.
+[01:05:40] Hoca: Yani Beauty Insider programına dahil olup da programı etkili bir şekilde kullanan kullanıcılara Rouge müşteri denildi ve bunlara ayrıcalıklar sağlandı.
+[01:05:53] Hoca: Burada yapmış oldukları bu bölümlendirme, bu segmentasyonla, müşteri, tüketici segmentasyonla değerli arkadaşlarım,
+[01:06:01] Hoca: hem müşteri sadakatini hem de harcama miktarlarını ciddi şekilde arttırma imkanları oldu Sephora'nın.
+[01:06:12] Hoca: Ölçülebilirliğine baktığımızda dikkat ederseniz her konuyla ilgili avantajlar, dezavantajlar, tanımlar ölçülebilirlik.
+[01:06:20] Hoca: Çünkü her zaman dediğim gibi, değerlendirebilelim.
+[01:06:26] Hoca: Her kampanya için Return on Investment, ROI, Return on Investment yani yatırımın geri dönüşü.
+[01:06:36] Hoca: Buradaki yatırımın geri dönüşünden kasıt, bu kampanya için harcamış olduğumuz para bize ne şekilde ve ne zaman, kaç gün sonra dönüyor buna bakanlar.
+[01:06:47] Hoca: Burada tabii bunu ölçme şansına sahip olabiliyoruz.
+[01:06:51] Hoca: Test edilebilirlik, A/B, farklı mesajlar, görsel ve teklif varyantlarını gerçek zamanda olarak karşılaştırma şansına sahip olabiliyoruz.
+[01:07:03] Hoca: Bir de CTR verileri var, tıklama oranları.
+[01:07:08] Hoca: Dijital kanallarda bunlarla arkadaşlar, her tıklama, açılma, dönüşümler ayrı ayrı kaydediliyor ve depolanabiliyor arkadaşlar.
+[01:07:18] Hoca: Yani doğrudan pazarlama, bilimsel manada, analitik çalışabileceğimiz, ölçebildiğimiz, sonuçta analitik değerlendirmeler yapabileceğimiz ve strateji üretebileceğimiz bir pazarlama kanalı olarak bizlere karşısına çıkıyor arkadaşlar.
+[01:07:38] Hoca: Bir vaka analizimiz var, bu sefer pizzadan gidelim.
+[01:07:41] Hoca: Domino's Pizza, veri odaklı bir kriz yönetimi yaptı.
+[01:07:46] Hoca: Ne zaman? 2009 krizinden sonraki dönemde.
+[01:07:52] Hoca: 2009'da Domino's, restoranlarında çalışan insanların davranışları sebebiyle bir hijyen skandalı yaşadı ve marka itibarı yerliye eksan oldu.
+[01:08:08] Hoca: Şirket burada sadece kamuoyunu kitlesel anlamda bilgilendirmek için basın açıklaması yapmak yerine
+[01:08:16] Hoca: doğrudan müşterileş iletişimi kurarak, CRM'i devreye sokarak, pazarlama halkla ilişkilerini kullanarak krizle mücadele etti.
+[01:08:27] Hoca: CRM beri tabanları kullanıldı.
+[01:08:30] Hoca: Sadık müşterilere özür mesajları gönderildi, ismine özel mesajlar gönderildi, elektronik posturalar gönderildi.
+[01:08:38] Hoca: Özel indirim kuponları gönderildi, %20-30 indirimli pizza yiyebilsinler, ürün alabilsinler diye.
+[01:08:48] Hoca: Ölçülen bir sonuç ortaya çıkıyor tabi ki.
+[01:08:52] Hoca: Kampanya sonrasında müşteri geri dönüş oranı kritik segmentte artış kaydetti.
+[01:09:00] Hoca: Yani ölümden döndü Domino's denilebilir.
+[01:09:04] Hoca: Tabi bu büyüklükteki kurumsal bir şirket bu krizden bir şeyleri öğrenerek çıktı ve pizza tracker sistemini geliştirdi.
+[01:09:15] Hoca: Bu sistemle birlikte değerli arkadaşlarım, tüketicilere anlık olarak teslimat bildirimleri gönderildi.
+[01:09:24] Hoca: Şeffaf bir şekilde doğrudan pazarlama yapılarak müşterilerin fikirleri, müşterilerin düşünceleri de alınmaya başlandı.
+[01:09:33] Hoca: Bu iyi bir süreç yönetimiydi arkadaşlar 2009 yılından sonra Domino's açısından.
+[01:09:41] Hoca: Doğrudan pazarlama sürecine bakalım.
+[01:09:45] Hoca: Burada bir hedef kitlemiz var.
+[01:09:46] Hoca: Tüm pazarlama süreçlerimizde olduğu gibi.
+[01:09:50] Hoca: Sunmuş olduğumuz bir teklif ve tutarlı kanallardan iletmiş olduğumuz mesajlar var.
+[01:09:57] Hoca: Hangi kanaldan bu mesajı ileteceğimize dair seçim yapmamız gerekiyor.
+[01:10:00] Hoca: Yani bütünleşik pazarlama iletişiminde izlediğimiz, diğer araçlarda izlemiş olduğumuz yolu aslında izliyoruz.
+[01:10:09] Hoca: Kanal seçiminden sonra da mesajlara gelen yanıtlar ve bu yanıtların ölçülmesi süreci doğrudan pazarlamanın ana süreçlerini ortaya koyuyor.
+[01:10:21] Hoca: Kanallardan bahsettik.
+[01:10:24] Hoca: Temel kanallardan bazıları kişiye özel elektronik postalar ya da segmente özel elektronik postalar.
+[01:10:34] Hoca: Doğrudan postalar, dergiler, kataloglar, testerler yollanması.
+[01:10:40] Hoca: SMS'ler, cep telefonu ve mobil push uygulama üzerinden gelen bildirimler ile telefon pazarlaması halen daha çok etkili oluyor arkadaşlar.
+[01:10:54] Hoca: Doğrudan pazarlama açısından.
+[01:10:57] Hoca: Üstünlüklerine değinecek olup isek yüksek bir şekilde hedefleme hassasiyeti var.
+[01:11:03] Hoca: Doğrudan hedeflediğiniz segmente, hedeflediğiniz tüketiciye ulaşabiliyorsunuz.
+[01:11:08] Hoca: Özellikle kriz zamanlarında Dominos'ta gördüğümüz gibi hayat kurtarıcı olabiliyor.
+[01:11:16] Hoca: Kişiselleştirme ve ilişki inşası var.
+[01:11:19] Hoca: Müşteriye ismiyle hitap etmek, onunla bir sadık ilişki kurmanızı, bir dostluk ilişkisi kurmasını,
+[01:11:26] Hoca: yani tüketici ve marka yerine iki arkadaş gibi olabiliyorsunuz.
+[01:11:33] Hoca: Test ve optimizasyon kolaylığı var.
+[01:11:35] Hoca: Ölçülebilir ve test edilebilir.
+[01:11:38] Hoca: Değerlendirme sonuçlarını bizlere vermesi açısından doğrudan pazarlama üstün yönlere sahip.
+[01:11:46] Hoca: Tabii zayıf yönleri var.
+[01:11:48] Hoca: Bunlardan ilki ve en önemlisi kişisel verilerin korunmasıyla ilgili, kullanılmasıyla ilgili süreçler.
+[01:11:56] Hoca: Avrupa'da, Amerika'da ve Türkiye'de, farklı ülkelerde, farklı bölgelerde, farklı isimler adı altında.
+[01:12:02] Hoca: Ama dünya genelinde şu anda kişisel verinin kullanılması ciddi şekilde tehdit ve tehlike olarak algılanıyor.
+[01:12:12] Hoca: Telefonla arama yaptığınızda kişi şunu sorabiliyor Domino'sa ya da Sephora'ya, telefonumu kimden aldınız?
+[01:12:20] Hoca: İşte efendim mağazaya geldiğinizde kasada sorulmuştu.
+[01:12:23] Hoca: Ben kasada cep telefonun numarası vermedim ya da hatırlamıyormuş dedi ve tüketici hakem heyetine ya da mahkemeye şikayette bulunabiliyor.
+[01:12:31] Hoca: Çok büyük cezalar alan firmalar oldu.
+[01:12:36] Hoca: Tüketici yorgunluğu, elektronik postanızı açıyorsunuz, aynı firma, gün içinde telefonla arıyorlar, aynı firma, mobil uygulamadan bildirim geliyor, aynı firma.
+[01:12:48] Hoca: Ve artık ne yapıyorsunuz?
+[01:12:49] Hoca: O firmayı spam olarak tanımlıyorsunuz ve artık gelen her şey doğru sizinle ilgili önemli bir şey biliyorsa spam kutusuna düşüyor.
+[01:13:00] Hoca: Veri kalitesi sorunu var.
+[01:13:03] Hoca: İşte güncelliğini yitirmiş verileri size dayatmaya çalışıyorlar.
+[01:13:06] Hoca: Hatalı verileri size dayatmaya çalışıyorlar.
+[01:13:11] Hoca: Büyük veri ve veri madenciliğini doğru kullanmayan, efektif kullanmayan firmalar da size doğrudan pazarlama yapıyorsa.
+[01:13:19] Hoca: Burada da çöp girerse, çöp çıkar ilkesi doğrudan pazarlama için geçerli bir laf olarak, söz olarak karşımıza çıkıyor.
+[01:13:29] Hoca: Önemli bir vaka analizi arkadaşlar, 2018 yılında Cambridge Analytica skandalı Facebook ile ilgili olan 87 milyon Facebook kullanıcısının verisi izinsiz bir şekilde kullanılıyor.
+[01:13:48] Hoca: Bu 2018 yılında ortaya çıkıyor.
+[01:13:51] Hoca: Bir skandal olarak burada doğrudan pazarlamada veri etiğinin sadece ahlaki ve etik olarak değil, stratejik bir mesele olduğu da karşımıza çıkıyor arkadaşlar.
+[01:14:06] Hoca: Bunun hukuki sonuçları oluyor.
+[01:14:09] Hoca: Facebook, Federal Ticaret Komisyonu tarafından 5 milyar dolarlık bir ceza yiyor ve uzlaşmaya gidiyor.
+[01:14:19] Hoca: İşte delete Facebook, hashtagleriyle dijitalde çok ciddi olumsuz PR çalışmaları ve kampanyalar başlıyor.
+[01:14:32] Hoca: Sektörel olarak bakıldığında da kişisel verilerin korunmasıyla ilgili uygulamalar hızlanıyor.
+[01:14:38] Hoca: Yani burada çalınan 87 milyon kullanıcı verisi artık dünyaya ve çeşitli sektörle de yeni bir uygulama alanı getiriyor.
+[01:14:50] Hoca: O da kişisel verilerin korunması oluyor.
+[01:14:54] Hoca: BPİ içerisindeki rolüne bakalım doğrudan pazarlamanın arkadaşlarım.
+[01:15:01] Hoca: BPİ içerisindeki rolü hedefli kişiselleştirilmiş iletişime, iletişimle sürece dahil olmak.
+[01:15:10] Hoca: Bakın az önce de ifade ettik.
+[01:15:12] Hoca: Ne reklam, ne kişisel satış, ne halkla ilişkiler tek başına ayrı ayrı birer pazarlama kampanyası, pazarlama aracı olarak kullanılmamalı.
+[01:15:25] Hoca: Kullanılabilir mi? kullanılabilir.
+[01:15:27] Hoca: Etkisi ne şekilde olur?
+[01:15:29] Hoca: Bütünleşik olandan çok daha az olur.
+[01:15:32] Hoca: Bunu önceki derslerimizde de zaten analitik verilerle kavramıştık.
+[01:15:37] Hoca: Halkla ilişkiler güven sağlamaya ve itibar yönetimi yapmaya çalışıyor.
+[01:15:43] Hoca: Satış kısa vadeli operasyonel ciro arttırıcı, kar maksimize edici uygulamalar yapıyor.
+[01:15:52] Hoca: İşte doğrudan pazarlamada bu bütünleşik sürecin içerisinde kişiye ve segmentlere, müşteri segmentlerine uygun kişiselleştirilmiş iletişim kurma yoluna gidiyor değerli arkadaşlar.
+[01:16:08] Hoca: Reklam çok anlattık.
+[01:16:11] Hoca: BPİ içerisindeki reklamın rolüne bir bakalım.
+[01:16:17] Hoca: Marka farkındalığı ve konumlandırma sağladığını az önce ifade etmiştik.
+[01:16:23] Hoca: Açık hava reklamlarında, açık hava reklamlarında, farklı kanallarda sizin markanızla ilgili markanızın fark edilmesi ve tüketicilerin marka pozitif tutum ve davranış geliştirdiği süreçlere reklam destek oluyor arkadaşlar.
+[01:16:44] Hoca: Tek başına bir anlam ifade etmiyor.
+[01:16:47] Hoca: Bütünleşik kanalla birleştiğinde mükemmel bir pazarlama silahına dönüşüyor.
+[01:16:52] Hoca: İşte reklamla ilgili kriz zamanında dahi olsa, 2008'de mesela ekonomik krizi olduğunda arkadaşlar Volkswagen bütçesini kesti.
+[01:17:06] Hoca: Rakipleri sessizliğe gömülürken nasıl olsa araba satışları zayıf diye, Volkswagen gaza basarak reklamlarını yapmayı sürdürdü.
+[01:17:15] Hoca: Piyasalar açılıp da kriz bittiğinde arkadaşlar, Volkswagen'in satışları rakiplerine göre biliyorsunuz çok çok daha fazla arttı ve şu an Volkswagen emisyon krizine rağmen en çok satılan araba markalar arasında yer alıyor.
+[01:17:35] Hoca: Doğrudan pazarlamanın BPİ içerisindeki stratejik konumuna bakacak olursak, yani bizi rakiplerimize göre avantaj sağlayan, bizi rekabette olumlu kılan, pozitif ayrıştıran konumuna görecek olursak ise arkadaşlar,
+[01:17:53] Hoca: bakın farklı işlevleri var.
+[01:17:55] Hoca: Bu işlevler ne?
+[01:17:56] Hoca: Bir kriz yönetim aracı olması, işte Domino's'un yaptığını gördük, kişiye özel hızlı, hedefli, ölçülebilir bir CRM çalışması yapıyor doğrudan pazarlama BPİ içerisinde.
+[01:18:10] Hoca: Çok farklı kanallardan bütünleşik ve tutarlı mesajlar verebiliyor ve bunu hızlı ve doğrudan yapıyor.
+[01:18:17] Hoca: Elektronik posta gibi, SMS gibi, normal fiziksel posta gibi arkadaşlar.
+[01:18:24] Hoca: Uygulama içerisinden gelen mesajlar gibi, işte veri merkezi var.
+[01:18:29] Hoca: Burada verinin ciddi şekilde kullandığını söyledik.
+[01:18:33] Hoca: Tüm araçların performansını besleyen bir veri merkezi aslında doğrudan pazarlama.
+[01:18:38] Hoca: Bunu da Spotify'ın uygulamasından ve Starbucks'ın uygulamasından aslında hatırlıyoruz.
+[01:18:50] Hoca: Bir de mesajları bireyselleştirdiği için, kişiselleştirdiği için arkadaşlar, kişiselleştirme motoru gibi de kullanılıyor.
+[01:18:58] Hoca: Aslında kişiye özel pazarlama yapmış oluyoruz doğrudan pazarlamada.
+[01:19:03] Hoca: Bu da bütünleşik pazarlama iletişimi içerisinde bir veri merkezi ve kişiye özel veri merkezi olması açısından çok çok çok önemli konuma sokuyor onu arkadaşlar.
+[01:19:16] Hoca: Farklı araçların koordinasyonunda mesaj bütünlüğü bizim için son derece önemli.
+[01:19:23] Hoca: Tüm temas noktalarımızda, tüm kanallarımızda arkadaşlar, tutarlı bir marka sesi ve görsel kimlik sunmak
+[01:19:32] Hoca: bizi avantajlı duruma getirecektir.
+[01:19:37] Hoca: Yine Lucidpress'in 2019 yılında yapmış olduğu bir araştırmada,
+[01:19:42] Hoca: tutarlı marka sunumunun ortalama markanın gelirini %23 gibi önemli bir oranda arttırabileceği gösterilmiştir değerli arkadaşlarım.
+[01:19:55] Hoca: Kriz dönemlerinde BPI, burada temel 4 tane prensip var, 4 farklı konu var.
+[01:20:06] Hoca: Bunlardan birincisi çok hızlı olmak gerekiyor.
+[01:20:10] Hoca: Yani kriz anında sessiz olmak, belki krizden sonra hayatını yitirmekle eş anlamlı olabiliyor.
+[01:20:19] Hoca: Doğrudan kanalların 24 saat içerisinde mutlaka devreye girmesi gerekiyor.
+[01:20:24] Hoca: Hedefleme tüm kitleye aynı mesajı değil, farklı müşteri segmentasyonunda farklı mesajlar ve belirleme ve farklı kanallar belirleme burada önemli oluyor.
+[01:20:39] Hoca: Tutarlılık, bütün kanallarda aynı çekirdek mesajı vermek, hiçbir kanaldan çelişkili mesajlar vermemek önemli bir hale geliyor arkadaşlar.
+[01:20:51] Hoca: Ve izleme, tüm bu faaliyetleri yapıyoruz ama tüketicilerin tepkilerini gerçek zamanlı olarak takip etmek
+[01:21:00] Hoca: ve mesajlarımızı buna göre günlük olarak revize etmek kriz dönemlerinde çok çok çok önemli oluyor arkadaşlar.
+[01:21:09] Hoca: Kriz dönemleri kısa vadeli, stratejik diyemesek de hayatta kalmamız için bizi diri tutmaya çalıştığından dolayı
+[01:21:21] Hoca: çok önemli bir dönem olarak karşımıza çıkıyor arkadaşlarım.
+[01:21:26] Hoca: Airbnb, COVID-19'da sokağa çıkma yasakları geldi.
+[01:21:33] Hoca: İşte herkes her yerde konaklama yapamadı, oteller kapandı vesaire.
+[01:21:38] Hoca: Burada tabi rezervasyonlar çöktü.
+[01:21:41] Hoca: Firmanın da tek öz yetkinliği gayrimenkul kiralama.
+[01:21:47] Hoca: Burada 2020 Mart'ında COVID-19 kapanmalarla birlikte geldi.
+[01:21:54] Hoca: Rezervasyonlar çöktü.
+[01:21:56] Hoca: Airbnb hem kendini evine kullandıranlara hem de evi kullanan misafirlere hem de kamuoyuna
+[01:22:06] Hoca: aynı anda mesajlar vermek zorunda kaldı.
+[01:22:12] Hoca: Doğrudan pazarlama kapsamında bunu çok iyi yaptı.
+[01:22:14] Hoca: çok kısa bir sürede ev sahiplerine, misafirlere, farklı segmentasyonlara, lüks, orta, düşük segmentasyonlara, özel elektronik postalar, mesajlar ve iptal politikalarla ilgili kişiselleştirilmiş bilgiler iletildi.
+[01:22:34] Hoca: İnsanlar burada önemsendiğini hissetti.
+[01:22:38] Hoca: Aynı zamanda CEO, Airbnb CEO'su, LinkedIn üzerinden bir mektup yayınladı.
+[01:22:44] Hoca: Ve bu mektup viral oldu bir an için.
+[01:22:48] Hoca: Medyada da çok ciddi şekilde güven inşasına sebebiyet verdi bu durum.
+[01:22:53] Hoca: Hemen sonrasında bir reklam yaparak krizi unutturmaya çalıştılar.
+[01:22:59] Hoca: Online experiences diye.
+[01:23:01] Hoca: Ürünlerini tanıtmak için hızlı bir şekilde dijital kampanyalar başlattılar.
+[01:23:05] Hoca: Ve COVID-19 yasakları kalktıktan sonra Airbnb kullanımları patlama yarattı arkadaşlar.
+[01:23:14] Hoca: Unilever, kriz iletişiminde BPI kullanır.
+[01:23:18] Hoca: BPI kullanan firmalardan bir tanesi.
+[01:23:22] Hoca: Yine COVID-19.
+[01:23:24] Hoca: Baktığımızda artık arkadaşlar bizim bu şok.
+[01:23:27] Hoca: Kriz deyince artık ekonomik krizleri falan unuttuk.
+[01:23:30] Hoca: Herkesin aklına artık şey geliyor.
+[01:23:31] Hoca: Kriz, COVID-19, kriz, koronavirüs.
+[01:23:35] Hoca: Yine COVID-19 sürecinde dünya devi bir Unilever.
+[01:23:40] Hoca: Farklı ülkelerdeki tüketicilere ev hijyeni ve sağlık konularında bilgi veren hedefli içerik kampanyaları başlatıyor.
+[01:23:47] Hoca: Bu kampanyalar da 3 farklı katmanda, 3 farklı aşamada koordine ediyor arkadaşlar.
+[01:23:55] Hoca: Sosyal medya üzerinden PR çalışmaları da bunu yapıyor.
+[01:23:58] Hoca: Biz sizi önemsiyoruz.
+[01:24:00] Hoca: Biz hala buradayız şeklinde.
+[01:24:04] Hoca: Elektronik postalar gönderiliyor.
+[01:24:06] Hoca: Bu şekilde doğrudan iletişime geçiliyor.
+[01:24:08] Hoca: Ve satış noktası ve tutundurma kapsamında da biliyorsunuz COVID döneminde de eczaneler açıktı.
+[01:24:16] Hoca: Süpermarketler de açıktı.
+[01:24:18] Hoca: Eczaneler ve market raflarında da ürün konumlandırması ve özel promosyonlar yapmaya bu kriz döneminde devam ettiler.
+[01:24:25] Hoca: Kriz bittikten sonra Unilever tıpkı Airbnb gibi bu süreçten güçlenerek çıkmayı bildi değerli arkadaşlarım.
+[01:24:36] Hoca: İşletme perspektifinden doğrudan pazarlama.
+[01:24:38] Hoca: Burada önemli çeşitli noktalar var.
+[01:24:40] Hoca: Bu noktalara sizlerle birlikte değinmek isterim.
+[01:24:44] Hoca: Stratejik uyum, organizasyonel kapasite ve bütçe optimizasyonu burada zorunlu arkadaşlar.
+[01:24:51] Hoca: İşte stratejik uyumdan kastımız doğrudan pazarlamayla ilgili yapılan faaliyetlerin kurumsal stratejilerle ve markamızın konumlandırmasıyla birebir uyumlu olması gerekiyor.
+[01:25:05] Hoca: İşte organizasyonel kapasiteden kastım ise etkili yapılacak olan doğrudan pazarlama faaliyetlerin, veri analizleriyle, yaratıcı içeriklerle, teknolojik kullanımın artmasıyla ve hukuki yolların önemsenmesiyle daha etkili olacağını söylüyor.
+[01:25:24] Hoca: Silo, silolaşmış BPI süreçlerinden bahsetmiştik işte tahıl silolarını düşünün, silindir şeklinde her biri birbirinden ayrı yerde ve birbirinden ayrı şekilde çalışıyor.
+[01:25:38] Hoca: Bu silo yaklaşımı BPI aslında hangi aracı olursa olsun BPI'nin doğrudan pazarlamalı bunlardan bir tanesi doğru kabul edilmiyor.
+[01:25:50] Hoca: Bütünleşik olan ve ilişki içerisinde olan, birbirinden ayrışmamış, birbiriyle temas halinde olan ve bilgi alışverişinde bulunan sistemler BPI'nin önemli kabul ediliyor ve tercih ediliyor.
+[01:26:03] Hoca: Bir de bütçe optimizasyonu var tabii.
+[01:26:07] Hoca: Ölçülebilirlik avantajıyla doğru orantılı olan arkadaşlar, belli bir bütçenin bu işe ayrılması gerekiyor ve bütçenin bu iş için doğrudan pazarlama için iyi yönetilmesi gerekiyor.
+[01:26:20] Hoca: Programatik reklamcılık ve doğrudan pazarlama var.
+[01:26:28] Hoca: Programatik reklamcılığın üç özel unsuru var.
+[01:26:34] Hoca: Burada doğru kişiye doğru anda doğru mesaja ulaştırmak çok çok önemli.
+[01:26:41] Hoca: Üç farklı İngilizce terim var. Bunlardan bir tanesi retargeting.
+[01:26:47] Hoca: Siteyi ziyaret eden ama satın almayan kullanıcıya takip reklamı gösterilmesi retargeting olarak karşımıza çıkıyor programatik reklamcılıkta.
+[01:26:57] Hoca: Bir diğeri lookalike audiences.
+[01:27:01] Hoca: Burada da mevcut müşteri veri tabanına benzer yeni potansiyel müşterileri bulma çabası içerisinde oluyoruz.
+[01:27:09] Hoca: Doğrudan pazarlama kapsamında.
+[01:27:12] Hoca: Gördüğünüz gibi hep veriyle çalışıyoruz.
+[01:27:15] Hoca: Doğrudan pazarlamanın olayı arkadaşlar önemli ölçüde veri.
+[01:27:18] Hoca: Bir de dynamic creative var.
+[01:27:22] Hoca: Bu da kullanıcının geçmiş faaliyetlerinin izlenerek otomatik ona göre özelleşen reklamlar yapay zeka desteğiyle ve makine öğrenmesiyle ona göre özelleşen reklamlar reklam görselleri ve metinlerin sunulması anlamına geliyor değerli arkadaşlarım.
+[01:27:42] Hoca: Tabi yapay zeka artık günümüzün bir gerçeği.
+[01:27:46] Hoca: BPI'nin de bundan ayrı düşünülmesi kabul edilemez.
+[01:27:51] Hoca: Kullanılıyor pazarlamada ciddi şekilde.
+[01:27:54] Hoca: Özellikle ChatGPT, Claude, Gemini şeklinde yapay zekalar günümüz itibariyle çok daha profesyonelleri de kullanılıyor ama
+[01:28:03] Hoca: genel KOBİ'ler tarafından da kullanılan, bireysel pazarlama yapanlar tarafından da kullanılan programlar bunlar olduğu için bunların ismini zikrettim.
+[01:28:13] Hoca: Doğrudan pazarlama içerik yönetimi süreçlerini köklü bir şekilde değiştiriyorlar.
+[01:28:19] Hoca: Birçok firma arkadaşlar artık PR ajanslarıyla çalışmamaya başladı.
+[01:28:24] Hoca: Çünkü GPT'ler bu algoritmalar o firmaların yaptığı işi daha ucuza ve daha hızlı bir şekilde yapmaya başladı arkadaşlar.
+[01:28:35] Hoca: İşte chatbotlarla 7-24 hizmet verilmesi ve personel ayrım bütçelerin daha kanaatkar hale getirilmesi yine önemli bir hal aldı.
+[01:28:48] Hoca: BPI açısından sonuçlarına bakıldığında kişiselleştirme ile ilgili durum arttıkça arkadaşlar,
+[01:28:56] Hoca: BPI'nin koordineli çalışmasıyla ilgili sürecin önemi de artıyor.
+[01:29:00] Hoca: İşte yapay zekanın farklı kanallarda tutarsız bazı mesajlar üretme riski var.
+[01:29:06] Hoca: Halüsinasyon görme riski var.
+[01:29:10] Hoca: Tabii bazı firmalar kendini bu şekilde kontrolsüz kullandığı için, bilinçsiz kullandığı için ve
+[01:29:15] Hoca: yapay zeka okur yazarlıkları olmadığı için işte akışına düşen promptları yazarak,
+[01:29:22] Hoca: kendi ile alakasız olan promptları yazarak komik duruma da düşebiliyor.
+[01:29:26] Hoca: Buna dikkat etmeleri gerekiyor markaların ve firmaların.
+[01:29:31] Hoca: Bir de insan denetimi tabii yapay zekayı yapan da sonuçta programlayan da bir insan.
+[01:29:38] Hoca: Denetimin stratejik bir şekilde tutarlı olması gerekiyor arkadaşlar.
+[01:29:42] Hoca: Bu şekilde yapay zekanın ciddi bir biçimde pazarlama süreçlerinde ve BPI'nin geleceğinde etkili olacağını söyleyebiliyoruz.
+[01:29:53] Hoca: Derslerimizden temel çıkarımımız bugünkü dersimizden de şu.
+[01:29:58] Hoca: Doğrudan pazarlama bir BPI aracından, bir pazarlama aracından fazlasıdır.
+[01:30:05] Hoca: Hem bir iletişim aracı kanala hem de veriye ulaşma noktasında bize veri bankası görevi gördüğünden dolayı arkadaşlar BPİ içerisinde bir katalizör görevi üstlenir.
+[01:30:20] Hoca: Kriz dönemlerinde hayat kurtarır.
+[01:30:25] Hoca: Tylenol örneği vardı Johnson'ın, Johnson'ın, Airbnb'nin COVID-19 örneği vardı.
+[01:30:30] Hoca: Domino's'un hijyen örneği vardı.
+[01:30:33] Hoca: Bu vakaların tamamı kıymetli arkadaşlarım bize şunu gösteriyor.
+[01:30:37] Hoca: Hızlı olmak zorundayız.
+[01:30:40] Hoca: Tutarlı olmak zorundayız.
+[01:30:43] Hoca: Hedefleme üçlüsü ile krizden çıkışı hızlandırmalıyız arkadaşlar.
+[01:30:49] Hoca: Bu çok önemli bir hal alıyor.
+[01:30:52] Hoca: Sinerjinin tesadüfi değil, tasarım ürünü olduğunu unutmamamız gerekiyor.
+[01:30:58] Hoca: Bütünleşik pazarlama iletişiminin değeri, bütünleşmeden yani tüm araçların koordineli çalışmasından geliyor bildiğimiz üzere.
+[01:31:07] Hoca: Bu koordinasyon arkadaşlar, organizasyonel yapı, ortak veri altyapısı ve stratejik uyumla inşa ediliyor.
+[01:31:17] Hoca: Bugünkü dersimizden de çıkarımımız, temel çıkarımlarımız bunlar değerli arkadaşlarım.
+[01:31:25] Hoca: Konularımızı söylediğimiz gibi yetiştirmeyi başardık, mahcup olmadık.
+[01:31:30] Hoca: Şimdi ödevle ilgili biraz konuşalım.
+[01:31:37] Hoca: Ara sınava kadar devam problemi olan arkadaşlarım için söylüyorum.
+[01:31:43] Hoca: Bu gerçekten çok önemli.
+[01:31:46] Hoca: Yani sınavdan sonra, ya hocam sınav süresini uzatın, ben işte yeni izlemeye başladım dersleri.
+[01:31:54] Hoca: Bu tarz bir yaklaşım doğru değil.
+[01:31:57] Hoca: Bunu önceki dönemlerde yaşadık ve okulla sıkıntı oldu yani.
+[01:32:01] Hoca: Bunu ifade etmem gerekiyor.
+[01:32:04] Hoca: Doktora seviyesindeyiz.
+[01:32:07] Hoca: 10 sayfalık ödevimizi titiz bir şekilde yapmamız gerekiyor.
+[01:32:12] Hoca: 15 dakikalık bir sunumumuzla titiz şekilde hazırlanmamız gerekiyor.
+[01:32:17] Hoca: Zaten dersimiz, konu başlıklarımız gördüğümüz gibi hayatın içerisinden olan konular, keyifli konular.
+[01:32:23] Hoca: Aslında her gün gördüğümüz şeyleri burada tekrarlıyoruz.
+[01:32:28] Hoca: Burada tecrübelerimizi paylaşıyoruz.
+[01:32:31] Hoca: Bundan dolayı arkadaşlarım, sınavda yapmadığımdan dolayı incelemelerimin titiz olacağını dönem başında da ifade etmiştim.
+[01:32:40] Hoca: Bu kadar da teknolojik altyapı varken sizlerle rica ediyorum lütfen ödevimize özenelim arkadaşlar.
+[01:32:50] Hoca: 10 sayfa Word formatında olacak.
+[01:32:53] Hoca: Bu Word formatındaki ödevin 10 sayfasında kapak içindekiler bölümü ve kaynakça bölümü olmayacak.
+[01:33:04] Hoca: 10 sayfa özet bölümüyle başlayacak ve sonuç bölümüyle bitecek.
+[01:33:12] Hoca: 9 sayfa olabilir, 8-9 sayfa olabilir, 11-12 sayfa olabilir, %10-20'ye kadarlık esnemeler çok ciddi sorun yaratmaz puanlandırma açısından.
+[01:33:26] Hoca: Ama 4 sayfa ödev gelirse bu sıkıntı olur.
+[01:33:30] Hoca: 25 sayfa ödev gelirse bu problem olur.
+[01:33:34] Hoca: Buradaki olayımız, doktor öğrencilerimizi belirli sınırların içerisinde,
+[01:33:37] Rafig Orujov: Evet hocam çok üzüldürelim. Peki on sayfadan biraz daha çok olursa problem olmaz mı?
+[01:33:42] Hoca: tutabilmek, Refik.
+[01:33:53] Hoca: Olmasın Refik'ciğim yani onu sınırlandırmak zaten bizim olayımız.
+[01:33:54] Rafig Orujov: Olmasın dedikçe bunu sınırlandırmak için zaten biz oluruz. Biz anlatmak istediğimiz şeyi sınırlatacağız. Sizlere bunu başlayalım.
+[01:33:59] Hoca: Yani biz anlatmak istediğimiz şeyi belirli sınırlar içerisinde anlatabiliyor muyuz?
+[01:34:04] Hoca: Yoksa sizlere verilen konu başlığıyla ilgili 150-200 sayfa da ödev yazılabilir.
+[01:34:11] Hoca: Ya fazla olmasın.
+[01:34:13] Hoca: Dediğim gibi %10-20'ye kadar esneme durumumuz olabilir.
+[01:34:19] Hoca: Ama onun dışındaki size puan kaybettirecektir.
+[01:34:22] Hoca: Bunu söylemek isterim.
+[01:34:25] Hoca: En önemli şeylerden bir tanesi, başka bir yerden aldığımız bilgileri, kendi bilgimizmiş gibi yazmayalım.
+[01:34:38] Hoca: Aldık bir paragraf, geldi, getirdik, kullandık.
+[01:34:42] Hoca: Biz de makale yaparken kullanıyoruz başkalarından aldığımız bilgileri.
+[01:34:47] Hoca: Mutlaka metin içerisinde atıf yapmanız gerekiyor.
+[01:34:50] Hoca: Ve kaynakça da o kaynağı, metnin içinde atıf yapmış olduğunuz kısa kaynağı açık künye olarak yazmanız gerekiyor.
+[01:35:00] Hoca: Bugüne kadar sıkıntı olan konuların başında puanlandırma ile ilgili bu geldi.
+[01:35:09] Hoca: Bakın burada bizim üniversitemizde doktora tezi yazmış bir insanın tezinden görüntüler var.
+[01:35:27] Hoca: Kılavuza baktığınızda bazı şeyleri anlamazsanız diye bu tezi sizler için tez merkezinden indirip paylaşmıştım.
+[01:35:35] Hoca: Burada Gedik Üniversitesi'nin kurallarına göre bir sistem, bir şekil var.
+[01:35:41] Hoca: Bakın mesela bir paragrafın içerisinde neredeyse yazarın kendi cümlesi yok.
+[01:35:50] Hoca: Ya hocam bütün cümleleri başkasından alırsak biz ne yazmış olacağız?
+[01:35:56] Hoca: O şekilde düşünmeyin, akademik hayatta ne kadar fazla kaynaktan faydalanılırsa ve ortaya bir bütün çıkarılabilirse, bir değer çıkarılabilirse o kadar kıymetli.
+[01:36:09] Hoca: Bakın burada Feldman ve Arnold ile başlıyor, cümle bitiyor.
+[01:36:15] Hoca: Devamında hemen Spector ile devam ediyor, cümle bitiyor.
+[01:36:20] Hoca: Bakın Maslow ile devam ediyor, burada Maslow'un ismini geçiriyor.
+[01:36:26] Hoca: Maslow'dan bu alıntıyı, Sencer 1982 yılındaki bir çalışmasında bu cümleyi benzerini kullanmış.
+[01:36:36] Hoca: Maslow'dan bir cümle almış.
+[01:36:40] Hoca: Maslow'un cümlesi olduğu için hem Maslow'u burada yazıyor, hem de bu cümleyi, Maslow'un bu cümlesini Sencer'den aldığını yazıyor.
+[01:36:50] Hoca: Bitmiyor, paragrafı da Blum ve Naylor'ın çalışmasıyla tamamlıyor.
+[01:36:56] Hoca: Görüyor musunuz?
+[01:36:57] Hoca: Yani burada 4-5 tane cümlede 1, 2, 3, 4, 5 tane kaynak gösteriyor.
+[01:37:06] Hoca: Bu kaynakların tamamını, mesela Spector 1997, tezin en sonuna gidin kaynakça bölümüne, işte Spector, A.1997, çalışmanın başlığı, çalışmanın virgül hangi dergide yayınlandığı, virgül, cilt, sayfa numarasına kadar yer alıyor arkadaşlar.
+[01:37:30] Hoca: Bu şekilde, bakın, bir paragraf Söyük'ten almış, ondan sonra maddeler olsa dahi, iş tatmininin toplum genelindeki yansıması yöneticiler nazarında 3 temel yönden önem taşır.
+[01:37:43] Hoca: 2 nokta üst üste, diyor.
+[01:37:46] Hoca: Ama diyor, ben bu 3 maddeyi Özkalp ve Kırel'in 2016 yılındaki çalışmasından aldım ya da oradan esinlendim, diyor.
+[01:37:57] Hoca: Gördüğünüz gibi her şey kaynakla.
+[01:38:00] Hoca: Çünkü bu cümleler yazara ait değil, doktor öğrencisine ait değil bu cümleler.
+[01:38:06] Hoca: O kaynaktan edindiği için, o kaynaktan aldığı için o kaynağı burada belirtiyor arkadaşlar.
+[01:38:15] Hoca: En başa gelelim.
+[01:38:17] Hoca: Burada ne şekilde bir kapak tasarımı yapmamız gerektiği var.
+[01:38:22] Hoca: Burası aynı sizin ödevinizle, ödevinizle aynı, ödevinizle aynı.
+[01:38:26] Hoca: Konu başlığınızı buraya yazacaksınız.
+[01:38:29] Hoca: Doktoratezi yerine Bütünleşik Pazarlama İletişimi Dersi Ödevi.
+[01:38:33] Hoca: Buraya kendi isminizi yazacaksınız.
+[01:38:37] Hoca: İşletme Anabilim Dalı ise işletme, Uluslararası Ticaret ise Uluslararası Ticaret.
+[01:38:42] Hoca: Burada İşletme Doktora Programı ya da Uluslararası Ticaret Doktora Programı.
+[01:38:48] Hoca: Haziran 2025 yerine Kasım 2026 İstanbul yazacaksınız.
+[01:38:54] Hoca: Kenar boşlukları bu şekilde olacak.
+[01:38:57] Hoca: Yani aslında çok basit.
+[01:38:59] Hoca: Hem kılavuz var, hem örnek var elimizde.
+[01:39:03] Hoca: Ön söz, yemin metni, bu tarz şeyler benim ödevim için geçerli değil arkadaşlar.
+[01:39:08] Hoca: Bunlara girmeyin kesinlikle.
+[01:39:11] Hoca: Tezi gönderdim ama örnek olsun diye.
+[01:39:14] Hoca: Benim için bir sayfa kapak yeterli.
+[01:39:16] Hoca: Kapaktan sonra bunların hiçbirine ihtiyaç yok.
+[01:39:19] Hoca: İçindekiler bölümüne ihtiyacım var.
+[01:39:23] Hoca: İçindekiler bölümünden sonra değerli arkadaşlarım.
+[01:39:26] Hoca: Bakın içindekiler yapıyor arkadaşlar.
+[01:39:29] Hoca: Yazıyorlar konu başlıklarını, sayfa numaralarını yazmıyorlar.
+[01:39:33] Hoca: Buraya sayfa numarası yazanlar da metnin içinde sayfalarını numaralandırmıyor arkadaşlar.
+[01:39:39] Hoca: Bu tarz tezatlar var.
+[01:39:42] Hoca: Böyle jilet gibi bir sayfa yapın arkadaşlar.
+[01:39:44] Hoca: Hangi konu başlığınızın hangi sayfada olduğunu görebileyim.
+[01:39:48] Hoca: Bu benim işimi kolaylaştırır.
+[01:39:50] Hoca: Kısaltmalar bölümüne ihtiyacım yok.
+[01:39:52] Hoca: Çizelge listesi yapmayın.
+[01:39:55] Hoca: Tablo listesi, şekil listesi yapmayın.
+[01:39:58] Hoca: Kapak, içindekiler yaptık.
+[01:40:00] Hoca: Kapak yaptık, içindekiler yaptık.
+[01:40:02] Hoca: Sonrasında bakın başlığınızı atın, bir özet yazın.
+[01:40:06] Hoca: Çalışmanızla ilgili bir özet yazın.
+[01:40:09] Hoca: Özetten sonra anahtar kelimeleriniz olsun.
+[01:40:11] Hoca: Beş tane.
+[01:40:13] Hoca: Özetten sonra aynı şekilde yabancı dilde bir abstrakt yazın.
+[01:40:18] Hoca: Bu abstraktın özelliği, özetin birebir aynı, farklı bir dilde yazılıyor olması.
+[01:40:26] Hoca: Anadil, yani şey yardımcı dil İngilizce değilse sizin için Almanca ise Almanca yazın.
+[01:40:32] Hoca: Rusça ise Rusça yazın arkadaşlar.
+[01:40:32] Farid Ahmadli: Hocam kusura bakma biliyorum da.
+[01:40:35] Hoca: Ferit, estağfurullah.
+[01:40:39] Farid Ahmadli: Abstract, abstract sayfa sayısına giriyor mu?
+[01:40:42] Hoca: Evet, 10 sayfanın içerisinde yer alıyor.
+[01:40:46] Farid Ahmadli: Tamam.
+[01:40:47] Hoca: 10 sayfanın içinde yer alıyor.
+[01:40:49] Hoca: Abstrakta farklı bir şey yazmıyorsunuz.
+[01:40:52] Hoca: Türkçe yazmış olduğunuz özetin birebir yabancı dildeki versiyonu oluyor arkadaşlarım.
+[01:40:59] Hoca: Burada da yine anahtar kelimeleri yerine keywords var.
+[01:41:02] Hoca: Değişen hiçbir şey yok.
+[01:41:04] Hoca: Sonra giriş bölümüyle başlıyorsunuz.
+[01:41:07] Hoca: 1-2 sayfalık bir giriş bölümü yazıyorsunuz.
+[01:41:10] Hoca: Giriş bölümü tabi bu doktora tezi olduğu için uzun tutulması normal.
+[01:41:15] Hoca: Şimdi girişten sonra ne yapacağımızı sizlere söyleyeceğim.
+[01:41:19] Hoca: Bir ana başlık giriş, iki ana başlık literatür taraması.
+[01:41:24] Hoca: Burada alt başlıklarla anlatmak istediğiniz ne varsa sonuç bölümüne kadar anlatıyorsunuz.
+[01:41:32] Hoca: Sonra 3 sonuç diyorsunuz.
+[01:41:37] Hoca: Sonucu veriyorsunuz arkadaşlar 1-2 sayfa.
+[01:41:40] Hoca: Ondan sonra da kaynakçayı verip ödevi tamamen bitiriyorsunuz.
+[01:41:45] Hoca: Bakın burada sağdan soldan ne kadarlık boşluk bırakılması gerektiği kılavuzda yazıyor ama
+[01:41:50] Hoca: hani siz zorlanırsanız eğer bu teze gelebilirsiniz.
+[01:41:55] Hoca: Bakın üstten bırakmış sağdan soldan bırakmış.
+[01:41:58] Hoca: Yani bir düzen olsun benim için yeter kâfi.
+[01:42:03] Hoca: Yani burayı tutup da ben elime bir santim şey cetvel alıp da ölçmüyorum.
+[01:42:09] Hoca: Bakın jilet gibi duruyor çalışma.
+[01:42:11] Hoca: Şu çalışmayı siz de elinize alsanız.
+[01:42:13] Hoca: Kim de eline alırsa alsın.
+[01:42:15] Hoca: Burada bir düzen olduğu belli bakın 16. sayfa.
+[01:42:18] Hoca: İçindekiler bölümüne gidelim.
+[01:42:21] Hoca: 16. sayfada ne olduğuna bakalım.
+[01:42:23] Hoca: Görürüz.
+[01:42:26] Hoca: Önceki dönemlerde içindekilerde sayfa verdiklerinde
+[01:42:31] Hoca: bu metin bölümlerinde sayfa yok.
+[01:42:34] Hoca: Arkadaşlar içindekinde 16. sayfada şu var diyorsunuz.
+[01:42:38] Hoca: Mesela sizleri tenzih ediyorum.
+[01:42:41] Hoca: Burada 16 yazmazsa ben nereden bileceğim arkadaşlar?
+[01:42:46] Hoca: Ben derken bu sadece bir dersin ödevi değerli arkadaşlar.
+[01:42:51] Hoca: Yarın siz doktora yeterlilikten geçireceksiniz.
+[01:42:55] Hoca: Tez yazacaksınız.
+[01:42:56] Hoca: Tez izleme komitelerine gireceksiniz.
+[01:42:59] Hoca: Onun için şimdiden bunları öğrenmek ve yapmak
+[01:43:02] Hoca: çok önemli.
+[01:43:03] Hoca: benim de bütün çabam sizlere bunu kazandırabilmek.
+[01:43:10] Hoca: Sunumda da sunabilmenizi sağlamaya çalışacağım arkadaşlar.
+[01:43:14] Hoca: Bu şekilde benim holograma falan ihtiyacım yok.
+[01:43:17] Hoca: Hologram falan yapmanıza hiç gerek yok arkadaşlarım.
+[01:43:22] Hoca: İşin aslı benim anlatacaklarım bu kadar arkadaşlar.
+[01:43:28] Hoca: Bir şeyi bulmaya çalışıyorum.
+[01:43:33] Hoca: Bulabilirsem kaynakçayı bulmaya çalışıyorum.
+[01:43:38] Hoca: Bir saniye nezi rica edeceğim.
+[01:43:40] Hoca: Heh buldum.
+[01:43:42] Hoca: Kaynakçada önemli olan şey
+[01:43:44] Hoca: alfabetik sırayla gidiyor olması.
+[01:43:47] Hoca: Kişilerin soy ismini yazıyorsunuz.
+[01:43:50] Hoca: Ve bunları alfabetik olarak sanıyorsunuz.
+[01:43:52] Hoca: Acar, Adanalı, Adler, Aayus.
+[01:43:55] Hoca: Bakın.
+[01:43:58] Hoca: Burada
+[01:43:58] Hoca: üniversitemizin kriterlerine göre
+[01:44:01] Hoca: ve akademik
+[01:44:03] Hoca: dünya standartlarına göre
+[01:44:06] Hoca: makalenin gösterilme tarzı
+[01:44:08] Hoca: açık künye kaynakta farklı.
+[01:44:11] Hoca: Kitapların gösterilme tarzı farklı.
+[01:44:18] Hoca: Tezden yararlandıysanız
+[01:44:20] Hoca: tezin gösterilme şekli farklı arkadaşlar.
+[01:44:23] Hoca: Bunların tamamı birbirinden farklı.
+[01:44:25] Hoca: Size bir dergi örneği göstermek istiyorum.
+[01:44:29] Hoca: Acar
+[01:44:29] Hoca: çalışmayı yapan kişinin soy ismi virgül
+[01:44:33] Hoca: iki tane ilk ismi var.
+[01:44:36] Hoca: Noktalı şekilde yazıyoruz.
+[01:44:38] Hoca: Parantez içinde hangi yıl yapıldı?
+[01:44:42] Hoca: Bu doktora tezinden nasıl gösterildi hocam derseniz
+[01:44:46] Hoca: metinlerin içinde
+[01:44:48] Hoca: Acar virgül 2006 olarak gördük sadece.
+[01:44:52] Hoca: Acar virgül 2006 olarak gördük.
+[01:44:55] Hoca: Geldik. acar
+[01:44:56] Hoca: AZ 2006 nokta.
+[01:45:00] Hoca: Acar'ın
+[01:45:00] Hoca: Doğuş Üniversitesi dergisinin
+[01:45:03] Hoca: yedinci cildinin birinci sayısında
+[01:45:07] Hoca: 1 ve 14 sayfa
+[01:45:10] Hoca: numaraları arasında yayınlanmış olan
+[01:45:12] Hoca: örgütsel yurttaşlık davranışı
+[01:45:15] Hoca: kavramsal gelişimi ile
+[01:45:17] Hoca: kişisel ve örgütsel etkileri
+[01:45:19] Hoca: başlıklı
+[01:45:19] Hoca: makalesi olduğunu ben anladım.
+[01:45:24] Hoca: Ya da bir kitap adler
+[01:45:29] Hoca: Bakın burada sadece dergi
+[01:45:31] Hoca: ve cilt numarası
+[01:45:34] Hoca: APA standartlarına göre
+[01:45:36] Hoca: İtalik yazılmış.
+[01:45:37] Hoca: Makale olduğu için
+[01:45:38] Hoca: Bakın kitaba geldim.
+[01:45:40] Hoca: Adler virgül NJ 2002 nokta
+[01:45:46] Hoca: Tıpkı buraya kadar şey
+[01:45:48] Hoca: makale ile aynı.
+[01:45:50] Hoca: Kitabın başlığı İtalik
+[01:45:51] Hoca: International Dimensions
+[01:45:55] Hoca: of Organizational Behavior
+[01:45:57] Hoca: Bakın dördüncü baskı parantez içinde ama
+[01:46:04] Hoca: burada dergi ismi İtalik'ti
+[01:46:06] Hoca: burada yayın evi ismi İtalik değil
+[01:46:09] Hoca: düz burada da kitabın başlığı italik yazılmış.
+[01:46:17] Hoca: Geldik neye gelelim?
+[01:46:21] Hoca: Bir tane tez
+[01:46:22] Hoca: tezden alıntı yapmış.
+[01:46:25] Hoca: Akkaş soy isimli
+[01:46:26] Hoca: ismi H ile başlayan
+[01:46:28] Hoca: bir doktora mezununun tezinden yararlanmış.
+[01:46:32] Hoca: Sizler gibi doktora
+[01:46:33] Hoca: yapan bir arkadaşın
+[01:46:34] Hoca: tezinden yararlanmış. bu tez 2020 yılında tamamlanarak yÖK'ün sitesinde yayınlanmış.
+[01:46:44] Hoca: Bakın bunda da arkadaşlar
+[01:46:45] Hoca: hiç İtalik yazı yok.
+[01:46:48] Hoca: Örgütsel adalet algısı
+[01:46:49] Hoca: işle bütünleşme
+[01:46:51] Hoca: ve işten ayrılma niyeti
+[01:46:53] Hoca: Amerika Birleşik Devletleri
+[01:46:54] Hoca: Türkiye örneği tezin başlığı parantez içinde yayınlanmamış doktora tezi nokta hacettepe Üniversitesi ankara.
+[01:47:05] Hoca: Siz farklı bir
+[01:47:06] Hoca: yüksek lisans tezinden
+[01:47:07] Hoca: yararlanırsınız. aynı şekilde
+[01:47:10] Hoca: tezlerin hepsi için
+[01:47:11] Hoca: aynı şey. geçerli
+[01:47:12] Hoca: İtalik yazı yok.
+[01:47:14] Hoca: Bankacılık sektöründe çağrı merkezi çalışanlarının tükenmişlik ve örgütsel bağlılık düzeyleri üzerine bir araştırma parantez içinde yayınlanmamış
+[01:47:23] Hoca: yüksek lisans tezi
+[01:47:24] Hoca: nokta marmara Üniversitesi istanbul
+[01:47:27] Hoca: bu kadar basit
+[01:47:29] Hoca: arkadaşlarım kaynak.
+[01:47:33] Hoca: Başka bir şey
+[01:47:34] Hoca: var mı diye
+[01:47:34] Hoca: bakıyorum. geneli böyle çünkü bakıyorum
+[01:47:41] Hoca: şu da var
+[01:47:44] Hoca: arkadaşlar diyebileceğim bir şey.
+[01:47:53] Hoca: Genel itibariyle göremiyorum çünkü tezlerde genellikle makale ve kitap ağırlıklı kaynak gösteriliyor. geçen derslerimizde
+[01:48:06] Hoca: de söylemişimdir.
+[01:48:09] Hoca: Hocam kaç kaynak kullanalım? 10 sayfada doktora düzeyinde en az 10-15 kaynak 20 kaynak kullanılması iyi olur. 3-4 tane kaynakla olmaz. kaynakların tamamı internet kaynağı olursa
+[01:48:22] Hoca: HTTPS ile olmaz. artık makale okumanın kitap okumanın kitap bölümü okumanın ve bunları kaynak olarak göstermenin zamanıdır. doktoradayız artık. doktor ünvanı alacağız.
+[01:48:36] Hoca: Bunun en güzel yolu konu başlığınızla ilgili anahtar kelimeleri çıkarıp google skolor'a yazabilirsiniz. google skolor'a yazdığınızda orada sizin karşınıza birçok kaynak çıkar.
+[01:48:51] Hoca: O kaynakları doğrudan edinebilirsiniz. indirebilirsiniz pDF olarak ve oradan yararlanabilirsiniz. hocam
+[01:48:58] Hoca: ben bir makaleyi
+[01:49:00] Hoca: PDF olarak indirdim hocam.
+[01:49:03] Hoca: Bir paragraf almak istiyorum o makaleden. az önceki örnekte olduğu gibi makaleyi yazan kişi o paragrafta
+[01:49:13] Hoca: kendi bir tane
+[01:49:14] Hoca: bile cümlesi yok.
+[01:49:15] Hoca: Bütün cümleleri başkasından almış.
+[01:49:18] Hoca: Ben o makaleyi
+[01:49:19] Hoca: yazan kişinin ismini mi yazacağım bu paragrafta yoksa onun aldığı kişilerin ismini mi yazacağım?
+[01:49:30] Hoca: Onu da onu da yazmamız gerekiyor arkadaşlar.
+[01:49:34] Hoca: Yani o paragrafı
+[01:49:35] Hoca: aldık yazar onlardan yararlanmış ben de yazardan yararlandım.
+[01:49:41] Hoca: Bakın az önceki
+[01:49:42] Hoca: Maslow örneğinde olduğu gibi maslow'un cümlesini başka biri almış çalışmış 1982 senesinde çalışmış.
+[01:49:51] Hoca: yazar onu almış
+[01:49:52] Hoca: arkadaşlar hem Maslow'a değinmiş hem de maslow'un cümlesini kullanan kişiye değinmiş. bunlar ders açısından bir etki ihlal olmayabilir.
+[01:50:06] Hoca: Ben sizlere güvendiğim için öğrencilerime bugüne kadar hiç tornit'in ve ıdenticate'e ödevleri sokmadım. bunu yapan hocalarınız güvenmiyor size demek istemiyorum. lütfen yanlış anlaşılmasın. hani
+[01:50:19] Hoca: ben sadece bilimsel araştırma nasıl yapılır akademik bir yazı nasıl yazılır onu öğretmeye çalışıyorum. bundan dolayı
+[01:50:30] Hoca: zaten 10 sayfalık
+[01:50:31] Hoca: yazıda baktığım zaman ben artık bazı şeyleri görüp anlayabiliyorum şahsen.
+[01:50:39] Hoca: Bundan dolayı arkadaşlarım kaynakça göstermekten atıf göstermekten kesinlikle korkmayın. hocam
+[01:50:46] Hoca: bir cümlem bile
+[01:50:47] Hoca: olmayacak mı çalışmada? olsun. ama mesela birinin çalışmasından bir paragraf okuduysanız
+[01:50:54] Hoca: ve o size
+[01:50:55] Hoca: bir fikir verdiyse o paragrafı alıp yapıştırmasanız bile o paragrafı kim yazdıysa ona atıf yapmanız gerekiyor. yani akademik etik akademik perspektif
+[01:51:09] Hoca: bu seviyede artık bunu gerektiriyor değerli arkadaşlarım. benim genel itibariyle anlatacaklarım bunlar.
+[01:51:20] Hoca: Sorusu olan varsa son dersimiz artık sınavdan önce memnuniyetle cevaplamak isterim arkadaşlarım.
+[01:51:32] Gulam Mammadov: Sorum vardı da benim. Şöyle anladığım kadarıyla özet, abstrak, dahil. Sadece bu ikisi. 10 sayfa yapacağız değil mi? Başka dahil olan bir şey yok. Sonuçla dahil. Tamam. Tamam. Anladım hocam. Teşekkür ederim.
+[01:51:33] Hoca: buyurun buyurun evet özetle sonuç 10 sayfa
+[01:51:46] Hoca: sonuçta dahil evet
+[01:51:49] Hoca: bilgi içeren bölümler
+[01:51:53] Hoca: 10 sayfa olacak.
+[01:51:55] Hoca: Rica ederim başka sorusu olan bir arkadaşımızın daha sorusu vardı sanki.
+[01:52:05] Farid Ahmadli: Sesim geliyor mu hocam? Evet. Demek istediğimiz gibi bir paperda yazar diğer bir kişiye, mesela bir kişisine atıf yapmış ama biz onu almak istiyoruz. Ben bunu kendi makalemde böyle yaptım. Bir kişisinden aktaran A gibi. Böyle uygun mudur hocam?
+[01:52:06] Hoca: Ferit
+[01:52:19] Hoca: kesinlikle yani şöyle ferit onu yazan insanı
+[01:52:32] Hoca: onurlandırıyorsunuz. bilgi paylaştıkça çoğalır ya
+[01:52:35] Hoca: hani biz de bazı şeyleri boşuna yapmamış oluyoruz. mesela benim birçok makalem var haftada bir kere google scholar'ı girerim oradaki profilime
+[01:52:49] Hoca: kontrol edelim mesela. yani işte makaleler mi
+[01:52:52] Hoca: atıf yapılmış mı?
+[01:52:54] Hoca: Orada şeye bakarım bu bilim insanlarının atıf sayıları yapmış olduğu çalışma sayısı ve çalışmaların niteliği kadar akademik çalışma yapan insanların
+[01:53:07] Hoca: atıf alması da
+[01:53:08] Hoca: onun akademik performansını akademik perspektifini kaliteyi gösteren bir unsur olduğundan dolayı akademik camiada atıf çok önemli arkadaşlar. hatta bazı kişiler
+[01:53:22] Hoca: yanlış yollara sapan bazı insanlar tüm dünyada var. mesela atıf satın alabildiğiniz şeyler var şu dünyada. nasıl oluyor onu bilmiyorum. parayı atırıyorsunuz.
+[01:53:34] Hoca: 100 atıf satın
+[01:53:35] Hoca: alıyorsunuz. diyorsunuz ki
+[01:53:38] Hoca: şu şu şu şu şu
+[01:53:38] Hoca: çalışma mı? atıf yap.
+[01:53:40] Hoca: Onlar o çalışmaya
+[01:53:42] Hoca: atıf yapıyor falan
+[01:53:43] Hoca: böyle. makale yazanlar parayla
+[01:53:45] Hoca: parayla tez yazanlar.
+[01:53:47] Hoca: Bu yollara arkadaşlar kesinlikle işte
+[01:53:51] Hoca: tez yazım firmaları
+[01:53:52] Hoca: reklamı düşüyor falan. aman arkadaşlar
+[01:53:56] Hoca: bu kadar teknolojik
+[01:53:57] Hoca: imkan var.
+[01:53:58] Hoca: İnanın her şeye
+[01:53:59] Hoca: ulaşmak o kadar kolay ki
+[01:54:01] Hoca: artık günümüzde.
+[01:54:03] Hoca: Ne olur teknolojiyi
+[01:54:04] Hoca: kullanın. bizlere sorun. 7-24.
+[01:54:06] Hoca: Yani 14 hafta
+[01:54:08] Hoca: bittikten sonra bizim ilişkimiz bitmeyecek sizlerle. işlerinizle ilgili soru sorabilirsiniz. başka derslerinizle ilgili soru sorabilirsiniz. başta pazarlama olmak üzere test sürecinizde
+[01:54:21] Hoca: soru sorabilirsiniz. yeterliğe girmeden önce soru sorabilirsiniz.
+[01:54:27] Hoca: Mesela yüksek lisansla dönem projesinde yer alamıyorum. testsiz programlarda dönem projesinde yer alamıyoruz. çünkü orada okulda tam zamanı çalışma şartı var ama yüksek lisans
+[01:54:40] Hoca: ve doktora tezlerinde tez danışmanı olabiliyoruz. yani üniversitemizden bir kadrolu arkadaşım tez danışmanınız olarak atanabiliyor.
+[01:54:54] Hoca: Yasal olarak
+[01:54:55] Hoca: mesela ben de
+[01:54:57] Hoca: eş danışman olabiliyorum.
+[01:55:01] Hoca: Bu şekilde bir şey isterseniz memnuniyetle yine yardımcı olmak isterim. pazarlama çalışacak arkadaşlar pazarlama akademisyeni olmam hasebiyle daha fazla faydalı olabilirim.
+[01:55:16] Hoca: 11 yıldır hacimli şirketlerde genel müdürlük yapıyorum.
+[01:55:22] Hoca: İşlerinizle ilgili vesaire sorularınız olabilir. yani hocanız her zaman bir telefon uzakta dilediğiniz zaman bana ulaşabilirsiniz değerli arkadaşlarım. başka sorusu sorusu olan var var mı?
+[01:55:38] Hoca: Salı çarşamba gibi yoklamaları son kez güncelleyeceğim. ondan sonra ara sınava gireceğiz arkadaşlar.
+[01:55:49] Hoca: Hani bu zamana kadar hiç derse girmemiş olan arkadaşlar var. O arkadaşlar için buradan son uyarımı da yapmış olayım. hepinize iyi akşamlar alıyorum.
+[01:56:00] Hoca: Ara sınavdan sonraki hafta görüşürüz. bir durum olursa whatsapp grubundan bilgilendiririm. üniversitemizin uzaktan eğitim sisteminden sizleri bilgilendiririm arkadaşlar. hepiniz kendinize çok iyi bakın.
+[01:56:14] Hoca: Hayırlı akşamlar.

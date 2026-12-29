@@ -1,0 +1,973 @@
+[00:19:00] Hoca: Merhaba arkadaşlar. Farid merhaba. Teşekkür ederim. Sağ olun. Sizler nasılsınız? İyi misiniz? Allah kolaylık versin. Nasıl gidiyor? Ödev. Süper. Var mı takıldığın yer?
+[00:19:11] Farid Ahmadli: Merhaba, nasılsınız?
+[00:19:16] Farid Ahmadli: Çok sağ olun, iyi olun her zaman.
+[00:19:22] Farid Ahmadli: İyi gidiyor hocam, bitirmek üzereyim.
+[00:19:28] Farid Ahmadli: Hayır, yani büyük bir kısmını bitirdim. Sonuçlar kaldı, olarda tamamlayıp atacağım.
+[00:19:30] Hoca: Süper. Kolay gelsin.
+[00:19:37] Farid Ahmadli: Çok sağ olun hocam.
+[00:19:39] Hoca: Şöyle.
+[00:19:40] Farid Ahmadli: Hocam, bir sınav çarptım.
+[00:19:42] Farid Ahmadli: Ödevi içerisinde bende konu Native Advertising'ti.
+[00:19:46] Farid Ahmadli: Onun için bazı görseller kullandım.
+[00:19:49] Farid Ahmadli: Kanıtlamak için, açıklamak için doğrusu.
+[00:19:52] Farid Ahmadli: Uygun mudur böyle yapmak?
+[00:19:53] Hoca: Uygun. Uygun tabii. Görsellerin nereden aldığını kaynak olarak gösterirsen problem yok.
+[00:19:57] Farid Ahmadli: Kaynaklar?
+[00:19:59] Farid Ahmadli: Evet, var hepsi.
+[00:20:00] Hoca: Tabii tabii. Görselin altına atıf yaparsın. Nereden aldıysan. Kaynakça bölümünde de internetten aldıysan eğer internet kaynağı olarak geçersin. Hiçbir problem olmaz.
+[00:20:05] Farid Ahmadli: Tamamdır, çok sağ olun.
+[00:20:15] Hoca: İlk haftalarımız şu an ekranda gördüğümüz gibi geçti. Konularımızı anlatmaya devam ediyoruz değerli arkadaşlar. Geçen hafta dersimiz olmadı.
+[00:20:31] Hoca: 29 Ekim olduğundan dolayı dersimizde 28 Ekim'e denk geldiğinden bir gün öncesinde de olsa şey olmadı. Yani derslere ara verildi. Bundan dolayı bugün 4 Kasım itibariyle dersimizi yapıyor olacağız.
+[00:20:52] Hoca: Ama iki gün sonra cuma günü 6. hafta dersimizin yani geçen haftaki dersimizin telafisini yapacağız. Ve sonraki hafta çarşamba yani 11 Kasım'da ara sınavımız yapılacak.
+[00:21:10] Hoca: Bugün yine konu anlatımıyla devam edeceğim ben. Cuma günkü dersimizde tekrardan artık ödeve çok az kaldığı için ödevle ilgili sizlere hatırlatmalar yapacağım ki hafta sonu biraz daha detaylı bakabilme imkanınız olsun diye.
+[00:21:30] Hoca: An itibariyle sınıf mevcudumuz 42 kişi. Sonradan katılan 2 arkadaşımız oldu. Bundan dolayı da sunum tarihlerimizde ufak bir değişme olmuştu. Bu değişmeyi sizlerle hem uzaktan eğitim sistemimiz üzerinden hem de WhatsApp grubumuzda olan arkadaşlarımızla paylaştım.
+[00:21:52] Hoca: Böyle olunca daha dengeli bir dağılım oldu. 6 haftamız kalıyor ara sınavdan sonra ve sizler sunmaya başlıyorsunuz ara sınavdan sonra.
+[00:22:06] Hoca: Böylelikle ara sınavdan sonrası için her haftaya 7 arkadaşımız denk düştü. Bu dengeli bir dağılım oldu.
+[00:22:16] Hoca: Fakat yoklamalara baktığımda derse katılmayan arkadaşlarım var. Kuvvetle muhtemel ara sınavda bazı arkadaşlarımızın dersi bırakma ihtimali olabilir.
+[00:22:29] Hoca: Ya da devam problemi olan arkadaşlarımız ara sınavdan itibaren devamsızlıktan kalabilir.
+[00:22:35] Hoca: Bundan dolayı arkadaşlarım ara sınavdan sonra hemen sonra duruma bir bakacağım ve ona göre bu tarihler dersi bırakan arkadaşlarımın durumuna göre haftaları dengelemek için bazı haftalarda değişiklik olabilir.
+[00:22:55] Hoca: Bu değişiklik de şöyle olur. Tutup da mesela 9. hafta anlatacak arkadaşımız 14. haftaya, 13. hafta anlatacak arkadaşımız 11. haftaya gelmez.
+[00:23:06] Hoca: Genellikle şu şekilde yapıyorum. 9. haftadan eksilme oldu. 10. haftayı 9'a kaydırıyorum. 11. haftayı 10'a kaydırıyorum. 12. haftayı 11'e kaydırıyorum.
+[00:23:17] Hoca: Bu şekilde haftaları dengelemeye çalışıyorum. Sunum yapacak arkadaşlarımızın sayısı açısından arkadaşlar.
+[00:23:28] Hoca: Hepimizin isimleri burada var. Toplam 42 tane isim var.
+[00:23:34] Hoca: Haftaya, çarşamba gününde inşallah ara sınavımız var.
+[00:23:38] Hoca: Bugünkü dersimizden sonra tekrar hatırlatmak isterim.
+[00:23:41] Hoca: Bu cuma günü saat 19'da geçen haftanın telafi dersini de yapıyor olacağız ve böylelikle 7 haftalık dersimizi ara sınavdan önce tamamlamış olacağız değerli arkadaşlarım.
+[00:23:56] Hoca: Sınav tarihleri netleşti.
+[00:23:58] Hoca: Üniversitemiz netleştirdi.
+[00:23:59] Hoca: Önümüzdeki hafta olması kesin.
+[00:24:02] Hoca: Ben zaten dersten sonra, yarın olabilir, sisteminizde görüyor olursunuz.
+[00:24:09] Hoca: Önümüzdeki hafta için ara sınavı tanımlamış olacağım.
+[00:24:14] Hoca: Cuma günü anlatacağım ama yine de söyleyeyim.
+[00:24:17] Hoca: Ara sınav böyle her ne kadar kısa süreli ödev yükleyip çıkacağımız bir durum olsa da işiniz olması dolayısıyla ben burada size bir günlük bir opsiyon vereceğim.
+[00:24:31] Hoca: Yani 11.11.2026 çarşamba günü saat 19'da yükleme süresi başlar.
+[00:24:39] Hoca: Bir sonraki gün 12.11.2026.
+[00:24:43] Hoca: Yani perşembe günü akşam 7'ye kadar yükleme süreniz olur değerli arkadaşlarım.
+[00:24:49] Hoca: Bu şekilde size bir kolaylık sağlamaya çalışayım.
+[00:24:54] Hoca: Çünkü şimdi bir saatlik bir yükleme süresi veriliyor.
+[00:25:01] Hoca: O süreyi kaçınca arkadaşlar mağduriyet yaşamıyor.
+[00:25:04] Hoca: Hiç böyle bir şeye gerek yok.
+[00:25:05] Hoca: En nihayetinde canlı yapılan bir sınav değil zaten.
+[00:25:09] Hoca: Ödev okuyacağız sonuçta.
+[00:25:11] Hoca: Sorusu olan arkadaşım vardır.
+[00:25:14] Hoca: Farid Gambarov.
+[00:25:16] Farid Gambarov: Evet hocam merhaba. Hocam kusura bakmayın da bir soru soracaktım ben. Bu ara sınav tarihinde yani 11 Kasım'da yüklememiz gereken ödevi biz OBS sistemimiz üzerinden mi yapacağız yoksa K-165'ten?
+[00:25:18] Hoca: Merhabalar.
+[00:25:21] Hoca: Estağfurullah.
+[00:25:29] Hoca: Yok.
+[00:25:30] Hoca: Şu anki sistem üzerinden yapacaksınız.
+[00:25:32] Hoca: Uzaktan eğitim sistemi üzerinden.
+[00:25:35] Hoca: Tıpkı ders gibi bir link göreceksiniz.
+[00:25:38] Hoca: Ara sınav yazacak.
+[00:25:39] Farid Gambarov: Evet.
+[00:25:40] Hoca: Bütünleşik Pazarlama İletişimi ara sınav yazacak.
+[00:25:43] Hoca: Ona tıklayacaksınız.
+[00:25:44] Hoca: Tıkladığınızda zaten ben ödev yükleme şeklinde dizayn ediyorum.
+[00:25:46] Farid Gambarov: Anladım hocam. Teşekkür ederim.
+[00:25:49] Hoca: Ödev yükle seçeneği göreceksiniz.
+[00:25:53] Hoca: O seçeneğe gireceksiniz.
+[00:25:55] Hoca: Word formatındaki ödevinizi yükleyeceksiniz.
+[00:25:58] Hoca: Tamamlaya basıp çıkacaksınız.
+[00:26:00] Hoca: Bu kadar.
+[00:26:03] Hoca: Yani vizede de final, ara sınavda da finalde de OBS ile hiç işimiz yok.
+[00:26:07] Hoca: Bütün işimiz bu sistem üzerinden gidecek.
+[00:26:11] Hoca: Bunu sorduğumda iyi oldu Ferit.
+[00:26:14] Hoca: Tabii sizlerden ricam özellikle sonradan derse kaydolan arkadaşlarım.
+[00:26:19] Hoca: Derste devam zorunluluğu var.
+[00:26:22] Hoca: Bundan dolayı geçmiş haftalarla ilgili izlemediğiniz dersleri arşiv kaydından mutlaka takip etmeniz gerekiyor.
+[00:26:29] Hoca: Takip etmezseniz eğer OBS'de o günler yok görülüyor ve ara sınavda giremiyorsunuz.
+[00:26:38] Hoca: Dersten kalıyorsunuz.
+[00:26:40] Hoca: Dört dersti galiba.
+[00:26:43] Hoca: Beşinci derste dört derse kadar idare ediyor sistem.
+[00:26:48] Hoca: Beşinci derste girilmeyince devamsızlıktan kalma durumu söz konusu oluyor.
+[00:26:54] Hoca: Bunun için de bir kolaylık sağlayacağım.
+[00:26:56] Hoca: Her ne kadar cuma tekrar üsul edilen geçecek olsam da.
+[00:27:00] Hoca: Ben bilerek yoklama konusunda da biraz esneklik sağlıyorum.
+[00:27:06] Hoca: Ayın 10'una kadar yoklamalara bakmıyorum.
+[00:27:11] Hoca: Yani siz mesela girip ilk üç haftayı izleyememişsinizdir.
+[00:27:15] Hoca: Sonradan izlemişsinizdir ama ben ilk üç hafta sizi yok yazmışımdır.
+[00:27:21] Hoca: Şu an hala OBS'ye girdiğinizde o ilk üç haftada siz yok yazılmış görünüyorsunuzdur.
+[00:27:27] Hoca: Bunu dert etmeyin.
+[00:27:28] Hoca: Ben zaten bir gün öncesinde kim girmiş kim girmemiş onlara bakıp hafta hafta yoklamaları düzelteceğim.
+[00:27:37] Hoca: Sorun olan arkadaşlarımla ilgili de hem WhatsApp grubundan hem de uzaktan eğitim sistemi üzerinden duyuru yaparım.
+[00:27:44] Hoca: O arkadaşlara son kez uyarımı yapmış olur mu arkadaşlar?
+[00:27:51] Hoca: Ara sınavımızdan sonra da zaten sunumlarımız başlıyor.
+[00:27:56] Hoca: Cuma günde zaten dersimiz var.
+[00:27:58] Hoca: Bu cuma günkü dersimizde de yine konu anlatımının yanında derste ara sınavla ilgili bir bölüm ayıracağım.
+[00:28:08] Hoca: Ve tekrardan atıf nasıl yapılır gerek tez üzerinden gerekse dikkat etmemiz noktalarla ilgili gereken noktalarla ilgili sizlere bilgi veriyor olacağım arkadaşlar.
+[00:28:21] Hoca: Müsaadenizle konuya başlamak istiyorum.
+[00:28:25] Hoca: Şimdi bugün aslında dersimiz bir hafta kaymış şekilde ilerliyor.
+[00:28:33] Hoca: Çünkü konularımız detaylı olduğundan ve önemli olduğundan yetişmiyor.
+[00:28:39] Hoca: Biraz da gerçek vaka analizlerine fazlaca yer verdiğimizden dolayı keyifli oluyor.
+[00:28:44] Hoca: Ama biraz sarkma oluyor dersimizde.
+[00:28:47] Hoca: Bu da çok sorun değil.
+[00:28:49] Hoca: Çünkü herhalde de akademik takvime göre gidiyoruz ve bunları yetiştireceğiz arkadaşlar.
+[00:28:59] Hoca: Şimdi bugün pazarlama karmasından pazarlama karması biliyorsunuz 4P var.
+[00:29:06] Hoca: Daha önceki almış olduğunuz derslerden mutlaka biliyorsunuzdur.
+[00:29:11] Hoca: 4P'de promotion diye bir başlık vardı tutundurma.
+[00:29:17] Hoca: İşte pazarlamanın içerisinde bugün bütünleşik pazarlamayla iletişim ile satış tutundurma arasındaki ilişkiye biraz bakacağız.
+[00:29:27] Hoca: Sonra da doğrudan pazarlamayla olan ilişkiye değineceğiz arkadaşlar.
+[00:29:33] Hoca: Şimdi kavramsal çerçeveye bakacağız.
+[00:29:36] Hoca: Burada tanıma, tarihsel gelişim ve bütünleşik pazarlamayla iletişimi içerisindeki role değineceğiz.
+[00:29:45] Hoca: Amaçlar ve hedef gruplarla ilgili konuşacağız.
+[00:29:49] Hoca: Burada tüketiciler, aracılık faaliyetinde bulunanlar ve satış gücüne yönelik amaçlara değineceğiz.
+[00:29:58] Hoca: İşte bu satış tutundurma işi nasıl yapılıyor?
+[00:30:01] Hoca: Hangi şekilde yapılıyor?
+[00:30:03] Hoca: Hangi araçlar ve teknikler kullanılıyor?
+[00:30:06] Hoca: İşte kuponlar aracılığıyla mı yapılıyor?
+[00:30:09] Hoca: Numune mi dağıtılıyor ücretsiz?
+[00:30:11] Hoca: Sadakat kartı uygulaması mı var?
+[00:30:13] Hoca: Yarışmalar mı?
+[00:30:15] Hoca: Ne şekilde yapılıyor?
+[00:30:16] Hoca: Buna bir göz atacağız ve son olarak da satış tutundurma tarafıyla ilgili planlama ve değerlendirme de bu program ne şekilde tasarlanıyor?
+[00:30:27] Hoca: Nasıl uygulanıyor?
+[00:30:28] Hoca: Ve etkinliğin ölçümü ne şekilde gerçekleştiriliyor?
+[00:30:33] Hoca: Bu konu başlıklarına akma şansımız olacak.
+[00:30:36] Hoca: İnşallah yetiştiği süre içerisinde.
+[00:30:40] Hoca: Satış tutundurma nedir?
+[00:30:41] Hoca: Oturma nedir?
+[00:30:42] Hoca: Önce tanımıyla başlayalım.
+[00:30:45] Hoca: Bu tanım için Amerikan Pazarlama Derneği'nin güzel bir tanımı var.
+[00:30:52] Hoca: Biraz da böyle sade ve şık bir tanım.
+[00:30:54] Hoca: Bu arada pazarlama çalışmak isteyenler doktora tezinde Amerika Pazarlama Derneği AMA'nın internet sitesini takip edebilirler arkadaşlar.
+[00:31:06] Hoca: Burada bazen ara ara ücretsiz, uygun bütçeli ekonomik eğitimler yer alıyor ve çok güzel bültenler var.
+[00:31:17] Hoca: Bakıldığında bir dernek böyle bir bilim insanı gibi literatüre çok ciddi şekilde katkı sunuyor.
+[00:31:25] Hoca: Biz pazarlamacılar açısından dünyadaki bir çatı örgütü gibi Amerikan Pazarlama Derneği AMA yazarsanız zaten Google'da çıkacaktır karşınıza arkadaşlarım.
+[00:31:38] Hoca: Şimdi bunlar satış tutundurmaya, sales promotion diyorlar ve şöyle tanımlıyorlar.
+[00:31:47] Hoca: Tutundurma içerisinde komponentler var.
+[00:31:53] Hoca: İşte kişisel satış bunlardan bir tanesi, reklam bunlardan bir tanesi, halkla ilişkiler bunlardan bir tanesi.
+[00:31:59] Hoca: İşte Amerikan Pazarlama Derneği şunu söylüyor.
+[00:32:04] Hoca: Pazarlama karması 4P'nin içerisindeki diyor promotion yani tutundurmanın içinde diyor.
+[00:32:11] Hoca: Yer alan kişisel satış, reklam, halkla ilişkiler gibi komponentlerin tamamının dışında kalan tüketicilerin yani ihtiyaç sahiplerinin davranışlarını etkileyerek
+[00:32:24] Hoca: satın alma kararlarını, satın alma kararı vermelerini kısa vadede, bu çok önemli, kısa vadede teşvik eden, onları motive eden tüm pazarlama faaliyetleri şeklinde güzel bir tanım yapıyor.
+[00:32:39] Hoca: Buradan satış tutundurmanın stratejik pazarlamayla ilgili olan taraftan değil, yani orta ve uzun vadeli değil, daha çok operasyonel bir faaliyet olduğunu gözlemliyoruz değerli arkadaşlarım.
+[00:32:55] Hoca: Bunu da nereden anlıyoruz?
+[00:32:57] Hoca: Kısa vadeli ve hemen harekete geçilmesiyle ilgili olduğundan anlıyoruz arkadaşlar.
+[00:33:04] Hoca: Anlık takip gerektiren ve anlık şekilde harekete geçilmesini gerekli kılan bir uygulama, bir tutundurma çalışması pazarlamanın içerisinde.
+[00:33:17] Hoca: Örnek vermek gerekirse işte hediye kuponu veya indirim kuponu.
+[00:33:22] Hoca: Kuponu bugün kullan, indirimi bu haftaya kala, hediyeyi şimdi kazan tarzında söylemler görüyorsanız bir markete gittiğinizde
+[00:33:30] Hoca: ya da bir internet sitesine girdiğinizde bilin ki burada bir tüketici olarak size satış tutundurma faaliyeti yapılıyor arkadaşlar.
+[00:33:44] Hoca: Bu şekilde satış tutundurmaya bir giriş yapmış olalım.
+[00:33:48] Hoca: Çeşitli özellikleri var.
+[00:33:51] Hoca: Tüm pazarlama karması, bütünleşik pazarlama iletişimi unsurları gibi.
+[00:33:57] Hoca: Bir satış tutundurmanın da kendine özgü temel bazı özellikleri var.
+[00:34:02] Hoca: Bunlardan ilki az önce de ifade etmiş olduğumuz kısa vadeli etki.
+[00:34:09] Hoca: Bir diğeri somut teşvik.
+[00:34:13] Hoca: Bir diğeri ise davranışsal yönlendirme şeklinde arkadaşlar.
+[00:34:20] Hoca: Kısa vadeli etkiyi az önce de ifade etmiştim.
+[00:34:24] Hoca: Belirli bir süreyle sınırlı olan teklifler sunulması.
+[00:34:27] Hoca: Yani bugün gece saat 24'e kadar, 3 al 2 öde mesela bu tarz bir söylem.
+[00:34:37] Hoca: Somut teşvik özelliği var burada.
+[00:34:40] Hoca: İşte fiyat indirimi yapılması, bedava ürün dağıtılması, hediye puanı yüklenmesi gibi.
+[00:34:49] Hoca: Elle tutulur, gözle görülür çeşitli değer çıktıları var.
+[00:34:54] Hoca: Bu da satış tutundurmanın bir diğer temel özelliği diyebiliriz arkadaşlar.
+[00:34:59] Hoca: Yani doğrudan bir kazanım vadediyorum insanlara.
+[00:35:04] Hoca: Yani cebinize para gireceğimden bahseden ve soyut uygulamalar da yapsa somut bir şekilde sizi kazandıracakmış şekilde gösteren süreci bir tutundurma faaliyeti, pazarlama faaliyeti işletiliyor.
+[00:35:22] Hoca: Bir diğeri davranışsal yönlendirme.
+[00:35:26] Hoca: Burada da farkındalık yaratarak tutum ve davranışlarınıza yönelik olan ve bunları değiştirmeye yönelik olan bir sizi ürünü satın almaya teşvik eden,
+[00:35:40] Hoca: ürünü denemeye teşvik eden, mağazayı ziyaret ettirmek isteyen, size tadım yaptırmak isteyen, tester koklatmak isteyen bir davranışsal yönlendirme süreci var.
+[00:35:53] Hoca: İşte bugün bir teknoloji mağazasına gittiğimizde ne yapıyor?
+[00:35:57] Hoca: Biz erkeklere yönelik çok kaliteli bir tane araba yarışı oyunu açık.
+[00:36:04] Hoca: Size kabin yapmışlar, direksiyon, vites, gaz, fren kendinizi birden bir yarış arabasının içerisinde buluyorsunuz işte.
+[00:36:13] Hoca: Burada ne yapılıyor arkadaşlarım?
+[00:36:15] Hoca: O ürünün satışı ile ilgili bir kampanya var ve o ürün orada öne çıkarılıyor arkadaşlar.
+[00:36:22] Hoca: Tıpkı sosyal medyada sponsorlu yapılan öne çıkarma çalışmaları gibi nedir?
+[00:36:29] Hoca: Belki belli bir süre verirler işte sosyal medyada, orada bir kod verirler, bu kodu kullananlara işte %30 indirim çükürmü tarafından yapılacaklar şeklinde influenzerler.
+[00:36:40] Hoca: Sürekli olarak faaliyetteler arkadaşlar.
+[00:36:44] Hoca: Satış tutundurmanın tarihsel gelişimine biraz bakalım.
+[00:36:51] Hoca: Satış tutundurmanın 20. yüzyılın ortasına kadar pazarlama karması elemanları içerisinde biraz geride kaldığını biliyoruz.
+[00:37:02] Hoca: Fakat 70'li yıllardan itibaren arkadaşlar hızlı bir ivme yakaladı ve reklam bütçelerine daha fazla pay ayrılmasıyla şirketlerin yönetimleri tarafından
+[00:37:16] Hoca: günümüz itibariyle oldukça verimli, oldukça iyi bir noktaya geldi.
+[00:37:24] Hoca: Burada 1960'larda satış tutundurmanın reklam olarak daha fazla görebilmekteyiz.
+[00:37:34] Hoca: İşte reklamlar burada baskın, satış tutundurma biraz daha reklam'a destek olarak yer alıyor.
+[00:37:44] Hoca: İkinci sırada 1970'lere gelindiğinde stagflasyon dönemi var.
+[00:37:50] Hoca: Burada stagflasyonla kastımız enflasyonla birlikte yüksek oranda işsizliğin topluma hakim olması,
+[00:38:03] Hoca: aynı zamanda da çok durgun bir ekonomi olmasından bahsediyoruz.
+[00:38:11] Hoca: Yani stagflasyonun 3 özelliği var.
+[00:38:13] Hoca: Enflasyonun yüksek olması gerekiyor, ekonominin oldukça durgun olması gerekiyor ve işsizlik rakamlarının çok yüksek olması gerekiyor.
+[00:38:23] Hoca: İşte böyle bir dönemde fiyat hassasiyeti ciddi şekilde artıyor, insanların alım gücü ciddi şekilde azalıyor.
+[00:38:33] Hoca: Ne oluyor? Burada hediye kuponlarıyla ilgili talep artıyor ciddi şekilde.
+[00:38:41] Hoca: 1980'lere gelindiğinde perakende gücü yükseliyor, marka, mağaza markaları ve raf savaşları başlıyor.
+[00:38:51] Hoca: 1980'li yıllarda.
+[00:38:55] Hoca: 90'lara geldiğimizde biraz daha iş sadakat, sadık müşteri yaratma süreçlerine evriliyor ve sadakat programları yaygınlaşıyor.
+[00:39:06] Hoca: Burada veri odaklanan çalışmalar gelişiyor.
+[00:39:11] Hoca: Yani müşterilerden bilgilerini alarak onlara işte çeşitli sadakat programları ve kampanyalar dahilinde müşterilere ulaşma, onları satın almaya teşvik etme ve bir şeyler tanıtma yönünde hızlı bir ivmelendirme var.
+[00:39:30] Hoca: Artık 2000'ler itibariyle ve günümüze kadar gelinen noktada ise dijital kuponlar, mobil uygulamalar, kişiselleştirilmiş promosyonlar, elektronik posta pazarlaması gibi çok farklı bütünleşik kanaldan tutarlı çeşitli mesajlarla satış tutundurma faaliyeti firmalar tarafından yapılmaya çalışılıyor değerli arkadaşlarım.
+[00:39:59] Hoca: satış tutundurma neden bu kadar büyüdü?
+[00:40:04] Hoca: Neden 1970'ler itibariyle ciddi bir ivme kazandı?
+[00:40:09] Hoca: Tabii bunun arkasında bazı sebepler var.
+[00:40:13] Hoca: Sebepleri iki gruba ayıracak olursak bunlardan bir tanesi pazar tarafıyla ilgili nedenler, diğer bir tarafı ise yapısal yani endüstriyel sebepler arkadaşlar.
+[00:40:26] Hoca: Pazar tarafıyla ilgili nedenlere bakıldığında artan rekabet ortamını ve ürünlerin birbirine benzemeye başlamasını görmekteyiz.
+[00:40:36] Hoca: Aynı zamanda fiyat duyarlılığının yükseldiği bir dönem olduğundan bahsetmiştik.
+[00:40:44] Hoca: Tüketici güveni artık reklama karşı azalmaya başladı.
+[00:40:48] Hoca: Çünkü çok fazla reklamla insanlar artık boğulmaya başladılar arkadaşlar.
+[00:40:54] Hoca: Bundan dolayı kitleye yönelik olan reklamlardan ziyade insanlar kendine yönelik yapılmış olan tanıtım faaliyetlerini ve tutundurma faaliyetlerini tercih eder bir noktaya geldi.
+[00:41:06] Hoca: Marka sadakatinin zayıflaması tabi böyle insanlar reklama boğulunca tüketiciler arkadaşlar sürekli bana reklam yaptıklarına göre bunların ciddi satış kaybısı var.
+[00:41:22] Hoca: Yani bunu yanlış dinlemeden ürünleri kaliteli olsun ya da kalitesiz olsun bana burada bir şeyler satmaya çalışıyorlar diyerek tabi ki sadakat de o dönem zayıflamıştı.
+[00:41:37] Hoca: Endüstriyel nedenlere geldiğimizde ise Walmart gibi o dönemin işte Carrefour şimdi küçüldü bayağı.
+[00:41:44] Hoca: Carrefour gibi perakende devleri süpermarket devleri tarafından artan pazarlık gücü nasıl artıyor?
+[00:41:54] Hoca: Bir ürün çektikleri zaman arkadaşlar adamların 2000 tane marketi var.
+[00:42:01] Hoca: Ürün aldıkları zaman bu şekilde ürün çektiklerinden dolayı arkadaşlar burada fiyat konusunda uygun alıyorlar ürünü ve satarken de
+[00:42:13] Hoca: kar koymalarına rağmen daha düşük tutar da mal çeken firmalara göre fiyat avantajları oluyor arkadaşlar.
+[00:42:23] Hoca: Tarama teknolojileri sayesinde veri zenginliği var.
+[00:42:26] Hoca: Burada gerek RFID kodlarının kullanılarak çiftlerin kullanılarak ürünlerin stoğa alınması ve stoktan çıkma sürelerinin insandan bağımsız bir şekilde yapılmaya başlanması.
+[00:42:42] Hoca: gerek tüketicilerle ilgili yapılan bilgi yönetimi sonrasında ciddi bir veri zenginliği ve o dönemden itibaren bir veri madenciliği,
+[00:42:55] Hoca: büyük veri kullanımı başlıyor.
+[00:43:00] Hoca: Endüstri 4.0 sürecinden önce de olsa Endüstri 3.0 sürecinde bu büyük veri ve veri madenciliği yavaş yavaş temellerini atmaya başlıyor.
+[00:43:12] Hoca: 10.0 sürecinde Walmart gibi dünya devleri tarafından çünkü bu işe ciddi şekilde kafa yoruyorlar.
+[00:43:20] Hoca: Kısa vadeli finansal baskılar ve satış hedefleri var.
+[00:43:24] Hoca: sektörlerde ciddi şekilde kotalar var arkadaşlar.
+[00:43:28] Hoca: Bu kotayı tutturmak için insanlar satış yapmak zorunda.
+[00:43:34] Hoca: Reklamlarla bunaltmadan ne şekilde bu satışı yapabiliriz?
+[00:43:37] Hoca: İşte kişiye özel promosyonel faaliyetlerle diyorlar ve gaza basıyorlar.
+[00:43:44] Hoca: Bir yandan da günümüz artık gelindiğinde 2000'lerden sonra dijital kanalların kullanımı ciddi şekilde artıyor ve ölçülebilirlik avantajı.
+[00:43:56] Hoca: Her dersimizde söylüyoruz ölçemediğimiz şeyi yönetemeyiz.
+[00:44:03] Hoca: Yani herhangi bir kampanya yaptığımızda örnek vermek gerekirse meta, Instagram ya da Facebook'tan bir kampanya yaptığınızda bu kampanyanın sonuçlarında kaç kişi kaç takipçi yapmış, ne kadarlık bir etkileşim olmuş bu tarz şeyleri, verileri görebiliyorsunuz ve ölçebiliyorsunuz kampanyanızın ve tutundurma faaliyetinizin.
+[00:44:30] Hoca: işlevsel olup olmadığını bu şekilde görebiliyorsunuz.
+[00:44:35] Hoca: İşte bundan dolayı, her iki nedenden dolayı satış tutundurma, pazarlama bütçeleri içerisindeki payını gitgide arttırdı.
+[00:44:47] Hoca: Gerçek bir vakadan bahsedecek olursak,
+[00:44:52] Hoca: Procter & Gamble Promo Bağımlılığı diye bir tuzak vardı.
+[00:44:57] Hoca: 1990'larda Amerika'da arkadaşlar satış tutundurma ile ilgili ciddi şekilde bir çalışma yaptılar ve bu çalışmaya çok fazla önem atfettiler.
+[00:45:11] Hoca: dersin başında da söylediğimiz gibi satış tutundurma biraz daha kısa vadeli ve icraate yönelik hareketlerdi.
+[00:45:22] Hoca: Procter & Gamble bunu 1990'larda Amerika'da sürekli olarak yapmaya başladı.
+[00:45:29] Hoca: Oysa ki satış tutundurma faaliyetleri sürekli yapılması gereken değil, sürekli revize edilerek ve belli aralıklar verilerek yapılması gerektiğini ve bu şekilde etkili olan bir pazarlama aracıydı.
+[00:45:44] Hoca: Ama Procter & Gamble bunu denedi ve denediklerinde şunu gördüler.
+[00:45:53] Hoca: Satış tutundurma yapmadıklarında tüketicilerin ürünleri almadığını tespit ettiler.
+[00:46:00] Hoca: Bir baktılar, indirim ve tutundurma hayatlarının bir gerçeği olmuş ve indirimsiz satış tutundurma yapmaksızın ürün satma becerilerini yitirmişler.
+[00:46:15] Hoca: Yani öz yetkinliklerini kaybetmeye başlamışlar.
+[00:46:19] Hoca: Burada Procter & Gamble CEO'su 1993 yılında kapsamlı bir şekilde bir çalışma başlatıyor ve bunun izlerini silmeye çalışıyor.
+[00:46:28] Hoca: Ne şekilde yapıyor bunu?
+[00:46:31] Hoca: Günlük düşük fiyat politikasına geçerek yapıyor ve her gün, her zaman ürün satma noktasında avantaj elde etmeye çalışıyor.
+[00:46:44] Hoca: Bu vakadan da anlayacağımız gibi uzun vadeli marka değerine zarar verebilecek olan bir pazarlama aracı olduğundan
+[00:46:53] Hoca: Procter & Gamble gibi sürekli olarak bir şirketin varlık nedeniyle gösterilmemesi değerli arkadaşlarım çok fazla önem arz ediyor.
+[00:47:06] Hoca: Peki dersimiz olan bütünleşik pazarlama iletişimi içerisinde satış tutundurmaların rolü ne şekilde?
+[00:47:16] Hoca: Satış tutundurmalardan reklamla arasındaki farklar nedir, nasıl ayrışır ve nasıl bütünleşir?
+[00:47:23] Hoca: Ne şekilde bütünleşik pazarlama iletişimi ile ilişki içerisindedir?
+[00:47:28] Hoca: Kısaca buna da bir bakalım.
+[00:47:31] Hoca: Reklamla satış tutundurmayı karşılaştırabiliriz bu şekilde değerli arkadaşlarım.
+[00:47:37] Hoca: Bu iki araç her ne kadar birbirinden farklı olsa da birbirini inkar eden pazarlama yaklaşımları değil kesinlikle.
+[00:47:48] Hoca: Aksine tamamlayıcı görevler üstüne doğru kullanıldığında tabi ki.
+[00:47:54] Hoca: Reklamlar biraz daha genel itibariyle marka tercihi yaratma noktasında.
+[00:48:01] Hoca: Satış tutundurma ise satın alma kararı alınması noktasında devreye giriyor.
+[00:48:08] Hoca: İşte buradan maddeler olarak da göreceğimiz gibi reklamın biraz daha stratejik bir pazarlama tutundurma aracı olduğunu görmekteyiz.
+[00:48:19] Hoca: Uzun vadeli bir marka inşası yapmaya çalışıyor.
+[00:48:23] Hoca: Satış tutundurma bunun tam tersine kısa vadeli satış artışına yöneliyor.
+[00:48:29] Hoca: Yani reklam markayı ön plana çıkarırken satış tutundurma biraz daha gündelik kotalarla uğraşıyor.
+[00:48:37] Hoca: Reklamlarda duygusal bir bağ kurma süreci söz konusu.
+[00:48:43] Hoca: Satış tutundurmada ise sürekli olarak tüketici bir hediye verme ve onu teşvik etme, motive etme durumu var.
+[00:48:52] Hoca: Reklamda marka farkındalığı yaratma süreci var.
+[00:48:56] Hoca: Satış tutundurmada anlık bir şeyler satma çabası var.
+[00:49:00] Hoca: Reklamlarda geniş kitlelere ulaşma varken satış tutundurmada kişisel ya da belirli hedef gruplara yönelik çalışmalar söz konusu oluyor değerli arkadaşlar.
+[00:49:13] Hoca: BPİ araçları arasında satış tutundurmaya başlayacak olursak arkadaşlar.
+[00:49:20] Hoca: Burada satış tutundurma faaliyetleriyle anlık olarak kısa vadeli müşteriyi, tüketiciyi, potansiyel müşteriyi teşvik etme ve harekete geçirme sürecinden bahsediyoruz.
+[00:49:34] Hoca: Bir diğer satış tutundurma aracı kişisel satış.
+[00:49:37] Hoca: Buna da bakmıştık.
+[00:49:38] Hoca: Burada ise birebir müşteriyle doğrudan bir ilişki, müzakere ve satış kapama, ikna etme süreci söz konusu oluyor.
+[00:49:50] Hoca: Halkla ilişkiler faaliyetlerinde burada kurumsal olarak itibarımızı ön plana koyuyoruz ve müşterilerimizde bir güven unsuru yaratmaya çalışıyoruz.
+[00:50:05] Hoca: Sadık müşteri hatta geçen derslerimizde de söylediğimiz gibi markamızı artık savunan, yeri geldiğinde markamızı savunan evangelist tüketici tipine onları dönüştürmeye çalışıyoruz.
+[00:50:21] Hoca: Bundan dolayı halkla ilişkilerde diğer pazarlama karması unsurları gibi bütünleşik pazarlama iletişimi açısından çok önemli değerli arkadaşlarım.
+[00:50:33] Hoca: Dijitalde doğrudan mesajlar var.
+[00:50:37] Hoca: Kanallar, farklı kanallardan tutarlı mesajlar iletiyoruz tüketicilerimize ve potansiyel müşterilerimize.
+[00:50:44] Hoca: Burada kişiselleştirilmiş olması önemli ve etkileşim artışına yönelik bir sürece değer veriyoruz bu süre zarfında arkadaşlar.
+[00:50:54] Hoca: Bir de az önce de ifade ettiğimiz ve özelliklerini saydığımız gibi değerli arkadaşlarım reklam.
+[00:51:00] Hoca: Reklam çok önemli.
+[00:51:02] Hoca: Markanın bilinirliği ve uzun dönemli tüketicilerin zihninde, yüreğinde bir tutum, davranışlarında bir farklılık yaratabilmek için reklam sonsuz derecede önemli pazarlama karması unsurları arasında arkadaşlar.
+[00:51:20] Hoca: Peki amaçlarımız ve hedef gruplarımız nedir?
+[00:51:24] Hoca: Kime, ne için satış tutundurma yapılır?
+[00:51:29] Hoca: Şimdi hep beraber buna değinelim değerli arkadaşlarım.
+[00:51:33] Hoca: Satış tutundurmanın üç tane ana hedef grubu var.
+[00:51:39] Hoca: Bunlardan ilki tabii ki biz tüketiciler.
+[00:51:43] Hoca: Bir diğeri kanal üyeleri yani aracılar, bir diğeri ise satış gücü, satış ekibi.
+[00:51:52] Hoca: Tüketiciler burada az önce de ifade ettiğimiz gibi bizim yapmış olduğumuz tutundurma faaliyetlerinden etkilenerek satın alma kararı vermesini istediğimiz kişilerden bahsediyoruz arkadaşlar.
+[00:52:11] Hoca: Aracılar ise nihai tüketici ile şirketler arasında yer alan perakendeciler, toptancılar, distribütörlerden bahsediyoruz arkadaşlar.
+[00:52:23] Hoca: Burada stok tutma faaliyeti yapan, vitrin alanı kullanan aracılardan bahsediyoruz.
+[00:52:31] Hoca: Bunlar da satış tutundurmanın ana hedef grubundan ikincisini oluşturuyor.
+[00:52:37] Hoca: Bir diğeri ise satış gücü.
+[00:52:40] Hoca: Şirket tabii ürünleri sattırabilmek için, satış tutundurmayı etkili şekilde yürütebilmek için kendi satış ekibine motive etmek durumunda.
+[00:52:53] Hoca: Bölgesel hedeflerle ve prim sistemleriyle arkadaşlar satış gücünü de motive ederek yoluna devam etmeye çalışıyor.
+[00:53:05] Hoca: İşletmeler arkadaşlar, tüketiciler aracılarla satış gücü, satış tutundurmanın 3 hedef grubu arasında yer alıyor.
+[00:53:18] Hoca: Bunlara kısaca bakacak olur isek, gördüğümüz bir kupon örneği arkadaşlar.
+[00:53:24] Hoca: İndirim kuponu, %20 indirim kuponu.
+[00:53:28] Hoca: Tüketiciye yönelik tekniklerden bir tanesi fiyat indirimi, kuponlar, ücretsiz numuneler arkadaşlar deneyebilmeleri amacıyla.
+[00:53:40] Hoca: Bunlar sıklıkla kullanılan tutundurma unsurları.
+[00:53:46] Hoca: Ben de iş hayatına 2007'nin Aralık ayında ilaç şirketinde başlamıştım Abdi İbrahim'de.
+[00:53:54] Hoca: Ben de reprezent olarak başlamıştım.
+[00:53:58] Hoca: O zaman ciddi şekilde arkadaşlarım bize şey geliyordu mesela, numune geliyordu.
+[00:54:06] Hoca: Çalışmış olduğumuz ürün grubuyla ilgili bu numuneleri klinik şeflerine, doktorlara reçete edilmesi yönünde tanıtım faaliyetleri yapılırken,
+[00:54:17] Hoca: bir yandan da hastane eczaneleri ve serbest eczanelerden satışıyla ilgili faaliyetler vardı.
+[00:54:25] Hoca: Bu kapsamda bazen o kadar çok ürün numunesi geliyordu ki ücretsiz dağıtılması için, araba almıyordu.
+[00:54:34] Hoca: Firmanın deposunda bırakmak zorunda kalıyorduk, dağıtmakla bitiremiyorduk.
+[00:54:40] Hoca: Şimdi öyle değil galiba.
+[00:54:42] Hoca: Ben tabii 2012 yılında sektörden ayrıldım.
+[00:54:46] Hoca: 2012'den sonra ilaç fiyatlarının düşmesi, enflasyonun yükselmesi derken,
+[00:54:55] Hoca: artık numunelerin, kalemlerin, promosyonel malzemelerin çok fazla gelmediğini,
+[00:55:01] Hoca: halen çalışan arkadaşlarım var, devrelerim var, onlardan duyuyorum.
+[00:55:06] Hoca: Eskisi kadar keyfi yokmuş tutundurma işlerinin ilaç sektörü de arkadaşlar.
+[00:55:12] Hoca: Kuponlar, bir diğeri fiyat indirimleri,
+[00:55:16] Hoca: yani en yaygın araç günümüzde ve o zaman da buydu,
+[00:55:21] Hoca: işte 2 al 1 öde, 3 al 2 öde gibi paket teklifleri var.
+[00:55:26] Hoca: burada bir şekilde size anlık olarak,
+[00:55:30] Hoca: hemen 1 saat içerisinde alırsan, işte %30 indirim gibi şeyler var.
+[00:55:37] Hoca: Burada bir risk var tabii, referans fiyat etkisi var.
+[00:55:44] Hoca: sürekli insanlar artık indirimli olan fiyat etiketini o ürünün normal fiyatıymış gibi algılıyor.
+[00:55:53] Hoca: Bu da bir risk oluşturuyor.
+[00:55:55] Hoca: sonrasında normal fiyata döndüğünüzde insanlar kendini kazıklanmış gibi hissediyor.
+[00:56:00] Hoca: Bunun önüne geçmek için firmalar artık şöyle yapıyor,
+[00:56:03] Hoca: görüyorsunuzdur sizler de.
+[00:56:07] Hoca: Kampanyaya girmeden önce fiyatları yükseltiyor, etiketleri değiştiriyor.
+[00:56:12] Hoca: Ondan sonra bir hafta sonra %30 indirim diyor.
+[00:56:17] Hoca: Aslında %20 fiyatları yükseltmişti.
+[00:56:20] Hoca: %10 gibi, %5 gibi bir indirim yapıyor aslında.
+[00:56:23] Hoca: Aklınızda bunların hepsi tutundurma, çalışmalar arkadaşlar.
+[00:56:29] Hoca: Kısa vadeli de olsa,
+[00:56:31] Hoca: bir şekilde bunu işlevsel yapmaya çalışıyor firmalar arkadaşlar.
+[00:56:37] Hoca: Kupona az önce değinmiştik.
+[00:56:40] Hoca: Artık tabii geleneksel eskiden gazeteden kupon keserdik ben çocukken.
+[00:56:46] Hoca: Kuponla televizyon aldığımızı hatırlıyorum.
+[00:56:48] Hoca: Kuponla işte ansiklopediler aldığımızı hatırlıyorum.
+[00:56:52] Hoca: Şimdi tabii o kağıt kuponlar kesme olayları falan çok fazla yok.
+[00:56:57] Hoca: Elbette vardır hala ama eskisi kadar yaygın değil.
+[00:57:02] Hoca: Artık tamamen internet üzerinden ve ağırlıklı sosyal medya üzerinden
+[00:57:08] Hoca: dijital kuponlar ile ve dijital kodlar ile bu kuponların yapması gereken işlerler yapılabiliyor arkadaşlar.
+[00:57:20] Hoca: Numuneleri de az önce anlattım size.
+[00:57:23] Hoca: Burada deneme ile ilgili bir engel var.
+[00:57:27] Hoca: Tercih edebilmesi için denemesi gerekiyor.
+[00:57:30] Hoca: Satın almadan ne şekilde deneyecek?
+[00:57:33] Hoca: Denemeden alamayacak.
+[00:57:35] Hoca: Bu bir kısır döngü, bu bir paradoktur.
+[00:57:38] Hoca: Bunu aşmak için ne yapıyorlar?
+[00:57:40] Hoca: Denetmek istiyorlar.
+[00:57:41] Hoca: Mesela bir ilaç kutusunun içerisinde 30 tablet var.
+[00:57:45] Hoca: İçinde 3 tablet olan ve kutunun birebir aynısı olan küçük numuneler dağıtıyorlar arkadaşlar.
+[00:57:54] Hoca: Bu şekilde deneme engelini ortadan kaldırmaya çalışıyorlar.
+[00:58:01] Hoca: Burada etkili olması şundan önemli.
+[00:58:04] Hoca: İnsanlar somut bir şekilde o kutuyu, o ürünü eline alıyor ve deneme ihtimalini gerçekleştirmiş oluyor.
+[00:58:13] Hoca: Bundan dolayı çok önemli.
+[00:58:15] Hoca: Ama burada bir maliyet problemi var.
+[00:58:19] Hoca: 30 tablet, 3 tablet numune olarak dağıtsanız o kutu birebir aynısı ile yapıldığından bir üretim adlı değişikliğine gidiliyor.
+[00:58:30] Hoca: Burada ciddi maliyetler söz konusu oluyor arkadaşlar.
+[00:58:37] Hoca: Burada mesela Gillette'in zamanında yaptığı bir şey var.
+[00:58:41] Hoca: Bir vaka var.
+[00:58:42] Hoca: Deneme engelini ortadan kaldırmakla ilgili.
+[00:58:46] Hoca: İşte genç erkeklere yönelik, teenagerlara yönelik yeni sakal çıkan çocuklar için
+[00:58:53] Hoca: liselere yakın mahallelerde ücretsiz tıraş bıçağı dağıtmışlar zamanında mesela arkadaşlar.
+[00:59:02] Hoca: Yani Gillette markasıyla başlasınlar, alışkanlık edinsinler, onunla devam etsinler diye.
+[00:59:08] Hoca: Bundan dolayı numuneler, ücretsiz numuneler önemli arkadaşlar.
+[00:59:14] Hoca: Hediyeler, primler var.
+[00:59:16] Hoca: Burada hediyelerden bir örnek mesela McDonald's sürekli olarak bizim çocukluğumuzdan itibaren halinde günümüzde var.
+[00:59:27] Hoca: çocuk menüleriyle birlikte oyuncak dağıtır mesela.
+[00:59:32] Hoca: Bu sizi çocuk menüsü almaya teşvik eden bir davranıştır.
+[00:59:38] Hoca: Genellikle McDonald's bunu vitrinlerine koyar.
+[00:59:41] Hoca: Siz aç olmayabilirsiniz, çocuk aç olmayabilir ama çocuk bu oyuncakları gördüğünde
+[00:59:49] Hoca: çocuk menüsünü sizden ister arkadaşlar.
+[00:59:52] Hoca: Ve çocuğu alırken sizin de yemek alma ihtimaliniz artar.
+[00:59:58] Hoca: Bundan dolayı bu tarz hediyeler, teşvik ürünleri arkadaşlar çok çok önemli.
+[01:00:06] Hoca: Bir diğeri yarışmalar ve çekilişler arkadaşlar.
+[01:00:14] Hoca: Burada yarışmacıların da katılımcıların da oyunun içerisine dahil olduğu bir süreç söz konusu arkadaşlar.
+[01:00:27] Hoca: Şansa dayalı bir süreç var burada.
+[01:00:29] Hoca: Bir garantisi yok.
+[01:00:31] Hoca: Burada yüksek etkileşim var.
+[01:00:35] Hoca: Medya ilgisi var arkadaşlar.
+[01:00:38] Hoca: Burada akademik açılarla baktığımızda bu yarışma ve çekilişlerin şansa dayalı yapılan faaliyetlerin
+[01:00:47] Hoca: tüketicilerde bir beklenti keyfi yaratarak satın alma niyetini güçlendirdiğini gözlemlemekteyiz.
+[01:00:55] Hoca: Bununla ilgili de akademik çalışmalar arkadaşlarım var.
+[01:01:00] Hoca: İsteyen arkadaşımız inceleyebilir.
+[01:01:03] Hoca: Google Scholar'a da yazabilirsiniz arkadaşlar.
+[01:01:06] Hoca: Oradan indirip okuyabilirsiniz.
+[01:01:11] Hoca: Sadakat uygulamaları var.
+[01:01:14] Hoca: Bu diğerlerle kıyasladığımızda
+[01:01:17] Hoca: biraz daha diğerlerine göre
+[01:01:20] Hoca: stratejik kısa vadeli ama stratejik.
+[01:01:23] Hoca: Çünkü burada
+[01:01:25] Hoca: tekrarlı satın alma bir şekilde ödüllendiriliyor.
+[01:01:31] Hoca: ben size kendi sektörümden bir örnek vereyim mesela.
+[01:01:35] Hoca: İşte benim görev yaptığım
+[01:01:38] Hoca: genel müdürü olduğum alışveriş merkezi
+[01:01:41] Hoca: NovaMoy.
+[01:01:43] Hoca: Nova Kart diye bir kart
+[01:01:45] Hoca: kredi kartı tarzında
+[01:01:47] Hoca: işte numarası olan
+[01:01:51] Hoca: bir şifresi olan bir kart.
+[01:01:53] Hoca: Post cihazlarında da geçerli olan bir kart arkadaşlar.
+[01:01:56] Hoca: Visa gibi, Maestro gibi.
+[01:02:00] Hoca: Bu Nova kartı bastırıyorsunuz.
+[01:02:03] Hoca: Tüketicilere ınformation Desk'inden dağıtıyorsunuz.
+[01:02:08] Hoca: İşte diyorsunuz ki
+[01:02:09] Hoca: şu kadar
+[01:02:11] Hoca: 2.000 TL ve
+[01:02:13] Hoca: 2.000 TL üzerinde alışveriş yapana
+[01:02:16] Hoca: danışma Information Desk'te
+[01:02:19] Hoca: bu karta 100 TL
+[01:02:21] Hoca: para puan yüklenecek.
+[01:02:23] Hoca: Ve bu para puanı
+[01:02:25] Hoca: bu alışveriş merkezindeki
+[01:02:27] Hoca: mağazaların tamamında kullanabilirsiniz.
+[01:02:30] Hoca: Şimdi ne yapıyor tüketici?
+[01:02:33] Hoca: Ya diyor ki
+[01:02:34] Hoca: 2.000 TL'lik şeyi nasıl olsa
+[01:02:35] Hoca: alıyorum.
+[01:02:37] Hoca: Zamanım da var.
+[01:02:39] Hoca: Sürekli de buradan alışveriş yapıyorum.
+[01:02:41] Hoca: Veya işte
+[01:02:43] Hoca: nasıl olsa tekrar geldiğim bir yer
+[01:02:45] Hoca: her 2.000 TL'da
+[01:02:47] Hoca: kon gideyim yükleme yaptırayım. diyelim ki
+[01:02:51] Hoca: Migros'dan 4.000 TL alışveriş yaptım.
+[01:02:53] Hoca: Gideyim 200 TL'ye yükleteyim.
+[01:02:57] Hoca: Kartında para birikiyor.
+[01:02:59] Hoca: ne kadar para birikti?
+[01:03:01] Hoca: 1.000 TL birikti.
+[01:03:03] Hoca: Gömlek almaya ihtiyaç duyuyor.
+[01:03:07] Hoca: Abdullah Kiğılı'ya gidiyor.
+[01:03:12] Hoca: Sadakat kartım var.
+[01:03:14] Hoca: Bunun içinde para puanım var.
+[01:03:18] Hoca: Alışveriş merkezi yönetimi olarak
+[01:03:20] Hoca: ne yapıyoruz? aVM'deki mağazaların post cihazlarına
+[01:03:24] Hoca: NOVA kartı tanımlıyoruz.
+[01:03:28] Hoca: Yani normalde
+[01:03:30] Hoca: kredi kartı ya da banka kartı dışında gelen kartları
+[01:03:33] Hoca: post cihazları kabul etmez.
+[01:03:35] Hoca: biz o özellikle bir
+[01:03:36] Hoca: sadakat kart alarak
+[01:03:39] Hoca: kiracılarımızın mağazalarımızın yönettiğimiz AVM'lerindeki post cihazına bu kartları nOVA kartları tanımlıyoruz. gidiyorsunuz
+[01:03:50] Nurlan Jabbarli: Bunun maliyesini kim karşılıyor?
+[01:03:50] Hoca: gömlek almaya. tabi diyorlar.
+[01:03:52] Hoca: Kartınızı alabilir miyiz?
+[01:03:54] Hoca: Kartı alıyorlar. yalnız diyorlar
+[01:03:58] Hoca: gömlek 1800 lira.
+[01:04:01] Hoca: Tüketici de diyor ki
+[01:04:03] Hoca: 800 lirasını diğer kredi kartından çekersiniz
+[01:04:06] Hoca: ya da nakit veririm.
+[01:04:07] Hoca: 1000 lirasını oradan çekin diyorlar.
+[01:04:11] Hoca: Nurlan
+[01:04:16] Nurlan Jabbarli: Söyledikçe 200 TL falan dikiyor. Ama bu maliyese mağazalar mı gidiyor yoksa size mi oturuyor?
+[01:04:21] Hoca: Yok.
+[01:04:25] Hoca: Bunu alışveriş merkezi yönetimi karşılıyor Nurlan.
+[01:04:29] Hoca: Çünkü tüm AVM'de, tüm mağazalarda ciddi bir hareketliliğe sebebiyet veriyor bu iş.
+[01:04:36] Hoca: Genellikle alışveriş merkezi yönetimleri mağazalarla ciro ortaklığı olduğu için
+[01:04:43] Hoca: mesela o ay yapılan cironun %8'i, 10'u, 12'si şeklinde sözleşmenize göre değişiyor.
+[01:04:50] Hoca: Mağazalarla anlaşmanız var.
+[01:04:53] Hoca: Buradaki ticari hacmi arttırarak
+[01:04:56] Hoca: aslında bir baktığınızda bir cebinizden diğerine parayı koymuş oluyorsunuz.
+[01:05:01] Hoca: Bunu yaparken de ne yapıyor AVM yönetimleri?
+[01:05:04] Hoca: Kiracılarına iş yaptırmış oluyor.
+[01:05:07] Hoca: Tüketiciyi motive etmiş oluyor.
+[01:05:10] Hoca: Mesela belki de gömlek ihtiyacı var ama eski gömleğiyle biraz daha devam edecek tüketici.
+[01:05:16] Hoca: Ama 1800 liralık gömleğin 1000 TL'si ücretsiz olunca
+[01:05:22] Hoca: 800 liraya 2 yıldızdan ya da 6 yıldızdan gömlek almış oluyor.
+[01:05:26] Hoca: İşte insanlara bu niyeti verebilmek için
+[01:05:32] Hoca: şirketler sadakat uygulamaları yapıyor.
+[01:05:36] Hoca: satış tutundurma faaliyetleri yapıyor.
+[01:05:40] Hoca: Bunun ücreti
+[01:05:43] Hoca: alışveriş merkezi yönetimleri tarafından karşılanıyor arkadaşlarım.
+[01:05:47] Hoca: çünkü
+[01:05:50] Hoca: kiracı ciro yaptığı zaman
+[01:05:52] Hoca: cirosu arttığı zaman
+[01:05:53] Hoca: cironun da belli bir yüzdesine AVM ortak olduğundan dolayı
+[01:05:57] Hoca: kira ile birlikte
+[01:05:58] Hoca: fazla kira ile birlikte
+[01:06:00] Hoca: o yapmış olduğu indirimi
+[01:06:02] Hoca: vermiş olduğu para puanı zaten fazlasıyla
+[01:06:06] Hoca: geri almış oluyor.
+[01:06:07] Hoca: bir nevi kazan kazan işi var burada.
+[01:06:09] Hoca: Mağaza da kazanıyor.
+[01:06:11] Hoca: AVM yönetimi de kazanıyor.
+[01:06:13] Hoca: AVM yönetimi kira
+[01:06:15] Hoca: fazla kira alarak ve etkileşim sağlayarak
+[01:06:20] Hoca: müşteri çekerek AVM'ye kazanç sağlıyor.
+[01:06:23] Hoca: Mağazalar fazladan ürün satarak
+[01:06:26] Hoca: kotasını doldurarak kazanç sağlıyor.
+[01:06:29] Hoca: Müşteri de 1800 liralık gömleği
+[01:06:32] Hoca: 1800 liraya alarak
+[01:06:34] Hoca: kazanç sağlamış oluyor.
+[01:06:36] Hoca: Hatta o 800'lük kısmı da
+[01:06:38] Hoca: kredi kartından çekerse
+[01:06:39] Hoca: işte 3'e 4'e bölüyorlar.
+[01:06:42] Hoca: 6 yıldız gömlek giymiş oluyor.
+[01:06:45] Hoca: hep öyle başka şirketlerden vaka analizleri yaptık.
+[01:06:48] Hoca: Biraz da kendimizden örnekler
+[01:06:51] Hoca: vermiş olalım sizlere arkadaşlar.
+[01:06:53] Hoca: Sadakat uygulamalarının olayı da
+[01:06:55] Hoca: biraz daha bu sürekli müşteri kazandırmak
+[01:06:59] Hoca: şirketlere arkadaşlar.
+[01:07:03] Hoca: Bu işi iyi yapanlardan biri biziz.
+[01:07:06] Hoca: Birisi de
+[01:07:07] Hoca: Starbucks diyelim o zaman.
+[01:07:10] Hoca: Starbucks Rewards diye bir
+[01:07:13] Hoca: uygulama var.
+[01:07:15] Hoca: Bu uygulama ile
+[01:07:17] Hoca: 2023 verileri var.
+[01:07:19] Hoca: 2023 itibariyle
+[01:07:21] Hoca: 30 milyondan fazla aktif üyeye ulaşılmış.
+[01:07:24] Hoca: bugün bir bu sayı 50 milyonun üstündedir muhtemelen.
+[01:07:28] Hoca: Üyeler yıldız biriktiriyor.
+[01:07:32] Hoca: Ve kazanmış oldukları yıldız karşılığında
+[01:07:35] Hoca: ücretsiz içecek alma imkanı taşıyorlar. burada burada
+[01:07:44] Hoca: sadece ürün satmak
+[01:07:46] Hoca: veya işte sadık müşteri elde etmek değil.
+[01:07:49] Hoca: Burada çok ciddi bir
+[01:07:51] Hoca: bilgi havuzu, çok ciddi bir veri
+[01:07:54] Hoca: işleme durumu söz konusu oluyor.
+[01:07:58] Hoca: Yıldız toplayan herkesle ilgili bilgiye sahip oluyor Starbucks.
+[01:08:03] Hoca: bundan daha değerli bir şey.
+[01:08:04] Hoca: Günümüzde bilgi en değerli şey.
+[01:08:07] Hoca: Bilgi ve zaman en değerli şeyler arkadaşlar.
+[01:08:10] Hoca: İşte Starbucks hangi müşterinin hangi saatte, hangi mağazada, hangi ürünü tercih ettiğini buradan anlıyor.
+[01:08:20] Hoca: Artık
+[01:08:22] Hoca: farklı kültürlerde, farklı lokasyonlarda
+[01:08:25] Hoca: çeşitli kampanyalar, çeşitli ürün yenileştirmeler yapacağı zaman
+[01:08:31] Hoca: buna göre arkadaşlar, mesela satmayacak bir ürünü götürüp de oraya koymuyor.
+[01:08:36] Hoca: Ya da
+[01:08:38] Hoca: o ürün artık raflardan inecek fakat bir yerde çok fazla satışı var.
+[01:08:42] Hoca: Orada devam ettiriyorlar gibi arkadaşlar.
+[01:08:45] Hoca: çok iyi yapan ve
+[01:08:47] Hoca: bunu yaparken
+[01:08:49] Hoca: mobil uygulamayı inovasyonu da çok iyi kullanan bir şirket
+[01:08:53] Hoca: Starbucks değerli arkadaşlarım.
+[01:08:57] Hoca: Satış tutundurma programının planlanması
+[01:09:00] Hoca: satış tutundurmada bir yönetim faaliyeti sonuç itibariyle
+[01:09:05] Hoca: ve her yönetim faaliyetinin içerisinde olduğu gibi bir planlama aşamasına ihtiyaç var.
+[01:09:13] Hoca: Yani bir pusulaya, bir navigasyon cihazına, bir direksiyona, bir dümene ihtiyacı var.
+[01:09:20] Hoca: Aksi takdirde ne kadar gaza basarsanız basın.
+[01:09:23] Hoca: Nereye gittiğinizi bilemediğiniz takdirde
+[01:09:26] Hoca: yaptığınız, verdiğiniz gazın bir önemi olmayacaktır.
+[01:09:29] Hoca: İşte planlama faaliyeti hangi işin içerisinde olursa olsun
+[01:09:34] Hoca: sizin mutlaka pusulanızdır.
+[01:09:36] Hoca: İşte satış tutundurmada bir yönetim faaliyeti olduğundan
+[01:09:40] Hoca: planlama bu işin ilk adımıdır.
+[01:09:43] Hoca: Planlama süreci şu şekilde ilerliyor değerli arkadaşlarım satış tutundurmada.
+[01:09:50] Hoca: Bir hedef belirleniyor.
+[01:09:53] Hoca: Bu hedef kitle belirlendiğinde bu kitlenin özellikleri vs. masaya yatırılıyor.
+[01:10:02] Hoca: Sonrasında teknik seçimi yani hangi kanal üzerinden ve hangi araçlarla tutundurma sürecini işleteceğiz tüketiciye karşı.
+[01:10:15] Hoca: Bunu ciddi şekilde tartışıyorlar.
+[01:10:19] Hoca: Sonrasında hedefi belirledim. Tekniği ve kanalı seçtim ama bu iş bedava değil.
+[01:10:25] Hoca: Diyorlar ve bütçe planlaması yapıyorlar.
+[01:10:29] Hoca: Ben işte ne kadar bir maliyetim olacak, ne kadarlık bir kaynak ayırmam gerekiyor.
+[01:10:35] Hoca: Aslına bakarsanız bir maliyet tahmini yapılıyor burada.
+[01:10:39] Hoca: Bir bütçeleme yapılıyor.
+[01:10:42] Hoca: Sonrasında uygulama aşamasına geliyor.
+[01:10:44] Hoca: Çünkü hedefim belli, tekniğim belli, parayı da koydum.
+[01:10:49] Hoca: Harekete geçiyorum.
+[01:10:51] Hoca: Operasyon aşamasına geçiyorum.
+[01:10:54] Hoca: Operasyon zamanlama ve işi yürütme son derece önemli bir hale geliyor.
+[01:11:00] Hoca: Tüm birimlerin birbiriyle uyum içerisinde çalışması gerekiyor marka tarafında.
+[01:11:07] Hoca: Ve sonrasında uygulamayı yaptıktan sonra bir değerlendirme sürecine giriyoruz.
+[01:11:15] Hoca: Burada tahmini yapmış olduğum şeylerle ilgili sonuçlarıma bakıyorum.
+[01:11:21] Hoca: Buradan çeşitli şeyler öğreniyorum.
+[01:11:23] Hoca: Yapmış olduğum işle ilgili ve kampanyayla ilgili.
+[01:11:26] Hoca: Ve değerlendirme tüm işletme süreçlerinde olduğu gibi dinamik bir süreç.
+[01:11:33] Hoca: Buradan sürekli baş tarafa, hedef belirleyen tarafa saat yönünde bir şey veriyor değerli arkadaşlarım.
+[01:11:40] Hoca: Feedback veriyor, bir geri bildirim veriyor.
+[01:11:43] Hoca: Sonuçlar iyi diyor, böyle devam.
+[01:11:46] Hoca: Ya da bütçede şurayı biraz kısarsak da olur, sonuçlar değişmez diyor.
+[01:11:51] Hoca: Veya çok fazla para harcamışız bu işe, sonuç beklediğimiz gibi gelmedi diyor.
+[01:11:56] Hoca: Hedef belirleme kısmı hemen planlama rutasını biraz daha farklı bir yöne doğru çeviriyor.
+[01:12:03] Hoca: Bundan dolayı keyifli ama çok dikkat edilmesi gereken bir iş arkadaşlar.
+[01:12:12] Hoca: Teknik seçiminde de belirleyici bir takım faktörler var arkadaşlar.
+[01:12:19] Hoca: Burada hangi faktörler bunu belirliyor?
+[01:12:22] Hoca: İşte satış tutundurma yapacağımız ürünün kategorisinin ne olduğu belirliyor.
+[01:12:27] Hoca: İşte bu markanın ne şekilde konumlandırılmasını istiyoruz.
+[01:12:31] Hoca: Bu belirleyici bir özellik olarak karşımıza çıkıyor.
+[01:12:36] Hoca: İşte hedef kitlemiz nedir?
+[01:12:39] Hoca: Rakipler bu uğurda neleri feda ediyor, neler yapıyor?
+[01:12:44] Hoca: Bunların hepsi benim teknik ve kanal seçimimi etkiliyor.
+[01:12:49] Hoca: Yani premium bir parfüm markası için örnek verecek olursak arkadaşlar,
+[01:12:58] Hoca: onun için uygun olan bir teknik işte tester denettirme gibi bir ayrıcalık hissettiriyor insanlara.
+[01:13:06] Hoca: Ama bu bir market ürünü için geçerli olmayabilir.
+[01:13:14] Hoca: markette de ne yaparlar arkadaşlar?
+[01:13:16] Hoca: Fiyat indirimi yaparlar ya da 3 al 2 öde yaparlar.
+[01:13:21] Hoca: Mesela bu da belki premium parfüm markası için efektif bir teknik olmayabilir.
+[01:13:28] Hoca: Bundan dolayı ürüne göre tamamen durumsallık yaklaşımına göre hareket ediyoruz aslında.
+[01:13:36] Hoca: Çağdaş işletmecilikte bir işin yapılabileceği birden fazla iyi yol vardır, doğru yol vardır.
+[01:13:44] Hoca: Bazen siyahla beyaz değildir, gri de vardır bu işin içerisinde özellikle pazarlama da vardır bu.
+[01:13:51] Hoca: İşte ben bu durumsallık yaklaşımı karşısında neyin nerede, ne zaman ve ne şekilde doğru olduğuna ben karar veriyorum.
+[01:14:00] Hoca: Şirket yönetici ve marka yöneticileri olarak işte.
+[01:14:04] Hoca: Tabi bu kararların bazı sonuçları oluyor.
+[01:14:06] Hoca: Olumlu olabildiği gibi olumsuz da olabiliyor arkadaşlar.
+[01:14:13] Hoca: Satış tutundurmanın iki yüzü var.
+[01:14:17] Hoca: Avantajları var.
+[01:14:19] Hoca: Bazı dezavantajları var.
+[01:14:21] Hoca: Her sistemde olduğu gibi.
+[01:14:23] Hoca: Avantajlarına şöyle bir bakalım.
+[01:14:27] Hoca: Hızlı sonuç alabiliyoruz.
+[01:14:29] Hoca: Yani etki tepki.
+[01:14:33] Hoca: Kısa sürede ölçülebilen satış artışları yani kotamızı dolduruyoruz.
+[01:14:38] Hoca: Stok eritmek için iyi bir yöntem.
+[01:14:41] Hoca: Sezonluk işler için, kampanyalar için çok iyi bir yöntem.
+[01:14:45] Hoca: Hedeflenebilirlik anlamında yine.
+[01:14:47] Hoca: Belirli bir segment, bölge, kanalı doğrudan hedefleyebiliyoruz.
+[01:14:53] Hoca: Kişiselleştirme imkanımız var.
+[01:14:55] Hoca: Doğrudan tüketiciye ulaşabilme ihtiyacımız, imkanımız var.
+[01:15:00] Hoca: Bu da dijital dönüşümle birlikte bizim elimizi iyice kolaylaştırdı değerli arkadaşlarım.
+[01:15:07] Hoca: Ölçülebilirlik var.
+[01:15:10] Hoca: Yine ölçemediğimiz şeyi yönetemeyiz diyoruz.
+[01:15:13] Hoca: Ve bu ölçülebilirlik sayesinde işi doğru mu yanlış mı yaptığımızı gayet güzel bir şekilde anlayabiliyoruz.
+[01:15:21] Hoca: Burada da yine dijital tarafın etkisi çok yüksek.
+[01:15:25] Hoca: Geleneksel taraf ölçülebilirlik noktasında çok da doğru değil.
+[01:15:29] Hoca: Mesela numune dağıttım.
+[01:15:31] Hoca: İşte tamam satışlarım arttı.
+[01:15:33] Hoca: İşte hangi eczane kaç kutu ilaç çekti.
+[01:15:37] Hoca: Hangi distribütör ne kadar jilet çekti.
+[01:15:41] Hoca: Bunların analizinin için oralardan gelecek bilgilere, aracılardan gelecek bilgilere ihtiyacım var.
+[01:15:49] Hoca: Çeşitli görüşmeler yapmam lazım, meyilleşmeler yapmam lazım.
+[01:15:53] Hoca: Bu birazcık bürokrasiyi arttıran şeyler ve yavaşlığa sebebiyet veriyor.
+[01:15:57] Hoca: Öbür türlü dijital tarafta tek tuşla istediğim raporu alma şansına sahip olabiliyorum.
+[01:16:03] Hoca: Teknoloji bize bu imkanları yarattı.
+[01:16:07] Hoca: Esneklik var. Piyasa koşullarına göre hızla uyarlayabiliyorum.
+[01:16:12] Hoca: Rakiplerimin hamlelerini takip ediyorum.
+[01:16:15] Hoca: Bugün bir satış tutundurma işine başladım.
+[01:16:18] Hoca: Yarın rakip benden daha etkili bir tutundurma yapmaya başladı.
+[01:16:23] Hoca: Yarın aynı gün %30 yapıyorsan indirimleri rakip %35 yaptıysa ben %40'a çevirebiliyorum.
+[01:16:31] Hoca: Kimseye bir hesaplarına durumu yok.
+[01:16:34] Hoca: Ne olur dün %30 indirimli alan müşteri gelip ürünü iade etmek isteyebilir.
+[01:16:43] Hoca: Bunlar çok iyi bir günle çünkü %10 kayıp yaşıyor insanlar.
+[01:16:48] Hoca: Bunları takip eden müşteriler, titiz tüketiciler var.
+[01:16:53] Hoca: Tüketici hakem heyetleri de bundan dolayı çok önemli.
+[01:16:56] Hoca: Yani satış tutundurma yapılıyor.
+[01:16:59] Hoca: Ama bunu yaparken insanları kandıran firmalar, kötü amaçlı olan şirketler yok mu?
+[01:17:07] Hoca: Elbette var.
+[01:17:09] Hoca: Bundan dolayı mahkemelerin iş yükünü düşürmek için tüketici hakem heyetleri Türkiye'de etkili.
+[01:17:15] Hoca: Şikayetinizi oraya yapıyorsunuz.
+[01:17:18] Hoca: Heyet toplanıyor ve sizinle ilgili ve şikayet ettiğiniz şirketle ilgili bir karar alıyor.
+[01:17:25] Hoca: Bu kararlar bağlayıcı.
+[01:17:27] Hoca: Eğer zararınız varsa tazmin ediliyor.
+[01:17:30] Hoca: Zararınız yoksa dosya kapatılıyor.
+[01:17:33] Hoca: Böyle bir süreç var.
+[01:17:35] Hoca: Bir de yeni ürün lansmanı var.
+[01:17:37] Hoca: İşte numuneler, deneme teknikleri sayesinde pazara yeni giren bir ürününüz var.
+[01:17:43] Hoca: Bu ürünü denettirme şansınız oluyor.
+[01:17:45] Hoca: İnsanlar duyu organlarının bir çoğuyla dokunarak, sesini duyarak, görerek, tadarak ve hissederek bu ürünleri tutundurma yaptığınızda gözlemlemiş oluyor.
+[01:18:02] Hoca: Ve bu onların zihninde o ürünün, o ismin somutlaşmasını sağlıyor.
+[01:18:08] Hoca: Ve satın alma niyetini ve tutum ve davranışlarını etkiliyor arkadaşlar.
+[01:18:14] Hoca: Bazı adantajlar var.
+[01:18:16] Hoca: Az önce de söylediğimiz gibi PG örneğinde, Procter & Gamble örneğinde gördüğümüz gibi marka değeri erozyonu var.
+[01:18:24] Hoca: Yani sürekli indirim.
+[01:18:26] Hoca: Sürekli bir 3-2 ürüne, sürekli bir yüzdesel indirimler.
+[01:18:33] Hoca: Bir süre sonra, ya bu marka değersiz bir marka mı, düşük kaliteli bir marka mı, neden sürekli indirim yapıyor?
+[01:18:41] Hoca: Hiç indirimsiz satış yaptığını görmedim ben bu marka mı diye.
+[01:18:45] Hoca: Yani özellikle kendini premium olarak A segment'e konumlandıran, A+ konumlandıran markalar için sıkıntılı bir şey.
+[01:18:53] Hoca: Çok dikkatli yapılması gerekiyor.
+[01:18:57] Hoca: Kısa vadeli düşünce tuzağı var.
+[01:18:59] Hoca: Burada tutundurma bağımlılığı yaratabiliyor.
+[01:19:03] Hoca: Uzun vadeli marka yatırımlarının önüne geçebiliyor arkadaşlar.
+[01:19:07] Hoca: Yöneticiler ve satış ekipleri, gündelik kotalar yüzünden sürekli bir şekilde promosyon ve tutundurmada gaza bastığından dolayı arkadaşlar.
+[01:19:24] Hoca: Artık normal çalışmanın ne demek olduğunu unutuyorlar ve şirketin marka değeri böylelikle yerlere düşmüş oluyor.
+[01:19:34] Hoca: Bundan dolayı bu da bir dezavantaj olan karşımıza çıkıyor.
+[01:19:39] Hoca: Rakip misilleme riski, az önce de söylediğim gibi arkadaşlar.
+[01:19:44] Hoca: Ben 30 yaptım, yarın rakip 35 yaptı.
+[01:19:47] Hoca: Eğer kurtarıyorsa ben hemen %40 yapıyordum.
+[01:19:50] Hoca: Ertesi gün rakibin %45 yapmayacağının bir garantisi yok.
+[01:19:54] Hoca: Böylelikle bir maliyet artışı, kar minimizasyonu söz konusu oluyor.
+[01:20:01] Hoca: Böylelikle.
+[01:20:03] Hoca: Bir de sahte sadakat sorunu var.
+[01:20:05] Hoca: Bazı tüketiciler tamamen bu tarz şeyleri takip ediyor.
+[01:20:11] Hoca: Bununla yaşayan insanlar var arkadaşlar.
+[01:20:14] Hoca: Tamamen kuponla yaşayan, özellikle YouTube'da izleyebilirsiniz.
+[01:20:18] Hoca: Amerika'da böyle Walmart'ın falan kapısında bekleyen, sürekli bir kampanya ve kupon takip eden, kuponlarla hayatını idame ettiren tüketiciler var.
+[01:20:31] Hoca: Bu gerçekten Amerika'da bu kupon işi arkadaşlar çok üst seviyede yaşanan bir satış tutundurma olayı.
+[01:20:41] Hoca: Bizim ülkelerimizde o kadar yok.
+[01:20:44] Hoca: Tabii bunlar o ürüne meraklı olduğundan dolayı değil.
+[01:20:48] Hoca: Alın gücü zayıf olduğundan dolayı.
+[01:20:51] Hoca: Fiyat duyarlılığından dolayı onu takip etmiş oluyorlar.
+[01:20:56] Hoca: Böyle de bir sahte sadakat sorunu var arkadaşlar.
+[01:21:03] Hoca: J.C. Penney diye bir şirket var.
+[01:21:06] Hoca: Bir promosyon kaldırma felaketi yaşamış bir şirket arkadaşlar.
+[01:21:11] Hoca: Burada 2012 senesine gidecek olursak şirketin CEO'su kronik indirim alışkanlığını kırmak için tüm kampanyaları iptal ediyor.
+[01:21:23] Hoca: Aynı PG örneğinde olduğu gibi.
+[01:21:26] Hoca: Bu da bu şirkette her gün adil fiyat uygulamasına geçiyor.
+[01:21:31] Hoca: Ama bir felaketle karşılaşıyorlar.
+[01:21:35] Hoca: Promosyon beklemcisiyle hareket eden tüketiciler birden ayağını mağazadan kesiyor.
+[01:21:42] Hoca: Bu şekilde şirket o yıl arkadaşlar 2012'de 4.3 milyar dolar gelir kaybı yaşıyor arkadaşlar.
+[01:21:53] Hoca: Sonrasında tekrardan satış tutundurma yapmaya başlıyorlar.
+[01:21:58] Hoca: İşte P&G'nin veya J.C. Penney'nin yapmış olduğu uygulamalar biraz daha
+[01:22:05] Hoca: Durumsallık yaklaşımına aykırı davranışlar.
+[01:22:09] Hoca: Yani benim karakterime çok uygun ben bunu yıl boyu yapayım.
+[01:22:13] Hoca: Karakterin önemli değil.
+[01:22:16] Hoca: Önemli olan tüketicinin ne düşündüğü pazarlama bunun için var.
+[01:22:19] Hoca: Öbür türlü sen satış yapmış oluyorsun.
+[01:22:22] Hoca: Satışla pazarlamayı ayırt eden şey zaten bu.
+[01:22:25] Hoca: Bir tarafında elimdeki malı karşı tarafa alarak verme durumu var.
+[01:22:33] Hoca: Bir tarafta karşıdakinin ne istediğini anlayıp onun ihtiyacına uygun ürün üretip
+[01:22:40] Hoca: daha kolay bir şekilde o ürünü ona ücreti mukabilinde verme durumu var.
+[01:22:46] Hoca: Pazarlama ikinci tarafta yer alıyor.
+[01:22:49] Hoca: İşte tabi PG gibi firmalar bundan çok iyi dersler çıkarıyor.
+[01:22:55] Hoca: Ve daha sonra artık durumsallık yaklaşımını benimseyerek
+[01:22:59] Hoca: Farklı durumlarda, farklı dönemlerde, farklı ürün gruplarında
+[01:23:03] Hoca: Farklı satış tutundurma faaliyetleri işletmeye başlıyorlar arkadaşlar.
+[01:23:09] Hoca: Böyle de bir vaka analizimiz var.
+[01:23:15] Hoca: Bütünleşik pazarlama iletişimiyle ne şekilde senkron çalışıyor satış tutundurma?
+[01:23:21] Hoca: Biraz da ona değinelim.
+[01:23:24] Hoca: Arkadaşlar reklamlarla marka vaadi kuruluyor.
+[01:23:30] Hoca: Televizyondan, dijital tanallardan, billboardlardan, megalightlardan
+[01:23:35] Hoca: Sürekli olarak zihnimize belli reklamlar, belli markalarla ilgili reklamlar yükleniyor.
+[01:23:42] Hoca: Burada zihnimizde bir konumlandırma, bir marka vaadi birleştiriliyor arkadaşlar.
+[01:23:49] Hoca: Müşteri deneyimi sadakate dönüşüyor.
+[01:23:54] Hoca: Olumlu deneyim satış tutundurma sonucunda tekrardan satın alma niyetini geliştiriyor.
+[01:24:02] Hoca: Kulaktan kulağa word of mouth dediğimiz kulaktan kulağa iletişim, elektronik kulaktan kulağa iletişim,
+[01:24:15] Hoca: e-word of mouth, eWOM olarak görebilirsiniz kaynaklarda.
+[01:24:20] Hoca: Bir de işte az önce ifade ettiğim marka savunuculuğu, marka evangelizmini besliyor satış tutundurma BPİ içerisinde bütünleştiğinde bir kanal olarak arkadaşlar.
+[01:24:32] Hoca: tutarlı mesajlar iletmede yüce güç katıyor doğru yapılırsa.
+[01:24:38] Hoca: Harekete geçiriyor, işte kuponlar, ücretsiz numuneler, indirimler tüketiciyi denemeye, satın almaya teşvik ediyor.
+[01:24:49] Hoca: Dijital kanallar, sosyal medya, elektronik postalar, internette bunun promosyon mesajının yayılmasına ve tüketiciyle olan etkileşimin artmasına sebebiyet veriyor.
+[01:25:04] Hoca: Ikea mesela, bütünleşik pazarlama iletişimi önceki derslerimize dönecek olursak,
+[01:25:12] Hoca: bu işin iyi yaptığını, BPİ süreçlerini güzel işlettiğini söylemiştik bir şirket olarak.
+[01:25:20] Hoca: Burada farklı kanallardan ne şekilde yaptığına bakacak olursak arkadaşlarım,
+[01:25:27] Hoca: mesela yıllık kataloglar hazırlanıyor.
+[01:25:31] Hoca: Burada halkla ilişkiler ve reklam işleri söz konusu.
+[01:25:35] Hoca: Mağazaların içinde ilk kez alanlara özel indirimler.
+[01:25:40] Hoca: hemen indirim dedik, satış tutundurma geldi, işin içine girdi.
+[01:25:45] Hoca: Sosyal medya paylaşım kampanyaları dijital işin içine girdi.
+[01:25:52] Hoca: Ve Ikea Family üyeliği, gördüğünüz gibi sadakat kartı uygulaması hemen işin içine girdi.
+[01:26:00] Hoca: Sadık Müşteri Yaratma noktasında birbirleriyle kusursuz bir şekilde çalışarak arkadaşlar,
+[01:26:08] Hoca: Ikea bunların tamamını aynı anda yönetebiliyor.
+[01:26:13] Hoca: Zaten bütünleşik pazarlama iletişiminin amacını önceki derslerimize dağıtılacak olursak,
+[01:26:19] Hoca: vermekse farklı kanallar ile kodlayarak kod çözücülere, yani tüketicilere, yani mesajı alıcılara doğru bir şekilde iletmek ve onlar da satın alma dürtüsünü hayata geçirmek.
+[01:26:37] Hoca: Yani tamamen tutumlarına oynamak, tüketici davranışlarına etkilemek amaç biraz daha bu.
+[01:26:47] Hoca: Her kanalda da marka vaadi aynı.
+[01:26:51] Hoca: Coca Cola hep böyle happiness, mutluluk diyor ya, Ikea da hep şey diyor, iyi tasarım herkes içindir.
+[01:26:59] Hoca: Hatta konuşmuştuk, bunun içinde ne yapıyordu?
+[01:27:03] Hoca: İyi tasarımı, uzak doğu ülkelerinde evler 30-40 metrekare işte, 50 metrekare en büyük ev.
+[01:27:11] Hoca: Türkiye'ye gittiğinde küçük mobilyalar götürüyor.
+[01:27:14] Hoca: Türkiye gibi ülkelere, bu bölgedeki ülkelerde geniş evler seriliyor.
+[01:27:20] Hoca: Buraya geldiğinde geniş evler için daha büyük mobilyalar, daha farklı tasarımlar getiriyor.
+[01:27:29] Hoca: Ikea bu işi iyi yapıyor ve bakın arkadaşlar, o kadar da güzel pazarlama, bütünleşik pazarlama iletişiminin içerisine iki farklı şekilde
+[01:27:41] Hoca: hem ilk kez alanlara özel indirimler hem de Ikea Family üyeliğiyle sadakati işin içine sokmayı gayet güzel bir şekilde başarmış.
+[01:27:53] Hoca: Satış tutundurma bu şekilde.
+[01:27:56] Hoca: Bugün işleyeceğimiz bir diğer konu başlığımız, umarım yetişir, yetişmezse sonraki dersimizde cuma günü devam ederiz.
+[01:28:04] Hoca: Cuma günü konularımız yetişecek arkadaşlar.
+[01:28:08] Hoca: Pazarlama halkla ilişkileri, mesela halkla ilişkiler, pazarlama halkla ilişkileri, sponsorluk ve etkinlik pazarlaması, bu da gerçekten son derece önemli.
+[01:28:22] Hoca: Halkla ilişkiler artık pazarlamanın içerisinde, tutundurmanın içerisinde yer alsa da
+[01:28:32] Hoca: artık yavaş yavaş rüştünü ispat eden bir işletme fonksiyonu olarak
+[01:28:39] Hoca: yavaş yavaş arkadaşlar kendini hissettirmeye başladı.
+[01:28:43] Hoca: Yani bir alt işletme fonksiyonu olmaktan artık bir üst lige yükselme yolunda hızla ilerliyor arkadaşlar.
+[01:28:53] Hoca: Public Relations Society of America'nın tanımına göre halkla ilişkiler, bir organizasyon ile onun hedef kitleleri arasında karşılıklı,
+[01:29:06] Hoca: yarar sağlayan ilişkiler kuran ve sürdüren bu ilişkileri sürdüren stratejik bir iletişim süreci gerekiyor.
+[01:29:14] Hoca: Bakın burada stratejik kelimesini gördük.
+[01:29:18] Hoca: Yani burada yine reklam gibi stratejik uzun vadeli bir iş var ama reklamın aksine halkla ilişkilerde
+[01:29:27] Hoca: mesajlar ücretli.
+[01:29:31] Hoca: Medya satın alımı olmaktan arkadaşlar üçüncü taraf medya aracılığıyla,
+[01:29:38] Hoca: kamuoyu ile, kitlelerle paylaşılıyor arkadaşlar.
+[01:29:41] Hoca: Reklamdan bu şekilde bir farkı var.
+[01:29:45] Hoca: Reklamda insanlar neden bunalmıştı?
+[01:29:48] Hoca: Sürekli bir bombardımandan, bir yağmurdan bıkmışlardı.
+[01:29:54] Hoca: Bu şekilde ücret noktasında da reklamdan ayrıştığı için
+[01:30:01] Hoca: halkla ilişkilerin mesaj güvenilirliği biraz daha reklama göre
+[01:30:06] Hoca: bir tık daha fazla oluyor.
+[01:30:07] Hoca: Ama kontrol reklamın aksine biraz daha azalıyor arkadaşlarım.
+[01:30:14] Hoca: Burada halkla ilişkilerin amacı işletmenin görünen yüzü.
+[01:30:19] Hoca: Hatta üçüncü şahıslarla ve tüketicilerle, müşterilerle ilk temas kuran nokta olarak son derece itibar anmanında
+[01:30:31] Hoca: önemli bir pazarlama işlevi olarak karşımıza çıkıyor arkadaşlar.
+[01:30:40] Hoca: Pazarlama halkla ilişkileri nedir?
+[01:30:43] Hoca: Şimdi burada iki türden bahsedebiliriz.
+[01:30:46] Hoca: Bir tanesi geleneksel olan halkla ilişkiler, bir de pazarlama halkla ilişkileri.
+[01:30:52] Hoca: Bunu yan yana bilerek koyuyorum.
+[01:30:54] Hoca: Aradaki farkımız için.
+[01:30:57] Hoca: Geleneksel halkla ilişkilerde tüm paydaşlarla ilişki yönetimi söz konusu.
+[01:31:03] Hoca: Kurumsal itibar inşa edilmeye çalışılıyor.
+[01:31:07] Hoca: Kriz iletişimi söz konusu.
+[01:31:10] Hoca: Hükümetle, kamu kurumlarıyla ilişkiler var.
+[01:31:14] Hoca: Halkla ilişkiler dünyasında ve çalışan iletişimi var.
+[01:31:18] Hoca: Pazarlama halkla ilişkilerinde ise
+[01:31:21] Hoca: tamamen şirketin stratejik pazarlama hedeflerine destek olacak halkla ilişkiler faaliyetleri var.
+[01:31:28] Hoca: Ürün markanın tanıtılması var.
+[01:31:32] Hoca: Tüketici odaklı faaliyetler var.
+[01:31:35] Hoca: Bütünleşik pazarlama iletişiminin bir bileşimi olarak, bir bileşeni olarak farklı bir kanal olarak yer alma durumu söz konusu.
+[01:31:43] Hoca: Ve satın alma kararlarına yakın oluşuyla pazarlama halkla ilişkileri geleneksel normal halkla ilişkilerden biraz ayrışıyor değerli arkadaşlarım.
+[01:31:57] Hoca: Geleneksel halkla ilişkiler ve pazarlama halkla ilişkiler arasındaki farkı bu şekilde de gözlemleyebiliriz.
+[01:32:04] Hoca: İşte geleneksel tarafta kurumsal itibar yönetimi, az önce de bahsetmiştik, kriz yönetimi, kurumsal ilişkiler, yatırımcı ilişkileri, çalışan iletişimleri var.
+[01:32:15] Hoca: Pazarlama PR'ında ise ürün lansmanları, marka oluşturma, tüketici katılımı, satış desteği, influencer ilişkileri gibi, etkinlik pazarlaması gibi süreçler var.
+[01:32:27] Hoca: Tabi bu kümelerin kesiştiği noktada ise arkadaşlarım her ikisinde de medya ilişkileri önemli, markanın bir hikayesi ve bu hikayenin anlatılması çok önemli.
+[01:32:40] Hoca: Bir de paydaşlara güven verilmesi son derece önemli.
+[01:32:44] Hoca: Yani bu kümelerin kesişim noktasında geleneksel ve pazarlama PR'ının ortak yürütmesi gereken işler de bu şekilde var arkadaşlarım.
+[01:32:58] Hoca: Paydaşlarımızdan bahsedelim.
+[01:33:01] Hoca: Kimin için iletişim kuruyoruz?
+[01:33:04] Hoca: Bu soru tabi gündeme geliyor.
+[01:33:07] Hoca: Burada tabi öncelikle paydaş kavramına verilmemiz gerekiyor.
+[01:33:12] Hoca: Paydaş nedir?
+[01:33:15] Hoca: Edward Freeman'ın 1984 yılındaki ortaya koymuş olduğu paydaş teorisini atıf yapacak olur isem arkadaşlar.
+[01:33:26] Hoca: Bir organizasyonun, bir işletmenin, bir markanın amaçlarını ve hedeflerini etkileyen veya bu amaçlardan etkilenen her bire ya da grup bir paydaş olarak tanımlanıyor arkadaşlar.
+[01:33:40] Hoca: Yani bizim işimizle ilgili olan herkes diyebiliriz.
+[01:33:45] Hoca: Biraz daha kaba bir tabiyle.
+[01:33:48] Hoca: Pazarlama halkla ilişkileri bu grupların tamamıyla değil, belirli öncelikle hedeflemiş olduğu kitlelerle daha fazla ilgileniyor arkadaşlar.
+[01:34:01] Hoca: Herkesle değil. paydaş herkes.
+[01:34:06] Hoca: Halkla ilişkiler o herkesle ilgileniyor.
+[01:34:09] Hoca: Pazarlama halkla ilişkileri herkesle ilgilenmiyor.
+[01:34:12] Hoca: Pazarlama halkla ilişkilerinin hedeflemiş olduğu kitle farklı.
+[01:34:16] Hoca: Kim bunlar?
+[01:34:18] Hoca: Mesaj iletmek istediğim tüketiciler.
+[01:34:22] Hoca: Kim bunlar? aracılar. yani benim
+[01:34:28] Hoca: aynı kanalda yer aldığım partnerlerim.
+[01:34:31] Hoca: Distribütörlerim, perakendecilerim, iş ortaklarımdan bahsediyorum.
+[01:34:35] Hoca: Bir diğeri medya.
+[01:34:37] Hoca: Gazeteciler, dergi editörleri, blog yazarları gibi.
+[01:34:42] Hoca: Bir de kanaat önderleri var.
+[01:34:45] Hoca: Eskiden kanaat önderleri deyince böyle bilge kişiler aklımıza gelirdi.
+[01:34:50] Hoca: Günümüzde tabi sosyal medyanın artık zirve yapmasıyla birlikte kanaat önderleri.
+[01:34:57] Hoca: İnsanların kanaatleri üzerinde etkide bulunan kişiler.
+[01:35:01] Hoca: Yani influencerlar.
+[01:35:03] Hoca: Başta olmak üzere.
+[01:35:05] Hoca: Influencerlara, Türkçe'ye çevrildiğinde akademik çalışmalarda sosyal medya etkileyicileri de deniliyor.
+[01:35:12] Hoca: Benim dediğim makalem var.
+[01:35:14] Hoca: Sosyal medya etkileyicileri.
+[01:35:16] Hoca: Artık influencerlar bir kanaat önderleri.
+[01:35:18] Hoca: Çünkü tüketicilerin kanaatleri tutum ve davranışlarında değişiklik sebebiyet verebiliyorlar.
+[01:35:25] Hoca: Bu da çalışmalarla kanıtlanmış.
+[01:35:28] Hoca: Akademisyenler, hocalar.
+[01:35:30] Hoca: Ve sektör uzmanları.
+[01:35:33] Hoca: Real sektörde yer alan uzmanlar.
+[01:35:36] Hoca: Evet, pazarlama halkla ilişkileri bu ana dört grupla çok yakından ilgileniyor.
+[01:35:42] Hoca: Ve bunları etkilemek için elinden geleni yapıyor değerli arkadaşlarım.
+[01:35:48] Hoca: Pazarlama halkla ilişkileri, stratejileri proaktif mi, reaktif mi?
+[01:35:55] Hoca: Yani bu kavramlara eğer aşina değilseniz kıymetli arkadaşlarım ben hemen sizlerle paylaşayım.
+[01:36:03] Hoca: Reaktif olan şeyler teknik uygulamalar.
+[01:36:10] Hoca: Yani bir şeyi olduktan sonra müdahale etme.
+[01:36:15] Hoca: Yani reaksiyon dersen daha rahat anlarsınız.
+[01:36:20] Hoca: Bir şeye reaksiyon vermek.
+[01:36:22] Hoca: Dilimize de yaygınlaştığı şeklinde.
+[01:36:26] Hoca: Proaktifte ise bir şeyi olmadan önce önlemek anlamına duruyor.
+[01:36:35] Hoca: Mesela pazarlama halkla ilişkileri bir ürünün başarısız olmasının önüne mi geçiyor proaktif olarak?
+[01:36:43] Hoca: Yoksa başarısız olduktan sonra tekrar mı deniyor?
+[01:36:47] Hoca: Bu sorunun biraz daha ete kemiğe bürünmüş hali bu.
+[01:36:53] Hoca: Burada Apple gibi, Lego gibi firmalar bu işi çok iyi yapıyor.
+[01:36:59] Hoca: Ama öncelikle sol taraftaki bilgi paylaşımı noktamıza dikkatinizi çekmek istiyorum.
+[01:37:07] Hoca: Proaktif stratejide organizasyonun kendi gündemini belirleyerek planlanmış, önceden kurgulanan iletişim faaliyetleri yürütmesi.
+[01:37:16] Hoca: Burada hedef, pazarlama halkla ilişkileriyle ilgili her şey.
+[01:37:23] Hoca: Az önce saymış olduğumuz dört ana grup, bu etkileyebilmek için medyada yer almak, farkındalık yaratmak, marka hikayesi anlatmak gibi süreçler.
+[01:37:33] Hoca: Burada ürünün lansmanı, medya briefingleri, özel etkinlikler, basın toplantıları, influencerlarla yapılan işbirliği faaliyetleri arkadaşlar, marka büyük elçisi programları, programlar ön plana çıkıyor proaktif etkinlikleri de.
+[01:37:54] Hoca: Apple örnek vermek gerekirse her yer planlanan geliştirici konferanslar var.
+[01:38:00] Hoca: Bu konferanslar sayesinde medya gündemini haftalar öncesinden şekillendirebiliyor proaktif olarak.
+[01:38:08] Hoca: Aynı şekilde Lego Ideas kullanıcı tasarımlarını ön plana çıkarıyor.
+[01:38:13] Hoca: Bu şekilde medya hikayeleri yaratıyor ve düzenli bir biçimde gündem oluşturuyor.
+[01:38:19] Hoca: Yani bu iki güçlü firma kendi sektöründe önceden bir şeyleri ciddi şekilde planlıyor ve reaksiyona gerek kalmaksızın büyük ölçüde bir şeyleri olması gerektiği şekilde yapmaya çalışıyor.
+[01:38:37] Hoca: Reaktif pazarlama halkla ilişkileri stratejisinde ise bu stratejide tamamen organizasyonun kontrolü dışında gelişen krizler, olumsuz haberler veya işte rakipler tarafından sıkıştırılma durumları söz konusu.
+[01:38:57] Hoca: Buna yanıt verme aşamasını kapsıyor.
+[01:39:01] Hoca: Hız, tutarlık, şeffaflık gibi kavramlar burada kritik başarı faktörleri olarak karşımıza çıkıyor.
+[01:39:09] Hoca: Burada aşamaları kaydedecek olursak mesela tetikleyiciler var.
+[01:39:14] Hoca: Nedir bu tetikleyiciler?
+[01:39:16] Hoca: Krizler.
+[01:39:18] Hoca: Olumsuz haberlerin yayılması.
+[01:39:20] Hoca: Örneğin bir gıda firmasısınız paketten çirkin bir şey çıktı.
+[01:39:24] Hoca: Bu bir anda viral oldu.
+[01:39:27] Hoca: Kriz tetiklenmiş oldu.
+[01:39:29] Hoca: Değerlendirme süreci reaksiyon alıyorum.
+[01:39:34] Hoca: Değerlendiriyorum.
+[01:39:35] Hoca: Paydaşlarım bundan ne şekilde itibar etkileniyor?
+[01:39:40] Hoca: İtibarınla ilgili bir itibar zedelenmesi, bir itibar riski söz konusu mu?
+[01:39:47] Hoca: Değerlendirmeyi yaptıktan sonra hemen bu krize yanıt vermeye çalışıyorum.
+[01:39:54] Hoca: Açıklamalar, özür mesajları, düzeltmeler, telafi mesajları ya da haklılığınıza inanıyorsanız,
+[01:40:00] Hoca: haklı olduğunuza dair ve karalama kampanyası olduğuna dair kamuoyu ile paylaşılan bilgilendirmeler.
+[01:40:09] Hoca: Ve takip ediyorsunuz süreci, medyayı izliyorsunuz.
+[01:40:14] Hoca: Ne şekilde yani tamamen krizde bir reaksiyon göstermiş oluyorsunuz değerli arkadaşlar.
+[01:40:23] Hoca: Şimdi bu iki stratejinin karşılaştırmasına bakalım hep birlikte.
+[01:40:30] Hoca: Bir boyutum var ve bu boyutta proaktivite ve reaktif eylemlerin ne şekilde hareket ettiğine bakacağız sizlerle birlikte.
+[01:40:42] Hoca: Mesela burada bir başlatıcı boyutu var.
+[01:40:45] Hoca: Başlatıcı boyutunda proaktivitede bir organizasyon, planlanmış bir organizasyon söz konusu iken reaktif pazarlama halkla ilişkilerinde bir dış olay, bir kriz olması gerekiyor.
+[01:40:58] Hoca: İkinci boyutta bir planlama süreci var.
+[01:41:02] Hoca: Bu planlama proaktivitede uzun vadeli ve stratejik oluyor.
+[01:41:09] Hoca: Marka kimliği inşa edilmeye çalışılıyor, marka güveni inşa edilmeye çalışılıyor.
+[01:41:14] Hoca: Reaktivite de ise, reaksyonda ise kısa vadeli ve taktiksel, daha çok günü kurtarmaya yönelik planlama faaliyetleri yapılıyor.
+[01:41:26] Hoca: Proaktivitede tamamen önceden planlandığından yüksek bir mesaj kontrolü var.
+[01:41:33] Hoca: Reaksiyon gösterirken bu mesajın kontrolü kaybedilebilir.
+[01:41:39] Hoca: Hedef açısından proaktivitede fırsat değerlendiriyoruz.
+[01:41:45] Hoca: Reaksiyon gösterdiğimizde ise krizin ve dışarıdan gelen olumsuz olayların riskini sınırlandırıyoruz.
+[01:41:53] Hoca: Araç örneğinde ise proaktivitede ürün lansmanları, örnek vermek gerekirse motosiklet fuarı ve motosiklet fuarına Honda'nın, BMW'nin katılım göstermesi, eventler.
+[01:42:08] Hoca: Reaksiyon da ise, işte Volkswagen'in emisyon krizinden dolayı basın açıklaması yapması ve özür dilemesi.
+[01:42:18] Hoca: Gördüğümüz gibi arkadaşlar, proaktif halkla ilişkiler, pazarlama halkla ilişkilerle ve aktif pazarlama halkla ilişkiler arasında ciddi şekilde farklar var.
+[01:42:30] Hoca: Bunların tamamının masaya yatırılması ve pazarlama yöneticileri başta olmak üzere şirket üst yöneticileri ve yönetim kurulları tarafından, icra komitelerinin tarafından ciddi şekilde incelenmesi,
+[01:42:45] Hoca: rakipleri de hesaba katarak bu işlerin yapılması önemli oluyor değerli arkadaşlar.
+[01:42:52] Hoca: Mesajı taşıyan kanallar nelerdir?
+[01:42:55] Hoca: Yani pazarlama halkla ilişkilerinde kullanılan araçlar nelerdir?
+[01:43:00] Hoca: Temel araçlardan bahsetmem gerekirse basın bülteni ve medya kiti, bunlara bir örnek, geleneksel olarak.
+[01:43:08] Hoca: Basın toplantıları ve briefingler arkadaşlar.
+[01:43:12] Hoca: Dijital tarafa geçtiğimizde influencerlar ve akademisyenler gibi kanaat önderleriyle olan ilişkiler
+[01:43:20] Hoca: ve ürün yerleştirme ve hikaye kazanma süreçleri arkadaşlar.
+[01:43:27] Hoca: Pazarlama halkla ilişkilerinin temel araçları olarak dörtlü bir grupta bizleri karşılıyor.
+[01:43:36] Hoca: Dijital çağda pazarlama halkla ilişkileri araçlarına değindiğimizde
+[01:43:44] Hoca: Red Bull'un da tıpkı önceki bahsettiğim firmalar gibi bu işi iyi yaptığı,
+[01:43:50] Hoca: pazarlamaya ciddi şekilde kafa yoran bir şirket.
+[01:43:53] Hoca: Ürünü severiz, sevmeyiz.
+[01:43:56] Hoca: Sağlığa zararlıdır, yararlıdır.
+[01:43:58] Hoca: İnanın bu tarafımla ilgili hiçbir şeyim yok.
+[01:44:00] Hoca: Ama baktığımızda profesyonel etkinlik pazarlama noktasında özellikle çok fena.
+[01:44:11] Hoca: Yani şu soldaki adamı
+[01:44:14] Hoca: Stratosfer'den paraşütle atlattılar arkadaşlar.
+[01:44:18] Hoca: Düşünebiliyor musunuz?
+[01:44:19] Hoca: Yani bakın sadece
+[01:44:21] Hoca: astronot kıyafeti gibi bir şey giydirmişler.
+[01:44:26] Hoca: Sadece kıyafetin üstünde Red Bull yazıyor.
+[01:44:28] Hoca: Bu kadar yani.
+[01:44:30] Hoca: Çok değişik bir etkinlik yaparken
+[01:44:33] Hoca: Bir de bakıyorsunuz işte
+[01:44:36] Hoca: El yapımı araçlarla suya atlama
+[01:44:38] Hoca: Orada kaç saniye kalacağız.
+[01:44:40] Hoca: Ya da yağlı direkte koşarak direğin ucundaki
+[01:44:43] Hoca: flamayı kapma yarışları da düzenliyor.
+[01:44:47] Hoca: İşte
+[01:44:48] Hoca: Gidiyorsunuz caddenin birinde
+[01:44:50] Hoca: Mini Cooper'ı ortadan ikiye kesmişler.
+[01:44:54] Hoca: Üstüne kocaman araba boyunda bir tane
+[01:44:56] Hoca: Red Bull ürünü yerleştirmişti.
+[01:45:02] Hoca: Koskoca bir Red Bull
+[01:45:03] Hoca: Mini Cooper'ın üstünde sokaklarda dolaşıyor gibi.
+[01:45:06] Hoca: Bütünleşik açıdan baktığımızda kanallara bakar mısınız?
+[01:45:11] Hoca: Arkadaşlar yani bir dere kenarında da adamlar var.
+[01:45:17] Hoca: Stratosferin üstünde de varlar yani.
+[01:45:21] Hoca: Soldaki fotoğrafa baktığınızda şimdi bu ürün
+[01:45:24] Hoca: Bir kalite imajı veriyor.
+[01:45:27] Hoca: Sonuçta
+[01:45:28] Hoca: Stratosferin üstüne çıkacak bir hava balonuyla
+[01:45:33] Hoca: Bu adamı oraya çıkarıp paraşütle dünya yüzeyine atlatabiliyorlar.
+[01:45:39] Hoca: Etkinliklerinde de bugüne kadar bilinen bir kaza yaşanmaması
+[01:45:43] Hoca: Etkinlik pazarlamasına
+[01:45:46] Hoca: İventlerin ne derece önem verdiğini gösteriyor.
+[01:45:49] Hoca: Pazar payı lideri olması da böylelikle normal olur.
+[01:45:53] Hoca: Tıpkı diğer anlattığımız firmalar gibi
+[01:45:55] Hoca: Coca-Cola iyi bir örnek.
+[01:45:57] Hoca: Procter & Gamble iyi bir örnek.
+[01:45:59] Hoca: McDonald's iyi bir örnek.
+[01:46:01] Hoca: Ikea yine iyi bir örnek arkadaşlar.
+[01:46:04] Hoca: Patagonya iyi bir örnek mesela.
+[01:46:06] Hoca: Boşuna durduk yere bunlar dünya devi olmuyorlar arkadaşlar.
+[01:46:11] Hoca: Pazarlamaya kafa yoruyorlar.
+[01:46:12] Hoca: Pazarlamadan keyif alıyorlar arkadaşlar.
+[01:46:15] Hoca: Bunu bir iş olarak değil
+[01:46:16] Hoca: Bir yaşam felsefesi haline getiriyorlar bir süre sonra.
+[01:46:19] Hoca: Bunu mesela üretim tarafına baktığında da
+[01:46:24] Hoca: Yalın üretim, Uzakdoğu felsefesi
+[01:46:26] Hoca: Kaizen, Kanban, Just in Time, Toyota mesela.
+[01:46:33] Hoca: Üretimde evet o işi iyi yapanlar var.
+[01:46:36] Hoca: Pazarlamada da bu işi iyi yapanlar var.
+[01:46:40] Hoca: Üretim dersinde onları anlatıyoruz.
+[01:46:42] Hoca: Pazarlama dersinde bunları anlatıyoruz.
+[01:46:45] Hoca: Hep de gözümüz şeyde yani.
+[01:46:46] Hoca: Yeni firmalar neler yapıyor?
+[01:46:49] Hoca: Ne yenilikler var?
+[01:46:50] Hoca: Neleri arkadaşlarımızla vaka analizi olarak paylaşabiliriz, anlatabiliriz?
+[01:46:54] Hoca: Biz hocalar da biraz onun derdindeyiz.
+[01:46:59] Hoca: Ben şirket yöneticisi olduğum için
+[01:47:01] Hoca: hem uygulamaya hem anlatmaya yönelik
+[01:47:03] Hoca: şeyleri sürekli takip etmeye çalışıyorum değerli.
+[01:47:06] Hoca: Arkadaşlarım.
+[01:47:09] Hoca: Burada bir virgül koymak istiyorum.
+[01:47:14] Hoca: Cuma günü bir dersimiz daha var.
+[01:47:18] Hoca: Pazarlama halkla ilişkileri, süreçlerinin aşamalarına
+[01:47:22] Hoca: başlayacağız dersimize.
+[01:47:25] Hoca: Cuma günü katılan arkadaşlarımla.
+[01:47:28] Hoca: Katılamayanlar arşiv kaydından takip ederler.
+[01:47:32] Hoca: Sonrasında ise değerli arkadaşlarım,
+[01:47:36] Hoca: kriz zamanlarında pazarlama iletişimi ve doğrudan pazarlama yönetimi ile
+[01:47:43] Hoca: BPİ'nin bütünleştirilmesine değineceğiz.
+[01:47:46] Hoca: değineceğiz ve ara sınavımıza sizleri uğurlayacağım.
+[01:47:53] Hoca: Sonrasında sizlerin anlatacağı 42 güzel konu başlığı ile
+[01:47:57] Hoca: buluşmak için de sabırsızlanıyorum şimdiden değerli arkadaşlarım.
+[01:48:04] Hoca: bana sorusu olan var mı arkadaşlar?
+[01:48:07] Hoca: Dersle ilgili, ödevle ilgili.
+[01:48:09] Hoca: Cuma da konuşacağız zaten ama sorusu olan var mı?
+[01:48:16] Hoca: Peki, müsaadenizle bu dersi kapatıyorum arkadaşlar.
+[01:48:20] Hoca: Haftaya değil, bir gün sonra görüşmek üzere diyeceğim.
+[01:48:24] Hoca: Cuma günü saat 19'da görüşürüz arkadaşlar.
+[01:48:27] Hoca: O zamana kadar kendinize iyi bakın.
+[01:48:30] Hoca: Sağlıkla, mutlulukla kalın arkadaşlar.
+[01:48:32] Hoca: Hoşçakalın.
+[01:48:32] Farid Ahmadli: İyi akşamlar hocam.
+[01:48:34] Hoca: İyi akşamlar.

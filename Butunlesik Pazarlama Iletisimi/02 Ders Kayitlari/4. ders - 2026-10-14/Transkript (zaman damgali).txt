@@ -1,0 +1,822 @@
+[00:18:03] Hoca: Arkadaşlarım iyi akşamlar, merhabalar.
+[00:18:15] Hoca: Bugün dördüncü dersimizle birlikteyiz.
+[00:18:23] Hoca: Öncelikle dönemlik ders izlencemize bir göz atalım.
+[00:18:28] Hoca: Nereden geliyoruz, neredeyiz, nereye doğru gidiyoruz bir gözlemleme şansımız olsun.
+[00:18:36] Hoca: Değerli arkadaşlarım, ilk haftamız tanışma ve iletişim ve iletişim süreci konu başlığımızla biliyorsunuz geçmişti.
+[00:18:46] Hoca: Aslında ilk hafta bu konumuz yetişmediğinden dolayı ikinci hafta yani 30 Eylül tarihindeki dersimizde iletişim ve iletişim süreci konu başlığımıza devam ederek dönemimize bir giriş yaptık.
+[00:19:02] Hoca: Geçtiğimiz hafta pazarlama iletişimi ve etkili iletişim geliştirme ile bütünleşik pazarlama iletişimi kavram ve temelleri konu başlığına başladık.
+[00:19:21] Hoca: Fakat sonlara geldiğimizde dersimiz sona erdi ve bu hafta buradan kaldığımız yerden yolumuza devam edeceğiz.
+[00:19:32] Hoca: Üçüncü hafta konu başlığımız bittikten sonra dördüncü haftaya geçeceğiz.
+[00:19:37] Hoca: Biter mi bilmiyorum ama bitmezse sonraki hafta devam ederiz.
+[00:19:41] Hoca: Bu haftanın ders konusu bütünleşik pazarlama iletişiminin yönetimi, reklam ve bütünleşik pazarlama iletişimi içerisindeki rolü, reklam mesajı, medya ve etkinlik ile kişisel satış olacak arkadaşlar.
+[00:19:59] Hoca: Ondan sonraki hafta, önümüzdeki hafta gördüğümüz gibi konu başlıklarımız bu şekilde devam edecek.
+[00:20:06] Hoca: Ara sınava kadar 11 Kasım'da bir aksilik olmazsa ara sınavı düşünmekteyiz.
+[00:20:14] Hoca: Bu ara sınavımızda sizlere tanımlamış olduğum ve göndermiş olduğum konu başlıklarında bir Word formatında 10 sayfalık ödev hazırlayıp yüklüyor olacaksınız bildiğiniz üzere arkadaşlar.
+[00:20:29] Hoca: Ara sınavdan sonraki hafta sunumlarımız başlıyor.
+[00:20:32] Hoca: Ara sınavda yüklemiş olduğunuz ödevi derste sunacaksınız PowerPoint olarak.
+[00:20:40] Hoca: Ara sınavdan bir sonraki hafta yani 9. haftamızda Ferit, Ulvi, Nihat, Ali, Urfan, Beşir ve Ali arkadaşlarımız sunumunu yapacaklar.
+[00:20:53] Hoca: 10. hafta Javid, Samir, Abdullah, Mahmut, Necmi ve Anar arkadaşlarımız sunumunu yapacaklar.
+[00:21:04] Hoca: 11. hafta yani 2 Aralık'ta Kagani, Nizam, Elkan, Mehdi, Telman, Medet ve İsmail arkadaşlarımız sunumunu yapacaklar.
+[00:21:16] Hoca: 12. hafta Necat, Resul, Rahim, Şemseddin, Ferit ve Ferit Musa'ya ve Farid Gambarov arkadaşlarımız sunumunu yapacak inşallah.
+[00:21:27] Hoca: 13. haftaya geldiğimizde Raşit, Arif, Necat, Emil, Vagıf, Gulam ve Refik arkadaşlarımız sunumunu yapacak.
+[00:21:35] Hoca: Ve son haftaya geldiğimizde ise Merdan, Mehmet, yine Merdan Babalı, Ferhat, Cavit, Yusuf ve Murat arkadaşlarımız sunumunu yapacak.
+[00:21:48] Hoca: 40 kişi izan itibariyle sayımız netleşti.
+[00:21:54] Hoca: Tabi dersimizde sunumların yetişebilmesi için önceden de ifade ettiğim gibi sunumlarımız 10 dakikayla sınırlandırılacak.
+[00:22:04] Hoca: Ve sonrasında 5 dakikada soru cevap bölümümüz olacak.
+[00:22:09] Hoca: Ara sınava gelmeden önce devam durumunuzu öğrenci bilgi sistemi üzerinden lütfen kontrol edin.
+[00:22:18] Hoca: Derste devam zorunluluğu var.
+[00:22:21] Hoca: Eğer devam probleminiz olursa ara sınava giremiyorsunuz arkadaşlar.
+[00:22:26] Hoca: Bunu sizlere söyleyeyim.
+[00:22:28] Hoca: Dersten kalmış oluyorsunuz.
+[00:22:31] Hoca: Ara sınavdan sonra da yolumuza sunumlarla devam ediyoruz.
+[00:22:35] Hoca: Sunumların özelliği final sınavı yerine geçmesi.
+[00:22:37] Hoca: Bundan dolayı sunum yapacağınız tarihi kendi final tarihiniz olarak düşünebilirsiniz.
+[00:22:46] Hoca: Bundan dolayı bu tarihler çok önemli.
+[00:22:48] Hoca: Yine önceki haftalarda ifade ettiğim gibi derse 5 dakika kalı hocam bugün sunum yapamayacağım derseniz sıkıntıya girebiliriz.
+[00:22:59] Hoca: Bundan dolayı çok önemli bir şey olursa önceden bilgilendirirsiniz beni.
+[00:23:05] Hoca: Benden önce eğer mümkünse sınıf arkadaşlarınızla yer değiştirme yoluna gidebilirsiniz.
+[00:23:11] Hoca: Ama çözülmüyorsa bana ulaşırsınız.
+[00:23:14] Hoca: Elinden geleni yapmaya çalışırım değerli arkadaşlarım.
+[00:23:18] Hoca: Şimdilik izleneceğimiz bu şekilde.
+[00:23:19] Hoca: 14 hafta sunumlar bittikten sonra zaten siz sunum yaparken size final puanınızı vermiş olacağım.
+[00:23:26] Hoca: Değerlendirme yapıyor olacağım siz sunarken.
+[00:23:28] Hoca: Bundan dolayı akademik takvime göre final sınavımızı yaptığımızda da derste yapmış olduğunuz sunumu sisteme yükleyip çıkacaksınız.
+[00:23:40] Hoca: Final sınavlarınız çok kısa sürede açıklanır.
+[00:23:43] Hoca: Ara sınav biraz daha açıklamam uzun sürebilir.
+[00:23:47] Hoca: Çünkü 40 kişinin arkadaşlar ödevini okuyacağım.
+[00:23:50] Hoca: 10'ar sayfadan deseniz 400 sayfa ve bunları değerlendirmem gerekecek.
+[00:23:55] Hoca: Üniversitemizin yazım koşullarına göre yazıyorsunuz arkadaşlar.
+[00:23:59] Hoca: Kılavuzu gönderdim.
+[00:24:01] Hoca: Örnek bir tez gönderdim.
+[00:24:04] Hoca: Gedik Üniversitesi'nin yazım kurallarını görmeniz için ve hayatındaki en iyi sunum kitabını sizlerle paylaştım.
+[00:24:14] Hoca: Bunlara bakarak sunumunuzu da ödevinizi de hazırlayabilirsiniz arkadaşlar.
+[00:24:20] Hoca: Diyorum.
+[00:24:22] Hoca: Şimdi
+[00:24:23] Hoca: Diğer sunumuma geçiyorum.
+[00:24:27] Hoca: Üçüncü hafta
+[00:24:28] Hoca: Geçen hafta yani Lego'nun tutarlılık mimarisine değinmiştik.
+[00:24:34] Hoca: Dersimiz orada dersimize bir virgül koymuştuk.
+[00:24:38] Hoca: Devam etmeden önce değerli arkadaşlarım
+[00:24:41] Hoca: Bana sorusu olan var mı?
+[00:24:43] Hoca: Ödevle ilgili olsun, sunumla ilgili olsun, dersle ilgili olsun herhangi bir sorusu olan var mı arkadaşlar?
+[00:24:52] Farid Ahmadli: Bu sorum kaç sayfa olması gerekiyor? Eğer yanılmıyorsam 10 sayfa demiştiniz ama 10 sayfa neler dahil?
+[00:24:53] Hoca: Ferit buyur.
+[00:25:04] Hoca: 10 sayfa
+[00:25:05] Hoca: Kapak dahil değil, içindekiler dahil değil, kaynakça dahil değil.
+[00:25:11] Hoca: Yani tamamen özet, abstrakt, giriş, gelişme ve sonuç bölümleri yani bilgi içeren bölümler 10 sayfa olacak.
+[00:25:21] Hoca: Bunun dışında bir sayfa kapağımız olacak, içindekiler olacak kapakla özet arasında içindekiler bölümümüz olacak.
+[00:25:30] Hoca: En sonunda da kaynakça bölümümüz olacak.
+[00:25:33] Hoca: Yani 10 sayfa
+[00:25:34] Hoca: Yani 10 sayfa akademik çalışma artı şeyler kapak, içindekiler ve kaynakça dönümler.
+[00:25:47] Hoca: Ferit şimdi üniversitenin kılavuzunu attım ya, bununla ilgili şey de yaptım, önceki derslerimizde anlatım da yaptım, ne şekilde yazılacağı ile ilgili.
+[00:25:56] Hoca: Arşiv kayıtlarını bir izleme şansın olursa eğer, orada detaylı anlatılıyor.
+[00:26:00] Hoca: Kılavuzda da detaylı şekilde yazıyor, oradan bakabiliriz.
+[00:26:05] Hoca: Rica ederim
+[00:26:06] Hoca: Şimdi Lego'nun tutarlılık mimarisi, gerçek bir vaka, refik sorun mu vardı?
+[00:26:11] Rafig Orujov: Evet, özür dilerim hocam. En az kaynak ne kadar kullanmalıyız?
+[00:26:16] Hoca: Estağfurullah, buyur.
+[00:26:21] Hoca: Ya 10-15 taneden aşağı olmasın, bunların tamamının internet kaynağı olmasını da istemiyoruz.
+[00:26:28] Rafig Orujov: Tamam, tamam. Anladım. Teşekkür ederim hocam.
+[00:26:30] Hoca: Tamamen yapay zeka tarafından yazılmış olmasını da istemiyoruz.
+[00:26:35] Hoca: Bunu dediğim gibi, üniversitemizde işte bunları ölçen yazılımlar var,
+[00:26:36] Rafig Orujov: Hı hı.
+[00:26:41] Hoca: identiket gibi veya işte intihal programları veya yapay zeka taramaları var ama ben ödev bazında olduğundan dolayı ders bazında ödevleri bu programlara dahil etmeyeceğim.
+[00:26:53] Rafig Orujov: Tamam. Bir de sunum hakkında o kaç dakika olacak? Orada sunum da olması lazım. Tamam. Tamamdır hocam. Teşekkür ederim.
+[00:26:53] Hoca: Ama kes kopyala yapıştır ve tamamen yapay zeka olan şeylerden kaçınalım.
+[00:26:58] Hoca: Makale ve kitap ağırlıklı gidebilirseniz kaynakçada, 10-15 tane kullanırsanız çok süper olmuş.
+[00:27:10] Hoca: 10 dakika tamam rica ederim arkadaşlar
+[00:27:20] Hoca: Lego'nun tutarlılık mimarisine bir giriş yapmıştık.
+[00:27:23] Hoca: Lego bizim dersimizde ele almış olduğumuz ve dersimize adını veren bütünleşik pazarlama iletişimi uygulamalarını gerçekten iyi kullanan bir marka.
+[00:27:38] Hoca: Gerek televizyon reklamları olsun, gerek mağazaların içerisindeki deneyim durumları olsun.
+[00:27:45] Hoca: Gerek kullanıcı tasarımları olsun, bunun reklamları olsun, filmleri, oyunları olsun, gerçekten arkadaşlar çoklu kanalda standart mesaj iletme noktasında tüketicilere iyi işler başaran bir firma Lego.
+[00:28:10] Hoca: Hayal et, inşa et ve paylaş bunu tüm kanallarda etkili bir biçimde hissettiriyor ve tüketicilere geçirebiliyor.
+[00:28:21] Hoca: Bundan dolayı da bu başarısından dolayı Brand Finance'ın yapmış olduğu 2015'te dünyanın en güçlü markaları sıralamasında da şampiyonluğu göğüslemiş bir marka.
+[00:28:33] Hoca: Bunu nasıl yapıyor?
+[00:28:35] Hoca: BPI mimarisine baktığımız zaman Lego'nun eğlence, mağaza deneyimi, dijital platform ve eğitim işbirlikleri yapıyor.
+[00:28:43] Hoca: Eğlence bölümünde örneğin Legoland diye yerler var alışveriş merkezlerinin içerisinde.
+[00:28:50] Hoca: Buraya gittiğinizde Lego tarafından inşa edilmiş bir sinema olduğunu görüyorsunuz.
+[00:28:56] Hoca: Üç boyutlu, beş boyutlu şeklinde sinemalar var ve Lego filmlerini burada dev ekranda size izletiyor ve bu deneyimi yaşamanızı sağlıyor.
+[00:29:07] Hoca: Ve bu da markayı kültürel bir fenomene dönüştürüyor işin asla.
+[00:29:12] Hoca: Mağaza deneyimi ise Lego mağazalarında böyle bir şeyler satmaktan ziyade daha çok böyle bir yaratıcılıkla ilgili kreatif laboratuvarlar gibi aslında firmanın mağazalarındaki satış temsilcileri çalışıyor.
+[00:29:30] Hoca: Bu da gerçekten entelektüelite açısından önemli bir gelişme, BPİ açısından.
+[00:29:38] Hoca: Dijital platformlar zaten Lego Ideas var.
+[00:29:42] Hoca: Topluluk tabanlı ürün geliştirme ve paylaşım platformu olarak faaliyetini devam ettiriyor.
+[00:29:48] Hoca: Bir de Lego Education var.
+[00:29:51] Hoca: Burada da arkadaşlar ebeveynasına yönelik eğitim işbirlikleri yapıyorlar çeşitli kurumlarla ve kişilerle.
+[00:29:59] Hoca: Yani tamamen eğitimle birlikte entelektüel deneyime yönlenmiş, eğlenceyi de içerisinde barındıran, çok kanallı ve kanal tutarlı olan önemli bir iş yapıyor.
+[00:30:15] Hoca: Bütünleşik pazarlama iletişim açısından Lego firması arkadaşlar.
+[00:30:21] Hoca: Buradan Kliatchko'nun BPİ modelini sizlerle paylaşmak da istiyorum.
+[00:30:28] Hoca: 2008 yılında ifade ettiği bir model.
+[00:30:31] Hoca: Bu modelde bir şemsiyenin uçları olarak düşünebileceğimiz paydaşlar var.
+[00:30:38] Hoca: Üretilen mesaj içeren içerikler var.
+[00:30:41] Hoca: Bu içeriklerin ve mesajların iletildiği kanallar söz konusu ve sonuçlar var arkadaşlar.
+[00:30:47] Hoca: Burada paydaşlar dediğimiz hedef kitlenin merkeze alınması durumu çok önem arz ediyor.
+[00:30:55] Hoca: İçeriklerde mesajın tutarlı olması ve konuyla ilgili olması çok büyük bir anlam ifade ediyor.
+[00:31:03] Hoca: Mesajların iletildiği kanallar çoklu medya koordinasyonuna dayanması gerekiyor ve sonuçların her zaman için analitik, sayısal ve ölçülebilir olması gerekiyor.
+[00:31:16] Hoca: Ve davranışsal çıktılara hitap etmesi gerekiyor.
+[00:31:22] Hoca: Ölçülebilir olması her dertimizde de ifade ettiğimiz gibi değerli arkadaşlarım.
+[00:31:28] Hoca: Bir şeyi değerlendirebilmemiz için ölçebiliyor olmamız lazım.
+[00:31:32] Hoca: Yani yorumlara dayanmayan sayısal verilerle sonuçları görebilmemiz için bu önemli.
+[00:31:38] Hoca: Şimdi Lego gibi çok zengin kanallardan BPI yapan firmalar var.
+[00:31:47] Hoca: Bir de Uniqlo gibi minimalist şirketler var arkadaşlar.
+[00:31:54] Hoca: Uniqlo bir Japon giyim firması arkadaşlarım.
+[00:31:57] Hoca: Burada tamamen azaltma üzerine ve sadelik üzerine kurulu bir yapı söz konusu.
+[00:32:04] Hoca: İşte reklamlar minimalist, renkler tek renk olarak ilerliyor.
+[00:32:11] Hoca: İşte mesaj burada net aslında.
+[00:32:14] Hoca: LifeWear, hayatı iyileştiren kıyafetler diye.
+[00:32:18] Hoca: Yani o sakinliğin gücü, o sessiz lüks kavramı günümüzdeki bu şekilde farklı bir kanal tercihi olarak,
+[00:32:27] Hoca: farklı bir mesaj kodlaması olarak tüketicilere, kod çözücülere iletiliyor.
+[00:32:33] Hoca: Burada dijital kampanyalar, mağaza deneyimleri, ambalaj tasarımları ve hatta raf düzeni tamamen bu mesajı destekleyecek şekilde sade ve şık.
+[00:32:44] Hoca: Gördüğünüz gibi sol tarafta bu şekilde arkadaşlar.
+[00:32:48] Hoca: Askıda ve sehpada olan ürünleri var.
+[00:32:52] Hoca: Burada tabii bir fark yaratıyor.
+[00:32:55] Hoca: Nasıl bir fark yaratıyor?
+[00:32:58] Hoca: Kanallardaki çok fazla gürültüden kendini bu şekilde sıyırmış ve arındırmış oluyor.
+[00:33:03] Hoca: Sessizliğiyle arkadaşlar fark yaratıyor işin aslını söylemek gerekirse.
+[00:33:09] Hoca: Bu da aslında farklı bir BPI felsefesi bakış açısı olarak
+[00:33:14] Hoca: çoklu kanal, çok kanal, çok mesaj bakış açısına tezat bir durum olarak karşımıza çıkıyor.
+[00:33:23] Hoca: Ama başarılı olan nadir firmalardan bir tanesi olarak da gözlemliyoruz Uniqlo'ya.
+[00:33:31] Hoca: Bir de hız ve tutarlığa dayalı olan Zara var.
+[00:33:35] Hoca: Zara artık bir dünya devi.
+[00:33:38] Hoca: İspanyol firması.
+[00:33:39] Hoca: Burada hem hızlı hem tutarlı olmayı örnek olarak görebiliyoruz.
+[00:33:46] Hoca: Pazarlama bütçesinin büyük bölümünü reklamdan çok mağazadaki müşteri deneyimine
+[00:33:52] Hoca: ve koleksiyonları hızlı şekilde tezgaha koymaya ayırıyor arkadaşlar.
+[00:33:59] Hoca: Burada sosyal medyadaki influencer iş birlikleri, mağaza içi, vitrin tasarımları olsun,
+[00:34:07] Hoca: web sitesi ve uygulamadaki görsellerin dili olsun.
+[00:34:10] Hoca: Hepsi birbiriyle ortak, şıklık ve göz yormayan formlar ön planda arkadaşlar.
+[00:34:21] Hoca: Burada BPI'nin bütünleşik pazarlama iletişiminin davranışsal bütünleşme boyutuna
+[00:34:29] Hoca: çok iyi bir örnek olarak Zara'yı gözlemleyebiliyoruz arkadaşlar.
+[00:34:33] Hoca: Hız ve tutarlılık açısından.
+[00:34:36] Hoca: Çok kanallı dünyada bütünleşik pazarlama iletişimi.
+[00:34:40] Hoca: Tabii bir dijital devrim söz konusu arkadaşlar.
+[00:34:44] Hoca: Dijital dönüşüm, endüstri 4.0, internete erişimin ekonomik ve hızlı olması, kolay olması bir şeyleri
+[00:34:52] Hoca: tüm bilim dallarında ve tüm sektörlerde değiştirdiği gibi pazarlama ve iletişim açısından da değiştirdi.
+[00:35:01] Hoca: Bütünleşik pazarlama iletişimi de bundan nasibini aldı.
+[00:35:04] Hoca: Bu dijital devrim bütünleşik pazarlama iletişimini zorunlu olarak karmaşık bir hale getirdi arkadaşım.
+[00:35:13] Hoca: İşin aslını söylemek gerekirse.
+[00:35:15] Hoca: 2024 yılı itibariyle ortalama olarak biz tüketiciler bir şeyi satın almadan önce 6 ya da 8 farklı temas noktasında geçmekteydik.
+[00:35:31] Hoca: Bu araştırmayı da Google ile Ipsos yapmıştı.
+[00:35:36] Hoca: Burada tabii BPI'yi lüks bir strateji olmaktan çıkarıp temel bir rekabet gerekliliğine dönüştürüyor bu konu.
+[00:35:48] Hoca: 2024'te o şekilde 6 ya da 8 farklı temas noktasından geçmekteyken günümüzde bu dijital devrimi iyice dönüşümünü ilerlettiğinden dolayı bu temas noktalarının sayısı arttı.
+[00:36:05] Hoca: Fakat ulaşma hızımız da ciddi şekilde arttı arkadaşlar.
+[00:36:11] Hoca: Dijital bütünleşik pazarlama iletişiminde yeni bazı boyutlar var.
+[00:36:15] Hoca: Bu boyutları da sizlerle paylaşmak istemekteyim arkadaşlar.
+[00:36:20] Hoca: Birincisi veri entegrasyonu, bir diğeri omnichannel deneyim, diğeri gerçek zamanlı yanıt ve bir diğeri yapay zeka ve otomasyon arkadaşlar.
+[00:36:35] Hoca: Veri entegrasyonuna baktığımızda burada müşteri ilişkileri yönetimi ile ilgili sistemler,
+[00:36:41] Hoca: CRM verileri, davranışsal veriler, satışla ilgili verilerin toparlanması ve her kanalda kişiselleştirilmiş tutarlı mesajlaşmaya olanak tanıyan bazı konu başlıkları görmekteyiz.
+[00:36:58] Hoca: Omnichannel deneyimden kastımız çevrim içi ve çevrim dışı yani online ve fiziksel mağazacılığın bir arada olduğu noktalar ve bunun kesintisiz ikisinin birbiri arasındaki iletişimi olarak görüyoruz.
+[00:37:18] Hoca: Burada tabii hem fiziksel hem online'ın tecrübenin bir araya gelerek bütünleşmesi ve bütünleşik pazarlama iletişiminin de operasyonunu almamda zorluğunu arttıran bir, zorluk kat sayısını arttıran bir uygulama olarak karşımıza çıkıyor.
+[00:37:38] Hoca: Gerçek zamanlı yanıtta işte bazı sosyal medya krizleri oluyor, gözlemliyorsunuzdur.
+[00:37:44] Hoca: Firmalar bazı hatalar yapıyor tüketiciye karşı.
+[00:37:47] Hoca: Anlık içerik, önceden planlanmış BPI stratejilerine esneklik getiren bir yapıya bürünüyor.
+[00:37:54] Hoca: Bir de AI var arkadaşlar artık günümüzde.
+[00:37:58] Hoca: Sadece dijital devrimle birlikte internete ulaşım hızımız ya da maliyetimiz düşmedi, hızımız artmadı.
+[00:38:08] Hoca: Hayatımıza yapay zeka dahil oldu.
+[00:38:12] Hoca: Burada yapay zeka destekli araçlar, otomasyonlar, istasyonlar devreye girdi.
+[00:38:19] Hoca: Tabi farklı kanallarda bu şekilde AI tarafından desteklenen otomasyonların olması, insana dayalı olan hataların minimize olmasına ve kanal tutarlılığının, mesaj tutarlılığının sağlanmasına elverişli bir hale getirdi durumu.
+[00:38:37] Hoca: Dijital dünyada bütünleşik pazarlama iletişimi de kendine bir yer buldu diyebiliriz arkadaşlar.
+[00:38:44] Hoca: BPI'de temel zorluk arkadaşlar, ölçüm zorluğu aslına bakmak isterseniz.
+[00:38:52] Hoca: Burada ölçme ve değerlendirme yapmak bu konuda iletişim konusunda biraz zor.
+[00:38:59] Hoca: Biz neyi ölçmek istiyoruz?
+[00:39:02] Hoca: Önce buna bakacağız.
+[00:39:03] Hoca: Sonra da metodolojik zorluklar ve tuzaklara değineceğiz arkadaşlar.
+[00:39:10] Hoca: Baktığımızda ilk olarak mesaj tutarlılığını ölçmek istiyoruz.
+[00:39:16] Hoca: Bunu ne şekilde yapabiliriz arkadaşlar?
+[00:39:19] Hoca: Bunu içerik analizi yöntemiyle yapabiliriz.
+[00:39:24] Hoca: Bu sosyal bilimlerde bir araştırma metodu olarak karşımıza çıkıyor.
+[00:39:31] Hoca: Nitel araştırma yöntemlerinden bir tanesi.
+[00:39:34] Hoca: Sizler de tezinizde nicel yapılardan yararlanabileceğiniz gibi, içerik analizi gibi nitel yapılardan da yararlanabilirsiniz.
+[00:39:44] Hoca: Bir de ikisini birlikte de kullanabilirsiniz.
+[00:39:47] Hoca: Doktora tezi birazcık meşakkatli ve yorucu bir süreç arkadaşlar.
+[00:39:53] Hoca: İnşallah siz bu süreçten başarılı bir şekilde çıkacaksınız.
+[00:39:59] Hoca: Kanal senkronizasyonu var.
+[00:40:02] Hoca: Bu senkronizasyonu da neye göre belirliyoruz arkadaşlar?
+[00:40:05] Hoca: Zaman ölçerek yapıyoruz.
+[00:40:08] Hoca: Yani senkronize demek aynı anda aynı mesajı iletebiliyor olmaları gerekiyor kanalların.
+[00:40:15] Hoca: Senkronlarımı bunu zaman ölçümüyle yapıyoruz.
+[00:40:19] Hoca: Tüketici algısını ölçüyoruz.
+[00:40:22] Hoca: Burada anket ve deneyler devreye giriyor.
+[00:40:25] Hoca: Yani burada içerik analizi yapmıştık.
+[00:40:26] Hoca: Nitel bir yöntem kullanmıştık.
+[00:40:28] Hoca: Tüketici algısında da hem mülakat yaparak yine nitel şekilde çalışabiliriz.
+[00:40:36] Hoca: Anketler yaparak bunu çeşitli değerlendirme programlarıyla, SPSS gibi, AMOS gibi programlarla arkadaşlar anket ve deneyleri değerlendirip sonucunu görebiliriz.
+[00:40:52] Hoca: Davranışsal çıktılara bakabiliriz.
+[00:40:54] Hoca: İşte buradan da tüketici davranışlarındaki eğilim ne yöne gittiyse orada bir satış artışı ve ciro artışı söz konusu olacak.
+[00:41:04] Hoca: Bunu satış rakamlarından gözlemleyebiliriz.
+[00:41:07] Hoca: Çeşitli sadakat uygulamalarıyla tüketicilere sorarak sadık olup olmadıklarını değerlendirebiliriz arkadaşlarım.
+[00:41:15] Hoca: Marka sermayesi değişimi var.
+[00:41:19] Hoca: Burada bir markayla ilgili o markanın sermayesi ne ölçüde değişiyor.
+[00:41:24] Hoca: Kurulduğunda o markanın sermayesi ne kadardı, sonradan ne kadar değişti.
+[00:41:30] Hoca: Bunu da boylamsal olarak ele alabilmekteyiz arkadaşlar.
+[00:41:34] Hoca: Tabi burada çeşitli metodolojik bazı tuzaklar var.
+[00:41:38] Hoca: İşte bu mesaj tutarlılığını analiz ederken nedensellik ve korelasyondaki karılışıklıklar bizim kafamızı karıştırabilir.
+[00:41:49] Hoca: Buradan içinden çıkılmaz durumlara bizleri sokabilir.
+[00:41:54] Hoca: Bundan dolayı bu tutarlılığın içerik analizini yaparken çok dikkatli olmamız gerekiyor arkadaşlar.
+[00:42:00] Hoca: Atıf modeli belirsizliği var.
+[00:42:02] Hoca: Yani hangi kanal daha etkili?
+[00:42:06] Hoca: Tamam senkronize bir şekilde mesajı veriyorlar fakat hangi kanal öne çıktı?
+[00:42:11] Hoca: Ben hangi kanala daha fazla yatırım yapmalıyım?
+[00:42:14] Hoca: Hangi kanalları daha fazla geliştirmeliyim?
+[00:42:17] Hoca: Yani hangi yöne yönleneceğimle ilgili bir atıf modeli belirsizliği söz konusu.
+[00:42:23] Hoca: İşte tüketici algısında kısa ve uzun vadeli etki ayrımı.
+[00:42:26] Hoca: Yani tüketiciler tamam anket ve deneyle ölçtük fakat kısa vadeli bir etkiden mi söz etmekteyiz?
+[00:42:34] Hoca: Uzun vadeli bir etkiden mi söz etmekteyiz?
+[00:42:37] Hoca: Bunun ayrımı biraz bizi zorlayabilir.
+[00:42:41] Hoca: Davranışsal çıktıklara baktığımızda örgütsel bütünleşik pazarlama iletişiminin operasyonel bir hale gelmesiyle ilgili.
+[00:42:49] Hoca: Bu operasyon zorlukları ve güçlükleri bir tuzak olarak karşımıza çıkabilmekte.
+[00:42:54] Hoca: Bir de çoklu segment arasında karşılaştırma güçlüğü var.
+[00:42:58] Hoca: Yine kanallar arasında ve segmentasyonlar arasında bir karşılaştırma güçlüğü,
+[00:43:05] Hoca: bir ortak faydada kanalları buluşturma zorluğu ve bütçeleme ile alakalı konular
+[00:43:12] Hoca: bizim için çeşitli metodolojik zorluklar olarak görülen bazı etkenler arkadaşlar.
+[00:43:20] Hoca: BPI entegrasyon düzeyi ölçeği var.
+[00:43:25] Hoca: Bu ölçeğe göre çeşitli aşamalara ayrılmış arkadaşlar.
+[00:43:29] Hoca: Entegrasyon, BPI'nin entegrasyon düzeyleri.
+[00:43:32] Hoca: Burada birinci aşamada silolara ayrılmış kanallar var.
+[00:43:39] Hoca: Yani silolardan kastımız tahıl silolarını bilirsiniz silindir şeklinde.
+[00:43:45] Hoca: Bunu gözünüzle canlandırın.
+[00:43:47] Hoca: Her biri ayrı ayrıdır ve birbiriyle bağlantısı yoktur.
+[00:43:51] Hoca: Burada buna pazarlama literatüründe silolar silo etkisi denir.
+[00:43:58] Hoca: Silolara ayrılmış kanallar birbirinden bağımsız.
+[00:44:01] Hoca: Gördüğünüz gibi şuradaki nesneleri birbiriyle bağlantısı yok.
+[00:44:06] Hoca: Bir sonraki aşamada koordine olmuş koordineli kanallar var.
+[00:44:11] Hoca: Burada kanallar mesaj konusunda birbiriyle haberdar.
+[00:44:14] Hoca: Bunu da gördüğünüz gibi bir çarkın dişlileri olarak gözlemleyebiliyoruz.
+[00:44:20] Hoca: Bir sonraki aşamada level 3'de entegre olmuş bütünleşmiş kanallar var.
+[00:44:27] Hoca: Burada da ortak stratejiler ele alınıyor ve içerik planlaması hep birlikte bütüncül olarak yapılabiliyor.
+[00:44:35] Hoca: Birbirinden bağımsız bir süreç düşünülmüyor burada.
+[00:44:40] Hoca: Birbirlerine entegre olarak ortaklık modeli geliştiriyorlar.
+[00:44:44] Hoca: Bir sonraki level'da bütünleşik süreç devreye giriyor.
+[00:44:48] Hoca: Tüm organizasyon stratejik bir biçimde tek ses ve tek deneyim olarak yoluna devam ediyor gördüğünüz gibi.
+[00:44:57] Hoca: Son level'e geldiğimizde, beşinci level'e geldiğimizde ise adaptif diye nitelendirebildiğimiz uyarlanabilir süreçten bahsediyoruz, düzeyden bahsediyoruz.
+[00:45:09] Hoca: Burada veri güdümlü, veriye dayanan gerçek zamanlı bir bütünleşme, gerçek zamanlı bir bütünleşik pazarlama iletişime entegrasyonundan bahsedebiliyoruz arkadaşlar.
+[00:45:22] Hoca: Burada bir gerçek vaka örneği verecek olur isek, Heineken, Hollanda menşeili bir firma.
+[00:45:34] Hoca: Burada Open Your World sloganıyla yola çıkıyor arkadaşlar.
+[00:45:39] Hoca: Bu kampanya BPI'nin sosyal bütünleşme boyutunu örnekliyor.
+[00:45:46] Hoca: Yani televizyon reklamında da görseniz, Instagram'da da karşınıza çıksa, mağaza içi deneyimler de karşılasak.
+[00:45:58] Hoca: Ve bu ürünün içeriğiyle ilgili, üretim süreciyle ilgili çeşitli işte pıçılanma süreci olsun, ilk açılma süreci olsun, belgeselin telindeki bazı medya programlarında da belgesel tadında olsun,
+[00:46:17] Hoca: hep aynı dijital içerik ön plana geçiyor.
+[00:46:21] Hoca: Bu ürünle birlikte dost sohbeti artıyor, gerçek bağlantı artıyor.
+[00:46:25] Hoca: Her formatın derinliği birbirinden farklı fakat aynı fikri işliyor arkadaşlar.
+[00:46:34] Hoca: Tıpkı işte Coca-Cola'nın mutluluk stratejisi gibi.
+[00:46:38] Hoca: Coca-Cola'nın her reklamında hep böyle mutluluk teması, aile teması ön plana çıkar genellikle ve gençlik teması ön plana çıkar.
+[00:46:47] Hoca: Burada da sohbet, gerçek dostluklarla ilgili bir takım mesajlar iletiliyor.
+[00:46:55] Hoca: Heineken örneğinde.
+[00:46:58] Hoca: Bir diğer gerçek vakamız da Samsung'da ise segment bazlı bütünleşik pazarlama iletişimi söz konusu arkadaşlar.
+[00:47:06] Hoca: Burada da Samsung'un farklı ürün kategorileri için farklı biçimlerde BPI tasarlılığı söz konusu oluyor.
+[00:47:14] Hoca: Nasıl oluyor arkadaşlarım?
+[00:47:17] Hoca: Örnek vermek gerekirse Galaxy S serisi telefon için duygusal, duygulara hitap eden ve prestij odaklı bir bütünleşik pazarlama iletişimi mimarisi düşünülürken, tasarlanırken,
+[00:47:31] Hoca: Galaxy A serisi için daha böyle değer ve fonksiyon odaklı bir yaklaşımı benimseniyor.
+[00:47:39] Hoca: Buradaki ayrımın temel sebebi arkadaşlarım, cihazların fiyatları ve hitap etmiş olduğu pazarlar, hedef pazar segmentasyonu burada iletişimle iç içe giriyor.
+[00:47:52] Hoca: Bundan dolayı farklı ürün grupları için farklı mesajlar iletilen, farklı kanallar kullanılıyor, farklı BPI mimarileri tasarlanıyor arkadaşlar.
+[00:48:02] Hoca: Burada aslına bakarsak, yüzeysel manada mesajlar biraz birbirinden farklı da olsa, köken olarak baktığımızda burada Samsung'un kalitesi ön plana çıkarılıyor aslına bakarsanız.
+[00:48:19] Hoca: Ve çekirdek bir mesaj olarak güçlü bir şekilde tüketicilere mesaj olarak iletiliyor arkadaşlar.
+[00:48:27] Hoca: Ama tabii ki farklı kanallarla, farklı tonlamayla ve farklı görsel, işitsel dil ile farklı araçlar olarak iletiliyor arkadaşlar.
+[00:48:38] Hoca: Bu ise Samsung'un BPI'de aynı şirket içerisinde nasıl çoğul şekilde stratejik bir yönetim uygulaması olarak BPI'nin uygulanabileceğine güzel bir örnek olarak karşımıza çıkıyor.
+[00:48:57] Hoca: Bütünleşik pazarlama iletişimi ile ilgili değerli arkadaşlarım, etkinlik araştırmaları yapılmış.
+[00:49:04] Hoca: İşte 2019 yılında Aberdeen Group tarafından yapılmış.
+[00:49:09] Hoca: 2021'de Nielsen tarafından yapılmış.
+[00:49:13] Hoca: 2019'da yine Lucidpress tarafından yapılmış.
+[00:49:17] Hoca: Burada tutarlı marka deneyimi, etkinlik artışı ve gelir artışı ele alınmış arkadaşlar.
+[00:49:26] Hoca: Şunu araştırıyorlar aslında.
+[00:49:28] Hoca: Tutarlı marka deneyimi incelenirken, çok kanallı tutarlı deneyimi sunan şirketlerin,
+[00:49:35] Hoca: yani çok kanallı BPI yapan firmaların, müşterilerin elde tutma oranı %89'muş.
+[00:49:42] Hoca: Yani çoklu kanal kullanan, BPI yapan firmalar, BPI'den yararlanan firmaların,
+[00:49:50] Hoca: sadık bir müşteri kitlesine sahip olduğunu ve başarılı olduğunu görebilmekteyiz.
+[00:49:54] Hoca: %89 çok ciddi bir oran.
+[00:49:58] Hoca: Yani 100 kişi alışveriş yaptıktan sonra 89'u sizden alışveriş yapmaya devam ediyor.
+[00:50:04] Hoca: Bu da çok ciddi bir oran gerçekten.
+[00:50:07] Hoca: Etkinlik artışından kasıt, işte entegre az önce level'larda gördüğümüz gibi,
+[00:50:13] Hoca: entegre kampanyaların entegre olmayan bir, biriyle entegre olmayan,
+[00:50:18] Hoca: bağımsız tekil kanallarda ilerleyen kampanyalara göre, entegre kampanyaların 3 kata kadar etkinlik artışı sağladığı görülüyor.
+[00:50:31] Hoca: Burada da şeye bakıyorlar arkadaşlar, ROI'ye bakıyorlar.
+[00:50:34] Hoca: ROI, Return on Investment'ın karşılığıdır.
+[00:50:38] Hoca: Yani yatırımın geri dönüşü aslına bakarsanız.
+[00:50:42] Hoca: Return on Investment, ROI diye geçer.
+[00:50:45] Hoca: Burada etkinlik 3 kat arttığında kampanyalara yatırılan maliyeti çok hızlı şekilde bu yatırımın size geri döndüğünü Nielsen şirketi 2021 yılında ortaya koymuş.
+[00:51:00] Hoca: Bir de gelir artışı var.
+[00:51:02] Hoca: Burada da %23'lük güzel bir artış bizi karşılıyor.
+[00:51:07] Hoca: Tutarlı, çok kanallı, bütünleşik pazarlama iletişimi uygulaması yapan şirketlerde gözle görülür şekilde arkadaşlar ortalama gelir artışı %23 daha fazlaymış.
+[00:51:22] Hoca: Kime göre?
+[00:51:24] Hoca: Tutarlı olmayan, çok kanallı BPI uygulaması yapmayan şirketlere göre.
+[00:51:29] Hoca: Bunu da Lucidpress bize 2019 yılında söylemiş.
+[00:51:32] Hoca: Yani almış olduğumuz bu derste işlemiş olduğumuz bu temanın, bütünleşik pazarlama iletişimi temasının ne kadar önemli bir işletme alt fonksiyonu olduğunu gözlemliyoruz hep birlikte arkadaşlar.
+[00:51:48] Hoca: Böyle ilginç bir marka var.
+[00:51:51] Hoca: Geçen sene bu markadan, geçen dönem daha doğrusu, küresel pazarlama iletişimi, küresel pazarlama stratejisi, stratejileri dersinde de yaptık.
+[00:52:02] Hoca: Adalanmıştım epey.
+[00:52:05] Hoca: Burada İsveçli bir firma var arkadaşlar.
+[00:52:08] Hoca: İskandinav bir marka, Oatly diye.
+[00:52:11] Hoca: Burada kışkırtıcı, bütünleşik pazarlama iletişimi yapmayı tercih ediyor.
+[00:52:19] Hoca: Burada tutarlı bir kışkırtma dili kullanıyor.
+[00:52:23] Hoca: Ürün ambalajlarında işte felsefi sohbet dili, billboardlarda özür dilemenin tonu, işte dijital mecralarda ironi yapma ve sosyal medyadaki sürekli olarak sürdürülebilirlikle ilgili aktivizm mesajları hep böyle kurumsal olmayan bir sesle kendini gösteriyor.
+[00:52:50] Hoca: Oatly her kanalda, her şeyde para önemli, ticaret önemli ama sürdürülebilirlik ve gelecek kuşaklara bıraktığımız dünya da çok daha önemli diyerek
+[00:53:03] Hoca: Biz farklıyız ve bunun farkındayız mesajını sürekli olarak işliyor.
+[00:53:09] Hoca: Bu da tutarlı olduğunda sürdürülebilirliğe önem veren ve bu şekilde kendini ayrıştıran firmaların değerli olduğunu düşünen tüketicileri doğrudan arkadaşlar kazanan bir uygulama olarak gözlemleniyor.
+[00:53:28] Hoca: Bütünleşik pazarlama iletişimi ne şekilde planlanır?
+[00:53:32] Hoca: Adım adım söyleyecek olur isek arkadaşlarım.
+[00:53:35] Hoca: Öncelikle iletişimde neyi hedefliyoruz?
+[00:53:40] Hoca: Bir farkındalık yaratmayı mı?
+[00:53:41] Hoca: Bir tüketici tutumunda, satın alma tutumunda bir değişiklik yapmayı mı?
+[00:53:48] Hoca: Neyi hedefliyoruz?
+[00:53:49] Hoca: Öncelikle kuracağımız iletişimin hedefini belirlememiz çok önemli arkadaşlar.
+[00:53:55] Hoca: Daha sonra hedef kitlemizi tanımlıyoruz.
+[00:54:00] Hoca: Burada segmentleri, içgörüleri ve her segmentle ilgili kanal tercihlerini çoklu olarak ortaya koyuyoruz.
+[00:54:12] Hoca: Hangi mesaj ileteceğiz?
+[00:54:14] Hoca: Önce bir çekirdek mesaj oluşturuyoruz.
+[00:54:18] Hoca: Burada bu mesaj bir çatı mesaj arkadaşlar.
+[00:54:20] Hoca: Bu mesajdan farklı mesajlar yaratılabilir.
+[00:54:24] Hoca: Ama bu kampanyanın özelinde ana mesaj olarak bir çekirdek mesaj oluşturuyoruz.
+[00:54:31] Hoca: Oluşturuyoruz ve farklı kanallara göre, hedef kitleyi tanımladığımız farklı kanallara göre bu üst mesajı ne yapıyoruz arkadaşlar?
+[00:54:44] Hoca: Oralara dahil ediyoruz.
+[00:54:45] Hoca: Oralara uyarlıyoruz diyebiliriz.
+[00:54:49] Hoca: Son olarak da kanal mimarimizi tasarlıyoruz.
+[00:54:51] Hoca: İşte her kanalın ne şekilde bir role bürüneceği, tüketiciye giderken konumunu ve diğer kanalları ne şekilde beslediğine bakıyoruz.
+[00:55:03] Hoca: Ve adım adım bütünleşik pazarlama iletişimi planlaması yapmış oluyoruz arkadaşlar.
+[00:55:12] Hoca: Kurumsal itibar son derece önemli şirketler için.
+[00:55:18] Hoca: Tabii bütünleşik pazarlama iletişimini de kurumsal itibardan ayırt etmemiz mümkün değil.
+[00:55:24] Hoca: Çünkü itibar neyle geliyor?
+[00:55:27] Hoca: Tüketicilere vermiş olduğumuz mesajlarla geliyor bize arkadaşlarım.
+[00:55:32] Hoca: Bundan dolayı kurumsal itibarı elde etmek için tutarlı iletişim felsefesini benimsiyoruz.
+[00:55:42] Hoca: Her dersimizde, neredeyse her slaytımızda ifade ettiğimiz gibi adı üstünde bütünleşik olduğundan tüm kanallarda aynı güvenilir mesajı iletmeye çalışıyoruz.
+[00:55:55] Hoca: İçerikleri farklı olsa bile.
+[00:55:58] Hoca: Burada öngörülebilir bir marka deneyimi ile tüketici güveni sağlamayı bu tutarlı iletişimle birlikte amaç ediniyoruz.
+[00:56:10] Hoca: İletişimi etkili olarak kuruyoruz.
+[00:56:13] Hoca: Tamamen tüketicinin bize, markamıza olan güvenini kazanmaya yönelik bir strateji yürütüyoruz ve sonuç olarak da kurumsal itibarı arttırmaya çalışıyoruz.
+[00:56:26] Hoca: Kurumsal itibar beraberinde markanın değerinin de artmasına sebebiyet veriyor.
+[00:56:32] Hoca: Ve yine tüm süreçlerimizde olduğu gibi bütünleşik pazarlama iletişiminde statik duran bir yapı hiçbir yerde yok.
+[00:56:42] Hoca: Sürekli her şey bir dönüşüm içerisinde ve geri bildirim sunar şekilde hareket ediyor.
+[00:56:48] Hoca: Burada da yine o şekilde bir durum söz konusu arkadaşlar.
+[00:56:55] Hoca: Her süreçte olduğu gibi, pazarlamada da krizler çıkabiliyor ve bütünleşik pazarlama iletişiminde de krizler yaşanabiliyor arkadaşlar.
+[00:57:05] Hoca: Peki bu krizlerin BPI'ye etkisi ne şekildedir ve bu etkilerden BPI süreci ne şekilde yönetir bu etkileri ve nasıl sıyrılabilir?
+[00:57:19] Hoca: Kriz anları genellikle arkadaşlarım mesajın yanlış iletilmesinden ya da hedef pazar segmentasyonunun doğru yapılmamasından kaynaklı bir durumla alakalı olabiliyor.
+[00:57:35] Hoca: Örneğin sosyo-kültürel durumu, gelir düzeyi, eğitim düzeyi farklı olan bir kesime farklı ve anlaşılmayacak bir mesaj gönderebilirsiniz.
+[00:57:44] Hoca: Bunun tam tersi de geçerli.
+[00:57:45] Hoca: Bundan dolayı hedef pazar segmentasyonu BPI ile birebir örtüşmesi gerekiyor değerli arkadaşlarım.
+[00:57:54] Hoca: Burada tabii BPI altyapısı olmayan firmalar ciddi zorluklar yaşıyor.
+[00:58:00] Hoca: Çünkü BPI'yi tam bilmediği için, uygulayamadığı için bu felsefeyi ne şekilde bu krizle mücadele edeceğini ve karşı koyacağını bilmiyor.
+[00:58:12] Hoca: Çünkü kriz sinyallerini almayı başaramadığından dolayı bir, nasıl söyleyeyim, gardını alamama durumu söz konusu burada.
+[00:58:22] Hoca: Ve sürekli olarak güven zedeleyen bir ilişki, bir iletişim ağından bahsediyoruz.
+[00:58:29] Hoca: Güçlü BPI altyapısına sahip olan ve bu işi bir kendine düstur edilmiş firmalarda ise,
+[00:58:36] Hoca: kriz sinyalleri önceden alınıyor, daha tutarlı mesajlarla yanıtlar verilebiliyor arkadaşlar.
+[00:58:46] Hoca: Bunun için bir hazırlık yapma süreleri oluyor.
+[00:58:49] Hoca: Ve eğer şirketler bunu gerçekten benimsediyse, birçoğu bu krizleri fırsata dahi çeviriyor diyebiliriz arkadaşlar.
+[00:59:03] Hoca: Burada da Johnson & Johnson gibi bir dünya devinin 1982 yılındaki Tylenol krizinden arkadaşlar bahsedebiliriz.
+[00:59:15] Hoca: Burada Tylenol ilacından Johnson & Johnson firmasının bir zehirlenme söz konusu oldu.
+[00:59:23] Hoca: Burada yanlış hatırlamıyorsam arkadaşlar, 30 bin kutu gibi bir ilacı direkt pazardan geri çektiler.
+[00:59:36] Hoca: Burada eczane raflarında, market raflarında hiç ürün kalmadı.
+[00:59:43] Hoca: Burada şeffaf bir şekilde şu mesajı verdi.
+[00:59:45] Hoca: Tüketici güvenliği bizim için her şeyden önce gelir.
+[00:59:49] Hoca: Tabi bunu bir özür mahiyetinde, basın açıklamaları yaptılar, ürünün ambalajını değiştirdiler, zihinden, görsel duyudan silebilmek için o algıyı.
+[01:00:05] Hoca: Ve çok ciddi şekilde CRM'de desteğiyle farklı kanallardan bütünleşik pazarlama iletişimi yaptılar.
+[01:00:15] Hoca: Kriz sonrasında Tylenol, pazar liderliğinin sonraki yıllarda arkadaşlar tekrardan geri kazandı.
+[01:00:23] Hoca: Çünkü tüketici bu samimiyetten, bu dürüstlükten hoşlandı.
+[01:00:30] Hoca: Her firma hata yapabilir dediler.
+[01:00:32] Hoca: Böyle bir dünya devi de hata yapabilir.
+[01:00:36] Hoca: Sonuçta deneyen firmalar, deneyen insanlar daha iyisini yapmak için hata yapar.
+[01:00:41] Hoca: Hiçbir şey yapmayan firmalar ve insanlar durağındır ve hata yapma ihtimalleri de yoktur.
+[01:00:47] Hoca: Bundan dolayı Johnson & Johnson'ı muhtemelen inovatif buldular ve bu samimiyet onların hoşuna gitti.
+[01:00:55] Hoca: Johnson & Johnson firması halen bu başarısından sonra bütünleşik pazarlama iletişimini bu şekilde tutarlı ve çok kanallı olarak sürdürdüğünden dolayı
+[01:01:07] Hoca: Günümüzde halen hem ilaç tarafında hem de medikal tarafta, sağlık sektöründe arkadaşlarım, lider firmalardan birisi olarak yaşamını sürdürüyor.
+[01:01:21] Hoca: Geçtiğimiz haftanın bizim için temel çıkarımları şunlar olmuştu.
+[01:01:26] Hoca: Bütünleşik pazarlama iletişimini bir süreçtir, dinamik bir süreçtir.
+[01:01:31] Hoca: Teori ve pratik bu süreçte birbirini destekler.
+[01:01:34] Hoca: Yani hem akademik anlamda hem de pratik anlamda modellemeler.
+[01:01:40] Hoca: Burada gerçek kampanyalarda sınanarak doğruluklarını test ederler ve birbirlerini beslerler.
+[01:01:48] Hoca: Tutarlılık kritiktir.
+[01:01:50] Hoca: Volvo gibi, Apple gibi, Coca-Cola gibi güzel örnekler vermiştik.
+[01:01:57] Hoca: Burada iletişimin uzun vadeli marka değerinin temel olarak inşasında ne kadar önemli oluştuk.
+[01:02:06] Hoca: Tüketici her zaman merkezde, etkili BPI her zaman üretici perspektifinden, firma perspektifinden değil, müşteri tüketici perspektifinden bakabilmelidir.
+[01:02:17] Hoca: Burada tüketicinin merkezde olduğu BPİ süreçlerinin çok daha başarılı olduğunu gözlemliyoruz.
+[01:02:24] Hoca: Dijital dönüşüm alanı yeniden şekilleniyor.
+[01:02:27] Hoca: Tabii burada az önce de bahsettiğimiz gibi yapay zeka gibi, büyük veri gibi, nesnelerin interneti gibi, veri madenciliği gibi konular.
+[01:02:38] Hoca: Dijital dönüşümle, endüstri 4.0'lı hayatımıza ciddi yer edinen bazı konu başlıkları bunlar.
+[01:02:46] Hoca: Tabii BPI'yi yeniden şekillendiriyor ve geleceğe taşıyor değerli arkadaşlarım.
+[01:02:54] Hoca: BPI'nin bir bütünleşme olduğundan bahsettik.
+[01:02:58] Hoca: Mesaj, kanal, zaman, her zaman, eş zamanlı tutarlılık, senkrondan bahsetmiştik.
+[01:03:04] Hoca: Bu tutarlılık senkronize bir şekilde devam etmedi.
+[01:03:07] Hoca: Dört düzeyi var arkadaşlar BPI'nin.
+[01:03:10] Hoca: Felsefi, stratejik, taktiksel ve operasyonel olarak.
+[01:03:15] Hoca: Genelde arkadaşlar araştırmalar taktiksel düzeyde kalıyor.
+[01:03:21] Hoca: Operasyona yansıtabilenler ise çok başarılı oluyor.
+[01:03:25] Hoca: Alan açık, yani henüz tanımlamayla ilgili olsun, ölçüm güçlükleriyle ilgili olsun, kültürel anlamda olsun.
+[01:03:36] Hoca: Siz değerli doktora öğrencileri içinde, doktora araştırmaları içinde ciddi bir zemin hazırlayan bir konu başlığı.
+[01:03:43] Hoca: Bütünleşik Pazarlama İletişimi çalışabilirsiniz.
+[01:03:47] Hoca: İletişim ve pazarlamayla ilgiliyseniz değerli arkadaşlarım.
+[01:03:51] Hoca: Yani çok özgün bir tez, ödül alacak bir tez ortaya çıkabilir ve tezden yayın yapmanız da gerektiğinden dolayı yayın yapma şansınız da daha fazla artar.
+[01:04:04] Hoca: BPI çalışırsanız her şey iletişimdir.
+[01:04:07] Hoca: Ürün, ambalaj, fiyat, dağıtım.
+[01:04:10] Hoca: Yani pazarlamadaki 4P dediğimiz kavramlar, işte product, price, place, promotion, pazarlama karması unsurlarının tamamı birer iletişim aracı olarak görülüyor ve her şeyin bütünleşik bir şekilde iletişime dayandığı söyleniyor arkadaşlar.
+[01:04:31] Hoca: Şimdi 3. haftamız bu şekilde sona yarıyor.
+[01:04:36] Hoca: Burada artık 4. hafta itibariyle değerli arkadaşlarım, bütünleşik pazarlama iletişiminin yönetimine geçiyoruz.
+[01:04:46] Hoca: Aslına bakarsanız her derste entegrasyondan, senkronizasyondan, çoklu kanal mimarisinden, tutarlılıktan bahsediyor olacağım.
+[01:04:56] Hoca: Lütfen sıkılmayın.
+[01:04:58] Hoca: Çünkü bu dersin, bu konu başlığının özellikleri, özel kodları sizlere iletmeye çalıştığım mesajın içerisindeki kodlar bunlar değerli arkadaşlarım.
+[01:05:10] Hoca: Bu konu başlığımızda BPI'nin stratejik temelleri nelerdir, 4C'ye yaklaşıma, 4E'ye yaklaşıma nelerdir ve bunların karşılaştırmalı analizleri nasıldır, BPI'ye yönelik uygulama engelleri var mıdır, varsa nelerdir ve BPİ araçları ve sinerji konu başlıklarına belirme olacağız.
+[01:05:35] Hoca: Şimdi BPI neden var oldu? İlk dersimizde iletişimin varoluşuyla birlikte buna bir girizgah yapmıştık.
+[01:05:44] Hoca: Yine söyleyecek olursak, 90'lara kadar silo etkisinde kalan, silolanmış yapılarla pazarlama iletişimi yapılıyordu.
+[01:05:54] Hoca: Yani birbirinden ayrı, reklam ajansı ayrı, halkla ilişkiler ayrı, satış geliştirme birimleri birbirinden ayrıydı.
+[01:06:04] Hoca: Don Schultz ve arkadaşları 1993 yılında Integrated Marketing Communications, yani Bütünleşik Pazarlama İletişimi adlı çalışmayı yayınladılar ve bu pazarlama açısından gerçekten kült bir eser olarak kendini göstermeye başladı.
+[01:06:26] Hoca: 1993 yılından itibaren arkadaşlar, bu eserde silolanmış yapıların, parçalı yapıların markalara zarar verdiğini ortaya koydular eserlerinde sistematik bir biçimde.
+[01:06:42] Hoca: Bu gerçekten çarpıcı bir ortaya koyuş şekli oldu.
+[01:06:47] Hoca: Pazarlama camiası bundan ciddi şekilde arkadaşlar etkilendi ve çalışmalarında artık bu çalışmaya atıf yaparak sürekli ilerlemeye başladılar.
+[01:07:00] Hoca: Silolanmış yapılarda birbirinden de haberdar olmadıkları için işte tüketiciler genellikle birbiriyle çelişen, tutarlı olmayan mesajlarla karşılaşıyordu ve zihinlerindeki o markayla ilgili algı, tutum bulanıklaşıyordu birazcık.
+[01:07:16] Hoca: BPA yazısına bakarsanız Don Schultz ve arkadaşlarının devrimiyle birlikte bu kaotik ortama getirilen bir aydınlanma şeklinde kendini gösterdi değerli arkadaşlarım.
+[01:07:30] Hoca: Şimdi burada stratejik yönetim boyutu var BPI'nin.
+[01:07:36] Hoca: BPI strateji kelimesi yine kullanıldı.
+[01:07:42] Hoca: Burada üst yönetim tarafından verilen kararlardan, uzun vadeli kararlardan ve rekabette bizi avantajlı konuma geçirecek kararlardan bahsetmekteyiz.
+[01:07:56] Hoca: Dört stratejik seviye burada stratejik anlamda ele alındı.
+[01:08:01] Hoca: Bunlardan ilki taktik koordinasyonu yani kanallar arasındaki mesajın uyumu birbiriyle nasıl olacak?
+[01:08:09] Hoca: Bunun taktiğinin geliştirilmesi çok önemliydi ve ilk sıraya bu konuttu.
+[01:08:14] Hoca: İkinci sırada bilgi ve veri yönetimi.
+[01:08:17] Hoca: Doğru bilgiye ne şekilde erişilir?
+[01:08:21] Hoca: Doğruluğu ispatlanmış veriler ne şekilde yönetilir?
+[01:08:25] Hoca: Burada tüketicilerin iç görüsüne dayalı olarak, tüketicilerin vermiş olduğu sinyallere dayalı olarak bilgi ve veri yönetimi yapılmaya başladı değerli arkadaşlarım.
+[01:08:37] Hoca: Bundan sonraki aşamada, üçüncü aşamada uygulama kapasitesi ele alındı.
+[01:08:42] Hoca: Burada bizim organizasyonel örgütsel yeteneğimiz nedir?
+[01:08:47] Hoca: Bu süreçle ilgili, bu süreci takip edebilmek için olgunluk düzeyimiz nedir?
+[01:08:52] Hoca: Bunlar ölçüldü ve ortaya konuldu ve son aşamada, dördüncü aşamada finansal ve stratejik entegrasyon ele alındı.
+[01:09:04] Hoca: Tabii ki BPI yapmak bedava değil arkadaşlar.
+[01:09:08] Hoca: Bundan dolayı ne yaptı?
+[01:09:09] Hoca: Finans primi devreye girdi ve bu işi fonlamaya çalıştı.
+[01:09:13] Hoca: İşte burada stratejik olarak uzun vadede bizim ne istediğimiz, rakiplere karşı ne şekilde avantaj elde edeceğimiz düşünülürken,
+[01:09:24] Hoca: entegre bir şekilde bu işe ne kadar para yatıracağız ve bu parayı düşük maliyetle nereden bulacağız?
+[01:09:31] Hoca: Yani öz sermayemizden mi kullanacağız, kısa vadeli yabancı kaynak mı kullanacağız, bir yıl ve daha düşük vadeli bir banka kredisi mi kullanacağız, uzun vadeli banka kredisi mi kullanacağız?
+[01:09:47] Hoca: Nasıl finans edeceğiz bu işi?
+[01:09:50] Hoca: Bu ortaya konuldu.
+[01:09:52] Hoca: Tabii bu ortaya konulurken her zaman hedefimizde ne vardı, neyi hesaplamaya çalıştık?
+[01:09:59] Hoca: Yatırımın geri dönüşü yani ROIS'i yani Return on Investment'ı.
+[01:10:05] Hoca: Bu yatırım, bu kampanya, parayı atırdığımız bu iş bize ne zaman geri döner?
+[01:10:12] Hoca: Bu hesaplandı ve BPI stratejik yönetim boyutu bu şekilde kendini ortaya koydu.
+[01:10:20] Hoca: Şimdi hep markadan bahsediyoruz.
+[01:10:25] Hoca: İletişimle ikisinin ayrılmaz birer ikili olduğundan bahsediyoruz.
+[01:10:30] Hoca: O zaman markayı da, iletişimi de basit bir şekilde tanımlayarak neden ayrılmaz ikili olduklarını ve aralarındaki küçük nüansı ortaya koymak bizim için zaruri hale geliyor.
+[01:10:45] Hoca: Markanın tanımını yapacak olursak basit bir şekilde, tüketicilerin zihninde oluşan işlevsel, duygusal ve sembolik çağrışımlardır marka.
+[01:10:59] Hoca: David Aaker, markayı, bir tüketiciye, belirli bir satıcı ürününü diğerlerinden ayırt etme oranağı veren isim, sembol ve deneyimler toplamadır diyor.
+[01:11:14] Hoca: Gerçekten David Aaker bizim de çalışmalarımızda, makalelerimizde, kitap bölümlerimizde, kitaplarımızda çok fazla atıf verdiğimiz bir düşünür.
+[01:11:29] Hoca: Markayı bu şekilde tanımlıyor.
+[01:11:31] Hoca: Yani semboller, isimler, deneyimler olarak diğer markalardan bize ayıran şeyler aslına bakarsak basit olarak.
+[01:11:40] Hoca: İletişim ne yapıyor?
+[01:11:41] Hoca: Peki marka, tanımladık, iletişim ne yapıyor?
+[01:11:43] Hoca: İletişim ise arkadaşlarım, marka kimliğini, markaya ait olan bir kimlik var.
+[01:11:49] Hoca: Bu marka kimliğini markanın imajına dönüştürme işlevini görüyor.
+[01:11:56] Hoca: İletişim süreci ise, işte şirketin hedeflediği, niyet ettiği marka kimliği, buna brand identity diyebiliyoruz ile tüketicinin algıladığı marka imajı.
+[01:12:11] Hoca: Buna da algılanan marka imajı, yani perceived brand image diyoruz.
+[01:12:18] Hoca: Arasındaki uçurum, yetersiz veya tutarsız iletişimin doğrudan sonucudur diyoruz arkadaşlar.
+[01:12:26] Hoca: Yani iletişim, bu tutarsızlık ve yetersizlikten dolayı bir uçurumu engellemeye ilmelik,
+[01:12:33] Hoca: marka kimliğini marka imajına dönüştüren bir mekanizm olarak karşımıza çıkıyor ve
+[01:12:38] Hoca: marka ile iletişimi gerçekten ayrılmaz bir ikili olarak gözlemliyoruz.
+[01:12:45] Hoca: Marka kimliği, marka imajıyla aynı şey değildir değerli arkadaşlarım.
+[01:12:52] Hoca: Burada da Kapferer'in 1992 yılında marka prizması modeli var.
+[01:13:00] Hoca: Bu model, bu ayrama görsel bir şekilde ortaya koyuyor arkadaşlar.
+[01:13:06] Hoca: Şirket tarafından gönderilen tüketicilere kimlik mesajıyla, tüketiciler tarafından o mesajın, o kodların çözüldüğü alınan imaj,
+[01:13:18] Hoca: her zaman birbiriyle örtüşmemektedir diyor Kapferer'in.
+[01:13:22] Hoca: İşte bütünleşik pazarlama iletişiminin temel misyonu amaçladığı şey, bu iki kutup arasındaki mesafeyi minimize etmektir değerli arkadaşlarım.
+[01:13:34] Hoca: Hiçbir zaman çok zor, sıfırlayamaz.
+[01:13:38] Hoca: Bundan dolayı bu iki kutup arasındaki mesafe minimize edilirse, yani makaslar alırsa, bu markalar için çok iyi bir süreç anlamına gelir.
+[01:13:51] Hoca: Yine örnek verecek olursak, Nike'ın Just Do It kampanyası, bu örtüşmenin, bu minimizasyonun, makasın arasındaki minimizasyonun,
+[01:14:03] Hoca: başarılı örnekleri olarak defalarca, gerek sektörde pratik olarak, gerekse akademik olarak çalışmalarda,
+[01:14:11] Hoca: atıfta bulunan bir ürün olarak ortaya konuyor Just Do It sloganı arkadaşlar.
+[01:14:21] Hoca: Marka mesajlarında bütünlük ve tutarlılık çok önemli.
+[01:14:26] Hoca: Burada tabii tutarlılığı tek boyutlu olarak değil, iki boyutta değerlendiriyoruz.
+[01:14:32] Hoca: Birincisi yatay tutarlılık, bir diğeri ise dikey tutarlılık arkadaşlar.
+[01:14:40] Hoca: Burada araştırmalar, yüksek mesaj tutarlılığının marka çağrışım gücünü %28'e kadar arttırabildiğini ortaya koyuyor.
+[01:14:51] Hoca: Keller'ın 2016 yılındaki çalışması bunu ortaya koyuyor.
+[01:14:56] Hoca: Bundan dolayı yatay tutarlılık ve dikey tutarlılık son derece önemli olan iki konu olarak karşımıza çıkıyor.
+[01:15:04] Hoca: Yatay tutarlılıktan kasıt arkadaşlar, televizyon reklamları, medya, sosyal medya gönderileri, ambalaj tasarımları gibi,
+[01:15:14] Hoca: CRM tarafından yapılan konuşmalar, hepsinin aynı tonda ve aynı değerler çerçevesinde olmasını ifade ediyoruz.
+[01:15:21] Hoca: Yatay tutarlılıktan bunu ifade ediyoruz.
+[01:15:26] Hoca: Dikey tutarlılıkta ise arkadaşlar, markanın mesajının özünün, çekirdek olan öz mesajın yıllar içinde değişmeden kalması,
+[01:15:37] Hoca: kampanyalar her sene, her dönem, farklı tarihlerde, farklı dönemlerde güncellense dahi ana mesajın değişmemesinden bahsediyoruz.
+[01:15:46] Hoca: Tıpkı az önce de size örneğine söylediğim gibi Coca-Cola'nın mutluluk teması gibi bu da dikey tutarlılığa ciddi bir örnek olarak görülüyor arkadaşlar.
+[01:16:00] Hoca: Coca-Cola bu tutarlılığı değerli arkadaşlarım 1886 yılından bu yana sürdürüyor.
+[01:16:08] Hoca: Yani çok ciddi bir zaman diliminden bahsediyoruz.
+[01:16:13] Hoca: Zamanla Cola'nın üretimdeki formülasyonu tartışıldı, Cola'nın formülü değiştirildi,
+[01:16:22] Hoca: kör tadım testleri yapıldı örneğin Pepsi, ilerleyen slide'larımızda göstereceğim muhtemelen.
+[01:16:29] Hoca: İşte Pepsi mesela dedi ki ya kendine bu kadar çok güveniyorsan, ben en iyi kolayı üretiyorum diyorsan Coca-Cola dedi,
+[01:16:36] Hoca: gel dedi, kör tadım testi yapalım işte.
+[01:16:39] Hoca: İnsanların gözü bağlandı.
+[01:16:42] Hoca: Gurmelere bu meyan kökünden yapılan gazlı içecek içirildi.
+[01:16:51] Hoca: Gurmeler Pepsi'nin tadını daha çok beğendi.
+[01:16:55] Hoca: Coca-Cola örnek vermek gerekirse formülasyon değişikliğine gitmek zorunda kaldı zamanla.
+[01:17:02] Hoca: Bu tip durumlar geçti markanın başına.
+[01:17:06] Hoca: Yani 130 yıl diyoruz da dile kolay.
+[01:17:08] Hoca: Bu 130 yılın içerisinde neler neler değişti arkadaşlar.
+[01:17:13] Hoca: Değişmeyen tek bir şey vardı.
+[01:17:16] Hoca: O da tutarlılıktı.
+[01:17:18] Hoca: Hangi kanaldan iletişim kurarlarsa kutsunlar.
+[01:17:21] Hoca: Her zaman mutluluk temasını, birliktelik, bütünlük temasını ön plana koymayı bildiler.
+[01:17:29] Hoca: Bundan dolayı da kendi sektörlerinde dünya lideri olarak yollarına devam etmekteler.
+[01:17:37] Hoca: Bütünleşik pazarlama iletişiminde 4C yaklaşımı ve 4E yaklaşımı var değerli arkadaşlarım.
+[01:17:45] Hoca: 4C ile başlayacak olur isek burada Schultz ve Kitchen'in bu çalışmayı geliştirdiğini, bu kavramı geliştirdiğini öncelikle sizlere söylemek istiyorum.
+[01:17:58] Hoca: Burada bütünleşik pazarlama iletişimi değerli arkadaşlarım, tüketicilerin perspektifinden ele alınıyor.
+[01:18:06] Hoca: Geleneksel 4P'nin aksine, pazarlama kalmasının aksine 4C modelinde iletişimin gönderenden değil, alıcıdan başlaması gerektiği savunmuyor.
+[01:18:18] Hoca: Yani markadan, şirketten değil, gönderenden değil, alıcıdan başlaması gerekiyor.
+[01:18:26] Hoca: Yani müşteriden, tüketiciden başlaması gerektiği savunmuyor 4C'de.
+[01:18:33] Hoca: 4C nelerden oluşuyor, unsurları nelerdir?
+[01:18:37] Hoca: Ana unsur tabi ki az önce ifade ettiğimiz gibi tüketici yani konsümer.
+[01:18:43] Hoca: Burada iletişimin merkezinde ürün değil, tüketici var.
+[01:18:49] Hoca: Onun istek ve ihtiyaçları var ve ne düşündüğü önemli işin asla.
+[01:18:55] Hoca: Bir diğer C, cost yani maliyet arkadaşlar.
+[01:19:02] Hoca: Tüketiciler tarafından ödenen şey sadece para değil, zamanlarında, çabalarında ve psikolojik bedellerini de bu işin içine katarak toplam bir maliyet olarak görüyor 4C.
+[01:19:16] Hoca: Yani insanlar tamam para veriyorsa ama o parayı kazanmak için belli bir zaman harcıyor, belli bir çaba harcıyor, psikolojik bedeller ödüyor.
+[01:19:25] Hoca: Yani sadece bir ürünü satarken o ürünün karşılığında ödenen bir bedel olarak görmeyin para ediyor.
+[01:19:33] Hoca: Ve burada 4C'nin ikinci unsuru olan cost ortaya çıkıyor.
+[01:19:39] Hoca: Convenience var, burada kolaylık olarak çevirebiliyoruz.
+[01:19:46] Hoca: Ürüne erişim ve satın alma sürecinin tüketiciler için mümkün mertebe kolay olması arzulanıyor.
+[01:19:54] Hoca: 4C'nin unsurlarından bir tanesi de bu bütünleşik pazarlama iletişimi açısından ve bütünleşik pazarlama iletişimini klasik pazarlamada 4P pazarlama karması unsurlarından ayıran unsurlar bunlar olarak ortaya çıkıyor.
+[01:20:10] Hoca: Bir de son C'miz, dördüncü C'miz de communication yani iletişim.
+[01:20:16] Hoca: Tek yönlü promosyon, tutundurma yerine çift yönlü diyalog ve ilişki inşası ön plana çıkıyor.
+[01:20:26] Hoca: Yani marka konusun tüketici dinlesin şeklinde değil de marka konusun ama tüketicinin söylediğini de dinlesin ve ona göre kendini yönlendirsin.
+[01:20:39] Hoca: Bir şey eğer pazarlamak ve satmak istiyorsa diyor.
+[01:20:44] Hoca: 4C'nin bu şekilde açık ve anlaşılır bir yapısı var değerli arkadaşlar.
+[01:20:53] Hoca: Sıklıkla başvurduğumuz tedarik zinciri yönetimini en iyi şekilde yapan dünyadaki firmalardan bir tanesi Amazon'du.
+[01:21:04] Hoca: Amazon 4C modelini iyi bir şekilde uyguluyor.
+[01:21:09] Hoca: Tüketiciler için kişiselleştirilmiş öneri algoritmaları var kampanyalarında.
+[01:21:18] Hoca: Maliyet olarak işte Prime üyeliği ile zaman ve teslimat maliyetini sıfırlıyorlar.
+[01:21:25] Hoca: Kolaylık olarak tek tıkla satın alma ve aynı gün teslimat garantisi verebiliyorlar.
+[01:21:33] Hoca: Communication yani iletişim boyutunda ise müşteri yorumları, chatbotlar, kişiselleştirilmiş tüketiciye özel elektronik postalarla iletişime geçiyorlar arkadaşlarım.
+[01:21:46] Hoca: Amazon'un bu iletişim stratejisi 4C açısından 4C'nin 4 unsurunu da ciddi şekilde ele alan, bu işe kafa yoran ve başarılı şekilde BPI'nin temelini oturtan bir şirket olarak karşımıza.
+[01:22:03] Hoca: Karşımıza çıkıyor değerli arkadaşlarım.
+[01:22:07] Hoca: 4C'den sonra bir de 4E yaklaşımımız var.
+[01:22:10] Hoca: Burada da 4E'den kasıt, işte dijital bir çağdayız.
+[01:22:15] Hoca: Bu dijital dönüşümün getirmiş olduğu bazı etkileşimli iletişim ortamı var.
+[01:22:22] Hoca: Bunu kavramak için önemli bir çerçeve sunulması gerektiğine inanan bir yaklaşım 4E yaklaşıma.
+[01:22:29] Hoca: 4E tüketiciyi pasif bir alıcı değil, tıpkı 4C'de olduğu gibi aktif bir katılımcı olarak konumlandırır.
+[01:22:38] Hoca: Dikkat ederseniz, BPI'nin temelinde hangi farklı kavramla BPI'yi anlamaya çalışırsak çalışalım değerli arkadaşlarım.
+[01:22:48] Hoca: Hep tüketiciyi biraz daha ön plana alan, markaları tüketiciye odaklı hareket etmeye, şirketleri tüketiciye odaklı hareket etmeye yönelten ciddi şekilde bir süreçle karşılaşmaktayız.
+[01:23:03] Hoca: 4C'de olduğu gibi 4E'de de bu böyle.
+[01:23:07] Hoca: Peki, 4C'nin unsurlarına değinmiştik.
+[01:23:10] Hoca: 4E'nin unsurlarında neler var?
+[01:23:12] Hoca: Kısaca bunlara da bir göz atalım.
+[01:23:16] Hoca: İlk olarak experience var, yani deneyim.
+[01:23:20] Hoca: Ürün değil, deneyim sat.
+[01:23:23] Hoca: Tüketici her temas noktasında değeri hissetmeli.
+[01:23:26] Hoca: Yani sadece ürün değil, kullanımdan kaynaklı memnuniyeti de ön plana çıkar diyor.
+[01:23:33] Hoca: 4E.
+[01:23:35] Hoca: İkinci E'miz exchange, yani değişim.
+[01:23:39] Hoca: Fiyat yerine değer takası.
+[01:23:41] Hoca: Yani tüketici ne veriyor, karşılığında ne alıyor.
+[01:23:45] Hoca: Buna ciddi şekilde kafa yormamız gerekiyor diyor BPI.
+[01:23:50] Hoca: Üçüncüsü, üçüncü E'miz every place, yani her yer.
+[01:23:54] Hoca: Bu ne demek arkadaşlarım?
+[01:23:58] Hoca: Tüketicinin, müşterinin bulunduğu her mecrada kendini göster.
+[01:24:03] Hoca: Buradan da omnichannel yaklaşımı, yani günümüz itibariyle fiziksel satış mecraları ile online satış mecralarının bütünleşik bir şekilde,
+[01:24:16] Hoca: entegre olmuş bir şekilde ve senkron bir şekilde çalışması ele alınıyor.
+[01:24:20] Hoca: Üçüncü E olarak.
+[01:24:22] Hoca: Son E'mizde, yani dördüncü E'mizde unsur olarak ise evangelizm var.
+[01:24:28] Hoca: Bu da son yıllarda sizlere pazarlama çalışacak, doktora çalışmasında, test çalışmasında pazarlama çalışmayı düşünen arkadaşlarım için
+[01:24:37] Hoca: önerebileceğim bir konu başlığı arkadaşlar.
+[01:24:42] Hoca: Evangelizm, tüketici savunuculuğu gerçekten son yıllarda kendini gösteren, öne açık olan bir konu değerli arkadaşlarım.
+[01:24:52] Hoca: Bu şekilde konuları anlatırken sizlere sizlerin lehine olan şeyleri bazı ara derlemelerde ifade ediyor olacağım arkadaşlar.
+[01:25:04] Hoca: Pazarlama çalışmayı düşünen arkadaşlarım olursa bu konularla ile yine bana istedikleri zaman ulaşabilirler arkadaşlar.
+[01:25:14] Hoca: Savunuculukta şu var evangelizmde, her müşteriyi, ürününü kullanan müşteriyi, markanı deneyimleyen müşteriyi bir marka elçisine dönüştür.
+[01:25:25] Hoca: Bu şekilde bir topluluk inşası yaratır, bir organik yayılımla bir kendine sadık müşteri kitlesi yaratır diyor.
+[01:25:32] Hoca: Dördüncü E'miz, 4E'nin unsurlarının dördüncü E ise evangelizm yani tüketici savunuculuğu arkadaşlar.
+[01:25:43] Hoca: Tıpkı Amazon'un 4C'yi çok iyi kullandığı gibi 4E modelinde iyi benimseyen firmalardan bir tanesi ne?
+[01:25:52] Hoca: Starbucks olarak örnek verebiliriz.
+[01:25:54] Hoca: Burada deneyim sadece kahve değil, Starbucks üçüncü bir yer satıyor.
+[01:26:02] Hoca: Yani biz ne yaparız arkadaşlarım?
+[01:26:05] Hoca: Evden çıkarız, işe gideriz, okula uğrarız, işten eve gideriz.
+[01:26:14] Hoca: Teşarj olma noktasında ya da bir kaçış rotası olarak birçok insan, herkes değil, genelleme yapmak doğru olmayabilir.
+[01:26:25] Hoca: Ama Starbucks açısından düşündüğümüzde Starbucks'ın müşterisi kendini ev ve iş yerinin dışında bir yer olarak, üçüncü bir yer olarak kafeye atıyor.
+[01:26:38] Hoca: Burada deneyim kahve satmak değil, üçüncü yerin belli bir süreyle tüketiciye kiralanması olarak aslında kahvenin bedelini ödeyerek ön plana çıkıyor.
+[01:26:51] Hoca: Değişim, müşteri sadakat programı ile yıldız biriktirme ritüelleri var.
+[01:26:59] Hoca: İşte kaç yılınızla ulaşıyorsun vesaire şeklinde size bir hedef veriyor ve bu hedefe ulaşmanız için alışveriş yapmaya ve Starbucks şubelerine uğramaya sizi teşvik ediyor.
+[01:27:13] Hoca: Every place, yani her yer, mobil uygulama, Starbucks kafeleri, drive-thru, arabayla alıp devam ettiğiniz, arabadan hiç inmediğiniz teslimat entegrasyonları var.
+[01:27:26] Hoca: Bunların hepsinden tek tıkla, kredi kartınızı sadece göstererek ya da karekot okutarak her yerde bu kahveye ve bu kültüre, Starbucks kültürüne erişebiliyorsunuz.
+[01:27:42] Hoca: Çölün ortasına bile gitseniz bir Starbucks şubesi, kerpiç bir Starbucks şubesi mutlaka orada sizi karşılayabiliyor arkadaşlar.
+[01:27:54] Hoca: Evangelizme baktığımızda ise savunuculukta isim yazılı bardaklar var.
+[01:28:00] Hoca: İşte Starbucks'a giden özellikle teenagerların birçoğu sabah bir kahve alıyor bir bardak, üstüne ismini yazılıyor.
+[01:28:12] Hoca: Belki yarım gün, bir gün o kahveyle gününü geçiriyor, dolaşıyor.
+[01:28:17] Hoca: Oradaki amaç aslında Starbucks'a giden bir birey olduğunu toplumla paylaşmak ve kendini o statüde konumlandırma ihtiyacı oluyor arkadaşlar.
+[01:28:31] Hoca: Starbucks ve 4E modelinin entegrasyonu bu şekilde.
+[01:28:36] Hoca: Starbucks bu modeli iyi uygulayan bir şirket olarak görülüyor.
+[01:28:41] Hoca: Karşılaştırmalı bir analiz yapacak olduk isek, bütünleşik pazarlama iletişiminin 4C'si ve 4E'si açısından arkadaşlar.
+[01:28:50] Hoca: Her iki modelde de tüketici pazarlamanın özü merkezde arkadaşlar.
+[01:28:58] Hoca: Bu anlayış savunuluyor.
+[01:29:00] Hoca: Fakat biraz odak noktaları çok küçük nüanslarla birbirinden farklılaşıyor.
+[01:29:06] Hoca: Burada görselden de anlayacağımız gibi 4C'de biraz daha ilişki pazarlamasının erken dönemi ele alınıyor ve daha çok böyle mesaj tasarımına yönelik bir içerik söz konusu oluyor.
+[01:29:23] Hoca: 4E'de ise dijital dönüşümün getirmiş olduğu avantajlardan yararlanıyor.
+[01:29:28] Hoca: Bu şekilde bir etkileşim mimarisi oluşturuluyor ve evangelizme kadar giden, marka savunuculuğuna kadar giden teknoloji destekli bir süreç olarak görmekteyiz.
+[01:29:43] Hoca: Yani 4C mesaj tasarlıyor, tüketiciden aldığı mesajları tasarlıyor ve onu markaya yansıtıyor.
+[01:29:50] Hoca: 4E'de ise biraz daha sadık müşteri elde etmek amaçlanıyor.
+[01:29:56] Hoca: Her ikisi de gayet değerli ve BPI açısından, genel pazarlama süreçleri açısından çok kritik öneme sahip olan konu başlıkları arkadaşlar.
+[01:30:09] Hoca: 4C mi, 4E mi? Hangisi ne zaman kullanılmalı? Ayrı ayrı mı kullanılmalı? Birlikte mi kullanılmalı?
+[01:30:17] Hoca: Tabii bu soru 1993'den bu yana Don Schultz ve arkadaşları tarafından bu eser ortaya konulduğundan beri, bu kavram kullanıldığından beri bilimsel açıdan
+[01:30:31] Hoca: sürekli olarak tartışılan bir konu başlığı olarak gündemdeki yerimi koruyor.
+[01:30:40] Hoca: Dönem dönem değişiyor hangisinin ön plana çıktığı arkadaşlar.
+[01:30:45] Hoca: İşte az önce de ifade ettiğimiz gibi 4C'de mesaj mimarisi yaratmak istiyorsak,
+[01:30:51] Hoca: 4C'ye yöneliyoruz, bir kriz yönetiyorsak, bir kriz iletişimi ve relansman yapıyorsak,
+[01:31:02] Hoca: işte markayı yeniden konumlandırıyorsak, burada bir mesaj tasarımına ihtiyacımız var.
+[01:31:07] Hoca: Yani tüketiciden alınan görüşlerin bir mesaj mimarisine dönüştürülmesi gerekiyor.
+[01:31:14] Hoca: Ve burada 4C kullanılıyor.
+[01:31:18] Hoca: 4T'de ise teknoloji destekli bir kanal ve deneyim planlaması söz konusu.
+[01:31:25] Hoca: İşin aslını söylemek gerekirse, marka olarak, firma olarak size hangisi lazımsa bunun bir yazılı kuralı yok.
+[01:31:34] Hoca: Tamamen durumsallık yaklaşımına yönelik olarak farklı durumlarda,
+[01:31:39] Hoca: hani durumsallık yaklaşımı ne diyor, modern yönetim yaklaşımı olarak,
+[01:31:45] Hoca: her işi yapmanın doğru tek bir yolu yoktur.
+[01:31:49] Hoca: Farklı dönemlerde ve farklı koşullarda doğruyu yapmanın duruma göre farklı yöntemleri vardır.
+[01:31:57] Hoca: İşte durumsallık yaklaşımının en önemli, kendini hissettirdiği yerlerden birisi de
+[01:32:04] Hoca: BPI'nin içerisindeki 4C ve 4E unsurlarının kullanımı arkadaşlar.
+[01:32:11] Hoca: Stratejik anlamda baktığımızda 4C'ye ne söyleyelim sorusunu yanıtlarken,
+[01:32:16] Hoca: 4E'nin nasıl yaşatalım sorusunu yanıtladığını görebilmekteyiz.
+[01:32:21] Hoca: Ayrı ayrı da bütünleşik olarak da kullanmamız mümkündür değerli arkadaşlarım.
+[01:32:29] Hoca: Az önce de ifade ettiğimiz gibi BPI'nin önünde bazı engeller var.
+[01:32:35] Hoca: Hiçbir şey kolay değil günümüzde özellikle.
+[01:32:38] Hoca: Schultz ve Kitchen'da 2000 yılında kapsamlı bir alan araştırmasıyla
+[01:32:43] Hoca: BPI'nin önündeki engel grubundan bahsetmiş ve bunu belgelemişti.
+[01:32:50] Hoca: Yöneticiler ele alındığında, üst yöneticiler,
+[01:32:54] Hoca: %70'inden fazlası arkadaşlarım,
+[01:32:58] Hoca: BPI'yi yani bütünleşik pazarlama iletişimini çok önemli olarak nitelendiriyor.
+[01:33:03] Hoca: Fakat bu şekilde nitelendirmelerine rağmen operasyonel anlamda bakıldığında uygulamaya arkadaşlar,
+[01:33:12] Hoca: aynı düşünce yapısını %70 olarak yansıdığını maalesef göremiyoruz.
+[01:33:18] Hoca: Bundan dolayı da bütünleşik pazarlama iletişimi tıpkı diğer stratejik yönetim yaklaşımlarında,
+[01:33:25] Hoca: diğer işletme fonksiyonlarında olduğu gibi birçok şirkette arkadaşlar lafta kalabiliyor.
+[01:33:31] Hoca: Sadece bir, biz bütünleşik pazarlama iletişimine çok önem veriyoruz ve
+[01:33:35] Hoca: bunu bir stratejik yönetim felsefesi olarak baş tacı ediyoruz diyorlar.
+[01:33:41] Hoca: Ama baktığınızda şirketin yapmış olduğu kampanyalarda tüketicinin yeri yok.
+[01:33:48] Hoca: tamamen kendi üretmiş oldukları ürünü satma yoluna gitmişler ve tüketiciyi buna ikna etme yoluna çaba sarf ettiklerini görebilmekteyiz arkadaşlar.
+[01:34:03] Hoca: Bu bir karar mekanizması, bir engel olarak önümüze çıkıyor.
+[01:34:09] Hoca: Engel kategorileri
+[01:34:12] Hoca: Schultz ve Kitchen tarafından üçe ayrılmıştı.
+[01:34:15] Hoca: Örgütsel engeller var.
+[01:34:17] Hoca: Az önce ifade ettiğimiz gibi silolaşmış yapılar birbirinden bağımsız.
+[01:34:23] Hoca: Departmanlar arasındaki ezeli, rekabet ve hırçınlık.
+[01:34:27] Hoca: Bütçe sahipliği çatışmaları.
+[01:34:30] Hoca: Bir departman bütçeden ben bu kadar harcayacağım diyor.
+[01:34:33] Hoca: Öbürü ben senden daha fazla harcayacağım diyor.
+[01:34:36] Hoca: Yani bir bütünleşme yok.
+[01:34:38] Hoca: Bu bir engel olarak BPI'nin önünde karşımıza çıkıyor.
+[01:34:43] Hoca: İletişimsel engeller var.
+[01:34:45] Hoca: İşte mesajların bu silo yapılanmaları sebebiyle parçalanması,
+[01:34:52] Hoca: kanalların birbirinden habersiz bir şekilde tutarsız tonlarla müşterilere seslenmesi,
+[01:35:00] Hoca: mesaj göndermesi gibi kritik sorunlar bir diğer engel kategorisini oluşturmakta.
+[01:35:07] Hoca: Bir de yönetimsel engeller var.
+[01:35:08] Hoca: İşte her ne kadar biz bütünleşik pazarlama iletişiminin stratejik bir yönetim yaklaşımı olduğunu ve uzun vadeye hitap ettiğini söylesek de,
+[01:35:21] Hoca: bu konudaki okuryazar eksikliği diyelim ve liderlik taahhüdünün yokluğundan kaynaklı BPI genellikle övünülen bir konu başlığı olarak ve kısa vadeli bir düşünce yapısı olarak özellikle küçük ve orta boyu işletmelerde,
+[01:35:41] Hoca: politikler biraz daha bu konuya sahip çıkıyor, küçük ve orta boyu işletmelerde kısa vadeli bir düşünce olarak sadece kendini gösteriyor.
+[01:35:49] Hoca: Yani stratejik bir yönetim yapısından çok kısa vadeli bir düşünce olarak bir saman alevi gibi parlayıp sönüyor arkadaşlar.
+[01:35:57] Hoca: Bunlar BPI'nin önündeki engeller arkadaşlarım.
+[01:36:03] Hoca: Temel BPİ araçları var.
+[01:36:05] Hoca: Aslında bugüne kadar ki dersimizde de detaylı değildiğim için kısaca sayabilirim.
+[01:36:13] Hoca: Satış geliştirme süreçleri, dijital ve sosyal medya unsurları, doğrudan pazarlama ve arkadaşlar kişisel satış olarak 6 ana bölümde temel BPİ araçlarını söyleyebiliriz arkadaşlar.
+[01:36:35] Hoca: Çoklu kanal entegrasyonuna değindik bu zamana kadar.
+[01:36:40] Hoca: Bu araçların birlikte kullanılmasını bir orkestraya benzetebiliriz.
+[01:36:47] Hoca: Gözümüzde bir orkestrayı canlandıralım.
+[01:36:50] Hoca: Bir orkestra şefi var ve farklı enstrümanlar var.
+[01:36:55] Hoca: Bu farklı enstrümanların her birini bir kanal olarak düşünelim.
+[01:36:59] Hoca: Şimdi farklı bir nota, farklı bir karardan çalarlarsa arkadaşlar enstrümanları ortaya güzel bir müzik, güzel bir şarkı çıkmayacaktır.
+[01:37:12] Hoca: Ama her biri aynı karardan çaldığında, her biri aynı notalarla enstrümanlar çaldığında
+[01:37:19] Hoca: farklı seslerle, farklı tonlarda ama bütünleşik bir aroma, bütünleşik bir akış bizi ne yapar?
+[01:37:29] Hoca: Alır, derinlere götürür.
+[01:37:31] Hoca: Şarkıda kendimizi buluruz.
+[01:37:34] Hoca: Aynı tüketici olarak da bir marka eğer farklı enstrümanları kullanarak
+[01:37:42] Hoca: bizleri aynı tonda bir sürekliliğin içine çekecek olur ise arkadaşlar
+[01:37:47] Hoca: nasıl şarkıda kendimizi bulup farklı duygulara kapılıyor isek
+[01:37:53] Hoca: burada da o ürünü, o markaya olan sadakatimiz artar
+[01:37:58] Hoca: ve o ürünü almaya yönelik ikna olma sürecimiz, tutumumuz ve davranışlarımız gelişir.
+[01:38:05] Hoca: Buna da kanal orkestrasyonu diyebiliriz.
+[01:38:10] Hoca: Farkındalık söz konusu, reklamlar, PR çalışmalarıyla, değerlendirme, içerik pazarlaması,
+[01:38:16] Hoca: kişiye özel gönderilen, müşteriye özel gönderilen elektronik postalar, incelemeler.
+[01:38:24] Hoca: Sonrasında bu bütünlük sonucunda alınan satın alma kararları tüketiciler tarafından.
+[01:38:31] Hoca: Burada tabii promotörler ve kişisel satış elemanlarının burada ciddi etkisi var.
+[01:38:40] Hoca: Yüz yüze satış anlamında.
+[01:38:42] Hoca: Ve sonrasında sadık bir müşteri kitlesi yaratma, evangelist bir müşteri kitlesi yaratma noktasında
+[01:38:50] Hoca: burada müşteri ilişkileri yönetimi yani CRM devreye giriyor ve sadık bir müşteri kitlesi yaratıyor.
+[01:38:58] Hoca: Yani tüm enstrümanlar aynı orkestrade aynı notalara basacak.
+[01:39:04] Hoca: Fakat her enstrümanın çıkarmış olduğu ses birbirinden farklı olduğundan aynı şeyi aynı tonla çalacaklar.
+[01:39:12] Hoca: Fakat ortaya ciddi bir zenginlik çıkacak.
+[01:39:16] Hoca: İşte bütünleşik pazarlama iletişiminin anlamı tüketicilere vermeye çalıştığı duygu budur değerli arkadaşlarım.
+[01:39:27] Hoca: Nike, Nike, Nike, Nike.
+[01:39:30] Hoca: Hep hocam Nike, hep Amazon, hep Apple.
+[01:39:33] Hoca: Arkadaşlar çözmüşler işi.
+[01:39:35] Hoca: Yani olayı bitirmişler.
+[01:39:39] Hoca: O kadar uzun yıllar kafa yormuşlar ki bakıyorsunuz yani ben ayakkabı alıyor muyum, telefonunu kullanıyor muyum?
+[01:39:48] Hoca: O farklı bir boyut şahsi tüketici olarak.
+[01:39:51] Hoca: Ama pazarlama bilimi açısından baktığımızda bir ana bilim dalı olarak baktığımızda
+[01:39:57] Hoca: bütünleşik pazarlama iletişimi konusunda bu markaların öne çıktığını görüyoruz.
+[01:40:03] Hoca: Örneğin geçen dönem küresel pazarlama stratejileri anlattık.
+[01:40:08] Hoca: Farklı firmalardan bahsettik, farklı konulardan bahsettik.
+[01:40:11] Hoca: Yani durumsallık yaklaşımında her şeyin tek iyi yolu olmadığı gibi
+[01:40:16] Hoca: hani her işi yapan, her konuyu daha iyi yapan bir firmada hep çıkıyor.
+[01:40:23] Hoca: Ve ben derslerde, ben de bütünleşik pazarlama iletişimi yapıyorum şu anda.
+[01:40:28] Hoca: Öğrencilerime bir ders anlatıyorum.
+[01:40:31] Hoca: Bu dersin de tutarlı olması gerekiyor.
+[01:40:34] Hoca: Bu tutarlılık doğrultusunda da genellikle dünya devi olan
+[01:40:38] Hoca: yaklaşık 10-15 firma, 20 firma üzerinden dersimi götürmeye çalışıyorum ki
+[01:40:44] Hoca: arkadaşlarım bir markanın farklı konularda neler yapabildiğini görebilsin diye.
+[01:40:53] Hoca: Bundan dolayı belli markaları sıklıkla görmeniz normaldir.
+[01:40:58] Hoca: Nike 2018 yılında Dream Crazy diye bir kampanya ortaya koydu ve yine BPI'in araç entegrasyonunun,
+[01:41:11] Hoca: orkestrasyonunun ciddi şekilde kullanıldığı bir kampanya oldu bu her zamanki gibi.
+[01:41:18] Hoca: İşte TV reklamlarıyla farkındalık yaratıldı.
+[01:41:21] Hoca: Sosyal medyada just do it hashtag'i viral bir şekilde yayıldı.
+[01:41:30] Hoca: Web sitelerinden, ürün satışlarında bunlar yapıldıktan sonra
+[01:41:36] Hoca: %31'lik bir artış ortaya çıktı.
+[01:41:40] Hoca: 2018'de Dream Crazy kampanyasından sonra arkadaşlar.
+[01:41:45] Hoca: Yani burada tüm araçlar, tüm enstrümanlar tek bir notaya belli bir tonda mesaj iletti ve
+[01:41:54] Hoca: başarılı oldu.
+[01:41:56] Hoca: Ne kadarlık bir başarıdan bahsediyoruz?
+[01:41:58] Hoca: %31 gibi ciddi bir artıştan, ciddi bir başarıdan bahsediyoruz.
+[01:42:06] Hoca: Entegrasyon, farklı kanalların tutarlı bir şekilde, birbiriyle koordineli bir şekilde hareket etmesi.
+[01:42:15] Hoca: Entegre olmaktan geliyor yani bütünleşmek.
+[01:42:18] Hoca: Bu operasyonel anlamda değerlendirdiğimizde de farklı araçların birbiriyle uyum içerisinde çalışması anlamına geliyor.
+[01:42:28] Hoca: Bir de entegrasyondan ayıramayacağımız bir sinerji kavramı var.
+[01:42:35] Hoca: Sinerji ise bu bütünlüğü, bu uyumun bir çıktısı olarak kendini gösteriyor.
+[01:42:41] Hoca: Yani birlikte kullanılan araçların toplamının ayrı ayrı kullanılanların toplamından daha değerli olduğunu
+[01:42:51] Hoca: sinerji olarak tanımlayabiliyoruz.
+[01:42:55] Hoca: Yani 1 artı 1 normalde ayrı ayrı düşündüğünde 2 ama bütünleşik olarak kullanıldığında
+[01:43:04] Hoca: 1 artı 1, 3 eder mantığı.
+[01:43:08] Hoca: BPI'nin işte arkadaşlarım yaratmaya çalıştığı şey 1 artı 1'i ayrı ayrı düşünüp de 2'yi elde etmek değil de
+[01:43:16] Hoca: 1 ile 1'i birlikte düşünüp 3'e nasıl ulaşırım arkadaşlar?
+[01:43:21] Hoca: Bunu hayal etmek.
+[01:43:23] Hoca: Tamamen vizyoner bir pazarlama stratejisi olarak düşünüyoruz.
+[01:43:29] Hoca: Bütünleşik Pazarlama İletişimini gerçekten arkadaşlar çok değerli bir felsefe.
+[01:43:36] Hoca: Sinerji nasıl ölçülür?
+[01:43:38] Hoca: Yani entegrasyon çıktıkları olan sinerjiler nasıl ölçülür?
+[01:43:43] Hoca: Tıpkı BPI'nin zorluklarından bahsederken hani BPI'nin ölçümü çok zordur demiştik ya
+[01:43:52] Hoca: Sinerji de BPI'nin bir alt unsuru olarak tabii sinerjinin de ölçümü zor.
+[01:43:59] Hoca: Burada Hanken ve Murphy 2011 yılında 4 sinerji göstergesi göstermiş bizlere ve önermiş.
+[01:44:08] Hoca: Bunları ölçerseniz demiş sinerjiyi ölçebilirsiniz.
+[01:44:12] Hoca: Yüzde yüz olmasa da size bir fikir verir.
+[01:44:15] Hoca: Nedir?
+[01:44:16] Hoca: Mesaj tutarlılığı skoru.
+[01:44:19] Hoca: İletmiş olduğumuz mesajların tutarlılığını ele alarak bir skor elde etmiyor.
+[01:44:24] Hoca: Kanal etkileşim katsayısı.
+[01:44:27] Hoca: Hangi kanal nasıl bir etkileşime girmiş ve nasıl bir katsayı ortaya koyulmuş?
+[01:44:34] Hoca: Yani biraz gördüğünüz gibi soyut olan şeyleri aslında rakamlara bürüme işi var burada.
+[01:44:42] Hoca: Üçüncü olarak çapraz kanal dönüşüm oranı.
+[01:44:46] Hoca: Yani kanallar birbiriyle entegre şekilde çarpraz şekilde çalıştığında ne şekilde dönüşüyor?
+[01:44:51] Hoca: Ve marka çağrışım gücü ölçümü olarak 4 farklı konuda sinerjinin ölçülebileceğini gösteriyor.
+[01:45:03] Hoca: Yine Keller'ın 2016'daki ölçümüne göre arkadaşlar entegre olan, orkestrasyon yapmış olan kampanyaların tek kanallı kampanyalara göre ortalama artışı hangi konuda?
+[01:45:20] Hoca: Markanın hatırlanıldığı.
+[01:45:23] Hoca: %23 tekli kanala göre entegre çoklu kanal iletişiminde %23 hatırlanılık daha fazla.
+[01:45:32] Hoca: Satın alma niyetinde tutarlı çoklu kanal teması işlersek eğer tekli kanala göre %18 daha fazla satın alma niyetine sahip olabiliyor tüketicilerimiz.
+[01:45:46] Hoca: Bu da Naik ve Raman'ın 2003 yılındaki çalışmasından alınıyor.
+[01:45:51] Hoca: Kampanya dönüşüm yani kampanya yatırımının dönüşüm oranı ROİS'i 2.5 kat daha fazla arkadaşlar.
+[01:45:59] Hoca: Bu da Nielsen'in 2018 yılı çalışmasına dayanılıyor arkadaşlar.
+[01:46:07] Hoca: Dijital çağda BPI'ye az önce bir girizgah yapmıştık.
+[01:46:11] Hoca: Burada tabii ön plana çıkan şey az önce de ifade ettiğim gibi veri arkadaşlar.
+[01:46:18] Hoca: Dijital anlamda BPI'yi ölçebilmemiz için veriye ihtiyacımız var.
+[01:46:23] Hoca: Gördüğünüz gibi verilerin bir kısmı da soyut.
+[01:46:27] Hoca: Bunu somutlaştırmak, bunu sayıya rakama, matematiğe bürümek gerçekten zor bir iş.
+[01:46:33] Hoca: Ve bu bürüme olayı da bir tutarlılık ve çeşitli formülasyonlar gerektiriyor.
+[01:46:40] Hoca: CRM birinci taraf verileri, partnerler, tedarikçiler ikinci taraf verileri olarak ve panel araştırmaları üçüncü taraf verileri olarak entekli bir şekilde bu verilerin bütünleşik şekilde ele alınması gerekiyor.
+[01:46:57] Hoca: Dijital çağda arkadaşlarım, aksi takdirde BPI'ye sağlıklı şekilde yürütmemiz söz konusu olamayacaktır değerli arkadaşlarım.
+[01:47:09] Hoca: Arkadaşlarım, Dijital çağda BPI verinin rolü slide'ımızda bu haftaki dersimize bir virgül koyuyorum.
+[01:47:22] Hoca: Önümüzdeki hafta çalışmamıza devam ederiz.
+[01:47:27] Hoca: Konu başlıklarımız arasına vakadar mutlaka yetişir.
+[01:47:32] Hoca: Yavaş gidiyoruz diye sakın endişeniz olmasın arkadaşlarım.
+[01:47:36] Hoca: Ben biraz daha kavrayabilmeniz açısından gerçek vaka analizleriyle konuların derinlemesine girmeye çalışıyorum sizler için.
+[01:47:48] Hoca: Bugünlük dersimiz bu kadar.
+[01:47:50] Hoca: Bana sorusu olan var mı arkadaşlarım bu haftayla ilgili?
+[01:47:57] Rafig Orujov: Hayır hocam. Hayır, hayır hocam.
+[01:47:58] Hoca: Hepinize çok teşekkür ediyorum.
+[01:48:01] Hoca: Refik soru mu var?
+[01:48:04] Hoca: Tamam.
+[01:48:05] Hoca: Tamamdır değerli arkadaşlarım.
+[01:48:08] Hoca: Haftaya çarşamba saat 19'da görüşeceye dek kendinize çok iyi bakın.
+[01:48:08] Farid Ahmadli: Bu konu başlıkları ile ilgili bir sorum vardı da hocam projede biz yalnız literatür kısmını mı doldurmalıyız yoksa metodolojiye de girmemiz lazım mı?
+[01:48:14] Hoca: Hoşçakalın arkadaşlar.
+[01:48:19] Hoca: Buyur.
+[01:48:20] Hoca: Şey mi doktora tezinde mi Ferit?
+[01:48:38] Farid Ahmadli: Hayır, bu istekeden.
+[01:48:39] Hoca: Ödev.
+[01:48:41] Hoca: Ödev de yok.
+[01:48:41] Farid Ahmadli: Evet, ödeyebilirim.
+[01:48:42] Hoca: Yani nitel de çalışabilirsiniz, nicel de çalışabilirsiniz, karma da çalışabilirsiniz.
+[01:48:48] Hoca: Yani herhangi bir şekilde doktora düzeyinde bir sınırlandırma yapmam benim doğru olmaz.
+[01:48:54] Hoca: Ama hani bugüne kadar gelen ödevler genellikle nitel ödevler olarak, çalışma analizleri olarak gel.
+[01:49:02] Hoca: Ama elinizde veri varsa memnuniyetle veriyi kullanabilmek için de etik kurul izni almak gerekiyor artık biliyorsunuz.
+[01:49:08] Farid Ahmadli: Evet.
+[01:49:10] Hoca: Hani bu ders özelinde, bu ders özelinde çeşitli çalışmalarda yapılan, çeşitli makalelerde yapılmış olan, etik kurulu izni alınarak yapılmış olan çalışmaları derleyerek konu başlığınızla ilgili sunabilirseniz ödevde ve derste çok daha faydalı olacaktır, çok daha iyi olacaktır diye düşünüyorum.
+[01:49:11] Farid Ahmadli: Evet.
+[01:49:14] Farid Ahmadli: Ama literatür kısmı yani mövcid literatür üzerinden gidersek olur.
+[01:49:30] Hoca: Ama sınır yok yani doktora öğrencisine sınır olmaz, tamamen sizlere bırakıyorum.
+[01:49:43] Farid Ahmadli: Öyle mi?
+[01:49:44] Hoca: Tabii ki, tabii ki olabilir, olabilir, hiç sorun yok.
+[01:49:47] Hoca: Yani literatür taraması diye ayrı bir şey var.
+[01:49:47] Farid Ahmadli: Tamam.
+[01:49:51] Hoca: Yazım tekniği var zaten, bilimsel araştırma yöntemi var.
+[01:49:54] Hoca: Ondan dolayı hiç problem yok.
+[01:49:57] Farid Ahmadli: Bir de sunumlar da projeyle ilgili olmalı, doğru mu?
+[01:50:00] Hoca: Birebir ödevinizin sunumu olacak.
+[01:50:04] Hoca: Tabii ödev biraz daha yazılı bir format olduğundan burada benim yapmaya çalıştığım gibi derslerimde görselliğin ve vaka analizlerinin ön planda olduğu daha keyifli bir anlatım, daha lezzetli bir anlatım bekliyoruz.
+[01:50:20] Hoca: İşte ödevi önceki dönemlerde şöyle başarısız örneklerle karşılaştık, onu sizlere söyleyeyim.
+[01:50:26] Hoca: Yani ödevdeki bölümleri alıp da, paragrafları buraya kopyalayıp da buradan okumak sunum esnasında bu size düşük puan getirir, onu söyleyeyim.
+[01:50:38] Hoca: Size sunum kitabını gönderdim.
+[01:50:41] Hoca: Aslında yüksek lisans derslerimde bu hayatındaki en iyi sunumun dersini de veriyorum.
+[01:50:48] Hoca: Yani bir dersi tamamen sunumla ilgili sunum işini öğretmeye ayırıyorum ama doktora düzeyinde tabii artık sunum eğitimi vermiyorum.
+[01:51:00] Hoca: Bunu tamamen işte okuyarak anlamanızı ve işte farklı sunumlar izlemenizi ve bunu kendinizin ön plana çıkarmasını bekliyorum.
+[01:51:10] Hoca: Doktora düzeyinde arkadaşlar.
+[01:51:13] Hoca: Bundan dolayı lütfen o 10 dakikalık sunumu da sizlere göndermiş oldum.
+[01:51:19] Hoca: Kitap ince zaten.
+[01:51:20] Hoca: Onu okuyarak ona göre hazırlayabilirsiniz.
+[01:51:25] Farid Ahmadli: Teşekkürler cevabınız için.
+[01:51:26] Hoca: Ben teşekkür ediyorum.
+[01:51:28] Hoca: Başka sorusu olan var mı arkadaşlarım?
+[01:51:31] Rafig Orujov: Hayır hocam, teşekkür ederim.
+[01:51:32] Hoca: Peki.
+[01:51:34] Hoca: Kendinize çok iyi bakın.
+[01:51:35] Hoca: İyi akşamlar arkadaşlar.
+[01:51:36] Rafig Orujov: İyi akşamlar.
+[01:51:37] Hoca: Görüşmek üzere. sağ olun.

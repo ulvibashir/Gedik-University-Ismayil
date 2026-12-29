@@ -1,0 +1,304 @@
+[00:33:45] Hoca: Herkese merhaba.
+[00:33:55] Farid Gambarov: Merhaba hocam.
+[00:34:15] Hoca: Roşan sen mi anlatacaksın? Kim anlatıyor?
+[00:34:18] Farid Gambarov: Hayır hocam, bugün benle Nur'dan biz bir proje hazırladık.
+[00:34:20] Hoca: İlk önce kim anlatacak? Ferit, sen mi anlatıyorsun?
+[00:34:24] Farid Gambarov: Evet hocam, evet önce ben sonra Nur'dan.
+[00:34:26] Hoca: Tamam bak paylaştım. Nurlan sana da paylaşıyorum.
+[00:34:34] Hoca: İster bir yerden devam edin, ister devamlı kullanın. Nasıl isterseniz yani, tamam?
+[00:34:54] Farid Gambarov: Ekranım cadıçıyor mu şu anda?
+[00:35:10] Farid Gambarov: Bende ekran görseniz Nur'dan.
+[00:35:15] Farid Gambarov: Tegdimahimi görseniz Don'dan.
+[00:35:18] Rovshan Shirinli: Görsənir, amma ekranlar tam görsənmədir, qıraxtı şəkillər də görsənir.
+[00:35:20] Hoca: Orayı kapat ferit
+[00:35:27] Hoca: Tamamen pencereyi kapat yukarıdan
+[00:35:30] Hoca: Aşağıdan artı işareti var
+[00:35:34] Hoca: Artı işaretinden gir
+[00:35:36] Hoca: Orada ekran paylaşa gir
+[00:35:38] Farid Gambarov: Tamamdır hocam.
+[00:35:42] Hoca: Pencere var yukarıda bak
+[00:35:46] Nurlan Jabbarli: Oldu.
+[00:35:48] Farid Gambarov: Öncelikle hocam, biz çalışmamız sıralı tercih teorisi ve bilgi asimetrisi, Myers-Majluf modeli ve finansman hiyerarşisi ve hisse ihracının sinyal etkisi konusunda bir proje hazırladık.
+[00:35:50] Hoca: Evet büyüt onu da tamam, yukarıdaki çarp, bir sol taraftaki çarp, bir de kapat tamam, çok güzel oldu, tamam.
+[00:36:14] Farid Gambarov: Önce sıralı tercih teorisi hakkında ben, tamamı bilgi asimetrisi hakkında ise arkadaşım Nur'dan konuşacak.
+[00:36:20] Hoca: Ferit gelip gidiyor ses
+[00:36:21] Farid Gambarov: Önce için amaç, yöntem ve temel...
+[00:36:23] Farid Gambarov: Önce bir kaba var.
+[00:36:31] Rovshan Shirinli: Donday.
+[00:36:46] Hoca: Tamam tabi ki
+[00:36:48] Hoca: tabi ki
+[00:37:34] Hoca: Nurlan'ınki daha iyi. İnterneti o paylaşsın, sen onun üzerinden anlat.
+[00:37:42] Hoca: Kapat orayı Ferit.
+[00:37:45] Hoca: Hatta Nurlan sen anlatmaya başla, çünkü Ferit gitti, koptu herhalde.
+[00:38:03] Hoca: Nurlan sen sonradan mı eklendin bu gruba?
+[00:38:09] Farid Gambarov: Şimdi nasıl hocam?
+[00:38:10] Hoca: Yok orada, listede yok evet.
+[00:38:36] Hoca: Paylaşmadın daha.
+[00:38:39] Farid Gambarov: Acaba çıktım girdimde paylaşma butonu mu bende kayboldu?
+[00:38:44] Hoca: Bir daha tekrar bir bakayım.
+[00:38:45] Farid Gambarov: Çünkü.
+[00:38:46] Hoca: Ben şimdi paylaştığım sana [anlaşılmıyor] izin verdim.
+[00:39:01] Farid Gambarov: Ama görüşmüyor bende.
+[00:39:40] Farid Gambarov: Nurdan, sən paylaşa bilərsən, zəhmət olmaz.
+[00:39:44] Hoca: Nurlan sen işletmeden mi
+[00:39:53] Hoca: katılıyorsun?
+[00:39:54] Nurlan Jabbarli: Evet, tamam, işletme.
+[00:39:55] Hoca: Tamam.
+[00:40:10] Farid Gambarov: Hocam, öncəliklə amaç, yöntəm və teməl kavramlar haqqında konuşmak istiyorum.
+[00:40:40] Farid Gambarov: Çalışmanın temelinde iki kavram var.
+[00:40:42] Farid Gambarov: Burda sunumlar acıdığı gibi sıralı tercih teorisi ve bilgi asimetrisi burada temel kavramlar.
+[00:40:49] Farid Gambarov: Bu teori Myers-Majluf'un 1984 tarihli modeline dayanır ve şunu söyler.
+[00:40:56] Farid Gambarov: Firma finansmanın ihtiyacı olduğunda önce iç kaynağını, yani karnını ve nakitini kullanır, yetmezse borçlanır, en son ise çare olaraq yeni hisse ihraç eder.
+[00:41:06] Farid Gambarov: Hisse ihraçı da son zaman fiyatın olduğundan, yükseş olduğuna dair olumsuz bir sinyal olarak okunur.
+[00:41:14] Farid Gambarov: Yani bu sıralı, birinci sıralı tercih teorisine ait bir fikir.
+[00:41:20] Farid Gambarov: Bundan başka yönetim olarak, amaç ve yönetim olarak içi kavram birlikte ele alıp bir tür şeyleri için şirket kararlarını yorumak üzere.
+[00:41:37] Rovshan Shirinli: Donday, internetin dolu.
+[00:41:42] Hoca: Nurlan sen devam et.
+[00:41:46] Nurlan Jabbarli: Tamam, ben bilgi asimetrisi ile ilgili yaptım.
+[00:42:04] Nurlan Jabbarli: Birkaç bilgi asimetrisi ne demekdir, onunla başlayacağım.
+[00:42:08] Nurlan Jabbarli: Bilgi asimetrisi o zaman olur ki, bir işlemde taraflar aynı bilgiye sahip olabilmeyebilir.
+[00:42:15] Nurlan Jabbarli: Bu yüzden de bazı problemler olabilir.
+[00:42:18] Nurlan Jabbarli: Masella kim neyi bilir, yönetici siparişleri olsun, müşteri kayıpları, ödeme sorunları ve projeli ilerleyişleri yakından izler.
+[00:42:26] Nurlan Jabbarli: Bu yüzden de investorlar bununla bağlı çok malumatları olmayabilir.
+[00:42:32] Nurlan Jabbarli: Ama ki içeride olan insanlar bu hakta daha detağlı malumatları oldukları için daha doğru karar verebilirler.
+[00:42:40] Nurlan Jabbarli: Bu yüzden de bilgi asimetrisi investisiye yapan zaman bazı sorunlara neden olabilir.
+[00:42:47] Nurlan Jabbarli: Bunlardan birincisi ters seçim.
+[00:42:50] Nurlan Jabbarli: Ters seçim onunla ilgili ki bazı şirketler güzlü ve zayıf olabilir.
+[00:42:54] Nurlan Jabbarli: Güzlü financial olan şirketlerle zayıf şirketler aynı bilgi şeffaflığı olmadık da.
+[00:43:03] Nurlan Jabbarli: Bu zaman investorlar ikisine de aynı değeri biçebilir.
+[00:43:07] Nurlan Jabbarli: Bu yüzden de güzlü financial background olan şirketler bilgi asimetrisi yüzünden piyasada şer satabilmeyebilirler.
+[00:43:20] Nurlan Jabbarli: Bu yüzden de başka alternatifler isteyebilirler.
+[00:43:24] Nurlan Jabbarli: Diğer problemlerden biri de ahlaki tehlike.
+[00:43:26] Nurlan Jabbarli: Ahlaki tehlike diyor ki şirket istediği yatırımı aldı ama yatırımı aldıktan sonra bu yatırımı söz verdikleri gibi kullanmadıkça,
+[00:43:37] Nurlan Jabbarli: Bu zaman ahlaki tehlike ortaya çıkabilir.
+[00:43:40] Nurlan Jabbarli: Bu yüzden de şirketler herhangi bir maliyet yatırımı aldıktan sonra bu maliyetle bilgileri investorlarla paylaşmalı ve onları devamlı olarak update etmelidir.
+[00:43:55] Nurlan Jabbarli: Dikeri ise vekalet maliyeti. Bu üçüncü sorun daha çok konflikt of interest ile bağlıdır. Mesela shareholder şirketinin değerinin artmasını ister ama ki bazen management bununla bağlı şahsi çıkarları için bazı shareholderlara karşı action edebilir.
+[00:44:19] Nurlan Jabbarli: Bu yüzden de böyle bir sorun da ortaya çıkabilir. Bu da dediğim kimi bilgi asimetrisinin diğer sorunlardan biridir.
+[00:44:29] Nurlan Jabbarli: Diğer sermaye artımına geldik de ise biz bilir ki şirketler 3 yolla sermaye artımı yapabilir. Bunlardan ilk halka arzıdır. Bu sadece ilk kez halka sunulan şerlerdir.
+[00:44:43] Nurlan Jabbarli: Ama ikincisi bedeli artım. Bedeli artım zamanı bunlar şirket yeni paylar karşılığında kaynak sağlayabilir.
+[00:44:51] Nurlan Jabbarli: Bu zamanda şirket yaptıkları bedeli artımın hansı istiqamette kaynakları istifade ettikleriyle bağlı çok detallı melumat vermelidiler.
+[00:45:03] Nurlan Jabbarli: Üçüncüsü bedelsiz artım. Bu dışarıdan nakit gelmez.
+[00:45:06] Nurlan Jabbarli: sadece öz kaynaklar için de kalemler sermaye aktarılır.
+[00:45:10] Nurlan Jabbarli: Mesela şirket, eğer senin şirketin 10 şehrin varsa bu sadece 20 şehrin olur
+[00:45:15] Nurlan Jabbarli: ve netice olarak senin şirketin çıkaran çok da değişmez.
+[00:45:23] Nurlan Jabbarli: Sadece rakamlar değişir.
+[00:45:25] Nurlan Jabbarli: Bu yüzden de bedelli artım ve ilk halka arz daha çok bilgi asimetrisiyle kaynaklıdır
+[00:45:32] Nurlan Jabbarli: Ve bunun ikisine tersi daha çoktur.
+[00:45:37] Nurlan Jabbarli: Burada bir örnek verdim.
+[00:45:40] Nurlan Jabbarli: Örnek mesela şirket eğer herhangi bir yatırım almak istiyorsa, bu yatırımı ilk önce pay ihracından sonra diyelim ki 100 değerde nakit alır.
+[00:45:55] Nurlan Jabbarli: Bu nâkidi sonradan bazı yatırımlar için kullanabilir veya herhangi bir finansal borçları kapama için kullanabilir. Bunların şirket hakkında verdiği sinyaller piyasa değerine ve şirketin hak ve investorlar karşısında görüşünü etkileyebilir.
+[00:46:15] Nurlan Jabbarli: Bu yüzden de bu tip yatırımlar ve bu tip financial decision'lar verilen zaman şirketler çok detallı ve şeffaf bir şekilde bütün mülumatları, bilgileri investorlara ötürmelidirler.
+[00:46:34] Nurlan Jabbarli: Türkiye'de literatürlendir bazı bilgiler, bulgular da vardır.
+[00:46:38] Nurlan Jabbarli: İlk önce şirketin karlıkları ve büyüklüğü ile kaldıra negatif ilişkildir.
+[00:46:44] Nurlan Jabbarli: Bu ne demek?
+[00:46:45] Nurlan Jabbarli: Eğer şirket karlısa, bu zaman şirket daha çok borç alma ihtiyacı durmaz.
+[00:46:51] Nurlan Jabbarli: Bu yüzden de şirket öz karlılıkları ile yatırımlar yapabilir.
+[00:46:56] Nurlan Jabbarli: Diğer araştırmaların birinde ise bilgi asimetrisi ile borçluğu arasında pozitif ilişki vardır.
+[00:47:03] Nurlan Jabbarli: Bu neden kanıqlanır?
+[00:47:05] Nurlan Jabbarli: Mesela investorlar şirket hakkında çok da bilgi sahip değilse, bu zaman şirketin değeri daha az olur.
+[00:47:12] Nurlan Jabbarli: Bu yüzden de şirket bazara şer çıkartmak istemeyebilir.
+[00:47:17] Nurlan Jabbarli: Bu yüzden de daha çok borç almağı üstün tutabilir.
+[00:47:20] Nurlan Jabbarli: Bu yüzden de bunlar arasında pozitif bir ilişki olduğunu söyleyebiliriz.
+[00:47:25] Nurlan Jabbarli: Digər bulgularda da bazılarında mesela Ünal'ın bulgusunda 35 şirket araştırıldı.
+[00:47:33] Nurlan Jabbarli: Bu zaman bedeli artım duyuru günü ve ertesi gününe getiri geldi.
+[00:47:38] Nurlan Jabbarli: Benim şahsi fikrimcə bu bilgi asimetrisi yüzünden çok da konkret bir istiqam et yoktur.
+[00:47:49] Nurlan Jabbarli: Bazen olabilir ki şirkete negatif getiriyor olabilir, bazılarında pozitif getiriyor olabilir.
+[00:47:54] Nurlan Jabbarli: Bu yüzden de çok net bir sonuç biz bununla bağlı söyleyebilmeyirik.
+[00:48:02] Nurlan Jabbarli: Bu insanların nasıl şirketi algıladığından ve şirketin nasıl bilgileri paylaştığından çok daha akslıdır.
+[00:48:12] Nurlan Jabbarli: Benim iki tane Akbank ve yapı kredi ile bağlı farklı tepkiler hakkında araştırma yaptım.
+[00:48:19] Nurlan Jabbarli: Burada gördüğümüz kimi Akbank üzerinde negatif etki, yapı kredi üzerine ise pozitif etki vardır.
+[00:48:27] Nurlan Jabbarli: Halbuki ikisi de yatırım ve nakit almak için halka sermaye güçlendirme bir iki farkı yüzünden halka yatırım alma çalışmıştır.
+[00:48:44] Nurlan Jabbarli: Bunlar da Akbank üzerinden gördüğümüz gibi Akbank'da negatif bir netice, negatif bir return görüyoruz.
+[00:48:53] Nurlan Jabbarli: Bunun nasıl sebeblerinden biri halka açıklama zamanı düğrunun ertelendiği belirtildi
+[00:49:01] Nurlan Jabbarli: ve bu üsulsuzluk kanıtı değildir.
+[00:49:03] Nurlan Jabbarli: Sadece halk üzerinden algılanma negatif olduğu için bunların şerh-velyesine telsiri de bu kadar negatif oldu.
+[00:49:15] Nurlan Jabbarli: Ama ki, yapı kredi üzerinden geldik de ise, yapı kredi 4.1 milyar TL para ihracı ile bilanço güçlendirme planları açıkladı.
+[00:49:31] Nurlan Jabbarli: Bunların amaçları çok net bir şekilde belirtildiği için müşteri ve ürün portfolyonu genişlendirmek, dijital bankaçılığı genişlendirmek, bu da insanlar tarafından çok pozitif algılandı.
+[00:49:44] Nurlan Jabbarli: Bu yüzden de burada gördüğümüz gibi onların şerverleri daha pozitif neticelendi.
+[00:49:52] Nurlan Jabbarli: Ama bu iki şirket tarafından yapılan yatırım sermaye güçlendirmesinin nasıl farklı etkiler olduğunu görmekteyim.
+[00:50:06] Nurlan Jabbarli: Bu da bilgi asimetrisi ile çok yakın ilgilidir.
+[00:50:10] Nurlan Jabbarli: Şirketler eğer detallı şirket hakkında ve yaptıkları sarmaya ve investisiya hakkında detallı mölumat ve bilgi paylaşırsa,
+[00:50:20] Nurlan Jabbarli: bu zaman insanlar tarafından algılanma da daha güclü, daha aidin bir şekilde olur ve onların şervelilerine da təsiri daha gözde çarpan olur.
+[00:50:36] Nurlan Jabbarli: Yatırımcı asılından değerlendirilme nedir?
+[00:50:39] Nurlan Jabbarli: Yatırımcı esas ne bilmek ister? Bunlar bayağı da qeyd etdiğim kimi ilk önce plan ve gerçekleşme önemli.
+[00:50:50] Nurlan Jabbarli: Yatırım aldıktan sonra bu yatırım neye istifadə olunacak ve bunun timeline'i nedir?
+[00:50:58] Nurlan Jabbarli: Bu yatırım alma ve onun detaylı bilgilendirmekten önemli şirketin ekonomik sonucu nedir?
+[00:51:04] Nurlan Jabbarli: Hangi borç kapandı, faiz yükü düşdü mü, stok satıldı mı, ağızlar tahsil edildi mi ve şirkette pozitif bir sonuç getirdi mi? Bu daha çok önemli. Bu yüzden de harcamanın plana uygun sınıflandırılması ekonomik sonucunun başarılı olduğunu göstermez ve ekonomik sonucunun başarı olması daha çok şirketin portfolio ve şer verilmesine tansil edir.
+[00:51:28] Nurlan Jabbarli: Sonuç olarak bunu deyabilirim ki, etki her şirket ve koşulda aynı yönde ve güçlü değildir. Bazı şirketlerin financial durumları daha iyi olabilir ve insanlar, investorlar tarafından daha iyi algılanabilir. Bu yüzden de onların yatırımları, onların bazar tarafından değerlendirilmesi daha yüksekte olabilir.
+[00:51:57] Nurlan Jabbarli: Ve şeffaflık burada daha önemli faktörlerden biridir.
+[00:52:02] Nurlan Jabbarli: Fon kullanımı planı ve cesitleşme asıklamaları birinci farkını azaltır.
+[00:52:07] Nurlan Jabbarli: Ve bunun ne kadar şeffaf bir çeşidi yapılacaksa o zaman etkisi de o kadar az olur.
+[00:52:12] Hoca: Tamam
+[00:52:17] Nurlan Jabbarli: Bu kadar benden.
+[00:52:21] Nurlan Jabbarli: Herhangi bir sorusu olanı var mı bununla bağlı?
+[00:52:22] Farid Gambarov: hocam ben
+[00:52:25] Farid Gambarov: interneti düzelttim de
+[00:52:27] Farid Gambarov: yanlış internete bağlandığım için demin
+[00:52:29] Farid Gambarov: sorunlar yaşıyordum
+[00:52:29] Hoca: Şimdi sen
+[00:52:30] Farid Gambarov: hocam aynı slide
+[00:52:31] Hoca: Nurlan kapat ferit sen tamam olabilir
+[00:52:35] Farid Gambarov: Nurlan benim için
+[00:52:36] Farid Gambarov: tamam
+[00:52:37] Farid Gambarov: çok özür dilerim de
+[00:52:38] Hoca: Başa al Nurlan
+[00:52:45] Farid Gambarov: demin yanlış internete bağlandığım için
+[00:52:47] Farid Gambarov: bir problem vardı
+[00:52:48] Farid Gambarov: oldu şimdi hocam
+[00:52:56] Farid Gambarov: sesim geliyor mu şimdi normal mı
+[00:52:58] Farid Gambarov: tamamdır teşekkür ederim
+[00:53:01] Farid Gambarov: şimdi burada amaç yöntem ve temel kavram
+[00:53:03] Farid Gambarov: olarak bildiğimiz gibi sıralı tercih teorisi
+[00:53:05] Farid Gambarov: ve bilgi asimetrisi üzerinden
+[00:53:07] Farid Gambarov: iki temel kavram üzerinden bir sorumu yaptık
+[00:53:09] Farid Gambarov: ve burada
+[00:53:10] Farid Gambarov: demin de söylediğim gibi sıralı tercih teorisi
+[00:53:14] Farid Gambarov: Myers-Majluf'un 1984
+[00:53:15] Farid Gambarov: modeline dayalıdır ve
+[00:53:17] Farid Gambarov: Firma önce iç kaynağını sonra borcu en son yeni hisseyi tercihler.
+[00:53:22] Farid Gambarov: Hisse ihracı fiyatın olduğundan yüksek olduğuna dair olumsuz sinyal sayılabilir.
+[00:53:27] Farid Gambarov: Ve bunun için yani böyle söyleyeyim.
+[00:53:30] Farid Gambarov: Şirçet önce kendi yatırımlarını gözden geçirmeli.
+[00:53:33] Farid Gambarov: Sonra dışa yani krediye mi yoksa borç aldığına dair soruları düşünmelidir.
+[00:53:40] Farid Gambarov: Ve burada amaç ve yöntem olarak içi kavramı birlikte ele alıp Türkiye'de içi şirçet kararlarını yorumlamak istiyoruz.
+[00:53:46] Farid Gambarov: Ve literatür taramasına dayalı bir sunum olduğu için burada Akbank ve Yapı Kredi Bank'ın böyle söyleyeyim statiklerine esasen bir sonuç çıkardık.
+[00:53:57] Farid Gambarov: Ve şu sunumda temel soru olarak yönetici ile yatırımcı arasındaki bilgi farkı ne ve finansman tercihini pay ihracını yorumunu nasıl etkiler?
+[00:54:06] Farid Gambarov: Bu konuda biz sunumu hazırladık. Nurla devam edilebilirsin.
+[00:54:11] Farid Gambarov: Tamam şimdi pay ihracı iyi haber mi kötü haber mi? İlk olarak buna bakalım. Bir şirket pay ihrac ettiğinde en az iki farklı hikaye mümkündür. Birinci hikaye, ilk hikayede şirket büyüyor. Yani yeni bir yatırım fırsatı görünüyor burada ve bunun için kaynak arıyor. İkinci hikayede ise şirket sıkışmış durumda. Borslarını çevirmek için zorlanıyor ve nefes almak için sermaye topluyor.
+[00:54:34] Farid Gambarov: Yani burada da gördüğümüz gibi önce büyüme arayışı şişlet yeni yatırım için kaynak arıyor.
+[00:54:40] Farid Gambarov: Sıkıştıklıkta borsalarını çevrilmekte zorlanıyor daha doğrusu.
+[00:54:44] Farid Gambarov: Ve burada pay ihracı tek başına olumlu ya da olumsuz sayılmamalıdır.
+[00:54:49] Farid Gambarov: Çünkü iki hikayede de dışarıdan görülen şey aynı.
+[00:54:52] Farid Gambarov: Bir böyle söyleyeyim pay ihracı duyurusu.
+[00:54:55] Farid Gambarov: Yönetici şurada hangi hikayenin cesarlı olduğunu bilir.
+[00:54:59] Farid Gambarov: Lakin yatırımcı bilemez.
+[00:55:01] Farid Gambarov: Onun için işte bu zaman Nurlan arkadaşımın da söylediği gibi bilgi asimetrisi tam olarak da burada devreye giriyor ve yönetimin açıklamasını bu iki durumda ayırt etmeye yardımcı oluyor.
+[00:55:15] Farid Gambarov: Sıralı tercih teorisi nedir?
+[00:55:17] Farid Gambarov: Burada sıralı tercih teorisi teorinin nereden çıktığını öncelikle söyleyeyim.
+[00:55:22] Farid Gambarov: Sıralı tercih teorisi Modigliani ve Miller 1958'de çok güçlü bir önerme ortaya koydu.
+[00:55:30] Farid Gambarov: Vergisiz ve mükemmel bir piyasada finansman kararı yani borç mu hisse mi kullandığı firma değerini değiştirmez kararını aldı.
+[00:55:38] Farid Gambarov: CSC dünya elbette böyle değil ve bu önerme iki yönde ayrıldı.
+[00:55:44] Farid Gambarov: Birinci yön dengeleme yaklaşımı yani trade-off teorisi bu yaklaşım verici avantajını, iflas maliyetini ve temsil maliyetini hesaba katar ve borçla öz kaynak arasında bir denge noktası arar.
+[00:55:58] Farid Gambarov: İkinci yön ise bizim konumuz olan sıralı tercih teorisi.
+[00:56:02] Farid Gambarov: Bu teori yöneticilerin firma değeri ve yatırım fırsatları hakkında yatırımcıdan daha fazla bilgiye sahip olduğunu varsayar.
+[00:56:08] Farid Gambarov: Teorinin temel öngörüsü olarak size şunu söylemek istiyorum ki önce iç kaynak sonra borç en son yeni hisse ve en dikkat çekici özelliği ise o iki dengeleme yaklaşımının aksine hedef ya da optimal bir borçlanma oranı görmemesi.
+[00:56:23] Farid Gambarov: Bunun bir sonraki slide'a geçebilir miyiz?
+[00:56:28] Farid Gambarov: Evet, teorinin çöçeni, sıralı tercih tüm çöçeni nasıl? Bunu söyleyelim.
+[00:56:35] Farid Gambarov: Teorinin tarihi 3 attımda anlatılır. Burada da gördüğümüz gibi 1961, 1984 ve 1984'te Myers ve Majluf'un birlikte yaptığı bir araştırma sonucu.
+[00:56:48] Farid Gambarov: Öncelikle 1961'de Donaldson saha gözlemi yani önce iç kaynak dış kaynak gelişirse yeni hisse yerine borç attı mı?
+[00:56:59] Farid Gambarov: İkincisi Myers, 1984 yılında gözlemler sıralı tercih adıyla bir kuram olarak ortaya kondu ve 1984. ilde Myers ve Majluf aynı sonuç formal bir modelle temellendirildi.
+[00:57:12] Farid Gambarov: Burada kritik bir nokta var. Teoriye göre kaldıraç oranı bulaşılmak istenen bir hedef değil.
+[00:57:18] Farid Gambarov: Firmanın zaman içinde bir diş finansman ihtiyacının sonucudur.
+[00:57:22] Farid Gambarov: Yani karlı firmalar iç kaynaklarını kullanma bildikleri için daha az borçlanır.
+[00:57:27] Farid Gambarov: Buradan böyle bir sonuca varıyoruz ki yatırım fırsatları iç kaynaklarını aşan firmalar ise
+[00:57:31] Farid Gambarov: yatırım böyle söyleyeyim yatırım firmaları iç kaynaklarını aşan firmalar daha az borçlanıyor.
+[00:57:38] Farid Gambarov: Bu yüksek borç çotu yani düşüş borç gibi okunmanın teoride karşılaştığı anlama geliyor.
+[00:57:49] Farid Gambarov: Bu ayrımı Türkiye bulgurlarını yorumlamak işimize yarıyor burada.
+[00:57:58] Farid Gambarov: Evet demin de söylediğimiz gibi Myers-Majluf 1984 modeli hakkında konuşmak istiyorum.
+[00:58:04] Farid Gambarov: Yönetici eski hissedarını çıkarını gözetir ve firmayı yatırımcıdan daha iyi bilir.
+[00:58:08] Farid Gambarov: Bu modelin ruhunu anlamak için bir senaryo kuralım.
+[00:58:12] Farid Gambarov: Ve burada modelde yönetici mevcut hissedarlarını çıkaran, gözeten biri.
+[00:58:17] Farid Gambarov: Ve firma bugünkü net değeri pozitivdir.
+[00:58:22] Farid Gambarov: Yani değer yaratacak bir yatırım projesi yapmak istiyor.
+[00:58:25] Farid Gambarov: Bunun için dışarıdan kaynak arıyor. Ne yapması gerekiyor?
+[00:58:28] Farid Gambarov: Yönetici firmanın mevcut varlıklarının değerini ve projenin değerini biliyor.
+[00:58:31] Farid Gambarov: Yatırımcı ise demin de söylediğimiz gibi bilmiyor.
+[00:58:34] Farid Gambarov: Bunun için birinci adım yatırımcı hisseyi firmanın gerçek değerinden değil,
+[00:58:39] Farid Gambarov: beklenen ortalama değerinden satın alır.
+[00:58:41] Farid Gambarov: Çünkü gerçek değeri göremez.
+[00:58:43] Farid Gambarov: Elindeki tek şey ortalama beklentisidir.
+[00:58:45] Farid Gambarov: Yani beklenen ortalama değere göre satın alır.
+[00:58:53] Farid Gambarov: Böyle söyleyelim.
+[00:58:54] Farid Gambarov: İkinci adımda ise burada değer aktarımıdır.
+[00:58:57] Farid Gambarov: Değer aktarımı nedir?
+[00:58:59] Farid Gambarov: Değer aktarımı Ecel firmanın varlıkları piyasanın değerlendirdiğinden daha değerliyse yani şirket aslında uzun fiyatlanıyorsa o fiyattan hisse satmak eski istedardan yeni istedara bir değer aktarını yaratır.
+[00:59:13] Farid Gambarov: Basit bir mantıkla elimizde 100 liralık bir şey var ve piyasa ona 80 diyor.
+[00:59:18] Farid Gambarov: 80'den ortak alırsak yeni ortağa hege vermiş oluyoruz.
+[00:59:23] Farid Gambarov: Ve burada üçüncü adım ise yetersiz yatırım.
+[00:59:26] Farid Gambarov: Aktarım proje NBD'sini aşarsa değer yaratan proje reddedebilir.
+[00:59:30] Farid Gambarov: Yani nasıl? Eski istedar, eski istedarın çıkardığını gözeten yönetici bu aktarım projesinin net bu güncü değerinden büyükse proje reddedebilir.
+[00:59:40] Farid Gambarov: Yani burada sonuç olarak onu söyleyebiliriz ki değer yaratan bir proje yalnız da bilgi asimetrisi yüzünden tercih edilir.
+[00:59:46] Farid Gambarov: Buna yetersiz yatırım sorunu diyoruz.
+[00:59:49] Farid Gambarov: Sonuç olarak iç kaynak ve borç tercih edilir.
+[00:59:52] Farid Gambarov: finansal esneçliği değerlendirilir.
+[00:59:54] Farid Gambarov: Hisse ihracı olumsuz
+[00:59:56] Farid Gambarov: haberlendirilir. diğer slide.
+[01:00:01] Farid Gambarov: Evet.
+[01:00:02] Farid Gambarov: Finansman hiyerarşisi hakkında
+[01:00:04] Farid Gambarov: konuşalım. Bu mantık bizi
+[01:00:05] Farid Gambarov: finansman hiyerarşisine götürüyor. Yani
+[01:00:07] Farid Gambarov: önce en üstte iç kaynaklar var.
+[01:00:10] Farid Gambarov: Dağıtılmamış çağrılar ve
+[01:00:12] Farid Gambarov: nakit. Bilgi asimetrisine
+[01:00:13] Farid Gambarov: doyarlılığı en düşük olanlar
+[01:00:16] Farid Gambarov: bunlar. Çünkü kimseden fiyat istemiyoruz.
+[01:00:18] Farid Gambarov: İkinci sırada risksiz ya da
+[01:00:19] Farid Gambarov: düşük riskli borç
+[01:00:21] Farid Gambarov: kendini gösteriyor. Üçüncü de
+[01:00:23] Farid Gambarov: daha riskli borç. Dördüncü de ise
+[01:00:25] Farid Gambarov: yeni hisse senediyiz. Sonunda da
+[01:00:27] Farid Gambarov: gözü düştüğü gibi. Sıralamanın ölçtüğü
+[01:00:29] Farid Gambarov: menkul kıymetinin değerini
+[01:00:31] Farid Gambarov: firmanın gizli bilgisinin ne kadar
+[01:00:33] Farid Gambarov: duyarlı olduğudur. Düşüş riskli
+[01:00:35] Farid Gambarov: borcun değeri firmanın gizli bilgisinden
+[01:00:37] Farid Gambarov: pek etkilenmez. Borç veren esasen
+[01:00:39] Farid Gambarov: faizin ve ana parasını
+[01:00:41] Farid Gambarov: geri almak ister. Size ise öyle
+[01:00:43] Farid Gambarov: değil. Öz kaynak yatırımcısının
+[01:00:45] Farid Gambarov: cetrisi gerizeşleşip başarıya
+[01:00:47] Farid Gambarov: doğrudan bağlıdır. Dolayısıyla firmanın
+[01:00:49] Farid Gambarov: gerizeş değerine dair bilgi farkı en çok
+[01:00:51] Farid Gambarov: hisse de önem kazanır. Yanlış fiyatlama
+[01:00:53] Farid Gambarov: maliyeti en çok orada ortaya
+[01:00:54] Farid Gambarov: çıkıyor. Teorinin bir
+[01:00:57] Farid Gambarov: uygulama sonuçlarını da ekleyelim.
+[01:00:59] Farid Gambarov: Myers'e göre firmalar
+[01:01:00] Farid Gambarov: temettü ödemelerini yatırım
+[01:01:03] Farid Gambarov: fırsatlarındaki kısa vadeli dalgalanmalara
+[01:01:05] Farid Gambarov: göre oynatmaz. Yani
+[01:01:07] Farid Gambarov: burada ortaya çıkan finansman açığı önce
+[01:01:09] Farid Gambarov: borçlanma ya da nakit rezervleriyle
+[01:01:10] Farid Gambarov: kapatılıyor.
+[01:01:14] Farid Gambarov: Hisse ihracının sinyal etkisi.
+[01:01:17] Farid Gambarov: Teorinin en çok sınanan öngörüsü
+[01:01:19] Farid Gambarov: piyasanın ihraç duyurusuna verdiği tepki
+[01:01:21] Farid Gambarov: Mantığı böyle söyleyeyim.
+[01:01:23] Farid Gambarov: Akerlof'un mantığına göre bu analiz limon piyasası analizine benziyor.
+[01:01:29] Farid Gambarov: Kalitesi bilinmeyen ikinci el arabanın ortalama fiyattan alınacağını bu yüzden kaliteli arabanın piyasadan seçileceğini söylemişti.
+[01:01:37] Farid Gambarov: Sermaye piyasasında da yatırımcı hisselerini kalitesini bilmediği için ortalama fiyat ödüyor.
+[01:01:42] Farid Gambarov: Ve böylece iyi şişet bu fiyata hisse satmak istemiyor.
+[01:01:45] Farid Gambarov: Kötü şişet ise bu fiyata hisseç ile alıyor.
+[01:01:48] Farid Gambarov: Dolayısıyla ihraza çıkan şiçet burada demin de söylediğimiz gibi limon piyasası analizinde olduğu için limon olarak algılanma bilinir.
+[01:01:57] Farid Gambarov: Ampirik çalışmalarda bu öncörü büyük oranda destekleniyor.
+[01:02:01] Farid Gambarov: Sanayi firmalarının yeni hisse ihrazi duyurularında fiyatında statiksel olarak anlamlı bir düşüş görüldüğünü, düşüşün ihraç büyüklüğüne negatif ilişki olduğu bildirildi.
+[01:02:11] Farid Gambarov: Yani burada da sunduğu da gözüktüğü gibi yaklaşık 3 faiz oranında aktarılan 2 günlük ortalama anormal getiri düzeyi yani bu duyuru etrafında alınmış bir sonuç.
+[01:02:21] Farid Gambarov: Ve burada 1986. ilde 2 bilim adamının farklı bir fikirleri vardı.
+[01:02:29] Farid Gambarov: Birincisi ondan ibaretçe anlamlı fiyat düşücü yani düşüş ihraç büyüklüğüne negatif ilişkili.
+[01:02:34] Farid Gambarov: Çinzi ise benzer sonuç düzenlenmiş sektörlerde etki daha sınırlı.
+[01:02:38] Farid Gambarov: Burada alternatif açıklamalar olarak ise fiyat baskısı, veçaliyet maliyetleri ve piyasa zamanlamasını Baker ve Wurgler'in 2002 yılında yaptığı analize kaynak olarak da söyleyebiliriz.
+[01:02:56] Farid Gambarov: Sonuç olarak ise eleştiriler ve ampirik bulgurlar hakkında konuşmak istiyorum.
+[01:03:01] Farid Gambarov: Teori literatüründe tabi ki literatürde tartışmasız değil. Buna örnek olarak Shyam-Sunder ve Myers'in 1999 yılında firmaların finansman açlığını büyük oranda net borç ihraçıyla karşılaştığını bildirerek teoriyi destekledi.
+[01:03:19] Farid Gambarov: Lakin buna Frank ve Goyal 2003'te çok daha geniş bir firma örneklerinde finansman açlığının borçtan çok yeni hisse ihraçıyla izlendiğini gösterdi.
+[01:03:31] Farid Gambarov: Fama ve French'in ise 2005'te birçok firmanın düzenli olarak hisse ihraç ettiğini, bunun da hiyerarşiyle bağdaşmadığını ortaya koydu.
+[01:03:39] Farid Gambarov: Yani böyle söyleyelim, bu tabloda nasıl bir sonuç çıkarmalıyız onu söyleyin.
+[01:03:43] Farid Gambarov: Bize göre sıralı tercih teorisi dengeleme yaklaşımının yerine geçen bir kuram değil.
+[01:03:48] Farid Gambarov: Laçın bilgi asimetrisinin yüksek olduğu durumlarda ve belirli firma gruplarında daha iyi açıklayan tamamlayıcı bir çerçeve.
+[01:03:54] Farid Gambarov: Teorinin sağlam katkısı ise iki noktada toparlanıyor.
+[01:03:57] Farid Gambarov: Birincisi finansman kaynaklarının birbirinin tam ikamesi olmadığını gösteriyor. Çincisi ise hisse ihracının yalnızca bir kaynak sesimi değil yatırımcılara değer bilgisi ileten bir karar olduğunu ortaya koyuyor.
+[01:04:10] Farid Gambarov: Yani buradan önce öldüğümüz gibi 99, 2003 ve 2005. ilde burada literatürde tartışmalı fikirler seslendi.
+[01:04:22] Farid Gambarov: Yani geçin olarak sonuç olarak onu söylemek istiyorum ki teoride inceleme yaklaşımının yerine değil bilgi asimetrisinin yüksek olduğu durumlarda tamamladığı tersibi olarak okunmalıdır.
+[01:04:32] Farid Gambarov: Bu kadar hocam.
+[01:04:32] Hoca: Elinize sağlık. Teşekkürler. Sorusu olan var mı?
+[01:04:40] Farid Gambarov: Hocam, aslında benim grupum onlardı. Ben onlara söylemiştim. Nurlan'la bir grup olduk. Yani onlara da iletişime geçemedim ben.
+[01:04:42] Hoca: Sorusu olan yok herhalde. O şeyler yok herhalde değil mi, Ferit, Ali ile Necmin?
+[01:04:58] Hoca: Onlar benimle de temas kurmadı. Çoğu devam etmiyor zannediyorum onlardan birileri.
+[01:05:04] Hoca: Onlarda sorun yok.
+[01:05:07] Hoca: Sorusu olan var mı?
+[01:05:10] Farid Gambarov: Ben teşekkür ederim hocam.
+[01:05:12] Hoca: herhalde yok
+[01:05:15] Hoca: peki çok teşekkür ederim
+[01:05:17] Hoca: elinize sağlık ağzınıza sağlık
+[01:05:19] Hoca: görüşmek dileğiyle gelecek hafta
+[01:05:23] Hoca: iyi akşamlar hepinize
+[01:05:25] Farid Gambarov: Sağ olun hocam iyi akşam.

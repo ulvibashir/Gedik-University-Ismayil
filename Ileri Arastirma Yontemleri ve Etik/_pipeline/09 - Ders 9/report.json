@@ -1,0 +1,90 @@
+{
+ "id": "a09",
+ "course": "İleri Araştırma Yöntemleri ve Etik",
+ "heading": "Ders 9 - SPSS ile betimsel analiz, normallik ve uç değer",
+ "subtitle": "09.12.2026 - yaklaşık 50 dk anlatım",
+ "short": "Ders 9",
+ "sections": [
+  [
+   1353,
+   "Giriş: kalan üç haftanın planı"
+  ],
+  [
+   1541,
+   "SPSS'e bakış ve yapay zekâ"
+  ],
+  [
+   1666,
+   "Frekans tablosu: percent ve valid percent"
+  ],
+  [
+   1983,
+   "Descriptives: ortalama ve standart sapma"
+  ],
+  [
+   2108,
+   "Parti tercihinin ortalaması alınır mı?"
+  ],
+  [
+   2263,
+   "Çapraz tablo (cross tabs)"
+  ],
+  [
+   2417,
+   "Üç alıştırma sorusu"
+  ],
+  [
+   2632,
+   "Normallik: norm ne demek?"
+  ],
+  [
+   2864,
+   "Evren, parametre, örneklem, istatistik"
+  ],
+  [
+   3260,
+   "Normal dağılım ve çarpıklık"
+  ],
+  [
+   3398,
+   "Normallik testleri"
+  ],
+  [
+   3493,
+   "Kutu grafiği ve uç değer"
+  ],
+  [
+   3600,
+   "Uç değeri ne yapacağız?"
+  ],
+  [
+   3738,
+   "Ara"
+  ],
+  [
+   5016,
+   "Aradan dönüş"
+  ],
+  [
+   5112,
+   "Alt gruplarda normallik"
+  ],
+  [
+   5240,
+   "Örneklem büyüklüğü ve ölçütlerin çelişmesi"
+  ],
+  [
+   5496,
+   "İstatistiksel ve pratik anlamlılık"
+  ],
+  [
+   5544,
+   "Son iki soru"
+  ],
+  [
+   5738,
+   "Gelecek hafta: SPSS kurulumu"
+  ]
+ ],
+ "lecturer": "MUSTAFA KANDIRMAZ"
+}

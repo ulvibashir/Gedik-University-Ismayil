@@ -1,0 +1,906 @@
+[00:02:04] Hoca: Selamlar herkese merhabalar.
+[00:02:34] Hoca: 1-2 dakika bekliyormuş gibi yapalım.
+[00:02:50] Hoca: Şu katılımlar artıyor şu anda.
+[00:02:53] Hoca: Herkeğe gelen herkes gelsin.
+[00:02:55] Hoca: Öyle başlayalım.
+[00:02:57] Hoca: Ben de o sırada kendime bir kahve alayım.
+[00:04:04] Hoca: Tüm materyalleri, ders planını, ilgili kitapları, okumaları vesaireyi yükledim.
+[00:04:34] Hoca: Uzaktan eğitime görüyorsunuz onları değil mi?
+[00:04:36] Hoca: Tamam, güzel.
+[00:04:44] Hoca: Her hafta ders bittikten sonra yine o haftanın slide'larını, özetini vesairesini yükleyeceğim.
+[00:04:52] Hoca: Geçen hafta kitap soranlar vardı özellikle ondan için söylüyorum.
+[00:04:56] Hoca: Orada her alan için ders planında farklı bölümler, programlar için tavsiyeler var.
+[00:05:05] Hoca: İşte doktor öğrencileri şunu okusun diye bir zorunlu kitap var ama onun dışında her alana özgü tavsiyeler koydum.
+[00:05:14] Hoca: Peki bu hafta ne yapacağız?
+[00:05:42] Hoca: Bu hafta literatür tarama ile başlıyoruz.
+[00:05:47] Hoca: Literatür tarama ya da araştırma sorusu sorma çoğu zaman araştırma sorusu tasarlama, araştırma sorusu bulma konusu araştırma yöntemleri kitaplarında, ders kitaplarında öncelikli olarak anlatılıyor.
+[00:06:04] Hoca: Önce araştırma sorusu gerekir, literatür tarama yapmadan önce diye.
+[00:06:10] Hoca: Ben o kanaatte değilim.
+[00:06:12] Hoca: Bir araştırma sorusunu bulabilmek, önerebilmek için öncelikle ilgili literatüre iyi kötü hakim olmanız lazım.
+[00:06:20] Hoca: İyi bir soru cevabını nerede bulabileceğinizi bildiğiniz yahut da cevabını iyi kötü bildiğiniz bir araştırma sorusu, en iyi araştırma sorusudur.
+[00:06:32] Hoca: Eğer şu ya da bu şekilde cevap verebileceğinize inandığınız güvenliğiniz bir soru ile yola çıkarsanız o soruya bir cevap bulma ihtimaliniz var.
+[00:06:41] Hoca: Ama sırf cazibesine kapıldığınız için, çok ilginç geldiği için, çok belak ettiğiniz için, danışmanınızı öyle tavsiye ettiği için, arkadaşınız bak böyle bir şey yapabilirsin dediği için bir sorunun peşine takılırsanız o soruyu cevaplama ihtimaliniz yok değil.
+[00:07:02] Hoca: Ama ne kadar bilinmez.
+[00:07:07] Hoca: Onun için en doğru yöntem araştırma sorusunu değil ama bir konu belirledikten sonra o konu ile ilgili literatüre gidip, benden önce kim ne yapmış diye sorup soruşturup, ondan sonra araştırma sorusunu,
+[00:07:24] Hoca: o bilgiye yani cevabını gördüğünüz bir sınavın sorusunu hazırlarsanız kendi kendinize o sınavda başarılı olma ihtimaliniz bir hayli artar.
+[00:07:36] Hoca: Bilmiyorum anlatabiliyor muyum?
+[00:07:44] Hoca: Şimdi, dedim ya bu hafta literatür taraması yapacağız.
+[00:07:50] Hoca: Ekranımı gösterdiğim.
+[00:07:55] Hoca: Siz gördünüz mü?
+[00:07:56] Hoca: Peki, literatür taraması anlatırken nelerden bahsedeceğiz?
+[00:08:01] Hoca: Bunların bir kısmını anlatmayacağım.
+[00:08:03] Hoca: Saklayacağım sonraya.
+[00:08:05] Hoca: Neden literatür tarıyoruz?
+[00:08:08] Hoca: Neden taramalıyız?
+[00:08:11] Hoca: Ve nerede taramalıyız?
+[00:08:13] Hoca: Arayacağımız yerler neresi?
+[00:08:15] Hoca: Literatürü nerede bulabiliriz?
+[00:08:17] Hoca: Bunun üzerine konuşacağız.
+[00:08:19] Hoca: Literatür dediğimizde karşılaşacağımız şeyler neler?
+[00:08:22] Hoca: Önceki çalışmalar, kavram, kuram, tarihsel gelişim.
+[00:08:26] Hoca: Tüm bunlar literatür taraması yaparken o konu ile ilgili olarak rastlayacağımız, bulacağımız ve bir kenara saklayacağımız, çünkü ileride kullanacağız malzemeler.
+[00:08:38] Hoca: Ve en son da literatür taraması nasıl yapılır?
+[00:08:42] Hoca: Nasıl yazılır?
+[00:08:44] Hoca: Yazmak da bir başka zenaat aslında.
+[00:08:47] Hoca: Bundan da bahsediyoruz.
+[00:08:49] Hoca: Geçen hafta biraz Kuhn'dan bahsetmiştik.
+[00:08:53] Hoca: Popper'dan bahsetmiştik.
+[00:08:57] Hoca: Özellikle Kuhn denince aklımıza bilimsel bilgi nasıl ilerliyordu?
+[00:09:03] Hoca: Devlerin o omuzlarında yükseliyorduk.
+[00:09:05] Hoca: Yani bizden önce o konuda insanlar, bilim adamları, bilim insanları epey bir çalışma yapmışlar.
+[00:09:14] Hoca: Bir birikim ortaya çıkartmışlar.
+[00:09:16] Hoca: Normal bilim dönemlerinde biz de onlardan öğrendiklerimize dayanarak, sırtımızı onlara vererek bir çalışma yapıyoruz.
+[00:09:27] Hoca: Yani sırtımızın sağlam olması lazım ama peki yani sırtının sağlam olması için sırtını nereye dayadığını da ya da nereye dayayacağını da bilmen lazım.
+[00:09:38] Hoca: Tıpkı buradaki taşlar gibi aslında biz de daha önce konulmuş olan belki böyle bir taştan kule değil ama çok daha büyük bir binadan bahsediyoruz aslında literatür taraması dediğimizde.
+[00:09:56] Hoca: Bu binanın bir köşesine biz de bir taş yerleştiriyoruz.
+[00:10:01] Hoca: Küçük bir taş yerleştiriyoruz.
+[00:10:03] Hoca: Bununla ilgili olarak önce bu binanın nerede, nasıl şeklini, şemalini böyle yoklayıp öğrenmemiz lazım.
+[00:10:11] Hoca: Sonra da bir boşluk tespit edip taşı yediğine koymamız gerekiyor.
+[00:10:19] Hoca: Onun için daha önceki araştırmaları okumamız, bilgi edinmemiz, bildiğimizi okuyucumuza göstermemiz, onları birbirleriyle mukayese etmemiz, karşılaştırmamız ve hatta onları biraz da eleştirerek bir adım ileri gitmemiz mümkün olur, olabilir.
+[00:10:39] Hoca: Neden tarıyoruz? Devam edelim.
+[00:10:43] Hoca: Literatür taraması yapıyoruz çünkü hiçbir şey bilmediğim bir konuda bir çalışma yaparsan kardeşim senin ne haddi, ne derler, ne derler.
+[00:10:50] Hoca: Daha konunun en temel bilgilerini, esaslarını bilmeyen birisin.
+[00:10:56] Hoca: Sen en temel tarihlerde hata yapıyorsun mesela.
+[00:11:00] Hoca: Olmaz.
+[00:11:00] Hoca: Bu hataları yapmaman için kendini doldurman, donatman, bilgilerle desteklemiş olman gerekiyor.
+[00:11:13] Hoca: Bunu nasıl yapacaksın?
+[00:11:14] Hoca: Senden önce bu konuda çalışan insanlar var.
+[00:11:16] Hoca: Onlar ne yapmış acaba diye bir dönüp bakacaksın.
+[00:11:19] Hoca: Ve bu sana hem onların yaptıklarında belki eksik kalmış kısmı gösterecek ama aynı zamanda sen de konuyu bu vesileyle öğrenmiş olacaksın.
+[00:11:30] Hoca: Konunun temel kavramlarıyla ilgili bir eksiğin kalmamış olacak.
+[00:11:34] Hoca: Seni okuyan kişi de şuna ikna olacak.
+[00:11:36] Hoca: Ha bu neden bahsettiğini biliyor.
+[00:11:39] Hoca: Bir yarı cahille, İlber Ortaylı'nın deyimiyle karşı karşıya değiliz denmesi gerekiyor.
+[00:11:48] Hoca: Rovşan'ın dersi var.
+[00:11:50] Hoca: Karışma yine de ama abi.
+[00:11:52] Hoca: Değil mi Rovşan?
+[00:11:58] Hoca: Seni mi çağırıyorlar?
+[00:12:00] Hoca: Tamam.
+[00:12:02] Hoca: Dersi var Rovşan'ın diye söylüyorum ben de sana yardım etmek için.
+[00:12:08] Hoca: ve mevcut çalışmayı daha önce yapılmış olan çalışmaların bağlama içerisine oturtmak için yapıyoruz.
+[00:12:16] Hoca: O az önceki taşlar var diye.
+[00:12:19] Hoca: Hala hazırda yerleşmiş bir taş varsa onun yerine taş koyamazsın ama onun boş bıraktığı yere taş koyabilirsin.
+[00:12:25] Hoca: Onun için de o bağlamı, o taşların dizilimini biliyor olman, tespit etmiş olman, okumuş olman, anlamış olman gerekir.
+[00:12:36] Hoca: Geçmiş araştırmaların uzlaştığı noktalar vardır.
+[00:12:40] Hoca: Hepsi aynı şeyi söylüyor.
+[00:12:42] Hoca: Oralara bulaşma.
+[00:12:43] Hoca: Hepsi aynı şeyi söylüyorsa onlar epey bir denemişlerdir.
+[00:12:48] Hoca: Aynı şeyi söylememek için, farklı bir şey söylemek için.
+[00:12:51] Hoca: Görüş ayrılığına düştüğü yerler varsa mesela burası daha sağlam bir zemin.
+[00:12:56] Hoca: Sağlam derken aslında boşluğu olan bir yer, onun için görüş ayrılıklarının olduğu yerde
+[00:13:03] Hoca: bunların söylediği bu kadar doğru, bunların söylediği bu kadar doğru diye bir çalışma yapmak
+[00:13:07] Hoca: çok normal ve mümkün olabilir.
+[00:13:12] Hoca: Ve böylelikle yapacağımız çalışmaya, soracağımız soruya bir hazırlık yapmış oluyoruz literatür taraması yaparken.
+[00:13:22] Hoca: Önceki araştırmaların kör noktaları vardır.
+[00:13:25] Hoca: Çıkmaz sokakları vardır.
+[00:13:27] Hoca: Onları çıkılabilir hale getiriyorsan müthiş bir katkıda bulunursun.
+[00:13:33] Hoca: Yine getiremeye de bilirsin.
+[00:13:36] Hoca: En azından denedim dersin.
+[00:13:38] Hoca: Bunlar da yine alternatif, daha doğrusu muhtemel olası araştırma soruları olarak tespit edebileceğiniz literatür taraması yaparken hususlardır.
+[00:13:50] Hoca: Literatür tanıması yapıyoruz.
+[00:13:51] Hoca: Bir, öğrenmek için.
+[00:13:53] Hoca: İki, bildiğimizi göstermek için.
+[00:13:54] Hoca: 3, cevap verilebilir bir soru bulabilmek için.
+[00:14:02] Hoca: Nerede arayacağız?
+[00:14:09] Hoca: Şunu kapatalım şimdi slide'ımızı.
+[00:14:14] Hoca: Bir daha bulabilir miyim ben?
+[00:14:18] Hoca: Stop sharing, evet.
+[00:14:22] Hoca: Go down.
+[00:14:47] Hoca: Şimdi Google Akademik diye bir şey var ya da Google Scholar İngilizcesi.
+[00:15:00] Hoca: Ömer Ferhat hangi konuda hangi programdasın?
+[00:15:07] Hoca: Çok güzel peki ne gibi bir konu çalışmak istiyorsun?
+[00:15:12] Hoca: Tamam mesela girelim gastronomi ve doğru yazdık mı gastronomi neydi?
+[00:15:17] Ömer Firat Sayil: Bildirim onaylandı, sunum yaptım. Şu anda gastrofeminizm diye bir kavram üzerine çalışıyorum.
+[00:15:25] Ömer Firat Sayil: Yani kadın hakları cam tavan üzerine Google Akademi'de aktif bulunuyorum.
+[00:15:40] Ömer Firat Sayil: Cam tavan olabilir hocam ya da kadın feminizm.
+[00:15:40] Hoca: Evet gastronomi cam tavanı, mutfakta cam tavan.
+[00:15:54] Hoca: Bak mesela işte bilmeyen arkadaşlar için söyleyelim.
+[00:15:59] Hoca: Cam tavan dedikleri şey kadınlar bir meslekte yükseliyorlar, yükseliyorlar.
+[00:16:04] Hoca: Sonra belli bir aşamada artık yükselmiyorlar, yükseltilmiyorlar.
+[00:16:06] Hoca: Görünmez bir cam tavana çarptıkları iddia ediliyor.
+[00:16:12] Hoca: Çünkü erkek olmadıkları için işte elinin hamuruyla tam da gastronomide değil mi erkek
+[00:16:20] Hoca: işine karışma deniyor onlara ve yöneticilik pozisyonları daha itibarlı daha çok para
+[00:16:27] Hoca: kazandırma ihtimali olan daha profesyonel daha teknik işleri erkekler onlara vermiyorlar
+[00:16:33] Hoca: deniyor bu işte feminizmin ya da işte sadece gastronomide değil işletmede
+[00:16:45] Hoca: organizasyonda her neyse feminist teorilerde sıklıkla rastladığımız teorilerden kavramlardan
+[00:16:52] Hoca: bir tanesidir bu cam tavan meselesi.
+[00:16:54] Hoca: Peki ne yapıyorlar abi?
+[00:16:56] Hoca: Baktık şimdi mutfaktaki cam tavan.
+[00:16:59] Hoca: Aa bak doğrudan doğruya Kayseri Gastronomisi'nde kadın şeflerin kariyer serüveni.
+[00:17:07] Hoca: Bu doğrudan Ömer'in konusuyla ilgili.
+[00:17:10] Hoca: Ömer ne yapıyor?
+[00:17:10] Hoca: Bunu şuradan pdf'ine basıyor.
+[00:17:13] Hoca: Zaten şeyi varmış.
+[00:17:14] Hoca: Tam metin erişimi varmış.
+[00:17:16] Hoca: Bunu indiriyor. dosyalıyor.
+[00:17:18] Hoca: Gastronomer onlarının kadın aşçılarının karşılaştığı cam tavan sorununun çalışma
+[00:17:22] Hoca: motivasyonuna etkisi diye bak konuyla ilgili epey bir şey buluyoruz böylelikle.
+[00:17:29] Hoca: Profesyonel mutfak çalışanlarının cam tavan sendromu algıları.
+[00:17:34] Hoca: Kadın aşçılarının cam tavan sendromuna yönelik metaforik algıları.
+[00:17:38] Hoca: Kız öğrencilerin cam tavanı algısı.
+[00:17:40] Hoca: Gastronomi Mutfak Sanatları Bölüm Öğrencileri.
+[00:17:44] Hoca: Neyse buradan Ömer'in ihtiyaç duyduğu literatürün bir kısmı Türkçe literatür çıkıyor.
+[00:17:53] Hoca: Aslında bunun İngilizcesi de var mıdır?
+[00:17:59] Hoca: Gastronomi glass Sailing
+[00:18:05] Hoca: Breaking the Glass Ceiling
+[00:18:14] Hoca: Haute Cuisine yani yüksek mutfakta hot Cuisine'de
+[00:18:24] Hoca: Cam tavanın etkisi
+[00:18:29] Hoca: Bunu kırmak demiş.
+[00:18:33] Hoca: Buradan da baya bir şey çıkar mı?
+[00:18:35] Hoca: Çıkar.
+[00:18:36] Hoca: Tabi Ömer'in yerinde olsam ben ne yaparım?
+[00:18:39] Hoca: Bir de şöyle bir hareket yaparım.
+[00:18:40] Hoca: Literatür tarıyoruz.
+[00:18:44] Hoca: Açılır susam açıldı.
+[00:18:49] Hoca: Açıldı mı?
+[00:18:51] Hoca: Açıldı.
+[00:18:53] Hoca: Şimdi bu cam tavanı kırmak diye
+[00:18:56] Hoca: bu sendromu nasıl aşırız diye yazılmış bir eser değil mi?
+[00:18:59] Hoca: İniyoruz aşağı.
+[00:19:03] Hoca: Nereye bakacağız?
+[00:19:06] Hoca: Abi başka kim ne yazmış?
+[00:19:09] Hoca: Bu adam ya da madam
+[00:19:11] Hoca: eserini yazarken makalesini yazarken kimlerden yararlanmış? çünkü literatür taraması
+[00:19:19] Hoca: bir tek senin yapmak zorunda olduğun bir şey değil.
+[00:19:21] Hoca: Aslında bu konuda yazan herkesin
+[00:19:22] Hoca: ya da
+[00:19:22] Hoca: hangi bir konuda
+[00:19:23] Hoca: bu sosyal bilimde yazan herkesin
+[00:19:25] Hoca: muzdarip olduğu bir konu.
+[00:19:27] Hoca: E demek ki
+[00:19:27] Hoca: onlar senden önce yapmışlar
+[00:19:29] Hoca: yapılmışına bakalım der misin?
+[00:19:31] Hoca: demen lazım buradan
+[00:19:32] Hoca: ilgili literatürü buluşsun.
+[00:19:34] Hoca: Aha şu mesela benim tam da işime yarayan bir şey dediğinin
+[00:19:38] Hoca: üstelik DOI numarası var.
+[00:19:40] Hoca: DOI numarası ne demek?
+[00:19:41] Hoca: Üstüne bas
+[00:19:42] Hoca: o kaynağa git demek.
+[00:19:52] Hoca: baş aşçıların sırları.
+[00:19:55] Hoca: İşte İrlanda mutfaklarında bilmem ne bilmem ne falan filan.
+[00:19:59] Hoca: Bunların bir kısmına online erişebiliyor muyuz?
+[00:20:03] Hoca: Üniversitemizden erişebiliyoruz diye biliyorum.
+[00:20:07] Hoca: deneyelim.
+[00:20:09] Hoca: PDF PDF çıkıyor mu?
+[00:20:11] Hoca: Aa full article çıkıyor.
+[00:20:13] Hoca: Evet.
+[00:20:18] Hoca: Tam metnede ulaştık.
+[00:20:20] Hoca: Ne yapabilirsin? buradan mesela aynı şeyi aynı numarayı
+[00:20:24] Hoca: burada da çekebilirsin.
+[00:20:26] Hoca: Bakalım bu
+[00:20:27] Hoca: hangi kaynaklara bakmış
+[00:20:28] Hoca: deyip
+[00:20:29] Hoca: bunun da referanslarını
+[00:20:31] Hoca: inceleyebilir misin? incelersin.
+[00:20:33] Hoca: Yine aynı şekilde
+[00:20:34] Hoca: burada da DOI numaraları var.
+[00:20:35] Hoca: Oradan da ilerleyebilirsin. şimdi
+[00:20:39] Hoca: bu yaptığım şey yani
+[00:20:40] Hoca: konuyla ilgili bir tane makale bulmak.
+[00:20:43] Hoca: O makalenin referansından
+[00:20:45] Hoca: başka makaleler bulmak.
+[00:20:47] Hoca: Bulduklarının referansından
+[00:20:49] Hoca: başka şeyler bulmak.
+[00:20:52] Hoca: Bu bizim
+[00:20:53] Hoca: 20-30 sene önce
+[00:20:55] Hoca: Boğaziçi Üniversitesi kütüphanesi'nde
+[00:20:58] Hoca: yaptığımız bir işti.
+[00:21:00] Hoca: Üstelik
+[00:21:00] Hoca: 95 yılı henüz
+[00:21:03] Hoca: bunlar internete tam dökülmemişti. katalogdan yapıyordu.
+[00:21:08] Hoca: Bazen bilgisayar da vardı ama
+[00:21:10] Hoca: daha ziyade katalogdan.
+[00:21:12] Hoca: Bir dergi bulunca
+[00:21:13] Hoca: sonra
+[00:21:13] Hoca: bir makale bulunca
+[00:21:14] Hoca: onun şeylerine bakıp
+[00:21:16] Hoca: sonra süreli yayınlardan diğerlerini istetiyorduk. şimdi de bu bile eski kaldı.
+[00:21:22] Hoca: Niye eski kaldı?
+[00:21:22] Hoca: Çünkü research rabbit
+[00:21:29] Hoca: diye bir yapay zeka
+[00:21:32] Hoca: aracımız var. eğer açabilirsen bakalım.
+[00:21:40] Hoca: Ay ay login.
+[00:21:51] Hoca: Bakalım girebilecek. ah girdim. şahane.
+[00:22:03] Hoca: Bak ben daha önce mesela ahmet Hoca'yla peyami Sefa
+[00:22:07] Hoca: üzerine bir araştırma
+[00:22:08] Hoca: yapıyoruz.
+[00:22:09] Hoca: Onunla öyle bir şey
+[00:22:09] Hoca: yapmışım. yerel seçimler
+[00:22:11] Hoca: üzerine bir şey
+[00:22:11] Hoca: yazmaya çalışıyordum ama
+[00:22:12] Hoca: bütün belediye başkanları tutuklandığı
+[00:22:14] Hoca: için böyle bir şey
+[00:22:15] Hoca: yapmaktan vazgeçtim.
+[00:22:18] Hoca: o yazıyı yazmıyoruz. ondan sonra muhtemelen satış etiği diye bir konu açmışız. bu şeydir. öğrenci
+[00:22:26] Hoca: arkadaşlardan bir tanesi
+[00:22:28] Hoca: Ömer gibi sormuşumdur. ne çalışıyorsunuz? işte pazarlama etiği demiştir ya da satış etiği demiştir. bir bakayım mesela ne bulmuşuz orada.
+[00:22:39] Hoca: Bir tane makale satış elemanının etik davranışı tüketici algısının güven memnuniyetle tekrar satın alması değil. bir tane makale bulmuş diyelim ki ahmet mehmet bilmem kim. ve demiş ki
+[00:22:53] Hoca: bu çok alakalı bir makale.
+[00:22:57] Hoca: Eskiden ne yapıyorduk? o makalenin işte şeyin referansına bakıyorduk. ama şimdi eğer benim kredim varsa kaldıysa bakayım yapabilecek miyim? aa bir sakşın
+[00:23:10] Hoca: evet beni utandırma aslında.
+[00:23:16] Hoca: evet
+[00:23:17] Ömer Firat Sayil: Hocam son noktada gastrofeminizm olarak şekillendirmeye çalıştık.
+[00:23:27] Hoca: beni utandırdım. şimdi ömer'in konusuna girelim. neydi ömer konu
+[00:23:33] Hoca: o zaman
+[00:23:41] Ömer Firat Sayil: Böyle bir kavram sadece Türk literatüründe yok.
+[00:23:43] Ömer Firat Sayil: Sadece Türk literatüründe yok, yabancı literatürde de bir makale çıkmıştı karşımıza.
+[00:23:50] Hoca: bu arkadaşa soralım. normalde buraya bir makale ya da doyun falan girmek gerekiyor. ama biz gastrofeminizm diye soralım. bakalım bir şey çıkacak mu?
+[00:23:59] Hoca: Olmayan bir şeyler araştırdık. beni yormasaydın. neyse.
+[00:24:04] Ömer Firat Sayil: Siyah kuğu oldu biraz hocam.
+[00:24:06] Hoca: Akılın bakalım. vardır vardır.
+[00:24:09] Hoca: Gastronomikadrum gastronomikadrum
+[00:24:13] Ömer Firat Sayil: Ama tabii burada cam tavan, kadın operasyonu, kadın kribi.
+[00:24:13] Hoca: Sessiz yanlısı yanlış yazmışım abi düzelttirmiyorsunuz ha
+[00:24:22] Hoca: Evet.
+[00:24:44] Hoca: Az önce kineli de last doğru yazdım
+[00:24:58] Hoca: inşallah bakalım.
+[00:25:05] Hoca: Evet.
+[00:25:06] Hoca: Bak az önce
+[00:25:07] Hoca: o şey hot hot cuisine cam tabanı kırmak diye bir makale var diyordum. şimdi onu bulduk mu bulduk. şimdi ne diyeceğiz?
+[00:25:23] Hoca: Research rabbit neredesin yahu? bunun bir yerden bir yere hoplayıp zıklaması gerekiyordu.
+[00:25:38] Hoca: Find related articles search diye.
+[00:25:43] Hoca: Evet tamam. işte şahane olay budur abi. şimdi research rabbit bize neyi verdi? nerede? bak makale bu.
+[00:25:58] Hoca: Bunun referans verdiği bunun referans olduğu kaynakları gösteriyor.
+[00:26:05] Hoca: Ve buradan ben şunu görüyorum. bu Garrigós denen insan daha önce 2020'de bir şey daha yazmış.
+[00:26:13] Hoca: Yüksek mutfakla ilgili.
+[00:26:16] Hoca: 2018'de bununla ilgili bir şey daha var. ama şurada büyük halkalar var ya büyük halkalar en impactı etkisi yüksek olan demektir. onlara bakıyoruz tam tam istediğim gibi bir şey var mı? diye.
+[00:26:30] Hoca: Hiyerarşiler işler ve vücutlar de. aa bak mesela herkes buna referans vermiş. bunu kullanacaksın demek.
+[00:26:40] Hoca: cam cam tavan etkisi 2001'de kotel diye birisi yazmış. ve ne yapabilirsin şimdi?
+[00:26:54] Hoca: Bir tanesini seçelim. bu kotel'i seçelim. kotel'i seçtim.
+[00:27:06] Hoca: Upgrade diyor tabii.
+[00:27:10] Hoca: bunun rabbit olmasının mantığı şu. onu seçtiğinde onun benzerlerini gösteriyor. onu seçtiğinde onun benzerlerini gösteriyor. her seferinde bir tanesinden öbürüne öbüründen öbürüne atlayabiliyorsun.
+[00:27:24] Hoca: Referanslarını görüyorsun mesela. kimlere referans vermiş?
+[00:27:28] Hoca: Cotter şunlara referans vermiş. bunun üzerinden üretmiş eserlerini. literatür bir harita gibi önümüze düşüyor aslında.
+[00:27:38] Hoca: Anlatabiliyorum değil mi? yani referanslara bakıyorduk az önce makaleyi bulduktan sonra. şimdi ona bakmıyorsun doğrudan doğruya bir harita şeklinde o makalenin
+[00:27:52] Hoca: dayandığı referans verdiği ondan sonra ona referans verenler şeklinde bir şey çıkıyor önünde. harita çıkıyor. ve onların bak bu heckman
+[00:28:06] Hoca: yine yine heckman çıkıyor karşımıza. 79'da bir şey daha yapmış. çok etkili.
+[00:28:13] Hoca: Mesela
+[00:28:13] Ömer Firat Sayil: Evet hocam çok ilgimi çektim. Bir şey sorabilir miyim hocam?
+[00:28:13] Hoca: Ömer kaçırma bunu. tamam mı?
+[00:28:19] Ömer Firat Sayil: Ulusal literatür, uluslararası literatür diye ayırabiliyor muyuz yoksa hepsi mi çıkıyor karşımıza?
+[00:28:23] Hoca: hepsi çıkar ama
+[00:28:25] Hoca: ulusal literatür
+[00:28:26] Hoca: o kadar etkili
+[00:28:27] Hoca: olmayabilir. deneyelim mesela. cam tavan search diyelim.
+[00:28:35] Hoca: Cam tavan
+[00:28:36] Hoca: chef mi diyelim.
+[00:28:37] Ömer Firat Sayil: Yazdığımız zaman o şekillendiriyor. Okey tamam.
+[00:28:43] Ömer Firat Sayil: Cam tamam ve gaz filmi dediğimiz zaman çıkıyor.
+[00:28:44] Hoca: Gastronomi o şey scholar'da akademikte çıkıyor da
+[00:28:51] Hoca: burada çıkacak mı?
+[00:28:51] Hoca: Çıktı bak.
+[00:28:53] Hoca: Kayseri çıktı yine bak.
+[00:28:57] Hoca: Şimdi cannot search citation information peki şurada bak burada bunun similar'ları aha sıfır. türkçe'de daha az çıkıyor.
+[00:29:24] Hoca: Restoran temizliğinin etkisi. neyse ResearchRabbit'in ne olduğu anlaşıldı değil mi?
+[00:29:33] Hoca: Güzel.
+[00:29:35] Hoca: bir yapay zeka daha göstereceğim ama ondan önce yapay olmayan bir başka kaynak göstereyim size. nerede buluruz? google scholar bir makale bulmak, kitap bulmak
+[00:29:49] Hoca: için iyi bir kaynaktı. bir ikinci kaynak yok. yok
+[00:29:53] Hoca: tez veri tabanı
+[00:29:57] Hoca: görüyorsunuz değil mi?
+[00:30:01] Hoca: Ulusal tez veri merkezine
+[00:30:03] Hoca: her tez yazan adam
+[00:30:05] Hoca: proje yazan adam
+[00:30:06] Hoca: ödev yazan adam
+[00:30:07] Hoca: girer. benden önce
+[00:30:09] Hoca: kimler bu konuyu
+[00:30:12] Hoca: como çalışmaya çalıştı
+[00:30:13] Hoca: acep diye bir
+[00:30:14] Hoca: bakarsın. bakmalı gavukta. şimdi ömer kardeşimizin konutlusuyla başladık onlara devam edelim. gastronomiye cam tavan ara diyoruz. hiçbir şey çıkmadı. neden çıkmadı?
+[00:30:28] Hoca: Çünkü gastronomi ve cam tavan ikisi bir arada bir tezin başlığında yer almıyor. o zaman biz buna şunları çıkartalım abi. şunu da çıkart. şunu da çıkart. şunu da
+[00:30:42] Hoca: çıkart. tez adında konuda anahtar kelimede cam tavan mı geçsin?
+[00:30:55] Hoca: Kaç tane çıktı bak çok çıktı. bu sefer de çok çıktı. O zaman ee konuya tekrar ne yazalım?
+[00:31:09] Hoca: Mutfak cam gastronomi tür tür ne acaba? tez de tür bunu geç bir teşhide yazar.
+[00:31:22] Hoca: Evet mecbur konuya yazacağız.
+[00:31:32] Hoca: Eee
+[00:31:34] Hoca: sıfırs tane cam tavan gastronomi
+[00:31:43] Ömer Firat Sayil: Feminizm hiç yok hocam.
+[00:31:46] Hoca: feminism
+[00:31:50] Hoca: doğru yazdım mı?
+[00:31:57] Hoca: yok. yok.
+[00:32:01] Ömer Firat Sayil: Gastronomi ve kadın dediğiniz zaman
+[00:32:03] Ömer Firat Sayil: çıkabiliyor ama. Yanlış hatırlamıyorsam
+[00:32:05] Ömer Firat Sayil: öyle bir yakalamıştım.
+[00:32:05] Hoca: Ha sen baktın mı buna?
+[00:32:08] Ömer Firat Sayil: Yani ayrıntıda aramada
+[00:32:08] Hoca: Evet. çık.
+[00:32:10] Ömer Firat Sayil: kadın, cam tavan,
+[00:32:13] Ömer Firat Sayil: Cam uçurum gibi şeyler çıkıyor.
+[00:32:13] Hoca: Gastronomi yeni bir alan. onun için bütün gastronomiler yok.
+[00:32:26] Hoca: Bakılmayacak kadar fazla da.
+[00:32:34] Hoca: Bu çok niye geliyor?
+[00:32:45] Hoca: Sen nasıl buldun?
+[00:32:51] Hoca: Tamam. arama aranacak kelimeler kadın artı neydi? gastronomi mı?
+[00:33:06] Hoca: Ayrıntılı arama yap değilim. aranacak alan konuda arasın.
+[00:33:12] Hoca: Bu.
+[00:33:18] Hoca: Bulduk mu?
+[00:33:28] Hoca: neyse bir tane tez bulayım ben ya.
+[00:33:35] Hoca: Yemek kadın böyle değil.
+[00:33:58] Hoca: başka konu
+[00:34:02] Sevi̇m Harja: Hocam ben uluslararası finansal raporlama üzerinde yüksek lisans programındayım şununla.
+[00:34:16] Hoca: verin bana. sevim Hanım siz ne çalışıyorsunuz?
+[00:34:27] Hoca: bir konu söylesenize o alanda.
+[00:34:31] Sevi̇m Harja: Valla şimdi bir ödev hazırlayacağım hocam inşaat muhasebesi üzerine.
+[00:34:35] Hoca: İnşaat muhasebesi yok.
+[00:34:40] Sevi̇m Harja: Evet sektörel muhasebeden bir ödev aldım.
+[00:34:45] Hoca: Ay delireceğim.
+[00:34:47] Eldaniz Ibrahimov: Hocam siyaset demokrasi yazar mısınız?
+[00:34:49] Hoca: Bin tane
+[00:34:50] Tahir Huseynzade: Kamu yönetimi mi yazsak hocam?
+[00:34:51] Hoca: çıkar abi dur.
+[00:34:54] Kübra Aykal Akin: Haklı ihtar nedeniyle tahliye yazalım isterseniz.
+[00:34:56] Hoca: o da çok spesifik.
+[00:35:01] Sevi̇m Harja: Evet.
+[00:35:03] Hoca: Çok geniş. inşaat muhasebesinin türkiye muhasebe standartları açısından değerli. allah'ım çok şükür çok şükür. neyse bir tane değil epey tez bulduk aslında.
+[00:35:16] Hoca: Bunu bulduğunuz zaman yapacağınız şey şu akrobat şeyine işaretine tıklamak. tıkladın hop indi tez. tez indi siz görmüyorsunuz ben görüyorum. şimdi bunu stop sharing diyeyim.
+[00:35:30] Hoca: Buraya gideyim. sonra tekrardan yok tez. bu değil abi. nerede o?
+[00:35:39] Hoca: şöyle bir tez çıktı.
+[00:36:00] Hoca: Tezin çok uzatmadan hemen içindekiler kısmına bir gidelim. bak ne görüyorsun araştırmanın amacı araştırmanın metodolisi bilmem ne
+[00:36:12] Hoca: kavramsal çerçeve bu literatür taraması tamam literatür taraması ile bulunan şeylerdir bunlar. inşaat muhasebesine yönelik vergi uygulamaları
+[00:36:25] Hoca: yine literatür bunlar. bu ne?
+[00:36:31] Sevi̇m Harja: Türkiye muhasebe standartları.
+[00:36:31] Hoca: TMS ne acaba?
+[00:36:37] Hoca: orada artık ampirik bimpirik uygulamaya girmiş ama onun öncesindeki yaptığı şeyler kavramı tarihi bilmem neyi anlattığı yerler aslında literatür. her tezin ilk bölümü
+[00:36:50] Hoca: genelde literatür taraması olur. konunuzla ilgili tezleri bulun. literatüre ulaşmak istiyorsanız sizden önce tez yazan mağdurlar neyle uğraşmışlar onlara bir bakın. orada
+[00:37:03] Hoca: hepsinin referans verdiği başlıklar klasikleşmiş kitaplardır ya da kaynaklardır. onlara muhakkak bakın en gülcel olanlar da önemlidir.
+[00:37:17] Hoca: Çünkü sadece geçmişten günümüze getirmekte ne kadar yetkin olduğunuzu göstermeniz için günümüze kadar getirmenizde fayda var. sadece işte 70'lerde
+[00:37:31] Hoca: 80'lerde yazılanları söylüyorsanız bunun literatürü güncel değil derler. O 70'lerdeki 80'ler klasikleri ihmal etmiş arkadaşımız derler. hepsini
+[00:37:45] Hoca: bir şekilde elden geçirmek gerekiyor. işte literatürü bulacağınız yerlerden bir tanesi de nedir? yok tez veritabanıdır. bitti mi bitmedi aslında. bir de ingilizce digital
+[00:37:58] Hoca: Dissertations diye bu yok tez veritabanının gavur versiyonu var.
+[00:38:12] Hoca: Full quest burada
+[00:38:15] Hoca: işte bu sefer
+[00:38:17] Hoca: ne diyeceğiz? ara diyeceğiz. ara beni boyu beni neydi?
+[00:38:24] Hoca: Gastronomi ve glass sailing
+[00:38:37] Hoca: Burada sort by Date bir şey ihmal etmiş olabilir miyim?
+[00:38:52] Hoca: Search dissertations demeyi ihmal etmiş olabilir miyim? olabilirim. search dissertations dediğinizde sadece doktora ve yüksek lisans tezlerini arar. buradan gastronomi bir
+[00:39:05] Hoca: deneydi.
+[00:39:16] Hoca: at fazlasını çıkarttı bu arkadaş bize oysa sadece şeyleri aramasını söylemiştim. tadını söyleyin
+[00:39:28] Hoca: tezleri aramasını söylemiştim. ama şuradan görüyorsun dissertations or teases diyor. burada da yine dissertations'a girdiğinizde göreceğiniz şey ilk karşılaşacağınız şey
+[00:39:41] Hoca: gösterecek mi bakalım. evet gösteriyor. aferin ona. göstermiyor. şuradan download PDF diyeceğiz. oradan ilk bölüm muhtemelen literatür taraması olacak.
+[00:39:55] Hoca: Böylelikle nasıl ulaşabileceğinizi göstermiş olduk. bunları ne yapıyorsunuz?
+[00:40:01] Hoca: Bir köşede biriktiriyorsunuz. dosyalıyorsunuz. konuyla ilgili.
+[00:40:06] Rafig Orujov: Hocam özür dilerim. Bu sayetin adı ne?
+[00:40:08] Hoca: Söyle ne?
+[00:40:11] Hoca: Digital dissertations girdiğimiz
+[00:40:13] Rafig Orujov: Digital Station. Tamam. Teşekkür ederim.
+[00:40:18] Hoca: sitelere daha sonra yayını geriye sarıp öne sarıp tekrar tekrar bakabilirsiniz. proQuest'in bir şeyi bu hizmeti.
+[00:40:31] Hoca: Peki ya hocam sen gittin ingilizce buldun fransızca buldun bizim İngilizcemiz yok. vaysa'da o kadar anlamıyoruz. şimdi ne yapacağız?
+[00:40:42] Hoca: Kardeşim yani yapay zekayı yine doğru düzgün maksatlar için çalmak için çırpmak için yapmadığınız şeyi yapmış gibi göstermek için değil. ama
+[00:40:56] Hoca: mesela ingilizcemiz yok. benim mesela arapçam yok. ama arapça kaynakları buradan ben bir şekilde ingilizce'ye çevirttiriyorum. ya da çince ya da rusça. ya da okunabilir
+[00:41:09] Hoca: hale getiriyorum kendim için. bunu yapanlardan bir tanesi SciSpace. SciSpace yine şiddetle tavsiye ettiğim bir literatür tarama aracı girebilirsem
+[00:41:23] Hoca: scl sce space giriyorsun buraya ben login yapayım bakalım
+[00:41:34] Hoca: kredim mredim yok hiçbir şeyim yok ama kullanabilecek miyiz bir deneyelim.
+[00:41:46] Hoca: tamam güzel bak yine eren seçimler buradalar tabii ki çalışmayacağım öyle şey
+[00:41:57] Hoca: en son 2024 bakmışım seçimden hemen sonra dur burada
+[00:42:10] Hoca: mesela diyoruz ki arkadaşa bak literature Review
+[00:42:16] Hoca: diye bir yer var
+[00:42:17] Hoca: onu yapabiliriz ama gastronomi ve neydi
+[00:42:24] Hoca: konumuzu girdik
+[00:42:46] Hoca: oradan buradan arıyor
+[00:42:56] Hoca: 70 tane makale
+[00:43:16] Hoca: buldu arkadaş arkadaş işte turizmde glass ceiling
+[00:43:28] Hoca: bunun nedenleri mechanism of exclusion buldu
+[00:43:42] Hoca: bulduğu makale buymuş women in gastronomi arena
+[00:43:46] Hoca: bunu görmüş müydün
+[00:43:47] Hoca: Bozkurt'la kendinin makalesi md dosyası md dosyası çıkarttı vay vay
+[00:44:01] Hoca: bak literatür taraması yaptı vay namuslu
+[00:44:04] Hoca: ben böyle bir şey
+[00:44:05] Hoca: yaptığını bilmiyordum literatür taraması yaptı referanslar
+[00:44:12] Hoca: ya da bunları
+[00:44:13] Hoca: koydu neyse yani bu yazdığı şeyi boşverin ama şuradan bize
+[00:44:18] Hoca: bu konuyla ilgili
+[00:44:19] Hoca: makaleler çıkarttı tamam şimdi bunlardan diyelim ki ingilizce
+[00:44:26] Hoca: olanı var mı
+[00:44:26] Hoca: var hem de istatistiksel işte bir kadının kariyerindeki ilerlemeni bilmem hospitality ındustry
+[00:44:39] Hoca: bu makaleye bir ulaşalım açılmıyor
+[00:44:50] Hoca: diğer açılacak mı
+[00:45:00] Hoca: bu da sage'de zor açılır tamam
+[00:45:07] Hoca: ben makaleyi
+[00:45:22] Hoca: indirdim şimdi ne yapacağım
+[00:45:25] Hoca: aslında bir şeymiş
+[00:45:28] Hoca: chat with pdf
+[00:45:31] Hoca: diye bir şey var
+[00:45:32] Hoca: burada
+[00:45:32] Hoca: bir kısım var
+[00:45:33] Hoca: bu az önce gastronomi ve kadınlarla ilgili şeyi bulduğum tezi buraya yüklüyorum bunu gastronomi diye
+[00:45:45] Hoca: bir başlık açsam
+[00:45:45] Hoca: daha iyi olurdu
+[00:45:46] Hoca: upload diyelim evet para istiyoruz niye benden para istiyorsun çok iyi
+[00:45:55] Hoca: daha önce indirdiklerim bana ona bakalım bu
+[00:46:09] Hoca: yerel seçimler allah'ım yanlış şey pardon mesela yöneticilerdeki stres seviyesinin
+[00:46:21] Hoca: aşılmasıyla ilgili bir çalışma varmış neyi görüyorsunuz şu anda ilk sayfayı görüyorsunuz
+[00:46:33] Hoca: şimdi
+[00:46:55] Hoca: mesela şeyi görüyorsunuz yüklenmiş halini görüyorsunuz pardon yükledik ve makale ingilizce
+[00:47:08] Hoca: ne yapmışım ben ingilizcem
+[00:47:12] Hoca: zayıf bir ödem
+[00:47:13] Hoca: olarak bu makaleyi özetler misin araştırma sorusu yöntem ve katkıları neymiş diye sormuşum türkçe soru soruyorum arkadaşlı türkçe bana cevaplıyor sonra içerisinde böyle explain
+[00:47:27] Hoca: math and table
+[00:47:28] Hoca: diye bir bölüm
+[00:47:28] Hoca: var burada bu tabloyu işaretliyorum
+[00:47:32] Hoca: ve diyorum ki
+[00:47:33] Hoca: bu ne ki
+[00:47:35] Hoca: tamam mı o da açıklıyor bana bu görüntü de o bak bu görüntü katılımca çalışırken bilen duyguların bir özeti anlar bilmem ne bilmem ne bilmem ne
+[00:47:48] Hoca: o sayısal tabloyu konuya matematiğe istatistiğe hakim olmayan birinin anlayacağı netlikte sadece ingilizce'yi tercüme etmekle kalmıyor yani bu arkadaş aynı zamanda
+[00:48:02] Hoca: formülleri tabloları istatistikleri de size anlaşılır bir şekilde anlatıyor ve bak bu olursa bu oluyormuş bu olursa bu oluyormuş falan diye de söylüyor bir başka metin koymuşum
+[00:48:15] Hoca: vesaire pardon tablo koymuşum hepsini tek tek açıklıyor bu benim öğrencilere tavsiye ettiğim gayet başarılı bulduğum bir şey neden öyle belki
+[00:48:28] Hoca: yani sadece dilinizin olmaması değil bak şurada chat with pdf diyorsun yüklüyorsun pdf'i ve çince rusça neyse yabancı bir dilde
+[00:48:42] Hoca: senin hakim olmadığın bir dildeki makaleyle soru cevap yapıyorsun ve sana yapay zeka o makalede varsa onun cevabı onu söylüyor ve bunu senin anlayacağın
+[00:48:55] Hoca: bir dille de
+[00:48:55] Hoca: yapabiliyor eğer istatistiğin zayıfsa mesela böyle yapıyor burada başka neler varmış yani bu aI writer'ı falan kullanmayın başınıza
+[00:49:09] Hoca: iş açarsınız ama literatür taramasında az önceki şey verdi giriyorsunuz konunuzu size bir literatür taraması yapıyor
+[00:49:19] Hoca: iyi bir şey
+[00:49:20] Hoca: ona bağlı kalmayın ama onun bulduğu kaynaklar üzerinden tekrar ilerlemek mümkün bunu göstermemin SciSpace'i göstermemin asıl nedeni bir pdf'le konuşma imkanı
+[00:49:34] Hoca: veriyor olması matematikleri tabloları açıklıyor olması zannediyorum notebook gibi abacus gibi
+[00:49:43] Hoca: hadi onlara da
+[00:49:44] Hoca: bakalım mı bakmayalım notebook note book b-o-k-d abacus abacus diye yine chat gpt'nin versiyonları diyebileceğimiz
+[00:49:58] Hoca: ama farklı firmaların yaptığı yapay zeka generatif üretken yapay zekalar var yine oralarda da hem iyi kötü tercüme imkanı var bilmediğiniz bilse yani
+[00:50:12] Hoca: ingilizceniz zayıf o zaman yani hiç yoktan iyidir bir çevir bakalım şeye yapay zekaya notebook da çevir işte abacus de çevir chat gpt'nin kendisi
+[00:50:25] Hoca: pek tavsiye edeceğim bir yapay zeka değil uydurması bol hatası bol yanlışı bol bir yapay zekalı gpt'den uzak durun ama onun dışında
+[00:50:39] Hoca: NotebookLM işte abacus elelem gibi şeyler yapay zekalar araştırma sırasında literatür tararken bilmediğiniz bir dilde literatür okurken
+[00:50:52] Hoca: teknik çok teknik kaldığı için anlayamadığınız bir makaleni size anlaşılabilir şekilde anlatması bakımından yararlı kaynaklar diye
+[00:51:06] Hoca: söylemiş olayım bunlara
+[00:51:09] Hoca: eğer bir şey
+[00:51:10] Hoca: yazdırırsanız o zaman çok işinize yaramaz çünkü yapmanız gereken şeyi yapmadınız yani mesela
+[00:51:20] Hoca: literatürde ne var
+[00:51:21] Hoca: öğrenmediniz kavramlara hakim değilsiniz
+[00:51:24] Hoca: sınavdan bir gün önce
+[00:51:26] Hoca: ödev tesminden
+[00:51:27] Hoca: bir gün önce
+[00:51:27] Hoca: bunu yaptınız hoca muhtemelen kendisi de benim gibi yapay zeka bilen kullanan birisi olarak sizi yakalayacak her bir yapay zekanın kendine özgü dilleri var kullandığı imla işaretleri var
+[00:51:41] Hoca: bunu anlamak için turnitin ya da yapay zekanın kendisi olmamıza gerek yok bir bakışta aslında anlıyoruz yapmayın derim
+[00:51:54] Hoca: en iyisi onları kullanarak bir araç olarak bir yardımcı olarak kullanarak geçmiş zamanda uzun uzun araştırdığımız şeyleri şimdi daha hızlı daha keyifli daha hemen
+[00:52:07] Hoca: sonuç aldığımız araştırmalara dönüştürmemiz mümkün hızlandırın
+[00:52:12] Hoca: etkin bir şekilde
+[00:52:14] Hoca: yapın ama kendi işinizi buna yaptırmayın zaten de yapamaz literatürü taradık bu makalelerde kitaplarda
+[00:52:26] Hoca: ben açtım kendi önümde
+[00:52:28] Hoca: sizin kendi önünüzde
+[00:52:29] Hoca: yok ama slide para geri dönüyoruz sorusu olan var mı
+[00:52:37] Hoca: cloud'ı
+[00:52:44] Rafig Orujov: Pekívaçan, Claude'u bilir misiniz?
+[00:52:49] Hoca: iyidir abi iyidir tavsiye ediyorum
+[00:52:50] Rafig Orujov: Ídil, það.
+[00:52:54] Hoca: Claude'ı kullanabilirsiniz cloud'ın kötü tarafı sizi tembelleştirebilir sizden daha iyi iş yaptığını gördüğünüz vakit cloud'a işleri yaptırıp kendiniz yapmamaya
+[00:53:07] Hoca: başlayabilirsiniz
+[00:53:08] Hoca: o bir risk
+[00:53:12] Hoca: cloud'ı iyidir ama yani tamam
+[00:53:17] Hoca: bu söylediğim şeyleri
+[00:53:18] Hoca: cloud'a da yaptırabilirsiniz yani işte ilgili literatürü bulma anlamadığınız makaleleri türkçe'ye azerbaycan türkçesine çevirme bunları yapar
+[00:53:32] Hoca: anlamadığınız kısımlarını
+[00:53:33] Hoca: size izah eder
+[00:53:34] Hoca: Türkçeniz kötü ingilizceniz kötü
+[00:53:38] Hoca: yazdığınız bir şey
+[00:53:39] Hoca: ama sen yazacaksın yazdıktan sonra
+[00:53:43] Hoca: bunun dilini düzelt
+[00:53:45] Hoca: imlasını düzelt türkçesini düzelt sadece
+[00:53:49] Hoca: yeni bir şey
+[00:53:50] Hoca: ekleme diyerek
+[00:53:52] Hoca: bir komut verip
+[00:53:53] Hoca: onun dilini düzeltirsin ödevin sonuna
+[00:53:56] Hoca: da dersin ki
+[00:53:57] Hoca: ben Claude'un Opus 5.5'ine bunun sadece dilini düzeltirdim evet metnin birinci halini ben kendim
+[00:54:10] Rafig Orujov: Evet.
+[00:54:11] Hoca: yazdım Claude'a yazdırmadım diye bir beyanda bulunursun hoca hoca şüphelenirse
+[00:54:17] Rafig Orujov: Evet.
+[00:54:18] Hoca: şöyle yapacaksın açacaksın hocanın önünde
+[00:54:20] Rafig Orujov: Evet.
+[00:54:21] Hoca: cloud'ı bak hocam bu benim birinci metnim ben kendim yazdım Claude'un düzeltmişi bu bitti
+[00:54:27] Hoca: hiçbir tartışma yok
+[00:54:29] Hoca: ve bunu böyle yapmak
+[00:54:31] Hoca: meşru etik
+[00:54:32] Hoca: bir sorun yok
+[00:54:34] Hoca: meşru olmayan şey
+[00:54:35] Rafig Orujov: Evet.
+[00:54:35] Hoca: hey cloud
+[00:54:36] Rafig Orujov: Evet.
+[00:54:36] Hoca: bugün bana bir
+[00:54:37] Hoca: ödev yazsana konu şu
+[00:54:39] Rafig Orujov: Evet.
+[00:54:40] Hoca: aile araştırma
+[00:54:40] Rafig Orujov: Evet. evet.
+[00:54:41] Hoca: sorularını buldu olsun
+[00:54:41] Rafig Orujov: Evet. evet.
+[00:54:42] Hoca: dediğin zaman
+[00:54:43] Rafig Orujov: Evet.
+[00:54:43] Hoca: yani o zaman
+[00:54:44] Rafig Orujov: Evet.
+[00:54:44] Hoca: etik olmayan
+[00:54:45] Hoca: bir iş yapıyorsun
+[00:54:46] Hoca: anlatabiliyor muyum bunu
+[00:54:49] Rafig Orujov: Evet, evet hocam. Anladım.
+[00:54:53] Hoca: bunu bunu yapmayın sakın yapmayın ve watermark bırakıyor iz bırakıyor cloud bir aşamada birisi pantolonunuzu
+[00:55:06] Hoca: aşağı indirebilir gerek yok baktığımızda eski çalışmalarda bizden önce
+[00:55:19] Hoca: yapılan çalışmalarda
+[00:55:20] Hoca: az önce baktığımız
+[00:55:23] Hoca: tezlerde makalelerde evet onlar da kendinden öncekileri okuyorlar ediyorlar önceki çalışmaları bize söylüyorlar bunları bir rapor ayına getiriyorlar aynı zamanda o konuyla
+[00:55:36] Hoca: o konuyla ilgili
+[00:55:37] Hoca: kavramları kuramları teorileri de yine biz o şeylerde bizden önce yapılmış olan makalelerde kitaplarda görürüz sen neyi yapmak zorundaysan senden önce yazanlar da
+[00:55:49] Hoca: onu yapmak zorunda
+[00:55:50] Hoca: onun için onlar da teoriye referans veriyorlar sırtlarını duvara dayayacaklar dedik ya
+[00:55:55] Hoca: onların da dayadığı
+[00:55:56] Hoca: bir duvar var
+[00:55:57] Hoca: aynı duvara dayamışlar mesela bakıyorsun şu teoriyi kullanmış bu teoriyi kullanmış o zaman ben de kullanabilir miyim bak bunu
+[00:56:03] Hoca: benim farkım ne olacak
+[00:56:06] Hoca: abi o Avusturya için yapmış
+[00:56:07] Hoca: ben
+[00:56:08] Hoca: Azerbaycan için yapacağım
+[00:56:09] Hoca: Bakü'deki
+[00:56:10] Hoca: bilmem ne örneğini
+[00:56:11] Hoca: yapacağım ha bak orijinalleşti konu
+[00:56:14] Hoca: daha önce yapılmış mı
+[00:56:16] Hoca: aynısı değil mekan değişti zaman değişti ülke değişti ama kuram teori değişmez o teoriye hala dayanabilirsin sırtını verebilirsin
+[00:56:29] Hoca: güvenebilirsin aynı zamanda ne bileyim
+[00:56:33] Hoca: Türkiye Arapa Birliği
+[00:56:33] Hoca: ilişkileri üzerine
+[00:56:34] Hoca: bir şey yazıyorsun
+[00:56:35] Hoca: onun bir tarihsel
+[00:56:36] Hoca: süreci var hangi konuda
+[00:56:38] Hoca: ne yazarsan yaz
+[00:56:39] Hoca: onun bir
+[00:56:40] Hoca: tarihsel hikayesi var
+[00:56:41] Hoca: nasıl geliştiği nasıl ilerlediği falan işte diyor ki gastronomi gastronomi nereden çıkıyor Ömer
+[00:56:51] Hoca: yok
+[00:56:55] Ömer Firat Sayil: Gastronomi insanlık tarihi kadar eski bir aslında bir ilişki modeli ama kavram olarak 1800'lerde Fransa'da ortaya çıkıyor.
+[00:57:05] Hoca: yok yok evet yani bin sekiz yüzlerdi niye
+[00:57:10] Ömer Firat Sayil: Yani biraz daha böyle sanayi devriminin etkileriyle kentleşmenin...
+[00:57:10] Hoca: bin sekiz yüzlerdi yok
+[00:57:17] Ömer Firat Sayil: Efendim?
+[00:57:18] Hoca: yok şimdi
+[00:57:20] Hoca: yemek dediğin şey
+[00:57:20] Ömer Firat Sayil: Evet, sanayi değerini işte lokal restoran kavramının ortaya çıkmasıyla.
+[00:57:21] Hoca: eskiden evde yapılırdı tamam sanayide ne oldu
+[00:57:27] Hoca: belki iki şey
+[00:57:29] Hoca: oluyor orada bir tanesi saray mutfaklarında çalışan aşçılar fransız ihtilalinden
+[00:57:38] Hoca: sonra dayak yiyip
+[00:57:39] Hoca: dışarı tuttular bu herifler
+[00:57:42] Hoca: taş mı yiyecek
+[00:57:43] Hoca: ne yapıyorlar dükkan açıyorlar yani ne dükkanı lokanta açıyorlar restoran tamam saray aşçısı
+[00:57:50] Hoca: bak evde yapmadığın
+[00:57:54] Hoca: yemeği
+[00:57:55] Hoca: orada gidip yiyorsun
+[00:57:56] Hoca: haute cuisine böyle çıkıyor haute cuisine böyle çıkıyor yüksek mutfak falan yoksa yüksek mutfağı nereden biliyorsun sen
+[00:58:04] Hoca: o saray mutfağında
+[00:58:05] Hoca: tamam ikincisi dediğin gibi sanayileşmeyle birlikte işçi sınıfı ucuza bol miktarda yemek yiyecek nerede yiyecek o da
+[00:58:17] Hoca: başka bir mutfak
+[00:58:18] Hoca: esnaf mutfağı değil o nerede fabrikanın mutfağı şimdi bunun bak tarihsel geçmişini anlatmaya başladı
+[00:58:31] Hoca: hemen her gastronomi kitabında
+[00:58:34] Hoca: her gastronomi şeyinde
+[00:58:35] Hoca: adını söylüyor makalesinde falan
+[00:58:37] Hoca: bunun bir versiyonunu
+[00:58:39] Hoca: aynısını olmasa da
+[00:58:40] Hoca: okursun literatür taraması yaparken kavrama kurama denk geliyorsun işte böyle tarihsel bir hikayeye denk geliyorsun
+[00:58:50] Hoca: anlatıya denk geliyorsun
+[00:58:52] Hoca: böyle böyle olmuştu
+[00:58:54] Hoca: falan filan o işte milattan önceden
+[00:58:57] Hoca: beri bu var
+[00:58:58] Hoca: hikayesi
+[00:58:59] Hoca: o da bizim
+[00:58:59] Hoca: kıçımızdan uydurduğumuz bir hikaye şu anda kendimiz anlatıyoruz
+[00:59:03] Hoca: milattan önceki adamın
+[00:59:04] Hoca: bundan haberi yok
+[00:59:05] Hoca: bunu yazmaya
+[00:59:06] Hoca: ne zaman başladık
+[00:59:09] Hoca: 1920'ler'de 1920'lerde falan
+[00:59:14] Hoca: ilk çıkıyor herhalde
+[00:59:15] Hoca: yani şeyin gastronomi bölümlerinin açılması 1970'ler olması lazım aşçılık dışında türkiye'de açılması 90'lar belki 90'lar tabii ki hatta tuğrul Şavkar
+[00:59:28] Hoca: bir siyaset bilimci
+[00:59:29] Hoca: açtı o bölüm
+[00:59:30] Hoca: Tuğrul Hoca yemekten anlaydı
+[00:59:35] Hoca: ama siyaset bilimciydi
+[00:59:37] Hoca: neyse bencileyim diyeyim nasıl yapıyoruz sizim peki bu kitapları okuduk hocam makaleleri
+[00:59:50] Hoca: topladık sonra literatürü nasıl yapacağız nasıl nasıl yazacağız şimdi yani not tutarsın bir kere okurken altını çizersin şimdi işler kolaylaştı
+[01:00:04] Hoca: pdf'de altını çiziyorsun
+[01:00:06] Hoca: pdf'in üzerine not alabiliyorsun excel vesaire var ama bunlar bile aslında arkayı kaldılar
+[01:00:16] Hoca: benim böyle bir
+[01:00:17] Hoca: excel şablonum vardı
+[01:00:18] Hoca: zamanında işte konuyu yazardım buraya tam künye dediğim makalenin adı yazarı sayfası boku küsürü ya da
+[01:00:27] Hoca: işte her neyse
+[01:00:28] Hoca: eee
+[01:00:30] Hoca: ana fikir ne
+[01:00:31] Hoca: ve notlar birinci not
+[01:00:33] Hoca: ben bunu sonra kullanırım
+[01:00:34] Hoca: şunu yazayım şuraya
+[01:00:35] Hoca: ikinci not
+[01:00:36] Hoca: varsa ilgili eserlerin yanına
+[01:00:39] Hoca: yazabilirsin tamam
+[01:00:41] Hoca: alıntılar tırnak içerisinde
+[01:00:43] Hoca: şöyle yan yana
+[01:00:44] Hoca: yazarsın sonra bunları alt alta
+[01:00:47] Hoca: yirmi otuz tane
+[01:00:48] Hoca: makale kitap okuduğum vakit
+[01:00:50] Hoca: bu bir külliyet
+[01:00:51] Hoca: olur
+[01:00:51] Hoca: ben ne yapaydım
+[01:00:53] Hoca: eee işte bunun çıktısını hala eski usulü çalışıyorum eee çıktısını alıp işte moda çay bahçesine gidip çay sigara çay sigara sigara sigara çay sigara yaparken bunlardan
+[01:01:07] Hoca: bir hikaye yazıyorsun yani çünkü bunlar birbirleriyle zihninde konuşuyor bunu demiş şunu demiş ama yani birbirlerini tamamlıyorlar bunu arkadaşına anlatmak istesen nasıl anlatırsın
+[01:01:18] Hoca: abi şunu diyenler var
+[01:01:19] Hoca: bunu diyenler var
+[01:01:20] Hoca: böyle yapanlar var
+[01:01:21] Hoca: şöyle yapanlar var
+[01:01:22] Hoca: bak tasnif ettim
+[01:01:24] Hoca: anlatılabilir hale getirdim
+[01:01:26] Hoca: bu anlatılabilir hale getirdim
+[01:01:28] Hoca: iken yazıya dökersen
+[01:01:30] Hoca: literatür taraması yazmış olursun ha şimdi yine eee bunu şu gördüğünüz excel dosyasını eee yapay zeka
+[01:01:41] Hoca: sizin için hazırlıyorum
+[01:01:42] Hoca: SciSpace değil de
+[01:01:43] Hoca: bir tane daha vardı
+[01:01:45] Hoca: eee eee eee literatür taraması şeyi eee yapay zekası o
+[01:01:53] Hoca: tam buna benzer bir
+[01:01:55] Hoca: eee şey hazırlıyordu adını hatırlayamadım şimdi hatırlarsam size gönderirim eee eee bir eee şablon hazırlıyorum dediğim gibi yani
+[01:02:08] Hoca: tasnif ediyorsun okudukça eee işte şöyle diyenler böyle diyenler böyle yapanlar şöyle yapanlar diye
+[01:02:16] Hoca: a b c
+[01:02:17] Hoca: diye böyle eee
+[01:02:19] Hoca: kümeliyorsun bu arkadaşlar
+[01:02:20] Hoca: ve sonra onları birbirleriyle konuşturarak yazını eee literatür taramını yazıyorsun ha tarihsel süreç
+[01:02:31] Hoca: bunu da yazman
+[01:02:32] Hoca: gerekir ise
+[01:02:34] Hoca: gerekir çoğu zaman
+[01:02:35] Hoca: eee
+[01:02:36] Hoca: benim yine böyle bir
+[01:02:37] Hoca: kronoloji şeyim var eee hangi tarihte olmuş bir olay olay ne eee bunu bulduğum okuduğum kaynak ne genelde gazeteleri
+[01:02:48] Hoca: kullanıyorum ben ama
+[01:02:49] Hoca: gazeteler dışında
+[01:02:50] Hoca: şimdi web sayfaları
+[01:02:51] Hoca: var eee
+[01:02:52] Hoca: bir kitaptan ya da makaleden de görmüş olabilirsiniz
+[01:02:55] Hoca: bir evrak da olabilir
+[01:02:56] Hoca: bunları alt alta yazdığınızda
+[01:02:59] Hoca: ve tarih sırasına koyduğunuzda
+[01:03:02] Hoca: ki yine egzelde
+[01:03:03] Hoca: tarihe göre sıralabiliyorsun
+[01:03:05] Hoca: eee siz ve
+[01:03:06] Hoca: arasına da bir şeyler sokabiliyorsun
+[01:03:09] Hoca: yeni bir şey buldukça
+[01:03:10] Hoca: böylelikle eee
+[01:03:13] Hoca: yine moda çay vaikasında
+[01:03:15] Hoca: eee sigara sigara
+[01:03:17] Hoca: çay çay sigara derken
+[01:03:18] Hoca: eee
+[01:03:19] Hoca: bunları okuyup okuyup
+[01:03:20] Hoca: ne yapıyorsun
+[01:03:21] Hoca: dedikodu yapar gibi
+[01:03:22] Hoca: düşün arkadaş
+[01:03:23] Hoca: önce şu oldu
+[01:03:24] Hoca: sonra şu oldu
+[01:03:25] Hoca: bu ona bu oldu
+[01:03:25] Hoca: derken eksikleri tamamlarsın
+[01:03:27] Hoca: değil mi
+[01:03:27] Hoca: o da kesin buna bunu demiştir
+[01:03:30] Hoca: falan bilmiyoruz ama falan
+[01:03:33] Hoca: çünkü anlatılabilir hale
+[01:03:34] Hoca: mantıklı hale gelmesi için
+[01:03:36] Hoca: o boşlukların dolması lazım
+[01:03:37] Hoca: ne kadar çok konuya hakim sen
+[01:03:39] Hoca: konuyu iyi biliyorsan
+[01:03:41] Hoca: o boşlukları
+[01:03:42] Hoca: yaratıcı bir şekilde
+[01:03:43] Hoca: doldurma ihtimalin
+[01:03:44] Hoca: mantıklı bir şekilde
+[01:03:45] Hoca: doldurma ihtimalin artar
+[01:03:47] Hoca: ve bu hikayeyi böyle
+[01:03:49] Hoca: yazdığım vakitte eee tarihçesini anlatmışım
+[01:03:52] Hoca: bunu anlattım ama bir daha söyleyeyim
+[01:04:03] Hoca: çünkü burada eee
+[01:04:06] Hoca: neyi yapmamız yapmamız
+[01:04:07] Hoca: değil de ne yapmamamız
+[01:04:08] Hoca: gereken gerekir
+[01:04:10] Hoca: onu da söylemişim
+[01:04:11] Hoca: eee literatür taraması yazarken
+[01:04:13] Hoca: bazı yüksek lisans
+[01:04:15] Hoca: öğrencileri bazen doktor öğrencileri de
+[01:04:17] Hoca: bu haltı yiyorlar
+[01:04:18] Hoca: işte şu kitapta şunu demiş
+[01:04:21] Hoca: bu kitapta bunu demiş
+[01:04:22] Hoca: şu yazar şöyle diyor
+[01:04:24] Hoca: bu yazar böyle diyor
+[01:04:25] Hoca: abi o kadar sıkıcı bir şey ki
+[01:04:27] Hoca: bunu okumak tamam mı
+[01:04:29] Hoca: aa yani eee eee
+[01:04:31] Hoca: eee ömründen ömür gidiyor
+[01:04:33] Hoca: insanın
+[01:04:34] Hoca: hatta çoğu zaman
+[01:04:35] Hoca: artık ne yapıyorsun
+[01:04:36] Hoca: eeees
+[01:04:37] Hoca: falan deyip bırakıyorsun
+[01:04:38] Hoca: atıyorsun okumuyorsun ha
+[01:04:39] Hoca: yazarken de sıkılır
+[01:04:42] Hoca: bu ya bir adam
+[01:04:42] Hoca: böyle bir şey
+[01:04:43] Hoca: ne yapacaksın
+[01:04:45] Hoca: eee okunabilir bir şey yaz
+[01:04:46] Hoca: kardeşim
+[01:04:47] Hoca: nasıl yaparsın bunu
+[01:04:49] Hoca: an önce dediğim gibi
+[01:04:50] Hoca: yani
+[01:04:50] Hoca: arkadaşına delikodu yapar
+[01:04:52] Hoca: gibi yaz birleştir bütünleştir mantıklı bir
+[01:04:57] Hoca: hikaye haline getir
+[01:04:58] Hoca: literatürü birbirleriyle konuşan birbirlerini destekleyen
+[01:05:03] Hoca: bak bu demiş ama
+[01:05:04] Hoca: bu da bunu diyor
+[01:05:05] Hoca: aa işte buna da
+[01:05:06] Hoca: bir itiraz var
+[01:05:07] Hoca: tamam
+[01:05:07] Hoca: bak ilgi çekici
+[01:05:08] Hoca: hale getiriyorsun
+[01:05:09] Hoca: böylelikle yazdığın şeyi
+[01:05:11] Hoca: ve
+[01:05:11] Hoca: bir bel kemiği olsun
+[01:05:13] Hoca: yani bir argümanın olsun
+[01:05:14] Hoca: eee literatür taramasının
+[01:05:16] Hoca: bir argümanı olmaz
+[01:05:17] Hoca: diye bir şey yok
+[01:05:18] Hoca: sen eee
+[01:05:19] Hoca: işte şu yaklaşım var
+[01:05:20] Hoca: bu yaklaşım var
+[01:05:22] Hoca: ama ben bu yaklaşımı
+[01:05:23] Hoca: kullanacağım
+[01:05:24] Hoca: çünkü bu yaklaşım
+[01:05:25] Hoca: şu şu şu açıdan
+[01:05:26] Hoca: benim konum için
+[01:05:27] Hoca: daha anlaşılabilir hale getiriyor elindeki materyalı diye eee
+[01:05:33] Hoca: o o yaklaşımın
+[01:05:35] Hoca: eee üstünlüklerini anlatabilirsin
+[01:05:37] Hoca: mesela bir şeyi
+[01:05:38] Hoca: savunabilirsin
+[01:05:39] Hoca: bir argüman etrafında
+[01:05:41] Hoca: bir çerçeve haline getirebilirsin
+[01:05:44] Hoca: yazının geri kalanında
+[01:05:46] Hoca: eee bir eee belirleyici bir çerçeve eee
+[01:05:51] Hoca: sunabilir bu literatür
+[01:05:52] Hoca: taraması özellikle eee teorik eee kısımın literatürünü eee teoriyi tararken
+[01:05:59] Hoca: teoriden böyle bir özet çıkartırken
+[01:06:01] Hoca: teorik çerçeve çıkartırken
+[01:06:03] Hoca: bu çok daha
+[01:06:04] Hoca: görünür hale gelir eee benim söyleyeceklerim bu kadar eee
+[01:06:12] Hoca: soracağınız bir şey
+[01:06:14] Hoca: var mı
+[01:06:14] Hoca: literatür tarayabilir misiniz
+[01:06:15] Hoca: bundan sonra bilmiyorum inşallah tararsınız tararsınız tararsınız eee
+[01:06:23] Hoca: ve bunu yaparken
+[01:06:26] Hoca: elinizdeki
+[01:06:30] Hoca: elinizdeki tüm kaynakları
+[01:06:30] Hoca: tabi ki kullanın eee
+[01:06:32] Hoca: yapay zekaya gidin
+[01:06:34] Hoca: hangi kaynaklar var
+[01:06:35] Hoca: diye sorun o kaynakları kendiniz bizzat indirin bakın elle dokunun ha onları okuyun eee ve
+[01:06:45] Hoca: onlara ne kadar çok
+[01:06:46] Hoca: temas ederseniz
+[01:06:48] Hoca: onlarla ne kadar çok
+[01:06:49] Hoca: vakit geçirirseniz onlarla yani
+[01:06:51] Hoca: bu makalelerle ve kitaplarla
+[01:06:53] Hoca: kendi alanınızdaki eee söyleyecek
+[01:06:57] Hoca: sözünüz o kadar çok
+[01:06:58] Hoca: artar yorum yapma kapasiteniz artar eee
+[01:07:04] Hoca: buna sahip olmadan
+[01:07:06] Hoca: bir jürenin karşısına
+[01:07:07] Hoca: çıktığınızda mesela yapay zekadan fazlaca yararlandıysanız şu kaynakta
+[01:07:14] Hoca: böyle bir şey
+[01:07:15] Hoca: geçiyor o sırada
+[01:07:17] Hoca: Ömer diyor ki
+[01:07:18] Hoca: hocam o kaynak
+[01:07:19] Hoca: neydi tamam mı tezinin yarısında o kaynaktan bahsediyorsun bilmiyor musun
+[01:07:25] Hoca: sen o kaynak
+[01:07:26] Hoca: ne olur tamam geçmiş olsun kaldın tamam eee onun için eee bu arkadaşlarla
+[01:07:34] Hoca: mümkün olduğu kadar
+[01:07:35] Hoca: çok vakit geçirmemiz
+[01:07:36] Hoca: gerekiyor bizim anlayışımızı arttırırlar ne yaptığımızın farkına varmanızı ne yaptığımızın farkına varmanızı sağlarlar bunu da
+[01:07:46] Hoca: iyi bir şekilde
+[01:07:47] Hoca: yapmanızı sağlarlar ııı
+[01:07:50] Hoca: ve bunu daha
+[01:07:52] Hoca: hızlı ve etkin
+[01:07:53] Hoca: yapmak için de
+[01:07:54] Hoca: mübahtır meşrudur ve etiktir yapay zekar kullanılır eee bulmak için kullanılır bulduktan sonra anlamak için kullanılır eee
+[01:08:07] Hoca: ama buldun anladın oturursun sen kendi o okuduklarından anladığından bir metin yazarsın
+[01:08:16] Hoca: onu düzeltmek için
+[01:08:18] Hoca: gene yapay zeka
+[01:08:19] Hoca: kullanır tamam eee eee
+[01:08:22] Ömer Firat Sayil: Hocam benim Whatsapp'ım çöktü 15 gün önce. Bir gün hiç kullanılmadı. Sonra geri geldi ama bütün gruplar gitmişti.
+[01:08:22] Hoca: bunların hepsi meşru olur o zaman etik olur eee ve beyan etmek zorundasınız tabii ki eee
+[01:08:32] Hoca: beyan ettiğiniz vakitte
+[01:08:33] Hoca: hocanıza da bunu
+[01:08:34] Hoca: böyle gösterebileceğiniz şekilde o promptları yapay zekaya yazdınız
+[01:08:39] Hoca: yaptığınız her şeyi de
+[01:08:40] Hoca: saklayın birisi size çamur öterse bak ben bunu bunu bunu yapay zekaya yapmadım
+[01:08:46] Hoca: başka bir şey
+[01:08:47] Hoca: yapmadım diye gösterebilirsiniz eee yapay zekaya eee düzeltmek için soktuğunuz orijinal metinlerinizi mutlaka saklayın eee onlar çünkü sizin asıl özgün üretimleriniz
+[01:09:01] Hoca: eee ben bunu düzeltirdim neyi düzeltirdin gösterir misin
+[01:09:05] Hoca: ben bunu yapıyorum
+[01:09:06] Hoca: tamam düzeltirebilirsin iyi yapmışsın eee neyi düzeltirdiğini
+[01:09:13] Hoca: bana gösterir misin
+[01:09:14] Hoca: yok hocam gösteremem ne oldu dosya kayboldu bilgisayar bozuldu
+[01:09:17] Hoca: Allah cezana versin
+[01:09:19] Hoca: yok öyle bir durum
+[01:09:20] Hoca: o zaman
+[01:09:23] Sevi̇m Harja: Evet hocam.
+[01:09:23] Hoca: vardığım sonuç
+[01:09:24] Hoca: bunu sen yapmamışsın
+[01:09:26] Hoca: dur o zaman
+[01:09:27] Hoca: deneyelim
+[01:09:28] Hoca: bir iki de soru soralım
+[01:09:29] Hoca: bakalım bu
+[01:09:29] Hoca: bana verdiğin ödevdekileri
+[01:09:31] Hoca: biliyor musun sen
+[01:09:32] Hoca: onu da bilmiyorsun
+[01:09:33] Hoca: sen yapmadın neyse eee buraya girmeyelim eee bu arkadaşı eee literatür taraması için nasıl kullanacağımızı ve literatür taramasının kapsamının ne olduğunu
+[01:09:46] Hoca: anladık değil mi tamam
+[01:09:53] Sevi̇m Harja: Hocam şey geldi aklıma, mesela hani ortaokulda, lisede hocalar bize derler diye kitabı okuyun kendi cümlelerinizle bir özetini çıkarın.
+[01:09:53] Hoca: Sayın Hanım anlamış
+[01:09:54] Hoca: Ömer de anladık
+[01:09:55] Hoca: düşünürsün
+[01:10:04] Sevi̇m Harja: Bu da onun daha gelişmişi gibi düşünebilir miyim acaba?
+[01:10:10] Hoca: ama şimdi
+[01:10:11] Hoca: orada bir kitaptan
+[01:10:12] Sevi̇m Harja: Evet, burada harmanlayacağız şeyleri, kaynakları.
+[01:10:12] Hoca: bahsediyoruz bu burada
+[01:10:16] Hoca: 20 tane kitap var
+[01:10:17] Hoca: 15 tane makale var
+[01:10:18] Sevi̇m Harja: Evet.
+[01:10:19] Hoca: ve aynı konuda
+[01:10:22] Hoca: yazılmış kitaplar ve makaleler
+[01:10:23] Sevi̇m Harja: Evet.
+[01:10:24] Hoca: onlar da birbirleriyle konuşmalı onların hem
+[01:10:31] Hoca: , fikir olduğu
+[01:10:32] Hoca: yerler var işte ayrıldığı yerler var metodolojide ortaklaştığı yerler var şumcular buncular falan diye yaklaşımlar var bunları bildiğini bana
+[01:10:46] Hoca: anlatan bir metodolojide bekliyorum sadece bu kitapta bu var bu kitapta bu var bu kitapta bu var değil daha fazlası
+[01:10:53] Sevi̇m Harja: Evet.
+[01:10:56] Hoca: yani anlattırabildim mi
+[01:10:57] Hoca: bunun ne olduğunu
+[01:11:00] Hoca: anlamak için bir güzel yazılmış tabi ki bir tez bulmak lazım bir tanesine değil birkaç tane tez bakın kendi alan yerlerinizde yok tez deli tabanından
+[01:11:14] Hoca: indirin bazıları berbat bu arada bu tez geçmiş falan diyebilirsiniz
+[01:11:21] Hoca: üç beş tane
+[01:11:25] Hoca: baktıktan sonra neyin iyi neyin kötü olduğunu da fark edersiniz bu arada bu şey kötüdür mesela bu bunu demiş bu bunu demiş bu bunu demiş bu bunu demiş
+[01:11:33] Hoca: böyle bir şey
+[01:11:35] Hoca: görüyorsanız kötü bir literatür taramasıyla geçmiş demektir o tez şu yaklaşım var
+[01:11:41] Hoca: bu yaklaşım var
+[01:11:42] Hoca: biz burada bu yaklaşıma giriyoruz çünkü falan diye bak literatürü kendi içinde konuşturuyor yorumlu bir argümanı var
+[01:11:52] Hoca: bu iyi bir
+[01:11:53] Hoca: literatür taraması böyle bir iyi örneğe denk gelinceye kadar birkaç tez indirin ve onları inceleyin iyi bir literatür taraması okuduğunuzda
+[01:12:05] Hoca: anlarsınız ha yapmam gereken bu diye ben bulursam size bir örnek göndereyim diyeceğim de işte herkes farklı alandan geliyor herkes
+[01:12:19] Hoca: kendi alanında bu arada bir çalışma yani kendi çalışmasını yapmaya başlasın gelecek hafta araştırma sorusu nasıl sorulur bunun üzerine bulacağız dediğim gibi araştırma sorusu
+[01:12:33] Hoca: bulabilmek için de chat tPT'yi açıyorsun böyle şey yapmıyoruz önce literatürü tarıyorsun sınıfın dersin başında da onu söyledim literatürü tarıyorsun
+[01:12:45] Hoca: ve diyorsun ki
+[01:12:46] Hoca: ha bak cevaplar bunlar yapılan çalışmalar bunlars salaklık etme oğlum şakir kendi cevabı olan bir soru sor ve hatta
+[01:13:00] Hoca: şu çalışma diyor ki ben bu kadarını yaptım bundan sonrasını da benden sonrakiler yapsın diyor ben onu yaparım dediğin bir şey yakala ve onun üstüne git yani
+[01:13:13] Hoca: cevabını bilmiyorsam da cevabını nerede bulacağım soruyu sor onun içinde literatür çalışması ilk önce yapılacak iştir diyoruz ve bugünkü
+[01:13:23] Sevi̇m Harja: Teşekkür ediyoruz hocam.
+[01:13:24] Hoca: oturumu burada sonlandırıyoruz
+[01:13:26] Hoca: kendinize iyi bakın
+[01:13:28] Hoca: hoşçakalın
+[01:13:29] Hoca: var mı sorusu olan
+[01:13:29] Sevi̇m Harja: Sağ olun.
+[01:13:30] Hoca: son çağrı tamam
+[01:13:33] Farid Ahmadli: Sağ olun hocam. Təşəkkürlər.
+[01:13:33] Hoca: haftaya araştırma
+[01:13:38] Rafig Orujov: Teşekkürler hocam.
+[01:13:38] Hoca: sorusu nasıl sorulur bunu yapacağız slide'ları vesaireleri yükleyeceğim bu arada bir haller oldu benim whatsapp kapandı öğrenci grupların galiba bu sıralarda öğrenci grubu çok açılıyor
+[01:13:52] Hoca: öğrencileri
+[01:13:53] Sevi̇m Harja: Yok hocam.
+[01:13:54] Hoca: whatsapp'a eklemekten dolayı beni benlemiş olabilirler incelemeye aldı whatsapp benim whatsapp hesabım
+[01:14:03] Hoca: öyle bir şey
+[01:14:03] Hoca: başına gelen var mı işte çok çok
+[01:14:07] Hoca: evet bakayım benim başıma ne geldi
+[01:14:19] Yakup Kal: -Bildirim yapın dediğinizde 24 saat sonra falan açıyorlar hocam. Açılıyor genelde hocam.
+[01:14:19] Hoca: henüz bilmiyorum öyle bildirim yapın dedim 24 saatini sonra bildireceğiz dedi hadi bakalım next
+[01:14:30] Hoca: bu arada işte yani açılmazsa bilin ki whatsapp patladı e-maillere de çok cevap vermeyi seven birisi değilim ama bakalım e-mailine devam
+[01:14:44] Hoca: edebiliriz peki bu sefer gerçekten gidelim hadi hoş iyi akşam

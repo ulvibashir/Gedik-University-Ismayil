@@ -1,0 +1,371 @@
+[00:25:51] Shamsaddin Sharifov: Al, ııı, paylaşabilirim ben. Evet, ben anlatacağım. Beşir'le birleşte.
+[00:25:56] Hoca: Birlikte. İlk önce hanginizi anlatacak? Şemsettin yüzünü görelim oğlum. İlla bir ikaz mı etmemiz lazım? Diyorum hepinize böyle altın takacağım yüz görünüyor. Şimdi gözüküyor. Şemsettin sen mi anlatacaksın önce? Ben paylaşıma izin verdim. Tamam.
+[00:26:05] Shamsaddin Sharifov: Iıı, şimdi açıyorum kamerayı. Hocam. Kusura bakmayın.
+[00:26:14] Shamsaddin Sharifov: Göz açıyor mu şimdi? Teşekkür ederim.
+[00:26:20] Shamsaddin Sharifov: Aynen, aynen hocam, ben anlatacağım.
+[00:26:24] Shamsaddin Sharifov: Lütfen.
+[00:26:25] Hoca: Roşan merhaba. Beşir merhaba. Tekrar iyi akşamlar. İyiyim iyiyim. Sen nasılsınız?
+[00:26:31] Shamsaddin Sharifov: Şimdi hocam.
+[00:26:34] Shamsaddin Sharifov: Şimdi hocam, iki kısma bölücəz. İlk yarısını ben anlatacağım, sonrası yarısını Beşir anlatacağım.
+[00:26:41] Hoca: Beşir seninle de paylaşayım şunu. Paylaşıma izin vereyim. Tamam mı?
+[00:26:46] Hoca: Haydi bakalım. Başlayabilirsiniz istediğiniz zaman.
+[00:26:48] Shamsaddin Sharifov: Bir dakika, ben buradan ekran paylaşımını siz.
+[00:26:51] Hoca: Sol alttan. sol alttan.
+[00:26:54] Shamsaddin Sharifov: Bir dakika.
+[00:27:01] Shamsaddin Sharifov: Evet, şimdi bir dakika hocam.
+[00:27:14] Shamsaddin Sharifov: Pencere.
+[00:27:14] Hoca: Pencereye tıkla. Evet. Ekranın ortasında. En yukarıda.
+[00:27:19] Rovshan Shirinli: Tam ekran değil ama gözüküyor ama tam ekran değil
+[00:27:19] Shamsaddin Sharifov: Tamam.
+[00:27:20] Hoca: Oradan seç. Açtın mıydı şeyi?
+[00:27:23] Shamsaddin Sharifov: Açtım, göz içiyor mu şimdi hocam?
+[00:27:24] Hoca: Şimdi geldi.
+[00:27:26] Hoca: Demek. Dur bakalım.
+[00:27:27] Shamsaddin Sharifov: Göz içiyor mu?
+[00:27:29] Shamsaddin Sharifov: Bakın.
+[00:27:29] Hoca: Geldi ama böyle değil.
+[00:27:32] Shamsaddin Sharifov: Göz içmiyor mu?
+[00:27:33] Hoca: Yok. Görülmüyor. Şu anda. Siz görüyor musunuz? Beşir.
+[00:27:42] Shamsaddin Sharifov: Bir dakika hocam, bir dakika.
+[00:27:42] Hoca: Yok. Bunu bak sen yanlış yaptın. Pencere değil. Pencereyi farklı bir ilik yaptın.
+[00:27:49] Shamsaddin Sharifov: Tamam hocam, şimdi göz içiyor mu? Bir bakın.
+[00:27:51] Shamsaddin Sharifov: Göz içiyor mu?
+[00:27:52] Hoca: Şimdi oldu. Evet.
+[00:27:56] Hoca: Tamam. Tamam. Şimdi daha güzel oldu. Evet.
+[00:27:56] Shamsaddin Sharifov: Göz içiyor mu?
+[00:27:59] Hoca: Başlayabilirsin.
+[00:28:00] Shamsaddin Sharifov: Süper.
+[00:28:01] Shamsaddin Sharifov: Başlayabilir miyim peki?
+[00:28:09] Shamsaddin Sharifov: Hocam.
+[00:28:12] Hoca: Başlayabilirsin.
+[00:28:13] Shamsaddin Sharifov: Ha, başlayabilir miyim, tamam.
+[00:28:13] Hoca: Şemsel. evet.
+[00:28:16] Shamsaddin Sharifov: Şimdi hocam, merhaba arkadaşlar.
+[00:28:19] Shamsaddin Sharifov: Bizim konumuz Modigliani-Miller ve sermaye yapısı.
+[00:28:24] Shamsaddin Sharifov: Ve Beşir Hatamov ve ben Şemsedin Şerifov hazırladık bu sunumu bugün için ödev olarak.
+[00:28:32] Shamsaddin Sharifov: Size küçük bir soruyla başlamak istiyorum.
+[00:28:36] Shamsaddin Sharifov: Şimdi sorum şu, elinizde kocaman bir pizza var.
+[00:28:40] Shamsaddin Sharifov: Onu dört dilime de bölebilirsiniz.
+[00:28:42] Shamsaddin Sharifov: Sekiz dilime de bölebilirsiniz.
+[00:28:44] Shamsaddin Sharifov: Sizce pizza büyür mü?
+[00:28:46] Shamsaddin Sharifov: Tabii ki büyümez.
+[00:28:49] Shamsaddin Sharifov: Peki, aynı mantık bir firma için de geçerli mi?
+[00:28:54] Shamsaddin Sharifov: Mesela firmayı borçla da finanse etseç, ortakların parasıyla da değeri aynı kalır mı?
+[00:29:02] Shamsaddin Sharifov: Bugünkü hikayemiz tam olarak bu sorunun peşinde.
+[00:29:06] Shamsaddin Sharifov: Ve konumuz Modigliani-Miller ve sermaye yapısı.
+[00:29:09] Shamsaddin Sharifov: İlgisizlik önermeleri, verici etkisi ve ödünüşüm teorisi.
+[00:29:16] Shamsaddin Sharifov: Şimdi sunum planı olarak beş plana böldük.
+[00:29:21] Shamsaddin Sharifov: Önce sermaye yapısının ne olduğunu ve fikrin neden geldiğini anlatacağız.
+[00:29:29] Shamsaddin Sharifov: İkinci perdede vericisiz, ideal bir dünyaya bakacağız.
+[00:29:34] Shamsaddin Sharifov: Üçüncüdü, işin içine vericiyi katıp neyin değiştiğini göreceğiz.
+[00:29:43] Shamsaddin Sharifov: Dördüncü perdede borcun faydası ile bedeli arasındaki deneceği konuşacağız.
+[00:29:48] Shamsaddin Sharifov: Sonunda ise Türkiye'ye, yani borsa İstanbul'a geleceğiz.
+[00:29:53] Shamsaddin Sharifov: Kaynakları da en sonunda slide'da bulabilirsiniz.
+[00:29:56] Shamsaddin Sharifov: Şimdi üçüncü slide'ımız bizim sermaye yapısı nedir?
+[00:30:01] Shamsaddin Sharifov: Öncelikle, önce temel bir fikir netleştirelim.
+[00:30:05] Shamsaddin Sharifov: Bir firma varlıklarının iki kaynakla finanse eder.
+[00:30:12] Shamsaddin Sharifov: Birincisi borç, ikincisi ortakların koyduğu para, yani öz sermaye.
+[00:30:17] Shamsaddin Sharifov: Firma değeri de bu ikisinin piyasa değerlerinin toplamıdır.
+[00:30:22] Shamsaddin Sharifov: V eşittir, D artı Y.
+[00:30:25] Shamsaddin Sharifov: Borcun bir bedeli vardır.
+[00:30:27] Shamsaddin Sharifov: Borcun bir bedeli var.
+[00:30:29] Shamsaddin Sharifov: Faiz ve vade.
+[00:30:31] Shamsaddin Sharifov: Ama iyi bir tarafı da var.
+[00:30:34] Shamsaddin Sharifov: Faiz cideri vericiden düşürebilir.
+[00:30:37] Shamsaddin Sharifov: Öz sermayede sabit bir ödeme zorunluluğu yoktur.
+[00:30:41] Shamsaddin Sharifov: Yine de ortaklar genellikle daha yüksek cetirbeşler.
+[00:30:46] Shamsaddin Sharifov: Kaldırıcı bir yelçeniyle benzetebilirim.
+[00:30:53] Shamsaddin Sharifov: Mesela, borç arttıkça tekne hızlanır.
+[00:30:57] Shamsaddin Sharifov: Ama rüzgar sertleşirse devrilme riski de büyür.
+[00:31:00] Shamsaddin Sharifov: Bugüncü sorumuz şu.
+[00:31:02] Shamsaddin Sharifov: Borç ve öz sermaye karşı mı?
+[00:31:04] Shamsaddin Sharifov: Firmanın değerini değiştirir mi?
+[00:31:08] Shamsaddin Sharifov: Aslında tarihsel gelişimi ben konuşacağım burada.
+[00:31:12] Shamsaddin Sharifov: Ve bu soruya yıllardır cevap aranıyor.
+[00:31:16] Shamsaddin Sharifov: Her şey 1958'de Franco Modigliani ve Merton Miller'in mekalesiyle başladı.
+[00:31:24] Shamsaddin Sharifov: İkisi de sonradan Nobel ödülü aldı.
+[00:31:27] Shamsaddin Sharifov: 5 yıl sonra 1963'de vereceği modele işlediler.
+[00:31:32] Shamsaddin Sharifov: 1973'de Kraus ve Litzenberger verici avantajını iflas maliyetleriyle bencəledi.
+[00:31:41] Shamsaddin Sharifov: 1976'da Jensen ve Meckling temsil maliyetlerini getirdi.
+[00:31:48] Shamsaddin Sharifov: Ve 1977'de Miller kişisel vericilere dikkat çekti.
+[00:31:55] Shamsaddin Sharifov: 1984'de ise Myers ve Majluf bilgisi asimetrisini hikayeye kattı.
+[00:32:04] Shamsaddin Sharifov: Dikkat ederseniz her yeni çalışma öncəkine aynı itirazı yapıyor.
+[00:32:11] Shamsaddin Sharifov: Güzel ama gerçeq hayat o kadar da ideal değil.
+[00:32:16] Shamsaddin Sharifov: 5. slide'da biz önermeyi konuşacağız.
+[00:32:20] Shamsaddin Sharifov: Birinci önermeyi konuşacağız.
+[00:32:22] Shamsaddin Sharifov: Ve şimdi bir düşünce deneyi yapalım.
+[00:32:25] Shamsaddin Sharifov: Ve ideal bir dünya kuralım.
+[00:32:28] Shamsaddin Sharifov: Bu dünyada piyasa mükemmel.
+[00:32:31] Shamsaddin Sharifov: Verici ve işlem maliyeti yok.
+[00:32:33] Shamsaddin Sharifov: İflas maliyeti yok.
+[00:32:35] Shamsaddin Sharifov: Herkes ayrı bilgiyi sahip.
+[00:32:37] Shamsaddin Sharifov: Ve herkes aynı faizde borçlanabiliyor.
+[00:32:40] Shamsaddin Sharifov: Bu dünyada Modigliani ve Miller'in birinci önermesi çok sade.
+[00:32:47] Shamsaddin Sharifov: VL eşittir VU'ya.
+[00:32:50] Shamsaddin Sharifov: Yani borçlu firmanın değeri, borçsuz benzerinin değeriyle aynı.
+[00:32:55] Shamsaddin Sharifov: Çünkü değeri varlıkların ürettiği naçit akışı belirtiyor.
+[00:33:01] Shamsaddin Sharifov: Pizza ne kadar büyüşse, değer o kadar, kaç dilimle bölündüğünü önemsiz.
+[00:33:06] Shamsaddin Sharifov: Yani pizza büyüç olduğu kadar da, değeri o kadar büyüç oluyor.
+[00:33:13] Shamsaddin Sharifov: Buraya önemli bir not düşeyim.
+[00:33:16] Shamsaddin Sharifov: Miller sonraları şunu vurgulamış.
+[00:33:20] Shamsaddin Sharifov: Amaç, celsiz dünyaya birer bir anlatmak değil.
+[00:33:25] Shamsaddin Sharifov: Hangi piyasa kusurlarına celsizdən önemli olduğunu görmektir.
+[00:33:31] Shamsaddin Sharifov: Bu yüzden varsayımları bilerek ideal tutduk.
+[00:33:34] Shamsaddin Sharifov: Peki bunu nasıl ispatlıyorlar?
+[00:33:38] Shamsaddin Sharifov: Ve bunu ben 6. slide'ımda anlatacağım.
+[00:33:41] Shamsaddin Sharifov: Ve burada gördüğünüz gibi değer farkları varsa yatırımcı kendi kaldıracağını kurar.
+[00:33:49] Shamsaddin Sharifov: Rakamlar tamamen bizim kurgumuz.
+[00:33:52] Shamsaddin Sharifov: Ama mantık yer seç.
+[00:33:54] Shamsaddin Sharifov: İki firma var.
+[00:33:56] Shamsaddin Sharifov: U ve L.
+[00:33:57] Shamsaddin Sharifov: İkisi de aynı işi yapıyor.
+[00:33:59] Shamsaddin Sharifov: Ve yılda bin birim kazanıyor.
+[00:34:01] Shamsaddin Sharifov: Yu'nun hiç borcu yok.
+[00:34:04] Shamsaddin Sharifov: Ve değeri 10.000.
+[00:34:06] Shamsaddin Sharifov: Elin ise 4.000 birim borcu var.
+[00:34:10] Shamsaddin Sharifov: Faizi %5.
+[00:34:11] Shamsaddin Sharifov: Öz sermayesi 7.000.
+[00:34:13] Shamsaddin Sharifov: Yani El'in toplam değeri 11.000.
+[00:34:16] Shamsaddin Sharifov: Bir dakika.
+[00:34:18] Shamsaddin Sharifov: Aynı işi yapan iki firmadan birinin bin birimi daha pahalı.
+[00:34:23] Shamsaddin Sharifov: Burada Ayşe giriyor sahneye.
+[00:34:27] Shamsaddin Sharifov: Ayşe kurgusal bir yatırımcı ve elin %1'ine sahip.
+[00:34:32] Shamsaddin Sharifov: Bunun değeri 70 birim.
+[00:34:34] Shamsaddin Sharifov: Ayşe 3 hamle yapıyor.
+[00:34:36] Shamsaddin Sharifov: 1.
+[00:34:37] Shamsaddin Sharifov: El hissesini satıyor.
+[00:34:40] Shamsaddin Sharifov: Cebine 70 giriyor.
+[00:34:42] Shamsaddin Sharifov: 2.
+[00:34:42] Shamsaddin Sharifov: Elin borcunu %1'i kadar yani 40 birim kendi adına borçlanıyor.
+[00:34:47] Shamsaddin Sharifov: 3.
+[00:34:48] Shamsaddin Sharifov: Elindeki 110 ile U'nun %1'ini yani 100 birimlik hisseye alıyor.
+[00:34:55] Shamsaddin Sharifov: Cebinde ne kalıyor?
+[00:34:56] Shamsaddin Sharifov: 11'in kalıyor.
+[00:34:58] Shamsaddin Sharifov: Peki cehtirisi deyişdi mi?
+[00:35:00] Shamsaddin Sharifov: Hayır.
+[00:35:01] Shamsaddin Sharifov: U hissesinden 10 alıyor.
+[00:35:03] Shamsaddin Sharifov: Bunun ikisi borç faizi.
+[00:35:05] Shamsaddin Sharifov: Ceriye 8 kalıyor.
+[00:35:07] Shamsaddin Sharifov: Elindeki payda zaten 8 cehtiriyordu.
+[00:35:10] Shamsaddin Sharifov: Aynı cehtiri üstüne 11'in risksiz para.
+[00:35:13] Shamsaddin Sharifov: Piyasada böyle.
+[00:35:15] Shamsaddin Sharifov: Piyasada böyle zaten.
+[00:35:17] Shamsaddin Sharifov: Bedava para uzun süre durmaz.
+[00:35:19] Shamsaddin Sharifov: Herkes Ayşe gibi yapınca elin fiyatı düşer.
+[00:35:22] Shamsaddin Sharifov: U'nunki yükselir ve ikisi eşlenir.
+[00:35:27] Shamsaddin Sharifov: Bu mekanizmaya biz arbitraj diyoruz.
+[00:35:31] Shamsaddin Sharifov: Ayşe'nin kendi başına borçlanması, firmanın borçlanmasına yerini tutuyor.
+[00:35:37] Shamsaddin Sharifov: Buna ev yapımı kaldıraş deniyor.
+[00:35:41] Shamsaddin Sharifov: Modigliani ve Miller'in asıl hamlesi sonucu bir varsayma değil.
+[00:35:46] Shamsaddin Sharifov: Bu mekanizmaya dayandırmalarıdır.
+[00:35:51] Shamsaddin Sharifov: Ve önerme, ikinci önerme.
+[00:35:54] Shamsaddin Sharifov: Öz sermaye maliyeti borçla artar.
+[00:35:56] Shamsaddin Sharifov: Şimdi akla şu soru geliyor.
+[00:36:00] Shamsaddin Sharifov: Borç ucuz.
+[00:36:02] Shamsaddin Sharifov: O zaman neden borcu artırıp ortakların maliyetini düşürmüyoruz?
+[00:36:06] Shamsaddin Sharifov: Devap ikinci önermede.
+[00:36:08] Shamsaddin Sharifov: Borç arttıkça ortakların taşıdığı risk de artıyor.
+[00:36:12] Shamsaddin Sharifov: Bu yüzden ortaklar daha yüksek getirir istiyor.
+[00:36:16] Shamsaddin Sharifov: Formülü esberlenmemize gereği yok.
+[00:36:19] Shamsaddin Sharifov: Fikir şu.
+[00:36:20] Shamsaddin Sharifov: Öz sermaye maliyeti borç oranıyla doğusal olarak yükseliyor.
+[00:36:26] Shamsaddin Sharifov: Grafikteki örneşte borçsuz maliyet %10.
+[00:36:28] Shamsaddin Sharifov: Borçlu maliyeti %5.
+[00:36:30] Shamsaddin Sharifov: Borç öz sermayesi oranı 0 için öz sermaye maliyeti %10.
+[00:36:37] Shamsaddin Sharifov: Oran 1'e çıkınca %15.
+[00:36:39] Shamsaddin Sharifov: İçiye çıkınca %20 oluyor.
+[00:36:42] Shamsaddin Sharifov: Şimdi koyu çizici çizgiye bakın.
+[00:36:44] Shamsaddin Sharifov: Şurada.
+[00:36:46] Shamsaddin Sharifov: Ağırlıklı ortalama sermaye maliyeti %10'da düz duruyor.
+[00:36:51] Shamsaddin Sharifov: Yani ucuz borcun kazancı ortakların artan risk beşlentisiyle tam olarak siliniyor.
+[00:36:57] Shamsaddin Sharifov: Kısacası bedava öğle yemeği yoktur.
+[00:37:00] Shamsaddin Sharifov: Şimdi Beşir üçüncü önermeyle devam edebilir misin?
+[00:37:03] Shamsaddin Sharifov: Slide 8'den itibaren.
+[00:37:07] Hoca: sesinde gelmiyor Beşir
+[00:37:11] Shamsaddin Sharifov: Beşir.
+[00:37:26] Hoca: gelmiyor
+[00:37:27] Shamsaddin Sharifov: Mikrofonun kapalısa
+[00:37:30] Hoca: şimdi tamam
+[00:37:31] Shamsaddin Sharifov: Gelmiyor sesin.
+[00:37:34] Rovshan Shirinli: Təzdən gitsin, onda düzələ bilər, orada mikrofon işarəsini açıq qoysun. Çıxsın, təzdən gitsin, yuxarıda mikrofon işarəsini açıq qoysun.
+[00:37:55] Shamsaddin Sharifov: Eğer teknik sorun olursa ben devam edebilirim.
+[00:37:57] Shamsaddin Sharifov: Sorun yok benim için.
+[00:38:05] Shamsaddin Sharifov: Gelmiyor sesin.
+[00:38:07] Shamsaddin Sharifov: Duymuyoruz.
+[00:38:16] Shamsaddin Sharifov: Demin duyuyorum sesini.
+[00:38:17] Rovshan Shirinli: Sistemə giriş eləyəndə mikrofon işarəsini açıq elə yuxarıdan.
+[00:38:18] Shamsaddin Sharifov: Şimdi gelmiyor sesin.
+[00:38:25] Shamsaddin Sharifov: Yok gelmiyor. duymuyoruz seni.
+[00:38:32] Shamsaddin Sharifov: Chrome'da yukarıda var işare.
+[00:38:43] Shamsaddin Sharifov: Eğer teknik sorun olursa izlediğinizde ben devam edebilirim.
+[00:38:51] Hoca: Şemsettin sen devam et oğlum.
+[00:38:59] Shamsaddin Sharifov: Tamam. tamam hocam.
+[00:39:01] Hoca: Bir dakika, [anlaşılmıyor] şey yapıyor.
+[00:39:02] Shamsaddin Sharifov: Ekranı şimdi paylaşıyorum ben.
+[00:39:05] Shamsaddin Sharifov: He. beşleyelim mi? beş.
+[00:39:08] Shamsaddin Sharifov: Tamam.
+[00:39:09] Shamsaddin Sharifov: Şimdi konuş.
+[00:39:31] Bashir Hatamov: Şimdi hadi slide'ı paylaşabilir misin? Burada telefondan koşuldum.
+[00:39:31] Hoca: Geliyor, geliyor.
+[00:39:36] Shamsaddin Sharifov: Tamam.
+[00:39:41] Bashir Hatamov: Evet. Vergi kalkanı olan değeri geç.
+[00:39:43] Shamsaddin Sharifov: Paylaşabilirim. bir dakika.
+[00:39:47] Shamsaddin Sharifov: Sekizinci slide üzerinden sen devam edeceksin.
+[00:39:52] Shamsaddin Sharifov: Gözüyor mu hocam?
+[00:39:59] Bashir Hatamov: Evet, evet. Vergi kalkanı, borç.
+[00:40:00] Shamsaddin Sharifov: Buradayım zaten.
+[00:40:03] Shamsaddin Sharifov: Tamam.
+[00:40:04] Bashir Hatamov: Evet, 1963'te Modigliani ve Miller kendi modellerini düzeltti.
+[00:40:11] Bashir Hatamov: Burada düzeltti derken makalenin başında bile düzeltme sözcüğü var. Neden?
+[00:40:17] Bashir Hatamov: Çünkü devlet bir ortak gibi davranıyor ve kardan vergi alıyor ama bir fark var.
+[00:40:23] Bashir Hatamov: Faiz gideri vergiden düşüyor. Temettü düşmüyor.
+[00:40:27] Bashir Hatamov: Borç kullanan firma devlete küçük bir indirim anlaşması yapmış oluyor.
+[00:40:32] Bashir Hatamov: Biz buna vergi kalkanı diyoruz.
+[00:40:39] Bashir Hatamov: Burada formül basit.
+[00:40:41] Bashir Hatamov: Slide'dan gördüğünüz gibi VL eşittir.
+[00:40:45] Bashir Hatamov: VU artı TC çarpı D.
+[00:40:48] Bashir Hatamov: Vergi oranı yüzde yirmi beş ise kalıcı her yüz yıllarık borç yirmi beş liralık ek değer demek.
+[00:40:56] Bashir Hatamov: Grafikte pembe alan gördüğünüz gibi aşağıda bu ek değer.
+[00:41:01] Bashir Hatamov: Borç arttıkça alan büyüyor.
+[00:41:04] Bashir Hatamov: Yani borç arttıkça alan büyüyor.
+[00:41:08] Bashir Hatamov: Yani yukarı doğru kaymaya devam ediyor.
+[00:41:16] Bashir Hatamov: Bu doğruysa en iyi yapı neredeyse yüzde yüz borç olmalı.
+[00:41:19] Bashir Hatamov: Bu sizce doğru mu?
+[00:41:21] Bashir Hatamov: Makbul mu?
+[00:41:22] Bashir Hatamov: Elbette ki hayır.
+[00:41:23] Bashir Hatamov: Şimdi dokuzuncu slide'a çevirebilir misiniz?
+[00:41:29] Bashir Hatamov: Vergi kalkanının burada sınırlarından bahsedeceğiz.
+[00:41:31] Shamsaddin Sharifov: Beşir sesini gelmiyor.
+[00:41:33] Bashir Hatamov: Peki yüzde yüz borç fikri ne?
+[00:41:42] Bashir Hatamov: Burada üç itiraz geldi. Birincisi Miller 1977. Yatırımcıda faiz gerilerinden vergi ödüyor. Şirket düzeyinde kazancın bir kısmı yatırımcı düzeyinde siliniyor.
+[00:41:48] Shamsaddin Sharifov: Beşir.
+[00:41:51] Shamsaddin Sharifov: Sesini duymuyorduk.
+[00:42:07] Bashir Hatamov: İkincisinde de DeAngelo ve Masulis 1980. Amortisman gibi borç dışı giderler vergiyi zaten düşürüyor. Yani borcun ek faydasını azaltıyor.
+[00:42:17] Bashir Hatamov: Üçüncüsü ise Graham 2000. yılda ABD firmalarında borcun vergi faydasının firma değerine yaklaşık %9.7'si olduğunu tahmin ediliyor.
+[00:42:27] Bashir Hatamov: Kişiler vergileri eğer burada biz kişiler vergileri hesaba katarsak bu oran %4.3'e kadar düşüyor.
+[00:42:38] Bashir Hatamov: Demek ki burada fayda gerçek. Ama buranı abartmamak lazım.
+[00:42:42] Bashir Hatamov: Türkiye için ise kısa bir not verelim. Genel kurumlar vergi oranı genelde %25.
+[00:42:49] Bashir Hatamov: Ancak yabancı kaynaklar öz sermaye aşıyorsa aşan kısma düşen finansman gideri %10'u ve bu değerde yazılmıyor.
+[00:43:00] Bashir Hatamov: Kural kurumlar vergisinin kamusunun 11.1. maddesinde kısacası Türkiye'de vergi kalkana ne kadar borçlandığımıza göre değişiyor.
+[00:43:11] Bashir Hatamov: Şimdi ise ödünüşüm teorisinden konuşmak istiyorum.
+[00:43:18] Bashir Hatamov: Çok borçlandan bir bir fayda düşünün.
+[00:43:22] Bashir Hatamov: Ödemeler zorlaşınca müşteriler endişeleniyor.
+[00:43:25] Bashir Hatamov: Tedarikçiler vadiyeti kısıyor.
+[00:43:26] Bashir Hatamov: İyi çalışanlar başka yerlere bakıyor.
+[00:43:30] Bashir Hatamov: Üstüne yöneticilere borç verenler arasında çıkar çatışmaları yani temsil maliyetleri de var.
+[00:43:37] Bashir Hatamov: Grafikte bunu görebilirsiniz sağ üstteki grafikte.
+[00:43:42] Bashir Hatamov: Gri kesikli çizgi borçsuz firmanın değeri turkaz noktalı çizgi vergi kalkanı ekleyince olacak değer.
+[00:43:50] Bashir Hatamov: Bu gördüğünüz gibi durmadan yükseliyor.
+[00:43:53] Bashir Hatamov: Pembe eğri ise gerçek ayar.
+[00:43:55] Bashir Hatamov: Sıkıntı maliyetini düşünce değer önce artıyor sonra da gördüğünüz gibi aşağı doğru iniyor ve düşüyor.
+[00:44:03] Bashir Hatamov: B'deki nokta ise D, yıldız yani en uygun borç düzeyi.
+[00:44:09] Bashir Hatamov: Orada ek bir liralık borcun vergi faydası, sıkıntı maliyeti tam olarak eşit.
+[00:44:14] Bashir Hatamov: Bu noktadan sonra gördüğümüz gibi ek borç değeri azalıyor.
+[00:44:18] Bashir Hatamov: Bu grafik şematik.
+[00:44:19] Bashir Hatamov: Gerçek veri göstermiyor.
+[00:44:22] Bashir Hatamov: Bunu önceden bilmemiz önemli.
+[00:44:24] Bashir Hatamov: On birinci slide'da ise, burada ise verilerden konuşuyor.
+[00:44:33] Bashir Hatamov: Peki bu veriler ne diyor?
+[00:44:35] Bashir Hatamov: Ekranda gördüğünüz gibi üç tane rakam var.
+[00:44:39] Bashir Hatamov: Birincisi dokuz nokta yedi, on ve yetmiş sekiz.
+[00:44:42] Bashir Hatamov: Burada dokuz nokta yedi onu gösteriyor ki vergi faydası küçük değil ama çok da büyük değil.
+[00:44:50] Bashir Hatamov: İkincisi Andrade ve Kaplan sıkıntıya düşen firmalarda sıkıntı maliyetini tercih ettikleri tahminde yaklaşık yüzde on buluyorlar.
+[00:44:58] Bashir Hatamov: En muhafazakar tahminleri bile yüzde yirmisi göstmüyor.
+[00:45:00] Bashir Hatamov: Yani bu ne demek?
+[00:45:02] Bashir Hatamov: Sıkıntı maliyeti ihmal edilecek kadar küçük değil demek.
+[00:45:07] Bashir Hatamov: Üçüncüsü ise bir laboratuvar deneyi.
+[00:45:13] Bashir Hatamov: Yetmiş sekiz öğrenci bir piyasada farklı kaldıraç düzeyindeki formaları hissedip alıp satıyor.
+[00:45:19] Bashir Hatamov: Değerlemeler teoremle genel olarak uyumlu çıkıyor.
+[00:45:22] Bashir Hatamov: Bu çalışma Levati ve arkadaşlarına ait.
+[00:45:25] Bashir Hatamov: Alttaki iki kutu teorilerinin yarışını gösteriyor.
+[00:45:28] Bashir Hatamov: Frank ve Goyal'a göre maddi varlığı ve büyüklüğü fazla olan firmalar daha çok borçlanıyor.
+[00:45:33] Bashir Hatamov: Bu ödüşümle uyumlu.
+[00:45:35] Bashir Hatamov: Karlılık ise borcu azaltıyor.
+[00:45:36] Bashir Hatamov: Bu da Myers ve Majluf'un finansman sıralamasına uyumlu.
+[00:45:40] Bashir Hatamov: Önce iç kaynak, sonra borç, en son yeni bir hissi.
+[00:45:46] Bashir Hatamov: Yani iki teorilerde kısman haklı.
+[00:45:50] Bashir Hatamov: Şimdi biz burada Türkiye'den konuşacağız.
+[00:45:56] Bashir Hatamov: Işık ve Ersoy, 2019. arasında Borsa İstanbul'daki 143 imalat firmasında incelemiş.
+[00:46:05] Bashir Hatamov: Ortalama toplam borç oranı yaklaşık yüzde 50.6.
+[00:46:11] Bashir Hatamov: Halka grafiğinde pembe kısım vadeli borç yüzde 35.7.
+[00:46:17] Bashir Hatamov: Turkuaz kısım ise vadeli borç yüzde 14.9.
+[00:46:20] Bashir Hatamov: Geriye kalan yaklaşık yüzde 49.4 ise öz sermaye.
+[00:46:24] Bashir Hatamov: Dikkat, burada anlamamız gereken dikkat çekici nokta ise şu.
+[00:46:30] Bashir Hatamov: Borcun büyük bölümü kısa vadeli.
+[00:46:33] Bashir Hatamov: Diğer çalışmalarla benzer bir isim çiziyor.
+[00:46:35] Bashir Hatamov: Akman ve arkadaşları 2003-2011 döneminde 79 firmayı incelemiş.
+[00:46:41] Bashir Hatamov: Karlılık, borçla ters ilişki, vergi etkisi anlamsız.
+[00:46:45] Bashir Hatamov: Akarçay, bu ise 2015 ve 2023 döneminde 137 firma sonuçlarına finansman sıralamasında daha çok desteklediğini bulmuş.
+[00:46:57] Bashir Hatamov: Sonra ise Özkan ve arkadaşları yeni bir araştırma yapmışlar ve 119 firmada kaldırıcı yaklaşık yüzde 45 bulmuş ve firmaların yüzde 17 ile 20 muhafazakarlığının borçlu olduğunu göstermiş.
+[00:47:18] Bashir Hatamov: Slide 13'te ise biz vaka analizini söyleyeceğiz.
+[00:47:27] Bashir Hatamov: Şimdi ise burada biz tüm parçaları birleştirelim.
+[00:47:33] Bashir Hatamov: Bir uyarı ile başlayalım.
+[00:47:36] Bashir Hatamov: Gerçek bir firmanın bilançosunda kullanmadık.
+[00:47:38] Bashir Hatamov: Ortalama bir imalat firmasına yakın kurgusal bir firma kurduk.
+[00:47:42] Bashir Hatamov: Rakamlar bizim.
+[00:47:43] Bashir Hatamov: Firmamız borçsuz haliyle yaklaşık 1 milyon TL değerinde ve faiz vergi öncesiyle 240 milyon TL kar ettiğini görüyoruz.
+[00:47:53] Bashir Hatamov: Borçsuz sermaye maliyeti ise yüzde 18.
+[00:47:56] Bashir Hatamov: Şimdi 500 milyon TL biz burada borç alıyoruz.
+[00:48:01] Bashir Hatamov: Faiz ise burada yüzde 15.
+[00:48:05] Bashir Hatamov: Yani yıllık faiz 75 milyon TL.
+[00:48:08] Bashir Hatamov: Bu gördüğünüz gibi çok büyük bir rakam.
+[00:48:11] Bashir Hatamov: Faiz gideri karı düşürünce ödenen vergi 60 milyondan 42.25 milyon TL'ye iniyor.
+[00:48:19] Bashir Hatamov: Aradaki 18.75 milyon TL yıllık vergi kalkanı.
+[00:48:25] Bashir Hatamov: Borç kalıcı olduğu için kalkanı bugünden değeri yüzde çarpı 500.
+[00:48:28] Bashir Hatamov: Yani gördüğünüz gibi bu yüz yirmi beş milyon TL.
+[00:48:34] Bashir Hatamov: Firma değeri ise gördüğünüz gibi binden 1125'e çıkıyor.
+[00:48:40] Bashir Hatamov: Sermaye maliyetlerine bakalım.
+[00:48:44] Bashir Hatamov: Öz sermaye maliyeti 18'den 19.8'e çıkıyor.
+[00:48:48] Bashir Hatamov: Ama ağırlıklı ortalama maliyeti yüzde 18'den 16'e iniyor.
+[00:48:52] Bashir Hatamov: Ortaklar biraz daha fazla kazanmanın peşinde.
+[00:48:57] Bashir Hatamov: Yine de firmanın toplam maliyeti düşüyor.
+[00:49:00] Bashir Hatamov: Ama burada eğer biz dürüst olursak.
+[00:49:06] Bashir Hatamov: Yüz yirmi beş milyon TL bürüt bir kazanç.
+[00:49:10] Bashir Hatamov: Yani iyi bir kazanç.
+[00:49:10] Bashir Hatamov: Finansal sıkıntı maliyetlerini düşünce bu rakam küçülür.
+[00:49:14] Bashir Hatamov: Gerçekte faiz onları borsa birlikte yükselebilir ve borcun tamamı faizli olmayabilir.
+[00:49:18] Bashir Hatamov: Yani vaka bir yon gösteriyor ama burada biz kesin bir tahmin veremiyoruz.
+[00:49:26] Bashir Hatamov: Yani eğer burada bütün bu şeylerden bir sonuç alırsak vergisiz ideal piyasada finansman biçim değeri değişmez.
+[00:49:36] Bashir Hatamov: Öz sermaye maliyeti artır.
+[00:49:38] Bashir Hatamov: Ağırlıklı ortalama maliyeti sabit kalır.
+[00:49:41] Bashir Hatamov: Vergi eklenince de borç değer katar.
+[00:49:43] Bashir Hatamov: Kurgusal vakamızda bu kazanç dediğim gibi yüz yirmi beş milyon TL.
+[00:49:48] Bashir Hatamov: Üç finansal sıkıntı ve temsil maliyetleri bu kazanca sınırlar ve en uygun borç düzeyi ortaya çıkarır.
+[00:49:56] Bashir Hatamov: Dört, borsa İstanbul'a kanıt karma, karlılık borcu azaltıyor.
+[00:50:04] Bashir Hatamov: Az önce konuştuğumuz kimi büyüklük artırıyor.
+[00:50:06] Bashir Hatamov: Vergi etkisi çoğu çalışmada zayıf olduğu ön plana çıkıyor.
+[00:50:11] Bashir Hatamov: Burada yöneticiler için biz şu mesajı verebiliriz.
+[00:50:16] Bashir Hatamov: Borç kararı verirken vergi avantajına sıkıntını, riskini ve bilgi asimetrini birlikte tartmak lazım.
+[00:50:23] Bashir Hatamov: Başta PİZ'e sormuştum.
+[00:50:26] Bashir Hatamov: Yani burada Şemsettin prezent yapmadan önce size bir soru sormuştu.
+[00:50:35] Bashir Hatamov: Vergisiz dünyada pizza aynı kalıyor mu?
+[00:50:37] Bashir Hatamov: Vergi gelince borç devletin dilimini küçültüyor.
+[00:50:40] Bashir Hatamov: Ama burada biz söyleyebiliriz ki fazla borç pizzayı fırından yakma riskine de getiriyor.
+[00:50:47] Bashir Hatamov: Yani ortada pizza kalmıyor.
+[00:51:01] Shamsaddin Sharifov: dinlediğiniz için çok teşekkür ederiz.
+[00:51:03] Hoca: Şimdi diğer iki arkadaşınız tanımıyor musunuz?
+[00:51:04] Shamsaddin Sharifov: Sorularınızı sorulmuşsunuz.
+[00:51:09] Hoca: Yok mu onlar? Cavit'le Farid Musayev. Herhalde onlar yok. Tamam. Tamam. İkiniz olsun. Tamam. Sıkıntı yok. Tamam. Çok teşekkür ederim. Ellerinize sağlık. Ağzınıza sağlık. Güzel olmuş.
+[00:51:11] Shamsaddin Sharifov: Biz kimisi çalıştık bunun üzerinde?
+[00:51:13] Bashir Hatamov: Sağ olun hocam, siz sağ olun.
+[00:51:22] Shamsaddin Sharifov: Biz kimisi çalıştık? Evet.
+[00:51:23] Shamsaddin Sharifov: Beşir de ben.
+[00:51:27] Shamsaddin Sharifov: Çok teşekkür ederim.
+[00:51:30] Shamsaddin Sharifov: Biz teşekkür ederiz hocam.
+[00:51:32] Hoca: Sorusu olan var mı? Arkadaşlarımıza tekrar bir sorayım ben.
+[00:51:38] Hoca: Eğer vaktimiz olursa dönem sonunda ben bunu çok basit bir örnekle size anlatmak isterim. Bu kaldıracak. Oldu mu?
+[00:51:50] Shamsaddin Sharifov: Güzel olur hocam.
+[00:51:51] Hoca: Çok basit. Sinden daha çok basit. Böyle akılda kalacak şekilde. Şimdi hangi dönemlerde kaldıraçtan faydalanılır?
+[00:51:52] Shamsaddin Sharifov: Memnuniyetle dinleriz.
+[00:52:00] Shamsaddin Sharifov: Güzel olur hocam
+[00:52:01] Hoca: Ekonomik dönemlerde hangi dönemlerden faydalanılmaz? Onları anlatayım ben size. Oldu mu?
+[00:52:10] Hoca: Unutturmayın.
+[00:52:10] Shamsaddin Sharifov: Sizden dinlemek tamamdır
+[00:52:12] Hoca: Dönem sonunda anlattım. Tamam mı?
+[00:52:13] Shamsaddin Sharifov: Çok teşekkür ederiz
+[00:52:14] Shamsaddin Sharifov: Dinlediğiniz için çok teşekkür ederiz hocam
+[00:52:15] Hoca: Tamam o zaman.
+[00:52:17] Hoca: Hepinize iyi akşamlar. Görüşmek dileğiyle gelecek hafta.
+[00:52:18] Shamsaddin Sharifov: İyi akşamlar
+[00:52:20] Hoca: Tamam. Hadi görüşürüz. Sağ olun.
+[00:52:20] Shamsaddin Sharifov: İnşallah teşekkür ederiz görüşürüz sağ olun

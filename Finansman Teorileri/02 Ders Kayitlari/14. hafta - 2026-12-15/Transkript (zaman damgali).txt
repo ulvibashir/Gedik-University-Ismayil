@@ -1,0 +1,249 @@
+[00:37:50] Hoca: İyi akşamlar.
+[00:38:14] Hoca: Merhaba, ne haber?
+[00:38:14] Emil Mammadli: Merhabalar hocam.
+[00:38:19] Emil Mammadli: İyi, sizden ne haber?
+[00:38:22] Hoca: Seninle Muhammed şey yapacak.
+[00:38:25] Emil Mammadli: Ben, Muhammed, bir de Samir.
+[00:38:28] Emil Mammadli: Samir de katılmalı şu an.
+[00:38:29] Hoca: Samir yok da ondan göremedim.
+[00:38:33] Emil Mammadli: Evet.
+[00:38:35] Hoca: Üçünüzde var mısınız yani?
+[00:38:37] Hoca: Bazen olmuyor yani çıkmıyor, tanımıyorsunuz.
+[00:38:40] Emil Mammadli: Yo, yo, geliyor, geliyor.
+[00:38:41] Hoca: Buluşamıyorsunuz.
+[00:38:44] Hoca: Kim başlayacak önce?
+[00:38:44] Emil Mammadli: Sıralamaya göre, Muhammed arkadaşımız başlamalı.
+[00:38:56] Hoca: Muhammed de yok.
+[00:38:56] Emil Mammadli: Bir dakika.
+[00:38:58] Hoca: Var da.
+[00:38:58] Mahammad Hasanli: Evet, bir saniye.
+[00:39:00] Hoca: Muhammed yüzünü göster.
+[00:39:05] Hoca: Benim bildiğim ekran açılınca bir görüntü açılır önce.
+[00:39:10] Emil Mammadli: Tamam, hocam pdf mi olması gerekiyor?
+[00:39:13] Hoca: Senden şeyi paylaştım.
+[00:39:17] Hoca: Hadi şeyinizi pdf'e çevirdiniz mi?
+[00:39:27] Hoca: pdf olması gerekiyor.
+[00:39:31] Emil Mammadli: Hemen 2 dakika hocam
+[00:39:31] Hoca: pdf'e çevir.
+[00:39:35] Emil Mammadli: 2 dakika bana müsaade edin lütfen
+[00:39:44] Hoca: Samir de geldi.
+[00:39:50] Samir Alizada: Şu an bu arada internette ilgili bir sorun vardı da o yüzden geç kaldım.
+[00:39:53] Hoca: Tamam Samir.
+[00:39:56] Hoca: Seninle de paylaşayım.
+[00:39:59] Hoca: Seninle de paylaştım.
+[00:39:59] Samir Alizada: Tamam. Teşekkürler.
+[00:40:00] Hoca: Hadi.
+[00:40:01] Hoca: Yani paylaşımı açtım hepinize.
+[00:40:03] Hoca: Üçünüzde de.
+[00:40:05] Hoca: Tamam.
+[00:40:30] Hoca: Başlayabilirsiniz. tamam.
+[00:40:38] Hoca: Başlayabilirsiniz.
+[00:40:52] Hoca: Geliyor.
+[00:40:58] Mahammad Hasanli: Bugün finansman teorileri dersinden finansiyet türünün en çok tartışılan ve temel taşlarında biri olan etkin piyasalar hipotezini konuşacağız.
+[00:41:12] Mahammad Hasanli: Sonunda konuyu üç ana ekseninde inceleyeceğiz.
+[00:41:17] Mahammad Hasanli: Öncelikle Eugene Fama'nın etkinlik formlarını, ardından Grossman ve Stiglitz'in maliyet paradoksunu ve son olarak Robert Shiller'ın aşırı oynaklık eleştirisini tartışacağız.
+[00:41:38] Mahammad Hasanli: Bütün teorik seçeneği ise Borsa İstanbul'dan seçtiğimiz güncel vaka analiziyle somutlaştıracağız.
+[00:41:53] Mahammad Hasanli: Sözü fazla uzatmadan hipotezin temel mantığı sunumuyla başlayalım.
+[00:42:00] Mahammad Hasanli: Peki etkin piyasa tam olarak nedir?
+[00:42:03] Mahammad Hasanli: Fama'nın 1970 çalışmasıyla sistemli hale getirdiği bu hipoteze göre etkin piyasa,
+[00:42:11] Mahammad Hasanli: fiyatların eldeki mevcut bilgiyi tam ve anında yansıttığı piyasadır.
+[00:42:20] Mahammad Hasanli: Buradaki kritik nokta şudur, piyasaya yeni bir bilgi sürüldüğünde hisse fiyatları bu bilgiye çok hızlı tepki verir.
+[00:42:28] Mahammad Hasanli: Yeni bilgi doğası, doğası geleneği önceden tahmin edilebilmeyen bir şey olduğu için
+[00:42:36] Mahammad Hasanli: yarınki fiyat değişiminin yönünü bugünden bilmek de imkansız hale geliyor.
+[00:42:43] Mahammad Hasanli: Bu yüzden etkin bir piyasada fiyat hareketleri random walk dediğimiz gibi sergiler.
+[00:42:52] Mahammad Hasanli: Fama piyasasının etkin olması için 3 yeterli koşul sayar.
+[00:42:58] Mahammad Hasanli: İşlem maliyetlerinin olmaması, bilginin herkese ücretsiz olması ve yatırımcıların bilginin fiyata etkisi konusunda hemfikir olması.
+[00:43:13] Mahammad Hasanli: Gerçek hayatta şu koşullar tam sağlanmasa da,
+[00:43:16] Mahammad Hasanli: tam sağlanamasa da,
+[00:43:19] Mahammad Hasanli: bilgiye erişen yeterli sayıda yatırımcı varsa piyasa yine de etkin çalışabilir.
+[00:43:27] Mahammad Hasanli: Ancak etkinliği test ederken karşımıza önemli bir metodolojik engel çıkar.
+[00:43:32] Mahammad Hasanli: Ortak hipotez sorunu,
+[00:43:36] Mahammad Hasanli: etkinlik testlerini bize getirenlerin sabit olduğunu değil,
+[00:43:42] Mahammad Hasanli: riske göre makul olduğunu söyler.
+[00:43:45] Mahammad Hasanli: Bir getirinin normal üzerinde olup olmadığını ölçmek için önce CAPM gibi,
+[00:43:55] Mahammad Hasanli: capital asset pricing model gibi bir beklenen getiri modelimize ihtiyacımız vardır.
+[00:44:03] Mahammad Hasanli: Dolayısıyla biz piyasayı test ederken aslında iki şeyi aynı anda sınarız.
+[00:44:10] Mahammad Hasanli: piyasa gerçekten etkin mi yoksa bizim kullandığımız değerleme modeli doğru mu?
+[00:44:20] Mahammad Hasanli: Test sonucu etkinlik aleyhine çıktığında hatanın piyasa mı yoksa modelde mi olduğunu kesin olarak ayrıt etmek oldukça zordur burada.
+[00:44:35] Mahammad Hasanli: daha sonra Fama fiyatlara yansıdığı varsayılan bilgi setinin kapsamına göre etkinliğin üç farklı formaya ayırmıştır.
+[00:44:51] Mahammad Hasanli: tabuoda gördüğünüz gibi bilgi seti genişledikçe hipotez güncellenir.
+[00:45:00] Mahammad Hasanli: Mesela birincisi zayıf formda etkinlik.
+[00:45:03] Mahammad Hasanli: Burada fiyatların geçmiş fiyat hareketlerini ve işlem hacmi verilerinin tamamen yansıdığı varsayılan.
+[00:45:16] Mahammad Hasanli: Otokorelasyon ve birim kök testleriyle sınanır bura.
+[00:45:24] Mahammad Hasanli: Eğer piyasa mesela zayıf formda etkinse geçmiş fiyatlar geçmiş fiyat grafiklerine bakarken yani teknik analiz yaparak uzun vadede sürekli üstün getiri elde etmek mümkün değildir.
+[00:45:41] Mahammad Hasanli: İkincisi yarı güçlü formda etkinlik.
+[00:45:45] Mahammad Hasanli: Bu formda fiyatlar yalnızca geçmiş verileri değil kamuya açıklanan tüm bilgileri de içerir.
+[00:45:51] Mahammad Hasanli: Finansal tablolar, temettü kararları ve Türkiye'de kap üzerinden yapılan duyurular da bu kapsamdadır.
+[00:46:03] Mahammad Hasanli: Olay çalışmaları yani event study'ler test edilir.
+[00:46:08] Mahammad Hasanli: Piyasayı bu formda etkinse bir haber çıktığı anda fiyat hızlı yeni dengeye oturup duyurudan sonra yavaş bir fiyat uyumu veya ekstra kazanç fırsatı kalmaz.
+[00:46:15] Samir Alizada:  altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K.
+[00:46:23] Mahammad Hasanli: Üçüncüsü güçlü formda etkinlik.
+[00:46:24] Samir Alizada:  altyazı M.K. altyazı M.K.
+[00:46:27] Mahammad Hasanli: Bu en iddialı düzeydir.
+[00:46:30] Mahammad Hasanli: Fiyatların kamuya açık bilgilerin yanı sıra şirket içindeki gizli yani içeriden bizim insider dediğimiz bilgiler yansıttığı savunulur burada.
+[00:46:49] Mahammad Hasanli: Bu formda şirket etkinolojilerinin dahi gizli bilgilerle piyasayı sürekli yenemeyeceği iddia edilir.
+[00:46:57] Samir Alizada:  altyazı M.K. altyazı M.K. altyazı M.K.
+[00:46:59] Mahammad Hasanli: Bundan sonra
+[00:47:00] Samir Alizada:  altyazı M.K.
+[00:47:02] Mahammad Hasanli: Peki
+[00:47:03] Mahammad Hasanli: Ampirik literatür bu üç form hakkında ne söylüyor?
+[00:47:11] Mahammad Hasanli: Mesela zayıf formda
+[00:47:12] Mahammad Hasanli: Kısa vadeli fiyat değişimlerini tahmin etmek
+[00:47:16] Mahammad Hasanli: Genellikle zordur. ancak ve
+[00:47:23] Mahammad Hasanli: Titman'ın ortaya koyduğu
+[00:47:25] Mahammad Hasanli: Momentum etkisi ve uzun vadede görülen ortalamaya dönüş
+[00:47:30] Mahammad Hasanli: Eğilimleri
+[00:47:32] Mahammad Hasanli: Zayıf formun her
+[00:47:34] Mahammad Hasanli: Her dönem kusursuz işlemediğini göstermektedir.
+[00:47:39] Mahammad Hasanli: Yarı güçlü formda
+[00:47:40] Mahammad Hasanli: Olay çalışmalarını sorunlarken
+[00:47:46] Mahammad Hasanli: Yorumlarken
+[00:47:47] Mahammad Hasanli: İnce bir ayrım vardır.
+[00:47:50] Mahammad Hasanli: Mesela haber çıktığı gün
+[00:47:52] Mahammad Hasanli: Fiyata sert bir düşüş veya sıçrama olması etkinliğe aykırı değildir.
+[00:48:04] Mahammad Hasanli: Aksine piyasanın
+[00:48:05] Mahammad Hasanli: Piyasanın bilgiye tepki verdiğini gösterir.
+[00:48:11] Mahammad Hasanli: Etkinliğe aykırı olan durum
+[00:48:13] Mahammad Hasanli: Bu tepkinin günlerce yavaş yavaş devam etmesidir.
+[00:48:19] Mahammad Hasanli: Güçlü formda ise
+[00:48:20] Mahammad Hasanli: Gerçek hayatta en az desteklenen formdur bu.
+[00:48:25] Mahammad Hasanli: Seyhun çalışmaları
+[00:48:27] Mahammad Hasanli: Şirket içindekilerin yaptıkları işlemlerle
+[00:48:30] Mahammad Hasanli: Anormal
+[00:48:31] Mahammad Hasanli: Anormal getiri sağlayabildiğini göstermiştir.
+[00:48:37] Mahammad Hasanli: Zaten bu bilgi
+[00:48:39] Mahammad Hasanli: Zaten bu bilgi asimetrisini
+[00:48:41] Mahammad Hasanli: Önlemek amacıyla türkiye'de 63-62 sayılı
+[00:48:47] Mahammad Hasanli: Sermaye piyasası kanunu
+[00:48:51] Mahammad Hasanli: İle içsel
+[00:48:52] Mahammad Hasanli: Ticaret kesin olarak yasaklanmıştır.
+[00:48:55] Mahammad Hasanli: Bundan sonra fama'nın bu çerçivesine
+[00:49:00] Mahammad Hasanli: En güçlü mantıksal eleştiri
+[00:49:02] Mahammad Hasanli: 1980 yılında
+[00:49:04] Mahammad Hasanli: Grossman ve Stiglitz tarafından
+[00:49:07] Mahammad Hasanli: Gelmiştir.
+[00:49:09] Mahammad Hasanli: Onların sorduğu soru
+[00:49:10] Mahammad Hasanli: Hem çok basit
+[00:49:12] Mahammad Hasanli: Hem de çok çarpıcıdır.
+[00:49:15] Mahammad Hasanli: Eğer fiyatlar zaten tüm bilgi anında yansıtıyorsa
+[00:49:20] Mahammad Hasanli: Bilgi toplamak için
+[00:49:21] Mahammad Hasanli: Para
+[00:49:21] Mahammad Hasanli: Zaman ve emek
+[00:49:23] Mahammad Hasanli: Harcayan bir yatırımcı
+[00:49:25] Mahammad Hasanli: Bundan nasıl kazanç sağlayan
+[00:49:27] Mahammad Hasanli: Slide slide'daki döngüye bakarsak
+[00:49:31] Mahammad Hasanli: Bu paradoksu net
+[00:49:32] Mahammad Hasanli: Görebiliriz.
+[00:49:34] Mahammad Hasanli: Mesela
+[00:49:35] Mahammad Hasanli: Piyasanın tam etkin olduğu
+[00:49:36] Mahammad Hasanli: Tam etkin olduğunu
+[00:49:38] Mahammad Hasanli: Ve fiyatların her bilgiyi içeriliğini varsayalım ikinci gerçek dünyada araştırma yapmak bilanç olarak analiz etmek
+[00:49:51] Mahammad Hasanli: Maliyetlidir. üçüncüsü eğer bilgi yatırımcı
+[00:49:57] Mahammad Hasanli: Eğer bilgili yatırımcı
+[00:49:59] Mahammad Hasanli: Bu maliyetin karşılığında
+[00:50:01] Mahammad Hasanli: Ekstra bir
+[00:50:01] Mahammad Hasanli: Getiri elde edemezse bilgi toplama teşvikini kaybeder ve kimse araştırma yapmaz. dördüncüsü dördüncüsü ise ve kimse bilgi toplamazsa fiyatlar
+[00:50:15] Mahammad Hasanli: O bilgiyi nereden öğrenip yansıtacaktır. bu işte grossman ve stinglis paradoksu işte bu çelişkiye biz grossman ve
+[00:50:27] Mahammad Hasanli: Stiglitz paradoksu diyoruz.
+[00:50:30] Mahammad Hasanli: Bu modele göre
+[00:50:31] Mahammad Hasanli: Piyasa
+[00:50:31] Mahammad Hasanli: İki tür piyasa iki tür yatırımcı arasında bir denge oturur. mesela maliyet öğrenen maliyet ödeyen bilgili yatırımcılar ve sadece fiyata bakan bilgisiz yatırımcılar
+[00:50:45] Mahammad Hasanli: Piyasadaki rastgele işlemlerin yarattığı gürültü sayesinde bilgisiz yatırımcılar fiyata bakarak her şeyi hemen çözemez. sonuç olarak denge
+[00:50:58] Mahammad Hasanli: Fiyatların bilgiyi
+[00:51:01] Mahammad Hasanli: Kısmen yansıttığı bu noktada kurulur. özetle grossman ve Stiglitz hipotezi tamamen çürütmez ama bakış açımızı değiştirir bu konuda.
+[00:51:17] Mahammad Hasanli: Tam tam etkinlik ulaşılamayan bir idealdir. ve küçük fiyat hataları varlığı analistlerin ve aktif fon yöneticilerinin emeğini
+[00:51:30] Mahammad Hasanli: Emeğini
+[00:51:31] Mahammad Hasanli: Karşılığıdır. dolayısıyla piyasa etkinliği var ya yok şeklinde siyah beyaz bir kavram değil. bu aslında bilgi maliyetine bağlı bir bağlı bir derece meselesidir.
+[00:51:46] Mahammad Hasanli: Şimdi teorik teorik tartışmanın veri temelli boyutunu yani singler şiler'in eleştirisini ve borsa istanbul'daki vakaları
+[00:51:59] Mahammad Hasanli: Anlatmak
+[00:52:00] Mahammad Hasanli: İçin
+[00:52:00] Mahammad Hasanli: Grup
+[00:52:01] Emil Mammadli: Teşekkürler.
+[00:52:01] Mahammad Hasanli: Yollaşma sözü bırakıyorum. teşekkür edelim.
+[00:52:07] Emil Mammadli: Teşekkürler.
+[00:52:09] Emil Mammadli: Şimdi hocam etkin piyasalar hipotezine yönetilen ikinci büyük eleştiriye yani Robert Shiller'ın 1981 tarihli veri temelli çalışmasının araştırmasına geçiyoruz.
+[00:52:21] Emil Mammadli: Temel finansal değerleme mantığına göre bir hisse senedinin bugünkü fiyatı, o hisseden gelecekte elde edilecek temettülerin bugünkü değerinin en iyi tahminidir.
+[00:52:32] Emil Mammadli: Yani slide'daki formülde gördüğümüz gibi bu P piyasadaki gerçek fiyat, yıldızlı P ise sonradan gerçekleşen temettülerden hesaplanan olması gereken rasyonel fiyatı ifade ediyor.
+[00:52:48] Emil Mammadli: İstatistiksel olarak bir tahminin varyansı tahmin edilen gerçek değerin varyansından büyük olamaz.
+[00:53:15] Emil Mammadli: Yani bunu hava durumuna benzetebiliriz bir nevi.
+[00:53:20] Emil Mammadli: Hava durumu tahminleri gerçekleşen hava sıcaklıklarından daha az uç değer içerir.
+[00:53:25] Emil Mammadli: Çünkü tahmin belirsizlik nedeniyle ortalamaya yakın kalır.
+[00:53:29] Emil Mammadli: Ancak Shiller ABD hisse senedi endekslerinin uzun dönemli verilerini incelediğinde gerçek borsa fiyatlarının bu sınırın kat be kat üzerinde dalgalandığını bulmuştur.
+[00:53:41] Emil Mammadli: Shiller'a göre bu aşırı oynaklık fiyatların sadece temettü haberleriyle değil, yatırımcı psikolojisi, piyasa modaları ve aşırı iyimsellik gibi davranışsal etkenlerle hareket ettiğini kanıtlıyor.
+[00:53:53] Emil Mammadli: Tabi bu iddiaya üç güçlü karşı itiraz gelmiştir.
+[00:53:57] Emil Mammadli: Birincisi istatistiksel itirazdır.
+[00:54:01] Emil Mammadli: Flavin ve Kleidon gibi yazarlar fiyat ve temettü serileri zaman içinde trend gösterdi.
+[00:54:07] Emil Mammadli: Yani durağın olmadığı için varyans sınır testlerinin küçük örneklemlerde yanlı sonuç verdiğini savunuyor.
+[00:54:15] Emil Mammadli: İkinci itiraz temettü düzleştirme itirazıdır.
+[00:54:19] Emil Mammadli: Marsh ve Merton şirket yöneticilerinin temettüleri bilerek istikrarlı tuttuğunu, bu yüzden de temettülerin şirketin gerçek karlılığından daha az oynak görüldüğünü belirtmiştir.
+[00:54:29] Emil Mammadli: Üçüncü itiraz ise değişken iskonto oranı itirazıdır.
+[00:54:33] Emil Mammadli: Fama ve French beklenen getirilerin ve risk primlerinin zamanla değiştiğini göstermiştir.
+[00:54:39] Emil Mammadli: İskonto oranı değişiyorsa temettü haberi olmasa bile fiyatların dalgalanması tamamen rasyoneldir.
+[00:54:47] Emil Mammadli: Burada bir not olarak belirtmek gerekirse Fama ve Shiller 2013 yılında Nobel ekonomi ödülünü birlikte paylaşarak her iki bakış açısında finansal katkı sağladığını tescillemişlerdir.
+[00:55:01] Emil Mammadli: Devam edecek olursak, buraya kadar anlattığımız tüm bu teorik çerçeveyi, Fama'nın formlarını, Grossman-Stiglitz paradoksunu ve Shiller'ın oynaklık tartışmasını Borsa İstanbul vakaları üzerinden test ettik ve şimdi bunu da sunacağız.
+[00:55:21] Emil Mammadli: İlk iki vakamız zayıf ve güçlü form etkinlik üzerine odaklanıyor.
+[00:55:28] Emil Mammadli: Sol tarafta Vaka 1'de Çevik'in 2018'deki Bist 100 endeksi üzerine yaptığı çalışmayı görüyoruz.
+[00:55:38] Emil Mammadli: Klasik birim kökü testleri piyasanın her zaman tek bir davranış sergilediğini varsayıyor.
+[00:55:43] Emil Mammadli: Ancak Çevik Markov Switching ADF yöntemini kullanarak piyasayı sakin ve çalkantılı rejimlere ayırmıştır.
+[00:55:52] Emil Mammadli: Ortaya çok çarpıcı bir sonuç çıkmıştır.
+[00:55:55] Emil Mammadli: Yüksek oynaklık rejiminde zayıf formda etkinlik sağlanırken düşük oynaklık rejiminde sağlanmamaktadır.
+[00:56:03] Emil Mammadli: Bunu şöyle yorumlayabiliriz.
+[00:56:05] Emil Mammadli: Belirsizliğin ve haber akışının yoğun olduğu çalkantılı dönemlerde fiyatlar yeni bilgiyi hızla ve rastgele tepki veriyor.
+[00:56:11] Emil Mammadli: Sakin dönemlerde ise yatırımcılar bilgiyi daha yavaş işlediği ve fiyatlara bir miktar tahmin edilebilirlik kattığı için bu biraz daha yavaşlıyor.
+[00:56:21] Emil Mammadli: Bist için etkin mi sorusu yerine hangi piyasa rejiminde sorusunu sormak daha mantıklı oluyor.
+[00:56:31] Emil Mammadli: Sağ tarafta Vaka 2'de ise yarı güçlü formu test eden Arsoy'un 2017 yılındaki çalışması yer alıyor.
+[00:56:39] Emil Mammadli: Yazar 2012-2015 döneminde 37 şirketin 50 hisse geri alım duyurusunu olay çalışmasıyla inceliyor.
+[00:56:47] Emil Mammadli: Sonuçlara göre duyuru gününde yaklaşık %1.5 pozitif anormal getiri oluşmuş.
+[00:56:54] Emil Mammadli: Ancak duyurudan sonraki günlerde istatistiksel olarak anlamlı bir kümülatif anormal getiri görülmemiştir.
+[00:57:02] Emil Mammadli: Yazar duyuru öncesindeki negatif getiriler nedeniyle Bist'in yarı güçlü etkin olmadığını savunsa da bizim çalışmamızda vurguladığımız kritik yorum
+[00:57:10] Emil Mammadli: duyurudan sonra ekstra getiri fırsatının kalmaması aslında tam da etkin bir piyasada beklenen durumdur.
+[00:57:16] Emil Mammadli: Çünkü fiyat yeni bilgiyi duyuru gününde hızla yansıtmıştır aslında.
+[00:57:21] Emil Mammadli: Şimdi geri kalan iki vakayı ve genel değerlendirmemizi de diğer grup arkadaşımız yapacak.
+[00:57:27] Emil Mammadli: Samir buyur söz sende.
+[00:57:30] Samir Alizada: Öncelikle merhaba. Evet, 3. vakadan ben konuya devam edeyim.
+[00:57:35] Samir Alizada: 3. vakamızda yarı güçlü form etkinliği, Borsa İstanbul'daki bedelli sermaye artırımı duyuruları üzerinden inceliyoruz.
+[00:57:43] Samir Alizada: Küdük ve Kandır'ın 2025 tarihli güncel çalışmasında 2017 ve 2022 yılları arasında 148 duyuru analiz edilmiştir.
+[00:57:54] Samir Alizada: Rakti gördüğünüz kumulatif ortalama anormal getirisi sonuçları oldukça nettir.
+[00:57:58] Samir Alizada: Piyasa bedelli sermaye artırımı haberleri olumsuz karşılamış ve hisselerde ciddi değer kayıpları yaşanmıştır.
+[00:58:05] Samir Alizada: Ancak burada şirket büyüklüğüne göre çok belirgin bir ayrışma vardır.
+[00:58:10] Samir Alizada: Yani BİS 100 içindeki şirketlerde gündelik pencere kayıp %8.7 civarında.
+[00:58:18] Samir Alizada: Fakat BİS 100 dışındaki şirketlerde aynı penceredeki kayıp %4.5 seviyelerinde kalmıştır.
+[00:58:26] Samir Alizada: Yazarlar bu negatif tepkiyi yatırımcıların bedelli sermaye artırımında şirketin nakit sıkıntısı yaşadığına dair bir sinyal olarak okumasıyla açıklamaktadır.
+[00:58:36] Samir Alizada: Fama'nın çerçevesinden baktığımızda ise iki önemli çıkarım yapabiliriz.
+[00:58:41] Samir Alizada: Birincisi duyuru sonrası günlerde düşüşün devam etmesi piyasanın bilgiye biraz yavaş uyum sağladığına yani yarı güçlü formda tam etkinliğinin zayıfladığınızı gösterir.
+[00:58:53] Samir Alizada: İkincisi de Grossman-Stiglitz'in perspektifinden baktığımızda BİS 100 hisseleri çok daha fazla analist ve kurumsal yatırımcı tarafından takip edildiği için bilgi fiyatlarına çok daha sert ve belirgin şekilde yansımaktadır.
+[00:59:14] Samir Alizada: Vaka 4 üzerinden devam edeceksek 4. vakamızda Shiller'ın aşırı oynaklık ve balon tartışmalarında Borsa İstanbul'daki karşılığıdır.
+[00:59:22] Samir Alizada: Öncelikle Benzeghiba 2024 yılında yüksek enflasyonun yaşandığı 2023 yılındaki BİS 100'deki sert yükseliş bir spekülatif balon olup olmadığını test etmiştir.
+[00:59:35] Samir Alizada: Fiyat temettü oranı üzerinden SADF ve GSADF testleri 2023 yılı için kesin bir balon kanıtı bulunmamıştır.
+[00:59:44] Samir Alizada: Bu bize önemli bir ders verir.
+[00:59:47] Samir Alizada: Çünkü enflasyonist bir ekonomide nominal fiyatların yükselmesi tek başına bir balon olduğu anlamına gelmez.
+[00:59:57] Samir Alizada: Sağlıklı bir analiz için gerçek ve trendten arındırılmış doğru bir veriye ihtiyacı vardır.
+[01:00:04] Samir Alizada: Konuyu daha güncel, somut bir örneklemeyle dolarırsak 19 Mart 2025 tarihli İstanbul Büyükşehir Belediye Başkanı hakkında alınan gözaltı kararının altından BİS 100 endeksi günü eksi 8.7 ile kapatmış.
+[01:00:21] Samir Alizada: Endekse bağlı devre kesici sistemi gün içinde iki kez çalışmamıştır.
+[01:00:25] Samir Alizada: Peki bu sert düşüşü bizim nasıl yollamamız gerekir?
+[01:00:29] Samir Alizada: Shiller penceresinden bakarsak şirketlerin gelecekteki temettü üretme kapasitesi tek bir günde yaklaşık %9 azalmadığına göre bu hareket yatırımcının o anki duyduğu panik ve duygusal durumla ilgilidir.
+[01:00:30] Hoca:  altyazı M.K. altyazı M.K. altyazı M.K.
+[01:00:48] Samir Alizada: Etkin piyasalar hipotez savunucuları ise konuya daha farklı bir bakış kadar yaşanan siyasi şok ülkenin risk primini, iskonto oranlarını ve gelecekteki karlılık beklentilerini anında değiştirmiştir.
+[01:01:04] Samir Alizada: Dolayısıyla bu düşüş rasyonel yani bir panik değil, yeni risk bilgisinin fiyata hızlı yansıması olarak el almaktadır.
+[01:01:13] Samir Alizada: Doğru iskonto oranını bilmeden bir tepkinin aşırı olduğunu kesmeleri kanıtlamak mümkün değildir.
+[01:01:22] Samir Alizada: Borsa İstanbul için 4 temel çıkarım konusunu ele alırsak tüm bitörler tartışmaları Borsanbul vakalarını bir araya getirdiğimizde çalışmamızdan 4 temel sonuç çıkmaktadır.
+[01:01:33] Hoca:  altyazı M.K. altyazı M.K.
+[01:01:37] Samir Alizada: İlki dereceli etkinlik, Pist etkinliği ikili değil derecelidir.
+[01:01:43] Samir Alizada: Yani Grossman ve Stiglitz'in belirttiği gibi Bors İstanbul'daki etkinlik var ya da yok şeklinde ikili bir durumda değil, bilgi maliyetine bağlı bir derece meselesidir.
+[01:01:55] Samir Alizada: İkinci rejim bağımlılığı, piyas etkinliği sabit değildir.
+[01:01:59] Samir Alizada: Yüksek oynaklılık dönemlerinde fiyatlar bilgi daha hızlı işlerken daha sabit ve sakin dönemlerde ise kısmi tahmini edebilirlik durumu vardır.
+[01:02:11] Samir Alizada: Üçüncü analist takibi farkı, bilgi toplamanın maliyeti ve analistle ilgisi hisselere göre değişmektedir.
+[01:02:19] Samir Alizada: Mesela Bist Yüz hisselerinde, hisselerde fiyat sapmaları daha uzun sürebilmelidir.
+[01:02:25] Samir Alizada: Dördüncü ise araştırma boşluğu.
+[01:02:29] Samir Alizada: Bist Yüz şirketlerinde düzensiz temettü ödemeleri ve yüksek enflasyon nedeniyle doğrudan Shiller tipi varyans sınır testleri literatürde eksiktir.
+[01:02:42] Samir Alizada: Bununla da bizim konumuz bitti.
+[01:02:45] Samir Alizada: Eğer herhangi bir sorunuz veya konuşmamız gereken bir şekilde devam edebiliriz.
+[01:02:52] Hoca: Ellerinize sağlık ağzınıza sağlık, sorusu olan var mı arkadaşlarınızdan?
+[01:02:53] Samir Alizada: Bu kadar.
+[01:02:55] Samir Alizada: Teşekkür ederim.
+[01:03:01] Hoca: Zannediyorum yok.
+[01:03:03] Hoca: Zaten iki kişi var, Feritler var, başka da yok herhalde.
+[01:03:10] Hoca: Tamam gelecek hafta son.
+[01:03:12] Hoca: Gelecek haftada zaten Vagif ile Abdullah ve Roşan varmış. Onlar anlatacaklar. Tamam.
+[01:03:27] Hoca: O zaman size çok teşekkür ediyorum.
+[01:03:30] Hoca: Gelecek hafta buluşmak üzere. Hepinize iyi akşamlar diliyorum.

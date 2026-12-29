@@ -1,0 +1,74 @@
+{
+ "id": "f05",
+ "course": "Finansman Teorileri",
+ "heading": "5. hafta - Sermaye bütçelemesi: nakit akışı, geri ödeme, NBD, IRR, PI ve MIRR",
+ "subtitle": "13.10.2026 - LMS Hafta 5 - yaklaşık 68 dk anlatım",
+ "short": "5. hafta",
+ "sections": [
+  [
+   1873,
+   "Final yüz yüze mi, ödev mi"
+  ],
+  [
+   2757,
+   "Firma değeri denklemi ve Gordon modeli"
+  ],
+  [
+   3137,
+   "Paranın zaman değeri"
+  ],
+  [
+   3273,
+   "Sermaye bütçelemesinin özellikleri ve proje türleri"
+  ],
+  [
+   3835,
+   "Altı aşamalı süreç, tahmin ve denetim"
+  ],
+  [
+   4164,
+   "İlgili nakit akışı"
+  ],
+  [
+   4330,
+   "İşletme nakit akışı ve amortisman"
+  ],
+  [
+   4803,
+   "Zaman yapısı ve enflasyonda tutarlılık"
+  ],
+  [
+   4915,
+   "Geri ödeme ve iskontolu geri ödeme süresi"
+  ],
+  [
+   5319,
+   "Net bugünkü değer"
+  ],
+  [
+   5632,
+   "NBD profili"
+  ],
+  [
+   5747,
+   "İç verim oranı ve interpolasyon"
+  ],
+  [
+   6016,
+   "NBD ile IRR çelişirse"
+  ],
+  [
+   6555,
+   "PI, MIRR ve çoklu IRR"
+  ],
+  [
+   6769,
+   "Yöntemlerin karşılaştırılması"
+  ],
+  [
+   6860,
+   "Sorular ve kapanış"
+  ]
+ ],
+ "lecturer": "PROF. DR. MEHMET ERKAN"
+}

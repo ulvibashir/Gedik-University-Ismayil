@@ -1,0 +1,412 @@
+[00:23:15] Hoca: İyi akşamlar.
+[00:23:37] Hoca: Bugün kim anlatıyordu?
+[00:23:44] Hoca: Bilen yok mu?
+[00:23:45] Telman Gasimov: Bugün aslında paylaşdığınız table'a görə bizim qrup sunum yapmalıydı. Amma bən öncəki dərslərə katlamamışdım iş dolayısıyla. Sadəcə o table'a görə bugün sunum olduğunu biliyordum. Bir süre öncə iletişim kurmaya çalışdım, amma bir cevab alamadım bizim qrupda olan arkadaşlardan.
+[00:24:04] Telman Gasimov: Qrup olmazsa bugün sunum yapmalı mıyım? Yoxsa bir şeylər hazırladım, amma qrup olarak mı yapmamız lazım, yoksa?
+[00:24:13] Hoca: Hayır, hayır.
+[00:24:14] Hoca: Grup yoksa, kendine su yapabilirsin.
+[00:24:19] Hoca: Eksen mi varsın?
+[00:24:20] Telman Gasimov: Şu an galiba, evet.
+[00:24:23] Hoca: Yüzünü bir görsek, zahmet olacak.
+[00:24:28] Telman Gasimov: İsmayar.
+[00:24:31] Hoca: Sağ ol.
+[00:24:33] Hoca: Yüzünü gördüm, sana bir tane altın takacağım.
+[00:24:35] Hoca: Yüz görümlü.
+[00:24:37] Hoca: Yani artık ben bu Azerbaycanlıların hepsine yüz görümlü bir altın, küçük altın.
+[00:24:43] Hoca: Tamam mı?
+[00:24:43] Hoca: Çeyrek altın takacağım.
+[00:24:45] Hoca: Tamam. sağ ol.
+[00:24:46] Hoca: Bak, diğerleri hiç girmiyorlar.
+[00:24:47] Hoca: Onlar niye biliyorsun?
+[00:24:48] Hoca: Altın bekliyorlar.
+[00:24:50] Hoca: İlk önce sana takayım, ondan sonra onlara da vereceğim.
+[00:24:54] Hoca: Senin var mı?
+[00:24:57] Hoca: PowerPoint hazırladın mı?
+[00:24:58] Telman Gasimov: Evet, evet hocam.
+[00:25:01] Hoca: Onu PDF çağır, çevir.
+[00:25:04] Telman Gasimov: Evet, çevreden aslında.
+[00:25:07] Hoca: Şimdi ben telmansını paylaşacağım.
+[00:25:11] Hoca: Paylaşım izni verdim.
+[00:25:14] Hoca: Bak, sol alt köşede bir artı var.
+[00:25:15] Hoca: Akışın yanında. akış yazıyor.
+[00:25:17] Telman Gasimov: Evet.
+[00:25:20] Hoca: Artı var.
+[00:25:21] Hoca: Orada dosya paylaşımı var.
+[00:25:27] Hoca: Evet.
+[00:25:28] Telman Gasimov: Evet.
+[00:25:30] Hoca: Sen tek hazırla.
+[00:25:33] Hoca: Zaten tüm herkesin de hazırlamış olması lazım.
+[00:25:37] Hoca: Biliyorsun.
+[00:25:39] Hoca: Bir hafta sonra şeyimiz var.
+[00:25:41] Hoca: Önümüze kaldı.
+[00:25:41] Hoca: Ondan sonra hafta yükleme yapacaksınız.
+[00:25:45] Hoca: Tamam.
+[00:25:46] Telman Gasimov: Tamam, şimdi başlayayım mı yoksa?
+[00:25:51] Telman Gasimov: Tamam.
+[00:25:54] Telman Gasimov: Tamam, bizim konu Capital Asset Pricing Model üzərindeydi, sermaye varlıklarının fiyatlama modeli və bu marketdə bir yatırımcının nə qədər gelir beklediyi ilə bağlı, bir yatırımına nə qədər gelir beklediyi ilə bağlı və risklerin bununla ilişkisini aslında anlatıyor.
+[00:26:17] Telman Gasimov: İlk olaraq, deməli, hangi problemlər çözməyə çalışır Capital Asset Pricing Model?
+[00:26:25] Telman Gasimov: Bu, demək, risksiz getiri, firm spesifik risklər var və sistematik risklər var.
+[00:26:33] Telman Gasimov: Risksiz getiri aslında, örnək olaraq, treasury billəri örnək getirə biliriz, devletin hazırladığı, borç almaq için hazırladığı kağıtlar, bondlar, treasury billər, bunlar risksiz getiri olaraq dəyələndirilir.
+[00:26:51] Telman Gasimov: Çünki, defolt riski yox, ülkeye dağılmadıkça, bunlar defolt riski yox.
+[00:26:57] Telman Gasimov: Firm spesifik risklər isə şirkətin diversifikasyon edərək həll edəbilecəyi risklərdir.
+[00:27:04] Telman Gasimov: Yəni, şirkətin, məsələn, managementlə ilgili problemləri, idarəsində olan problemlər, şirkətin finansal olaraq fazla borcun olması və yaxud da bu gibi operasional problemlərin olması firm spesifik risklər olaraq dəyələndirilir.
+[00:27:23] Telman Gasimov: Və bunlar diversifikasyon və internal kontrol ilə aslına çözülə bilən risklər.
+[00:27:32] Telman Gasimov: Və bu, aslında capital asset pricing modelin haricində qalan bir konu.
+[00:27:38] Telman Gasimov: Və sistematik risk isə marketdə baş verən inflationa görə və s. gibi market risklərini dəyələndiriyor.
+[00:27:50] Telman Gasimov: Və sistematik risk capital asset pricing modelin aslında main, əsas konusu faiz, inflasyon, recession, piyasada olan krizlər gibi faktörlər sistematik risk olaraq dəyələndirilə bilir.
+[00:28:06] Telman Gasimov: Və capital asset pricing model, deməli, bu riskin yatırımcının talep etdiyi gəlirlə ilişkisini çözə bildiyini iddia ediyor bu model.
+[00:28:19] Telman Gasimov: Və model aslında ilk olaraq Markowitz tarafından optimal portfolyonu sorusu ilə başlamışdı ki, o portfolyo teorisində optimal portfolyo nasıl olmalı sorusunu sormuşdu.
+[00:28:36] Telman Gasimov: Və daha sonra Sharpe-Lintner-Mossin isə bunu daha da iləriyə taşıyaraq spesifik bir yatırımın nə qədər getirisi olması lazım, yatırımcı nə qədər geri bekləməli.
+[00:28:48] Telman Gasimov: Deməli, bu soruyu soraraq bu modeli aslında daha da inkişaf etdirdi.
+[00:28:58] Telman Gasimov: Və model aslında bir dənkləmdən oluşuyor təməldə.
+[00:29:03] Telman Gasimov: Burada, deməli, ERI, burada yatırımcının beklədiyi risk olaraq, beklədiyi risk.
+[00:29:16] Telman Gasimov: RF isə, deməli, risksiz yatırım, bizim söylədiyimiz treasury billər və s. risksiz yatırımlar risksiz faiz oranı aslında və artı, beta çarpı, market riski və risksiz faiz oranı arasındakı farkdan oluşu bu dənkləm aslında.
+[00:29:40] Telman Gasimov: Və örnək olaraq gərəkirsə, burada beta nə ifadə edir?
+[00:29:46] Telman Gasimov: Beta, deməli, bu yatırımın sistematik riske duyarlılığını göstərməkdə.
+[00:29:54] Telman Gasimov: Məsələ, beta əgər 1 olaraq nə eləndirsək, deməli, bu piyasada olan deyişimlərə tamamen uyumlu bir şəkildə harəkət ediyor.
+[00:30:05] Telman Gasimov: Və beta 1-dən fazla olursa, bu piyasada olan deyişimlərə daha hassas olduğunu göstəriyor, daha agresiv bir yatırım olduğunu düşünə biliriz.
+[00:30:17] Telman Gasimov: Beta 1-dən daha küçük olursa isə bu defansiv, daha risksiz, daha az hassas aslında olduğunu görə biliriz.
+[00:30:26] Telman Gasimov: Bu beta isə aslında teknik olaraq, covariance bölü, variance olaraq düşünə biliriz.
+[00:30:33] Telman Gasimov: Yəni, market riskinin, market riskinin investor riski ilə birlikdə harəkət etməsinin market riskinin olan nisibəti gibi düşünə biliriz, teknik olaraq bakarsak.
+[00:30:45] Telman Gasimov: Və bunu grafik olaraq isə bu capital asset pricing modeldə security market line anlamı var və bu bizim beta ilə ifadə etdiyimiz line-i göstərməkdə və bunun bazı aslında varsayımları var bu modelin.
+[00:31:07] Telman Gasimov: Bu modelin varsayımları arasında ilk olaraq, burada yatırımcıların rational olduğunu varsayıyoruz.
+[00:31:14] Telman Gasimov: Yəni, onlar mantıqlı karar veriyorlar.
+[00:31:17] Telman Gasimov: Daha sonra burada marketə enterlərin limitli olmadığını düşünüyoruz.
+[00:31:24] Telman Gasimov: Və bu capital asset pricing modelin varsayımları olduğu zaman, bizim security market line deyə bu beta ilə ilişkiləndirilən bir doğrumuz çıxıyor, grafikdə olduğu gibi.
+[00:31:40] Telman Gasimov: Və bunun üzərində isə əgər bir yatırım, deyəlim, bu, deməli, overvalued olaraq, positive alfa və bu undervalued olaraq düşünə biliriz.
+[00:31:54] Telman Gasimov: Yəni, bu, aslında, yəni, olduğundan daha az value edilmiş, daha az yatırım almış və SML security market line hattının altında olan isə aksinə overvalued olaraq düşünə biliriz və alfası da negative alfa.
+[00:32:17] Telman Gasimov: Empirikli olaraq biz burada nəlri test edə biliriz, capital asset pricing model ilə, deməli, ilk olaraq, riskin getiri ilə pozitiv bir ilişkisinin olduğu, yəni, daha riskli yatırımlar daha fazla getiri sağlıyor mu, yoxsa yox, bunu aslında, ilk olaraq, araşdırmaqda.
+[00:32:37] Telman Gasimov: Və bu modelin nə qədər doğru olduğunu araşdırmaqda, yəni, bu, az öncə bahsettiğim, deməli, hattın,
+[00:32:46] Telman Gasimov: nə qədər üzərində, nə qədər yaklaşırıq, nə qədər doğru olduğunu göstərməkdə, empirical testlər.
+[00:32:55] Telman Gasimov: Və bu modelin, aslında, varsayımlarından biri de o ki, bu, beta sistematik riskdən başqa olan riskləri inklud etməyə, yəni, bu modeldə bulunmuyor bu risklər.
+[00:33:08] Telman Gasimov: Meslə, şirketin dəhili riskləri və s. bu modeldə bulunmuyor.
+[00:33:11] Telman Gasimov: Bu, sadəcə sistematik riski elə almakta.
+[00:33:16] Telman Gasimov: Empirik bulgulara gəldiyimiz zamansə, Black Jensen & Scholes ilk olaraq bunu elə aldı, aslında, araşdırdı.
+[00:33:26] Telman Gasimov: Və bu, deməli, tam olaraq varsayımda olduğu gibi bu hattın linear deyil, daha flat olduğu görüldü və bu da aslında, deməli, daha düşük beta-larda, daha yüksək getirir və daha yüksək beta-larda isə bəkləndiyindən daha aşağı getirir, deməli.
+[00:33:46] Telman Gasimov: Bu, aslında, tam da Capital Asset Pricing Modeldə olduğu gibi, teoridə olduğu gibi olmadığını aslında açıqladı bu empirical analysis.
+[00:33:56] Telman Gasimov (Ekran):  altyazı M.K.
+[00:33:57] Telman Gasimov: Daha sonra isə, Fama-MacBeth isə, əgən, onlar da bunu araşdırdı, amma, deməli, az öncə söylədiyim gibi, onlar bu modelin yalnızca sistematik riski deyil,
+[00:34:14] Telman Gasimov: Diyər ilişkilərini də aslında elə aldığını buldular.
+[00:34:25] Telman Gasimov: Yəni, sadəcə sistematik riski deyil, şirkətin dahili risklərini də bu araşdırmada buldular ki, risk gerilə təsir ediyor bu formada.
+[00:34:39] Telman Gasimov: Hocam, bu İngilizce araştırdıktan sonra, Türkçe konuşmak biraz zor aslında.
+[00:34:46] Hoca: Telman sen
+[00:34:48] Telman Gasimov: Roll eleştirisinde gəldiğimiz zaman, evet.
+[00:34:50] Hoca: ne iş yapıyorsun Telman?
+[00:34:53] Telman Gasimov: Ben accounting də çalışıyorum hocam, məsibədə.
+[00:34:56] Hoca: Şirketle mi?
+[00:34:57] Telman Gasimov: Evet.
+[00:35:00] Hoca: Tamam. muhasebeti sen
+[00:35:03] Hoca: seninle çalışırız bak doktoranda.
+[00:35:07] Telman Gasimov: Olur hocam.
+[00:35:08] Hoca: Tamam hadi.
+[00:35:09] Telman Gasimov: Devam edəcək olursam, burada Roll eleştirisini elə alırsam, deməli, Roll eleştirisi aslında yapılan empirical testlərin bazı sorunları olduğunu söylüyor
+[00:35:25] Telman Gasimov: Və bu sorunlardan əsası teoride olduğu gibi bütün market portfolyonu elə almadığı və yalnızca bazı indeksləri, S&P 500 gibi, MSCI gibi bazı indeksləri elə aldığı için burada iki sonuç ortaya çıkıyor.
+[00:35:26] Telman Gasimov (Ekran):  altyazı M.K. altyazı M.K.
+[00:35:42] Telman Gasimov: Ya capital asset pricing model yanlış, ya da bizim kullandığımız data, verilər yanlış aslında.
+[00:35:49] Telman Gasimov: Və bu yapılan empirical testlərin aslında araşdırmanın kritiki olaraq söyləyə biliriz.
+[00:35:58] Telman Gasimov: Və sonda aslında, gerçək hayatdan söyləyəcək olursaq, teoriyada olduğu kadar gerçək hayatda tam da uygulanabilir bir model deyil bazı sorunlar olduğu için.
+[00:36:12] Telman Gasimov: Ama, investment sayesində önemli bir model aslında.
+[00:36:16] Hoca: tamam evde sağlık
+[00:36:26] Hoca: tabi bunu genişleteceksin
+[00:36:27] Hoca: tamam mı yani yeterli değil
+[00:36:30] Hoca: tamam sen bunu
+[00:36:30] Telman Gasimov: Evet, çok bir zəmanım olmadı, o yüzden...
+[00:36:34] Hoca: Whatsapp'tan whatsapp'ta üyemiş
+[00:36:37] Hoca: var mısın sen Whatsapp'ta
+[00:36:39] Telman Gasimov: Evet, hocam.
+[00:36:39] Hoca: oraya bunu at
+[00:36:42] Hoca: bu powerpoint
+[00:36:42] Telman Gasimov: Ha, bizim grup varsa, orada yok.
+[00:36:44] Hoca: yok
+[00:36:48] Hoca: sen şeyde var mısın
+[00:36:50] Hoca: bu bizim şeyde
+[00:36:52] Hoca: doktora grubunda
+[00:36:54] Telman Gasimov: Hayır, hocam.
+[00:36:54] Hoca: dur bakayım ben
+[00:37:00] Hoca: ben şey değilim
+[00:37:04] Hoca: yönetici değilim ekleyebilir miyim bilemedim
+[00:37:11] Telman Gasimov: Həm.
+[00:37:12] Hoca: bir saniye şöyle
+[00:37:13] Hoca: Ben ekleyemiyorum. oldu mu?
+[00:37:28] Hoca: Yönetici farklı.
+[00:37:29] Telman Gasimov (Ekran):  altyazı M.K.
+[00:37:32] Hoca: Kimi de hatırlayamıyorum.
+[00:37:34] Hoca: Bir kişiydi ama o derste
+[00:37:35] Hoca: var mı yok mu geliyor mu gelmiyor mu
+[00:37:37] Hoca: hatırlamıyorum. Tamam Telman.
+[00:37:40] Hoca: O zaman sen bana bunu
+[00:37:41] Telman Gasimov: Tamam.
+[00:37:41] Hoca: gönder. mailden gönder.
+[00:37:44] Telman Gasimov: Mailden mi göndereyim?
+[00:37:46] Telman Gasimov: Yoksa.
+[00:37:47] Hoca: Mailim var sizden herhalde.
+[00:37:49] Telman Gasimov: Buradan sistem üzerinden gönderebiliyorum galiba.
+[00:37:51] Hoca: Mailim oradan gönderme.
+[00:37:55] Hoca: Benim normal mailim.
+[00:37:55] Telman Gasimov: O zaman paylaşsanız çok iyi olur.
+[00:37:57] Hoca: İletişim bilgisi çıkarıldı.
+[00:37:59] Telman Gasimov (Ekran): İletişim bilgisi çıkarıldı.
+[00:37:59] Hoca: İletişim bilgisi çıkarıldı.
+[00:38:11] Telman Gasimov: Tamam.
+[00:38:12] Hoca: sen oradan bana gönder bunu
+[00:38:17] Hoca: tamam sen öbürleriyle temas kuramadın
+[00:38:18] Telman Gasimov: Tamam, oldu.
+[00:38:21] Hoca: yoklar herhalde değil mi o 3 kişiye
+[00:38:23] Hoca: şu anda yoklar bunlar bildiğim kadarıyla
+[00:38:23] Telman Gasimov: Yox aslında temas kurdum, ama bir cevap alamadım.
+[00:38:28] Telman Gasimov: Bəlkə də onlar hazırlaşdı.
+[00:38:30] Telman Gasimov: Bən öncəki dəstəri katlamadım, canlı olaraq katlamadım, sonradan izlədim.
+[00:38:34] Telman Gasimov: O yüzden bəlkə də onlar üçü hazırladı, bən ilətişim kuramadım, bilmiyordum.
+[00:38:39] Telman Gasimov: Ama bir cevap alamadım, bəlkə də oladım.
+[00:38:42] Hoca: Bunlar kim? Rahim. Rahim varmış.
+[00:38:44] Telman Gasimov: Bakayım.
+[00:38:49] Telman Gasimov: Yox, bizim gruplar.
+[00:38:54] Hoca: Urfan ve Madat.
+[00:38:56] Hoca: Medet olacak herhalde o. Madat diye geçiyor.
+[00:38:57] Telman Gasimov: Evet.
+[00:38:59] Hoca: Tamam mı?
+[00:39:01] Hoca: Ben şöyle bakayım.
+[00:39:08] Hoca: Madat, Urfan. Yok.
+[00:39:11] Hoca: Hiçbiri yok. tamam mı? sorun değil.
+[00:39:16] Hoca: Sen bağımsızsın burada.
+[00:39:18] Hoca: Hazırlarsa onlar farklı hazırlasın.
+[00:39:20] Hoca: Zaten bugünkü
+[00:39:22] Hoca: haklarını anlatmaklarını kaybettiler.
+[00:39:25] Hoca: Özel bilgi çıkarıldı.
+[00:39:27] Telman Gasimov: Özel bilgi çıkarıldı.
+[00:39:28] Hoca: Özel bilgi çıkarıldı.
+[00:39:29] Telman Gasimov (Ekran): Özel bilgi çıkarıldı.
+[00:39:32] Hoca: Özel bilgi çıkarıldı.
+[00:39:51] Hoca: Hayırlısı olsun.
+[00:39:53] Hoca: Sen şu
+[00:39:55] Hoca: şey kısmı var ya
+[00:39:56] Hoca: mesaj gönderle burada.
+[00:39:57] Telman Gasimov: Aha.
+[00:40:00] Hoca: Oradan
+[00:40:01] Hoca: adını söyledin ve telefon numaranı yaz.
+[00:40:06] Hoca: Bu grup yöneticisi kimse
+[00:40:07] Hoca: o sana şey yapsın.
+[00:40:09] Hoca: Oldu mu? Sohbetlerden
+[00:40:09] Telman Gasimov: Tamam.
+[00:40:11] Hoca: yaz orada.
+[00:40:13] Hoca: Yardımcı olur herhalde.
+[00:40:15] Hoca: Ekler. Tamam.
+[00:40:16] Telman Gasimov: Oldu. Bulmaya çalışırım yönetici.
+[00:40:19] Telman Gasimov: Fərid Gambar oldu.
+[00:40:20] Telman Gasimov: Qaliba.
+[00:40:20] Hoca: Evet. Terit. Evet.
+[00:40:21] Telman Gasimov: Tekrar da buldu.
+[00:40:23] Hoca: Teritli. Tamam. Hatırladım.
+[00:40:24] Telman Gasimov: Oldu.
+[00:40:25] Hoca: Sen ona o yapar.
+[00:40:27] Hoca: Yazart. Tamam mı? Eklersene.
+[00:40:27] Telman Gasimov: Oldu.
+[00:40:29] Hoca: Feride söyle.
+[00:40:31] Hoca: Temas kurarsın. Beni de yönetici
+[00:40:32] Telman Gasimov: Burda da diyeceğim.
+[00:40:33] Hoca: yap. Yönetici yapsın da
+[00:40:35] Hoca: şey olmasın. Tamam.
+[00:40:37] Telman Gasimov: Oldu. teşekkürler.
+[00:40:39] Hoca: Gelecek haftaya
+[00:40:41] Hoca: bir bakayım. Bir saniye.
+[00:40:45] Hoca: Gelecek hafta farhat
+[00:40:51] Hoca: Farhat var. jahandar var.
+[00:40:55] Hoca: Adi Şirin'da. Bunlar
+[00:40:57] Hoca: yok herhalde burada. Var mı?
+[00:40:59] Hoca: Yok herhalde.
+[00:41:01] Hoca: Gelecek hafta da onları.
+[00:41:05] Hoca: Neyse. Onları herkes biliyordur.
+[00:41:08] Hoca: Sırasını
+[00:41:08] Hoca: dinleyen de yok zaten
+[00:41:10] Farid Ahmadli: Hocam bir soru sorabilir miyim mümkünse? Bizim hazırlı projemizin yükleme tarihi ne zamanda?
+[00:41:12] Hoca: bizi. Senle ben
+[00:41:13] Hoca: baş başa Nurlan katıldı bize.
+[00:41:16] Hoca: Tamam.
+[00:41:18] Hoca: Merhaba Nurlan.
+[00:41:21] Hoca: Sorusu olan yok herhalde.
+[00:41:24] Hoca: Tamam.
+[00:41:27] Hoca: Sor.
+[00:41:31] Farid Ahmadli: Systema'nın birini.
+[00:41:32] Hoca: Şimdi bak.
+[00:41:35] Hoca: Herkes önümüzdeki haftanın sonuna kadar
+[00:41:39] Hoca: bu powerpoint'ı anlatacak kadar
+[00:41:42] Hoca: hazırlığını yapsın.
+[00:41:44] Hoca: Anlatabildim mi? onu
+[00:41:46] Hoca: Word veya PDF olarak
+[00:41:50] Hoca: metin olarak şey yükleyecek
+[00:41:52] Hoca: powerpoint olarak değil
+[00:41:54] Hoca: oldu mu? Görsel olarak değil
+[00:41:56] Hoca: onu yükleyecek
+[00:41:58] Hoca: normal anlattıktan sonra da
+[00:42:01] Hoca: esas gelişmiş
+[00:42:01] Farid Ahmadli: Tamam, şimdi yükleyeceğimiz final olmayan yazını değerlendirmeyeceksiniz, öyle mi?
+[00:42:02] Hoca: olan makale şeklinde olanını
+[00:42:04] Hoca: dönemin sonunda
+[00:42:06] Hoca: finalde yükleyecek. Tamam mı?
+[00:42:14] Hoca: Değerlendirici, vize olarak
+[00:42:16] Hoca: değerlendirici.
+[00:42:18] Farid Ahmadli: PowerPoint slide'ları, onları ne yapacaksınız?
+[00:42:20] Hoca: Bak, tekrar ediyorum.
+[00:42:23] Hoca: PowerPoint
+[00:42:23] Hoca: slideler için hazırlık yapıyorsun ya.
+[00:42:26] Farid Ahmadli: Evet.
+[00:42:28] Hoca: O hazırlığı vize de yükleyeceksin.
+[00:42:31] Farid Ahmadli: Tamamdır.
+[00:42:31] Hoca: Çok detaylı
+[00:42:32] Hoca: olmasına gerek yok.
+[00:42:34] Hoca: Dipnotlu vesaire olmasına da gerek yok.
+[00:42:37] Hoca: Anlatabildim mi?
+[00:42:37] Farid Ahmadli: Evet.
+[00:42:38] Hoca: Ama finalde onu
+[00:42:40] Hoca: istemiyorum biliyorsunuz. Makale
+[00:42:42] Hoca: formatını da istiyorum.
+[00:42:44] Farid Ahmadli: Tamam.
+[00:42:45] Farid Ahmadli: Kusura bakmayın hocam, galiba ben kaçırdım o kısmı o yüzden.
+[00:42:45] Hoca: Detaylı yazdım
+[00:42:46] Hoca: Ferit. Geçen hafta da söyledim herhalde.
+[00:42:48] Hoca: Anlattım. Ama gene
+[00:42:50] Hoca: anlatırım. Merak etme. Sor gene.
+[00:42:53] Hoca: Anlaşayım.
+[00:42:55] Hoca: Yok Ferit. Şu var.
+[00:42:57] Hoca: Bazen
+[00:42:57] Hoca: sizde değil kabahat.
+[00:43:00] Hoca: Bende kabahat. Bazen ben tam
+[00:43:02] Hoca: anlatamıyorum herhalde.
+[00:43:03] Farid Ahmadli: Estağfurullah.
+[00:43:04] Hoca: benim anlatamamam da kabahatsiz
+[00:43:07] Hoca: sizde değil tamam
+[00:43:08] Hoca: yine de sorabilirsin yani
+[00:43:10] Hoca: sorun değil mesele ne biliyor musun
+[00:43:12] Hoca: mesele anlaşılması
+[00:43:14] Hoca: ne yapılacağının anlaşılması tamam
+[00:43:16] Hoca: yani yine olmazsa da şeyde
+[00:43:16] Farid Ahmadli: Tamamdır, tamamdır.
+[00:43:20] Hoca: yaz tert bana
+[00:43:21] Hoca: maille
+[00:43:22] Farid Ahmadli: Tamamdır.
+[00:43:23] Farid Ahmadli: Yani şu anlık bir sayfa falan limiti yok.
+[00:43:26] Farid Ahmadli: Yani sadece konuşacaklarımızı aktarmamız lazım, öyle mi?
+[00:43:29] Farid Ahmadli: Evet.
+[00:43:29] Hoca: yeter
+[00:43:29] Farid Ahmadli: Evet. evet.
+[00:43:30] Hoca: aktarsanız
+[00:43:30] Farid Ahmadli: Tabii hocam.
+[00:43:31] Hoca: zaten anlattıkça da powerpoint'lerinizi paylaşacaksınız.
+[00:43:37] Hoca: Bütün arkadaşlarınız o Whatsapp'tan
+[00:43:38] Hoca: paylaşacaklar. Ne olacağız?
+[00:43:40] Farid Ahmadli: Çok teşekkür ederim.
+[00:43:41] Farid Ahmadli: Cevabınız için. evet.
+[00:43:42] Hoca: Rica ederim.
+[00:43:44] Hoca: Terman bir
+[00:43:45] Hoca: soru var mı?
+[00:43:52] Hoca: Tamam.
+[00:43:53] Hoca: Ben teşekkür ederim.
+[00:43:54] Hoca: Hepinize iyi akşamlar.
+[00:43:56] Hoca: Şurada bir mesajlarda bir şey var.
+[00:43:58] Hoca: Bakayım bir.
+[00:44:00] Nurlan Jabbarli: Ben bir şey soruşmak istedim, aynen, aynen. Önceki derslerde ben katlamadım da, o yüzden bu topiklerin seçilmesinde ödevlerle çok da benim ismim yok da orada, o yüzden hansı bir gruba alab edilsa el olardı.
+[00:44:01] Hoca: Tabii ki.
+[00:44:02] Hoca: Nurhan sen misin?
+[00:44:03] Hoca: Heh söyle Nurhan.
+[00:44:14] Hoca: Dağıttım ben.
+[00:44:15] Hoca: Gönderdim.
+[00:44:26] Hoca: Şöyle bir bakayım ben sana.
+[00:44:30] Nurlan Jabbarli: listeyi gördüm aynen
+[00:44:30] Hoca: Bu şeyleri gördün mü sen listeyi?
+[00:44:35] Nurlan Jabbarli: hayır yok benim için farkı yok
+[00:44:35] Hoca: Onlarından hangi gruba katılmak istersin?
+[00:44:38] Hoca: Arkadaşım tanıdığın var mı?
+[00:44:41] Nurlan Jabbarli: hangisinde
+[00:44:44] Hoca: Fark etmez mi?
+[00:44:45] Nurlan Jabbarli: üç kişi varsa o grupa
+[00:44:48] Nurlan Jabbarli: Evet.
+[00:44:49] Hoca: Bak ben sana söyleyeyim mi?
+[00:44:51] Farid Gambarov: Hocam, merhaba.
+[00:44:53] Hoca: Merhaba şurada şimdi şu listeyi bir şöyle küçülteyim.
+[00:44:56] Hoca: Bir saniye.
+[00:45:07] Hoca: Şimdi şöyle yan tarafa alayım.
+[00:45:09] Hoca: Ha kim dedi merhaba diye?
+[00:45:12] Hoca: Şöyle yapalım.
+[00:45:14] Farid Gambarov: Varov. Kusura bakmayın da şu anda havaalanında olduğum için çok doğru mikrofonu asamıyorum da. Benim söyleyeceğim oydu ki ben diğer grup arkadaşlarımla daha iletişime cesemedim. Eğer kusuru yoksa arkadaş benimle bir grupta olabilir.
+[00:45:29] Hoca: Siz şeye kadar şu portföy teorisi ve çeşitlendirme var ya birinci haftanın konusu.
+[00:45:38] Hoca: konusu. ferit Gambala.
+[00:45:41] Farid Gambarov: Evet.
+[00:45:41] Hoca: Gambala. gambal mıydı? gambal.
+[00:45:44] Farid Gambarov: Gambaron.
+[00:45:44] Hoca: Ne o? gambaro. tamam. gambaro'la şey.
+[00:45:48] Hoca: Nurlan ikiniz yapın.
+[00:45:50] Hoca: Oldu mu?
+[00:45:52] Farid Gambarov: Hocam benim konum vardı ama.
+[00:45:54] Hoca: Ya tamam o zaman.
+[00:45:55] Hoca: Nurlan senin o konuna katılsın.
+[00:45:58] Hoca: Ferit.
+[00:45:59] Farid Gambarov: Tamam hocam ben o zaman Whatsapp'ta Nurlan'a yönlendiririm konumumu. Onu hazırlarız.
+[00:46:01] Hoca: Tamam. tamam.
+[00:46:08] Hoca: Tamam.
+[00:46:09] Farid Gambarov: Oldu ben sana grup beraber yazayım.
+[00:46:09] Hoca: Tamam. oradan yazışın. halledin. tamam. merhaba Ruşa. evet söyle.
+[00:46:18] Rovshan Shirinli: Hocam, gelince haftanın sonuna kadar sisteme yüklenmeli, yoksa sizce mail atmalıyız?
+[00:46:24] Hoca: Gelecek hafta değil ondan sonraki hafta salı günü sisteme yükleyeceksiniz.
+[00:46:31] Hoca: Tamam.
+[00:46:36] Hoca: Efendim?
+[00:46:40] Hoca: Sisteme yükleyeceksiniz.
+[00:46:44] Hoca: Zaten ben onu şurada yazdım.
+[00:46:47] Rovshan Shirinli: 10 qasım. Saat farkı var mı? Saat kaç? Akşama kadar olur mu? 10 qasım, akşam, gün sonuna. Tamam.
+[00:46:48] Hoca: Evet 10 Kasım'da. Tabi. Tamam.
+[00:46:49] Farid Ahmadli:  altyazı M.K.
+[00:46:51] Hoca: 10 Kasım'da yükleyeceksiniz. Tamam mı canım?
+[00:46:54] Hoca: Oraya koyacağım.
+[00:46:57] Hoca: Zannediyorum 2 saat 3 saat yeter mi size?
+[00:47:08] Hoca: Olur.
+[00:47:12] Hoca: Roşan sen yap.
+[00:47:13] Hoca: Ben sana gece 12'ye kadar bile müsaade ederim.
+[00:47:16] Rovshan Shirinli: Tamam, teşekkür ederim, hocam.
+[00:47:16] Hoca: Tamam mı?
+[00:47:18] Hoca: Bak Roşan beni siz daha sonra anlarsanız da.
+[00:47:19] Farid Ahmadli:  altyazı M.K. altyazı M.K.
+[00:47:23] Hoca: Mesele ne biliyor musun?
+[00:47:25] Hoca: Üzüm yemek.
+[00:47:26] Hoca: Size bir şeyi öğretebilmek.
+[00:47:27] Hoca: Size bir farkındalık yaratabilmek.
+[00:47:29] Hoca: Size bir şey katkıda bulunabilmek.
+[00:47:31] Hoca: Şimdi çok farkında olmayacaksınız.
+[00:47:34] Hoca: Bir şeyler yapıyorsunuz.
+[00:47:35] Hoca: Lüzumsuz mu geliyor?
+[00:47:36] Hoca: Yük mü oluyor?
+[00:47:37] Hoca: Bilmiyorum.
+[00:47:38] Hoca: Ama daha sonra siz beni hatırlayacaksınız.
+[00:47:41] Hoca: Ne kadar mantıklı iş yap demiş.
+[00:47:44] Hoca: Çünkü Amerika'daki, Avrupa'yı bilmiyorum.
+[00:47:46] Rovshan Shirinli: Üzaktan, evet.
+[00:47:49] Hoca: Amerika'daki ders işleme şekli böyledir.
+[00:47:52] Hoca: Aslında yüz yüze geleceğiz.
+[00:47:54] Hoca: Sınıfta tartışacağız.
+[00:47:56] Hoca: Siz çalışmıyor olacaksınız.
+[00:47:58] Hoca: Doktoranın esprisi bu.
+[00:48:00] Hoca: Ama bizim koşullarda böyle bir şansım olmadığı için.
+[00:48:07] Hoca: İşte bunu böyle uzaktan uzaktan zorlayarak sizi zorlayarak yapıyorum.
+[00:48:13] Hoca: Anladın mı Roşan?
+[00:48:15] Rovshan Shirinli: Anladım, anladım. Təşəkkür edəm. Sizə can sağlıq, azılıq ələm.
+[00:48:19] Hoca: Canım ben sana da can sağlık.
+[00:48:21] Hoca: Tamam.
+[00:48:23] Hoca: Onun için mesela biz üzüm yiyeceğiz, bağcıyı dövmeyeceğiz.
+[00:48:27] Hoca: Bizim atasözdür bu.
+[00:48:28] Hoca: Üzüm yemek. amaç. amaç.
+[00:48:32] Hoca: İki katmak size.
+[00:48:33] Hoca: Burada amaç sizi sıkıştırmak.
+[00:48:36] Hoca: Sizi zora koşmak.
+[00:48:37] Hoca: Sizi zorlamak. değil.
+[00:48:41] Hoca: Sizi sınıfta koymak.
+[00:48:43] Hoca: Hiç değil. tamam.
+[00:48:45] Rovshan Shirinli: Tamam, hocam, tamam. Təşəkkür edəm.
+[00:48:48] Hoca: Tamam.
+[00:48:49] Farid Ahmadli: İyi akşamlar.
+[00:48:49] Rovshan Shirinli: Hə.
+[00:48:49] Hoca: Başka sorusu olan?
+[00:48:50] Rovshan Shirinli: Yək ələm.
+[00:48:51] Hoca: hepinize iyi akşamlar o zaman
+[00:48:57] Hoca: gelecek hafta görüşmek dileğiyle tamam
+[00:48:57] Telman Gasimov: İyi akşamlar hocam.
+[00:48:59] Hoca: sağ ol
+[00:49:00] Rovshan Shirinli: Yək ələm.
+[00:49:02] Hoca: iyi akşamlar

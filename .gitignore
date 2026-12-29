@@ -1,0 +1,27 @@
+.DS_Store
+~$*
+*.webm
+*.wav
+*.part
+*.tmp
+__pycache__/
+# No audio or video in this repo: recordings are only transcribed
+*.m4a
+*.mp3
+*.aac
+*.ogg
+*.opus
+*.flac
+*.mp4
+*.mov
+*.mkv
+*.avi
+# Public repo: classmates' presentations, sample theses and third-party books stay on this Mac only.
+# In lesson folders only the lecturer's own weekly slides ("<N>. Hafta.pdf") are committed.
+**/02 Ders Kayitlari/*/Derste sunulan - *
+!**/02 Ders Kayitlari/*/Derste sunulan - [0-9]*Hafta*.pdf
+**/Konu Atamalari ve Sunum Tarihleri*.pdf
+!**/02 Ders Kayitlari/*/Derste sunulan - ismail.pdf
+# Contact details: local only, never commit
+Elaqe melumatlari (LOKAL).md
+!**/02 Ders Kayitlari/*/Derste sunulan - Hafta 4 *.pdf

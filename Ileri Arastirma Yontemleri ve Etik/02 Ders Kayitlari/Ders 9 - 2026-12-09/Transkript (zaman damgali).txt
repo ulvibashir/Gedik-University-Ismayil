@@ -1,0 +1,622 @@
+[00:22:33] Hoca: Arkadaşlar merhabalar sesim geliyor mu?
+[00:22:55] Hoca: Teşekkürler. Şimdi dersin geriye kalan bundan önceki kısımlarını aslında Şakir Hocam nitel boyutuyla dersi ele aldı. Nitel boyutuna baktı. Biz nitel boyutuna da bir geçiş yaptık. Anket nedir? Anketin soruları nasıl tasarlanır? Ölçek nedir? Vesaire. Böyle düşünebiliriz.
+[00:23:16] Hoca: Şimdi buradan hareketle biz de sizlerle bundan sonraki kısımda şöyle bir açayım.
+[00:23:29] Hoca: Pencereler şu olsun.
+[00:23:34] Hoca: Sizle bir anket verisini yani nicel bir veriyi aslında nasıl analiz edeceğiz?
+[00:23:44] Hoca: Onu analiz edeceğimiz bir paket program var.
+[00:23:47] Hoca: Onunla nasıl yola çıkacağız? Ne kullanacağız?
+[00:23:50] Hoca: Bunları adım adım anlatacağım.
+[00:23:54] Hoca: Genel anlamda da önümüzdeki bize kalan bu 3 hafta toplam 5 saat gibi bir süreyi düşün.
+[00:24:00] Hoca: Tek bir soruya cevap arayacağız.
+[00:24:02] Hoca: Elimizdeki veri bize ne söylüyor?
+[00:24:05] Hoca: Ve söylediğine ne kadar güvenebiliriz?
+[00:24:08] Hoca: Mesela bir il düşünün yaklaşık 50 bin seçmeni olsun.
+[00:24:14] Hoca: Gerçekçi bir rakam seçmeni 50 bin.
+[00:24:16] Hoca: Son seçimde sandığa gidenlerin oranı bir önceki seçime göre 5 puan düşmüş.
+[00:24:23] Hoca: Yani %90'dan katılım %85'e inmiş.
+[00:24:27] Hoca: Valilik de parti il başkanlarında, yerel gazetede herkesin bir açıklaması var.
+[00:24:36] Hoca: Yani biri gençler oy vermedi diyor.
+[00:24:38] Hoca: Bir diğeri seçmen kurumlara, kuruluşlara küsmüş diyor.
+[00:24:42] Hoca: Bizim işimiz bu açıklamaları tartışmak değil.
+[00:24:47] Hoca: Veriyle sınamak istiyoruz aslında burada.
+[00:24:50] Hoca: Şimdi elimizde bu ilde örneğin 1200 seçmenle yapılmış bir anket düşünün.
+[00:24:58] Hoca: 50 bin seçmen vardı 1200 de yaptık.
+[00:25:01] Hoca: Biz bu 5 saatte aslında geriye kalan dersimizde bu veriyi sırayla şu 5 şeye dönüştüreceğiz.
+[00:25:09] Hoca: Önce verimizi tanıyacağız.
+[00:25:11] Hoca: Buna betimsel analiz diyoruz.
+[00:25:13] Hoca: Yani betimsel betimleyeceğiz.
+[00:25:15] Hoca: Diskriptif yapacağız.
+[00:25:17] Hoca: Sonra verinin dağılımına bakacağız.
+[00:25:20] Hoca: Bunlar normal mi, değil mi, örnekle mi, yansıtıyor mu, yansıtmıyor mu?
+[00:25:26] Hoca: Daha sonuna da iki grubu karşılaştıracağız bunun yanında.
+[00:25:31] Hoca: Sonra doğru da 3 veya daha fazla grubu karşılaştıracağız.
+[00:25:35] Hoca: En son saatte de iki değişkenin birlikte nasıl hareket edip etmediğine bakacağız.
+[00:25:41] Hoca: Şimdi bir uyarı ile başlamak istiyorum.
+[00:25:50] Hoca: SPSS dediğimiz paket programa, arkada Excel tabanlı çalışır.
+[00:25:57] Hoca: Bu önümde kullandığım eserde de ifade edilir.
+[00:26:00] Hoca: SPSS yeterince işkence ettiğinizde istediğiniz sonucu verir size.
+[00:26:07] Hoca: Yani girdiniz, manipüle ettiğiniz, verileri girdiğiniz bunu size verir.
+[00:26:13] Hoca: Şimdi bu derslerde, geriye kalan derslerde öğreneceğimiz asır şey,
+[00:26:18] Hoca: o düğmelerin, tıklayacağımız şeylerin yeri değil.
+[00:26:23] Hoca: Hangi düğmeye, hangi koşulda basacağız ve çıkan tablo neyi söylüyor, neyi söylemiyor.
+[00:26:30] Hoca: Mevzu bu aslında Excel analizde.
+[00:26:32] Hoca: Yani buna test ediyoruz.
+[00:26:33] Hoca: Hangi testleri yapacağım?
+[00:26:35] Hoca: Bunu bilmek gerekiyor.
+[00:26:37] Hoca: Bizim, şöyle ifade edeyim,
+[00:26:40] Hoca: SPSS'de.
+[00:26:41] Hoca: Bunu bilmek, bunu çok ezberlemeye gerek yok.
+[00:26:44] Hoca: Artık elimizde bunun paket programı var.
+[00:26:47] Hoca: Bununla beraber yeterince, nasıl diyeyim, kaynak var.
+[00:26:54] Hoca: El kitaplarımız var.
+[00:26:55] Hoca: Hatta yapay zeka bunları eksiksiz bir şekilde yapabiliyor.
+[00:26:59] Hoca: Ama şu konuda değil.
+[00:27:01] Hoca: Biz veriyi, biz gireceğiz.
+[00:27:03] Hoca: Hangi testi biz yapacağız?
+[00:27:05] Hoca: Onu oraya da sorabiliriz.
+[00:27:07] Hoca: Ve o testi nasıl yapacağız?
+[00:27:08] Hoca: Sürekli elimizde bir kılavuz olacak zaten.
+[00:27:11] Hoca: Ama bunlar ne anlama geliyor?
+[00:27:13] Hoca: Bir araştırmacı olarak bizim bunları bilmemiz gerekiyor bir anlamda.
+[00:27:17] Hoca: Şimdi, buradan hareketle de aslında şöyle diyeyim size.
+[00:27:23] Hoca: İlk başlayacağımız yer, kitabımızın şu 22. sayfasına geleyim ben.
+[00:27:29] Hoca: Kitabın.
+[00:27:32] Hoca: Betimsel analizlerle başlayacağız sizinle.
+[00:27:37] Hoca: Özür diliyorum.
+[00:27:46] Hoca: SPSS ile betimsel analizler yapacağız.
+[00:27:49] Hoca: Burada SPSS'in görüntüleri var.
+[00:27:51] Hoca: SPSS paket programlar var.
+[00:27:54] Hoca: Bunlar 25, 26, 27 diye çıkmış sürümleri versiyonları var.
+[00:27:57] Hoca: Ders dışı söz çıkarıldı.
+[00:28:08] Hoca: Şimdi, betimsel analizlerin hepsi tek menüde yer alır.
+[00:28:13] Hoca: Analiz, descriptive, statistics deriz.
+[00:28:16] Hoca: İlk durağımız burada bizim frekanslar.
+[00:28:19] Hoca: Yani frekans tablosu, frequency istediğimiz yer.
+[00:28:23] Hoca: Frekans tablosu şu soruya cevap veriyor.
+[00:28:27] Hoca: Bu değişkenin her kategorisinde kaç kişi var?
+[00:28:34] Hoca: Sınıflama ve sıralama ölçeğindeki değişkenler için ilk bakacağımız yer frekanslar oluyor.
+[00:28:41] Hoca: Yani parti tercihi, bunlar X, Y, Z partisi, eğitim düzeyi, ilkokul, ortaokul, lise gibi, yerleşim türü, köy, mahalle, şehir, büyükşehir gibi.
+[00:28:54] Hoca: Bunlar kategorik değişkenler.
+[00:28:57] Hoca: Örneğimiz neydi?
+[00:28:59] Hoca: 1200 seçmene son seçimde hangi partiye oy verdiğini soralım.
+[00:29:03] Hoca: Anket yaptı.
+[00:29:05] Hoca: Şimdi 408 kişi mesela diyelim ki A partisi desin.
+[00:29:09] Hoca: 180 kişi ise cevap vermedi.
+[00:29:12] Hoca: Şimdi size soruyorum.
+[00:29:15] Hoca: A partisinin oy oranı kaçtır mesela?
+[00:29:19] Hoca: Hatta şuraya kısaca yazmak istiyorum.
+[00:29:27] Hoca: Elimizdeki çete.
+[00:29:29] Hoca: Bunun üzerinde bir dakika yakın düşünmenizi istiyorum.
+[00:29:33] Hoca: Buna bir bakalım yazdım.
+[00:29:58] Hoca: Şimdi... şimdi...
+[00:30:21] Hoca: gibi. doğru. buna yakın.
+[00:30:32] Hoca: Şimdi şöyle düşünelim.
+[00:30:35] Hoca: SPSS bu soruyu, bu soruya iki ayrı cevap veriyor.
+[00:30:41] Hoca: Ve ikisi de tabloda yan yana durur.
+[00:30:44] Hoca: Bir percent dediğimiz yüzde sütunu vardır.
+[00:30:47] Hoca: 408'i 1200'e böler.
+[00:30:49] Hoca: Sonuç yüzde 34.
+[00:30:51] Hoca: Bir de valid percent sütunu cevap vermeyenleri paydadan çıkarır.
+[00:30:56] Hoca: Yani 408'i 1020'ye böler.
+[00:30:59] Hoca: Yani sonuç yüzde 40 olur.
+[00:31:01] Hoca: Şimdi aradaki 6 puan bir seçimin kaderini değiştirir.
+[00:31:05] Hoca: Değil mi? buradan baktığınızdan.
+[00:31:09] Hoca: Yani seçim dönemlerinde gazetelerde gördüğünüz kararsızlar dağıldıktan sonra ifadesi tam olarak budur.
+[00:31:18] Hoca: Kararsızlar dağılmadan önceki oran percent, dağıtıldıktan sonraki oran valid percent sütunudur.
+[00:31:26] Hoca: Yani bir anket şirketi yüzde 34 derken diğeri yüzde 40 diyorsa, önce hangi sütunu okuduklarına bakmanız gerekir orada.
+[00:31:35] Hoca: Hangisini raporlayacağız burada?
+[00:31:38] Hoca: Ona bakmamız gerekiyor bir anlamda.
+[00:31:41] Hoca: O yüzden şimdi bu ekrana da birazcık dikkatlice baktığınızda, çok az küçülteyim, ikisini yan yana görmenizi istiyorum.
+[00:31:53] Hoca: Şimdi hangisini raporlayacağız?
+[00:32:00] Hoca: Ne diyeceğiz düşünün.
+[00:32:02] Hoca: Şimdi kural şu, geçerli cevaplar üzerinden konuşuyorsak valid percent kullanılır.
+[00:32:09] Hoca: Ama kayıp verinin oranı mutlaka ayrıca yazılır.
+[00:32:13] Hoca: Yüzde 15 cevapsızlık küçük bir sayı değildir çünkü.
+[00:32:17] Hoca: Cevap vermeyenler rastgele dağılmıyorsa, örneğin belli bir partinin seçmeni tercihini gözüyorsa, yüzde 40 da yanıltıcı olabilir bu sefer.
+[00:32:27] Hoca: Son sütün, yani kümülatif percent, yani toplamalı yüzde denir kümülatif percent, sıralı değişkenlerde işe yarar.
+[00:32:36] Hoca: Eğitim düzeyinde lise ve altı seçmenin oranını tek bakışta bir sütun verebilir.
+[00:32:42] Hoca: Parti tercihi gibi sırası olmayan bir değişkende toplamalı yüzlerin anlamı yoktur.
+[00:32:49] Hoca: SPSS yine de hesaplar ama bunun çok bir anlamı olmaz orada.
+[00:32:56] Hoca: Şimdi şöyle 25. sayfaya odaklanalım.
+[00:33:03] Hoca: 25. sayfaya.
+[00:33:08] Hoca: İkinci durağımız, ikinci yerimiz, descriptives denilen yer.
+[00:33:13] Hoca: Bak, frequencies vardı ve descriptive.
+[00:33:16] Hoca: Frequencies yaptık ve betimleyiciler.
+[00:33:19] Hoca: Şimdi, bu komut, buraya tıkladığınızda, aralık ve oran ölçeğindeki değişkenler içindir.
+[00:33:28] Hoca: Buradaki komut.
+[00:33:29] Hoca: Bu kurumlara güven puanı, puan aralıklı bir şeydir yani puan.
+[00:33:35] Hoca: Yaş örneğin, bu oranlıdır.
+[00:33:38] Hoca: Siyasal bilgi testi, siyaset bilgisi anlamında neyi biliyorsunuz?
+[00:33:42] Hoca: Bundaki doğru sayınız, bu türdendir örneğin.
+[00:33:46] Hoca: Kurumlara güven ölçeğimiz, 100 ile, 0 ile 100 puan arasında bir değerler alıyor olsun.
+[00:33:54] Hoca: Descriptive bize 4 sayı verir.
+[00:33:56] Hoca: Yani, ortalamayı verir, sapmayı verir, en küçük değeri verir, en büyük değeri verir örneğin.
+[00:34:03] Hoca: Diyelim ki, kurumlara güven.
+[00:34:05] Hoca: Yani, kurum dediğimiz siyasetin kurumları, bakanlıkları olur, genel müdürlükleri olur.
+[00:34:11] Hoca: Buralara güveni düşünün.
+[00:34:13] Hoca: Şimdi, burada ortalama, kuruma güven 51 ülkede.
+[00:34:18] Hoca: 150.
+[00:34:19] Hoca: Standart sapması 12.
+[00:34:21] Hoca: En küçük, en az güvenen 14 demiş.
+[00:34:24] Hoca: Yüzlerinden 14 vermiş.
+[00:34:25] Hoca: En büyük de 92 demiş.
+[00:34:27] Hoca: Şimdi, ortalama tek başına eksik bir bilgi, yarım bir bilgidir.
+[00:34:32] Hoca: İki mahalle düşünün hocalarım.
+[00:34:34] Hoca: İkisinde de güven ortalaması 51.
+[00:34:36] Hoca: Birincisinde herkes 45 ile 57 puan arasında vermiş.
+[00:34:40] Hoca: İkincisinde seçmenin yarısı 20, yarısı 82 vermiş.
+[00:34:45] Hoca: Ortalamalar aynı ama birinci mahalle, ılımlı ikinci mahallede kutuplaşma var.
+[00:34:51] Hoca: Kutuplaşmayı ortalama göstermez, sapma gösterir.
+[00:34:55] Hoca: Siyaset biliminde standart sapma çoğu zaman ortalamadan daha ilginç bir sayıdır mesela.
+[00:35:03] Hoca: Şimdi, en küçük ve en büyük değere bakmak bir alışkanlığınız olmalı.
+[00:35:08] Hoca: Yaş değişkeninde en büyük değer 185 çıkıyorsa bu bir seçmen değil.
+[00:35:12] Hoca: Mesela bir hata yapmışsınızdır.
+[00:35:21] Hoca: Bir de şunu sorayım.
+[00:35:25] Hoca: Hatta şuradan devam edelim.
+[00:35:26] Hoca: Parti tercihinin ortalaması alınır mı?
+[00:35:29] Hoca: A partisine 1, B partisine 2, C partisine 3 kodunu verdik.
+[00:35:34] Hoca: Sizce bu alınır mı?
+[00:35:40] Hoca: Hatta yazıyorum şimdi.
+[00:35:46] Hoca: Burada B, S yazan hocama cevabını da vermiş olduk zaten.
+[00:37:05] Hoca: Bak SPSS ortalama hesaplar hocam dikkat edin.
+[00:37:08] Hoca: SPSS ortalama hesaplar ve size ne der biliyor musun?
+[00:37:11] Hoca: 1.9 der ama bu sayı hiçbir şey ifade etmez.
+[00:37:15] Hoca: Kodlar yalnızca etikettir, sınıflamadır.
+[00:37:17] Hoca: Yani 1.9 parti ne demek?
+[00:37:20] Hoca: Çünkü ortalama ne zaman anlamlıdır?
+[00:37:23] Hoca: Puan gibi durumlarda, yaş gibi durumlarda, uzunluk gibi durumlarda anlamlıdır.
+[00:37:29] Hoca: Çünkü onlar aralıklı ve oranlı ölçektir zaten.
+[00:37:35] Hoca: Ekran yansıtması giderse haber verin.
+[00:37:42] Hoca: Bazen önden gidebiliyor bu.
+[00:37:53] Hoca: Şimdi bir sonraki durağımız şu.
+[00:37:56] Hoca: Cross tabs yani çapraz tablo demek ki.
+[00:38:00] Hoca: İki kategorik değişkeni satır ve sütuna koyarız örneğin.
+[00:38:05] Hoca: Kategorik, sınıflamalı değişkeni.
+[00:38:07] Hoca: İki kategorik değişkeni satır ve sütuna koyuyorum.
+[00:38:11] Hoca: Siyaset biliminin en çok kullandığı tablo budur.
+[00:38:14] Hoca: Eğitime göre parti terci.
+[00:38:16] Hoca: Bak eğitim de kategorik, partiler de kategorik.
+[00:38:19] Hoca: Cinsiyete göre sandığa gitme.
+[00:38:22] Hoca: Yerleşim yerine göre Avrupa Birliği'ne destek.
+[00:38:25] Hoca: Ne durumda?
+[00:38:27] Hoca: Çapraz tabloda bütün mesele yüzdeyi hangi yönde aldığınızdır?
+[00:38:32] Hoca: Burada mesela cells dediğimiz orada bir hücre düğmesinin altında 3 seçenek var.
+[00:38:37] Hoca: Row, column ve total denilen.
+[00:38:40] Hoca: Aslında 3 tane seçenek var.
+[00:38:42] Hoca: Satıra eğitimi, sütuna parti tercihini koyalım.
+[00:38:45] Hoca: Satır yüzdesi size şunu söyler.
+[00:38:48] Hoca: Üniversite mezunlarının yüzde 45'i A partisine oy vermiş.
+[00:38:52] Hoca: Sütun yüzdesi başka bir şey söyler.
+[00:38:54] Hoca: A partisi seçmenin yüzde 22'si üniversite mezunu.
+[00:38:59] Hoca: Bu iki cümle aynı hücreden çıkar ama aynı şeyi söylemez.
+[00:39:03] Hoca: Mesela il başkanı size, bir partinin il başkanı size, üniversiteler bizi destekliyor mu diye soruyorsa satır yüzdesine bakarsınız.
+[00:39:14] Hoca: Seçmenimiz kimlerden oluşuyor diye soruyorsa sütün yüzdesine bakarsınız.
+[00:39:20] Hoca: Kural kısadır, basittir.
+[00:39:23] Hoca: Yüzde açıklayan değişkenin kategorileri içinde alınır.
+[00:39:27] Hoca: Ve karşılaştırma öbür yönde yapılır.
+[00:39:31] Hoca: Eğitim parti tercihinini açıklıyorsa yüzdeyi, eğitim satırların içinde alır ve satırlar birbiriyle karşılaştırır satırları.
+[00:39:41] Hoca: Yani özetle çapraz tablo, cross tabs'lar bize bir örüntüyü gösterir.
+[00:39:48] Hoca: Ama örüntünün tesadüf olup olmadığını söylemez.
+[00:39:51] Hoca: O soruyu ki-kare dediğimiz test ki bunu en sonunda size ifade edeceğim zaten anlatacağım.
+[00:40:11] Hoca: Şimdi
+[00:40:17] Hoca: SPSS'te bunu nasıl buluyoruz?
+[00:40:21] Hoca: Analiz, descriptive, frequency değişkeni, chart, stüm grafiği var.
+[00:40:25] Hoca: Percent, valise, percent gibi mesela.
+[00:40:28] Hoca: İşte buralardan bakıyoruz.
+[00:40:30] Hoca: Mesela buradan
+[00:40:33] Hoca: Birkaç tane soru hazırlamıştım size.
+[00:40:38] Hoca: O soruları yazacağım.
+[00:40:40] Hoca: Bunun üzerinde bir 2-3 dakika düşünmenizi istiyorum.
+[00:40:43] Hoca: Özellikle.
+[00:40:44] Hoca: Sadece kafa yorum yani.
+[00:40:45] Hoca: Ne diyor bu?
+[00:40:46] Hoca: Ne demek istiyor?
+[00:41:33] Hoca: Bir anket şirketi A partisi için %34, bir diğeri %40 demişim.
+[00:41:46] Hoca: İkisi de aynı veri kullanmış olabilir mi?
+[00:41:50] Hoca: Evet. kullanmış olabilir. niye?
+[00:41:54] Hoca: Çünkü şu var değil mi?
+[00:41:57] Hoca: Orada gerçek %'i kullandı mı, kararsızları dağıttı mı, dağıtmadı mı aynı veriyi kullanmıştır
+[00:42:06] Hoca: ama farklı yorumlamış olabilir.
+[00:42:09] Hoca: İki ilçede kurumlara güven ortalaması aynı ama sapmalar farklı.
+[00:42:14] Hoca: Burada birinin sapması altı, birinin standart sapması 21.
+[00:42:18] Hoca: Hangisinde kampanya yürütmek daha zordur size neden?
+[00:42:24] Hoca: Evet.
+[00:42:40] Hoca: Evet. bir şey. bir şey. bir şey. bir şey. bir şey. bir şey.
+[00:42:46] Hoca: Olan yırılma vardır.
+[00:42:46] Hoca: Homojenlik vardır.
+[00:42:49] Hoca: Yani bu homojenlikten de kastımız şu olur.
+[00:42:52] Hoca: Orada herkes birbirine benziyordur.
+[00:42:55] Hoca: Ondan dolayısıyla orada çok rahat bir seçim kampanyası yürütürsünüz.
+[00:42:58] Hoca: Ama sapmanın büyük olduğu yerde kutuplaşma uç, insanlar uç, kitleler vardır mesela.
+[00:43:06] Hoca: Farklılaşma çok fazladır.
+[00:43:08] Hoca: Herkesin isteği, düşüncesi, beklentisi farklıdır.
+[00:43:12] Hoca: Çok zor kampanya yürütürsünüz.
+[00:43:13] Hoca: Üçüncü soru. üçüncü soru.
+[00:43:26] Hoca: Evet.
+[00:43:42] Boyukkhan Shukur: Farklı paylara dayanıyor işte. Birincide hepsi kadın, ikincide oy verenlerin tamamı.
+[00:43:52] Hoca: Kadınların yüzde 60'ı oy verdiğiyle oy verenlerin yüzde 60'ı kadın cümleleri hangi yüzdelerden çıkmış oluyor?
+[00:44:01] Hoca: Yani farklı kütleleri, farklı toplamda farklı sayıda kişiler üzerinden konuşmuş oluyorum.
+[00:44:09] Hoca: İşte böyle mesela farklılıklar, bazı şeyler farklı yerden bize yansıyabilir.
+[00:44:26] Hoca: Buradan hareketle baktığımızda örneğin bizim konuşacağımız başka şeyler de var şimdi.
+[00:44:36] Hoca: Mesela normallik varsayımı, analizleri ve uç değer tespiti.
+[00:44:47] Hoca: Şimdi kıymetli hocalarım arkadaşlar, şimdi veriyi tanıdık.
+[00:45:00] Hoca: Bu veriye bir soru soracağız, elimizdeki verilere.
+[00:45:04] Hoca: dağılım normal mi?
+[00:45:09] Hoca: Bu soruyu neden soruyoruz mesela?
+[00:45:13] Hoca: O önemli bizim için ama dağılım normal mi?
+[00:45:17] Hoca: Benim sizden burada isteyeceğim bir şey var.
+[00:45:22] Hoca: Biz veriye bir soru soruyoruz.
+[00:45:24] Hoca: Bir veri seti var elimizde hatta.
+[00:45:26] Hoca: Şuraya yazıyorum, gelir de şimdi.
+[00:45:29] Hoca: Bana buradan sizden isteyeceğim bir şey var.
+[00:45:32] Hoca: Normal mi diyor.
+[00:45:33] Hoca: Diyorum ki normal ne demek?
+[00:45:39] Hoca: Norm ne demek?
+[00:45:41] Hoca: Bunun üzerinde düşünüp yazmak isteyen de yazsın.
+[00:45:44] Hoca: Ne geliyor aklınıza?
+[00:45:45] Hoca: Bu kelimeyi duyduğunuzda, bu kavramı duyduğunuzda bugüne kadar çok sık kullanırsınız mesela.
+[00:45:52] Hoca: Ne demek normal?
+[00:46:33] Hoca: Şimdi şöyle ifade edeyim.
+[00:46:35] Hoca: Bir.
+[00:46:36] Hoca: Bu soruyu neden soruyoruz?
+[00:46:40] Hoca: Şimdi bizim kullanacağımız bazı testler gelecek karşımıza.
+[00:46:44] Hoca: Bu T testi örneğin ANOVA gibi böyle parametrik testler gelecek.
+[00:46:53] Hoca: Bir de bunların normal olmayan dediğimiz değişkenler.
+[00:47:02] Hoca: Buna da nonparametrik diyeceğiz.
+[00:47:04] Hoca: Hatta buraya bir soru daha eklemek istiyorum.
+[00:47:09] Hoca: Normal sağlıklı mı oluyor alışılmış bilmiyorum ama ben size anlatacağım şimdi.
+[00:47:15] Hoca: Mesela iki kavramda bir istatistik kavramını çok duyarsınız.
+[00:47:21] Hoca: İki parametre diye bir kavram var mesela.
+[00:47:26] Hoca: Sonra evren var bir de örneklem var.
+[00:47:30] Hoca: Bu kavramların birbirleriyle bir ilişkisi var aslında.
+[00:47:34] Hoca: Bunların üzerinde de duracağım.
+[00:47:38] Hoca: Şimdi size şöyle bir şey anlatmak istiyorum.
+[00:48:08] Hoca: İstatistik parametre, evren örneklem diye bir şey düşünün.
+[00:48:15] Hoca: Aranızda istatistikçi var mı?
+[00:48:19] Hoca: İstatistiğe benzer çalışan oldu mu hiç ya da?
+[00:48:26] Hoca: İstatistik mezunu işletme.
+[00:48:28] Hoca: Şimdi bu yazmış hocam SH kısaltmasıyla Sevim Harja.
+[00:48:43] Hoca: İstatistik ne? niye var?
+[00:48:44] Hoca: Mesela istatistik bir alanı, bilimi, disiplini.
+[00:48:49] Hoca: Hiç düşündüğünüz mü?
+[00:48:50] Hoca: İstatistik.
+[00:48:57] Hoca: Size şöyle bir şey ifade edeyim.
+[00:49:02] Hoca: Yani analiz yapmak dediğiniz onlar doğru da asıl mantığını ifade edeyim.
+[00:49:09] Hoca: Şimdi
+[00:49:09] Hoca: Bak bu doğru.
+[00:49:13] Hoca: Parametreyi tahmin etmek için.
+[00:49:16] Hoca: Burada muhtemelen mevzuya yakın bir şeyleri biliyorsunuz.
+[00:49:21] Hoca: Şimdi
+[00:49:21] Hoca: bir araştırma, bir şeyi merak ediyorsun.
+[00:49:26] Hoca: Değil mi? bu ülke seçim yapacak.
+[00:49:31] Hoca: Seçimde
+[00:49:31] Hoca: 60 milyon seçmen var.
+[00:49:35] Hoca: 60 milyon seçmen.
+[00:49:42] Hoca: 60 milyon seçmene, ülkedeki tüm seçmene evren denir.
+[00:49:49] Hoca: Evren.
+[00:49:51] Hoca: Ve evrendeki herkesin oy verme bilgisine sahip olmak, buna parametre denir.
+[00:49:59] Hoca: Ama ben bir araştırma yaparken bir anket yapıyorum şirket olarak düşünün.
+[00:50:11] Hoca: Ben 60 milyona soramam o seçimin kendisi zaten.
+[00:50:16] Hoca: Tutacağım yeterli sayıda bir örneklem bulacağım.
+[00:50:23] Hoca: Örneklem de öyle olacak ki evreni temsil edecek.
+[00:50:29] Hoca: Yani evrene benzeyecek.
+[00:50:32] Hoca: 60 milyon orada olsun.
+[00:50:35] Hoca: Ben de hatta 6 bin kişi almış olayım.
+[00:50:38] Hoca: 60 milyonun 30 milyonu kadın 30 milyonu erkek.
+[00:50:43] Hoca: O zaman 6 bin örneklemi nasıl seçmem lazım?
+[00:50:47] Hoca: 3 bin erkek 3 bin kadın.
+[00:50:50] Hoca: 60 milyonun mesela diyelim ki 20 milyonu 3'te 1'i 20-30 yaş arasında, 20 milyonu 30-50 yaş arasında, diğer 20 milyonu da 50 ve üstü dedim.
+[00:51:06] Hoca: O zaman örnekleme 6000'di, 2000'i 20-30, 30-50-2000, 30-50 ne seçmem lazım? 50 ve üstü mesela.
+[00:51:17] Hoca: Bak benzetmeyi, örneklemi evrene benzer seçmem lazım.
+[00:51:23] Hoca: Tamam mı?
+[00:51:25] Hoca: Buna normallik deniyor zaten bak.
+[00:51:27] Hoca: Normal bu oluyor.
+[00:51:29] Hoca: Normal bu.
+[00:51:30] Hoca: Normal demek seçtiğim örneklem evrene benziyor demek.
+[00:51:36] Hoca: Normal bu.
+[00:51:38] Hoca: Ya gittin, bir yerde çok uç, kutuplanmış, sürekli aynı yere oy veren bir yeri seçtin, anketi orada yaptın.
+[00:51:50] Hoca: O örneklem normal olur mu?
+[00:51:53] Hoca: Yok.
+[00:51:54] Hoca: Normal iyi ya da kötü demek değil işte.
+[00:51:56] Hoca: Normal aslında içinde bulunduğu gruba benzeyen demek.
+[00:52:02] Hoca: Normal, değer demek mesela düşünün.
+[00:52:06] Hoca: Değerler, normları vardır diyoruz ya.
+[00:52:10] Hoca: Bir şeyin kabul görmüş hali vardır.
+[00:52:13] Hoca: Toplumsal normlar dediğinizde toplumun böyle ekseriyetinin kabul gördüğü hali var.
+[00:52:21] Hoca: Ona toplumun genel normuna dışında davranan uç, absürt tiplere ne diyoruz biz mesela?
+[00:52:29] Hoca: Anormal diyoruz.
+[00:52:30] Hoca: Bu adam kötü olduğu anlamda değil.
+[00:52:32] Hoca: Normun dışında bu kişi.
+[00:52:34] Hoca: Normalin dışında hareket.
+[00:52:36] Hoca: Belki doğrusunu yapıyor yani bilmiyoruz.
+[00:52:39] Hoca: Ama buradan hareketle şunu toparlayacağım.
+[00:52:45] Hoca: 60 milyon seçmen evreniniz.
+[00:52:48] Hoca: 60 milyon seçmenin her birinin oy kullanması bunlar parametreniz.
+[00:52:52] Hoca: 6 bin aldığınız o kitle örneklem, örneklemden elde ettiğiniz veriye istatistiktedir.
+[00:53:03] Hoca: Tamam.
+[00:53:05] Hoca: İstatistik sadece şunun için vardır bu anlamda.
+[00:53:09] Hoca: Örneklemden yola çıkarak evrenin parametreyi tahmin etmek için.
+[00:53:16] Hoca: Bu yüzden var istatistik bak düşünün.
+[00:53:19] Hoca: İstatistik o yüzden nerede çalışır?
+[00:53:21] Hoca: Örneklemde çalışır aslında bir anlamda.
+[00:53:25] Hoca: Böyle bir bilim var yani.
+[00:53:27] Hoca: Zamandan, mekandan, maliyetten tasarruf etmek, bunu azaltmak ve bir matematikle sizin örnek, evreni tahmin etmeliyiz.
+[00:53:41] Hoca: Zaten düşünün hocam, adam 3000 kişiyle anket yapılıyor ya.
+[00:53:46] Hoca: 3000 kişiyle anket yapıyor, bir partinin ne kadar oy alacağını artı eksi %1 ile biliyor.
+[00:53:51] Hoca: Bu çok garip gelebilir, şu an basit gelebilir, basit bir şey değil.
+[00:53:56] Hoca: Artı eksi 1 ile vuruyor. Artı eksi 2 ile vuruyor.
+[00:54:01] Hoca: 3000 kişiye sordun. Gitti şey gibi düşünmeyin yani 60 milyon insana filan bir şey sorduğu yok.
+[00:54:07] Hoca: Doğru örneklemi seçtiğinizde, manipüle etmediğinizde bunu çok düşük aralıklara indirgeyebilirsiniz.
+[00:54:15] Hoca: Bu anlamda.
+[00:54:19] Hoca: Şimdi buradan hareketle de şöyle diyelim.
+[00:54:26] Hoca: mesela başka bir boyutta
+[00:54:31] Hoca: normal dağılımı şöyle düşünebilirsiniz
+[00:54:33] Hoca: ayrıca seçmenlerin çoğu ortalamanın yakınında toplanıyor. Ortalamadan
+[00:54:41] Hoca: uzaklaştıkça kişi sayısı
+[00:54:43] Hoca: iki yöne eşit biçimde azalıyor.
+[00:54:46] Hoca: Kurumlara güven puanı
+[00:54:47] Hoca: çoğu zaman böyle dağılır. Mesela
+[00:54:49] Hoca: hane geliri böyle dağılmaz.
+[00:54:52] Hoca: Seçmenin büyük bölümü
+[00:54:53] Hoca: düşük ve orta gelirde toplanır.
+[00:54:56] Hoca: Az sayıda hane ise çok yüksek gelirdedir.
+[00:55:00] Hoca: Mesela dağılımın kuyruğu böyle sağa doğru uzanır.
+[00:55:03] Hoca: Buna sağa çarpık dağılım denir.
+[00:55:06] Hoca: Gibi.
+[00:55:07] Hoca: Şimdi biz bunu 3 ölçütle inceleyeceğiz.
+[00:55:11] Hoca: 1. Bunlar analiz, diskriptif, statistik ve explore örneğin.
+[00:55:17] Hoca: 1. Çarpıklık kat sayısı var.
+[00:55:19] Hoca: 2. Normallik testleri var.
+[00:55:21] Hoca: Kolmogorov-Smirnov ve Shapiro-Wilk gibi.
+[00:55:24] Hoca: Bir de grafiklerle bakılabilir bunlara.
+[00:55:26] Hoca: Şimdi genel grup için normalliklere bakacak olsak mesela genel grup için normalliklere bakacak olsak bir normallik analizi yapacak olsak burada nasıl yapacağız ona bir bakalım.
+[00:55:51] Hoca: Örneğimizden hareket edeyim. Hane geliri 1200 seçmenin %20, mesela 120'si diyelim gelirini söylememiş. Elimde 1080 kişi var.
+[00:56:04] Hoca: Çarpıklık kat sayısı burada SPSS'de açtığınızda Explore çıktısındaki descriptive tablosunda skewness satırını buluyoruz.
+[00:56:15] Hoca: Çarpıklık 1.84 hata örneğin 0.074 gibi.
+[00:56:21] Hoca: Kural şu.
+[00:56:22] Hoca: Çarpıklık kat sayısını kendi standart hatasına böleriz.
+[00:56:26] Hoca: Sonucun mutlak değeri 1.96'dan küçükse dağılım normal kabul edilir.
+[00:56:33] Hoca: Mesela bizim buradaki sonucu ben şuradan bir hesaplayayım.
+[00:56:37] Hoca: 1.80 bölü 29.4 çıktı.
+[00:56:42] Hoca: 24.9.
+[00:56:44] Hoca: Sınırın çok üzerinde. Yani gelir
+[00:56:46] Hoca: normal dağılmıyor gibi.
+[00:56:49] Hoca: İkinci
+[00:56:50] Hoca: ölçüt. Mesela normallik
+[00:56:52] Hoca: testleri var.
+[00:56:54] Hoca: Buradan girdiğinizde bir
+[00:56:56] Hoca: Kolmogorov-Smirnov ve Shapiro-Wilk var.
+[00:56:59] Hoca: Hangisini
+[00:57:00] Hoca: kullanacağınızı, grup 50 kişiden fazlaysa
+[00:57:03] Hoca: eğer kolomogrov, Smirnov
+[00:57:06] Hoca: 50'den düşükse Shapiro-Wilk
+[00:57:08] Hoca: kullanılır. Biz
+[00:57:10] Hoca: ne dedik? İşte 1080
+[00:57:12] Hoca: bildiren toplam 1200 kişi
+[00:57:14] Hoca: var. Kolmogorov kolomogrov simirnov kullanabiliriz.
+[00:57:23] Hoca: Burada dikkat etmeniz
+[00:57:25] Hoca: istediğim bir şey var
+[00:57:27] Hoca: aslında. Bir terslik
+[00:57:29] Hoca: sıfır hipotezi dediğimiz
+[00:57:32] Hoca: bir hipotez var.
+[00:57:35] Hoca: Veri dağılımı
+[00:57:36] Hoca: normaldir der. Yani önümüzdeki
+[00:57:38] Hoca: derslerde göstereceğim
+[00:57:41] Hoca: saatlerde 0.5'den küçük
+[00:57:42] Hoca: çıksın diye bekleyeceğiz.
+[00:57:44] Hoca: normallik testinde tam tersini isteriz.
+[00:57:47] Hoca: Yani 0.5'den büyük olmasını isteriz.
+[00:57:51] Hoca: Gelir için P değeri mesela 0.001'den küçük, sıfır hipotezini reddediyoruz.
+[00:57:57] Hoca: Dağılım normal değil diyoruz gibi.
+[00:58:14] Hoca: Şu kutuyu düşünün. Kutunun içinde her şey normal gibi düşünün mesela.
+[00:58:19] Hoca: Burayı düşündüğünüzde kutunun alt kenarı birinci çeyreği, üst kenarı üçüncü çeyreği, ortadaki çizgi ortancasını verir.
+[00:58:29] Hoca: Kutunun boyuna çeyrekler arası açıklık denir.
+[00:58:31] Hoca: Bir değerin kutudan bu açıklığı bir buçuk katının daha uzaktaydı.
+[00:58:45] Hoca: Yanındaki sayı veri dosyasındaki satır numarasıdır örneğin.
+[00:58:51] Hoca: Grafik tek başına karar vermeye yetmiyor.
+[00:58:54] Hoca: Asıl faydası normalliği kim bozduğunu göstermesidir.
+[00:58:58] Hoca: Grafiği mantığı o. Kim bozmuş bak o satırda. Kimler normal değil.
+[00:59:01] Hoca: Burada dikkat ettiğinizde şu grupları görüyor musun aşağıda uçları mesela?
+[00:59:06] Hoca: Bunlar anormal işte bak.
+[00:59:07] Hoca: Anormal tip dediğim bu.
+[00:59:09] Hoca: Bunu sınavlarınızı da düşünün ya.
+[00:59:12] Hoca: Sınava giriyorsunuz mesela geneliniz diyelim 35 ile böyle 65 arası not alıyor ama
+[00:59:20] Hoca: 2-3 kişi 100 alıyor, 2-3 kişi işte 5 alıyor.
+[00:59:25] Hoca: Bunu anormal oluyor.
+[00:59:27] Hoca: Bak normalin dışında oluyor.
+[00:59:28] Hoca: Aşırı uç değer oluyor.
+[00:59:30] Hoca: Bunlar mesela.
+[00:59:31] Hoca: Ya outlier deriz mesela ya da az önceki verdiğim örnekler hatta çok uçtur.
+[00:59:36] Hoca: Extreme value dediğimde aşırı uç değer mesela buradakilerde.
+[00:59:40] Hoca: Onların kim olduğunu yakalıyor zaman şurada yaklaştırayım bak görüyorsunuz.
+[00:59:47] Hoca: Bunlar sınıfı grubu satanlar oluyor bir anlamda sınavda yani.
+[00:59:57] Hoca: Peki bu uç değeri ne yapacağız?
+[01:00:02] Hoca: Mesela
+[01:00:02] Hoca: İlk iş veri dosyasına dönüp o satıra bakıyoruz.
+[01:00:08] Hoca: Aylık geliri 9 milyon lira
+[01:00:10] Hoca: görünen seçmen büyük olasılıkta
+[01:00:12] Hoca: bir sıfır fazla yazmış demek
+[01:00:14] Hoca: mesela değil mi?
+[01:00:16] Hoca: Kodlama hatası size düzeltilir. Yolunuza devam
+[01:00:18] Hoca: edersiniz. Değer gerçekse
+[01:00:21] Hoca: iki yolumuz var. Birincisi uç değerlerin
+[01:00:24] Hoca: en aşırısından
+[01:00:26] Hoca: başlayarak tek tek çıkarmak ve her seferinde
+[01:00:28] Hoca: normalde yeni hissedersiniz.
+[01:00:31] Hoca: Mesela buradaki örnek 3.1 bu yolu izliyor.
+[01:00:35] Hoca: İki öğrenci çıkarılıyor.
+[01:00:37] Hoca: Çarpıklık oranı 6.20'den 1.62'ye gidiyor.
+[01:00:39] Hoca: İkinci yol veriye dokunmamak ve normallik gerektirmeyen parametrik olmayan testlere geçmektir.
+[01:00:47] Hoca: Onlara bir gelecek haftanın sonunda bakacağız zaten.
+[01:01:00] Hoca: Şimdi bir uyarıda bulunmak istiyorum.
+[01:01:09] Hoca: Uç değeri çıkarmak teknik bir işlem gibi görünebilir size.
+[01:01:13] Hoca: Ama aslında bir araştırma kararıdır.
+[01:01:15] Hoca: Yani mahalledeki verimize bakalım mesela.
+[01:01:18] Hoca: 40 mahalleden birinde katılım 14 puan düşmüş.
+[01:01:21] Hoca: Ötekilerinde düşüş 3 ile 7 puan arasında.
+[01:01:24] Hoca: Yani kutup grafiği o mahalleyi uç değer diye işaretler.
+[01:01:28] Hoca: Onu dosyadan silersek dağılım düzelir ama bizim asıl bulmacamız o mahalle yani o mahalle.
+[01:01:36] Hoca: Siyaset biliminde uç değerler çoğu zaman hikayenin kendisidir.
+[01:01:41] Hoca: Bu yüzden kuralımız şu olsun bence.
+[01:01:46] Hoca: Bir gözlemi çıkarıyorsanız nedenini yazmanız gerekir.
+[01:01:50] Hoca: Kaç gözlem çıkardığınızı raporlarsınız ve analiziniz o gözlemle ve o gözlem olmadan iki ayrı.
+[01:01:58] Hoca: yapar ve ikisini de ifade edersiniz.
+[01:02:01] Hoca: Sonuç değişmiyorsa da
+[01:02:02] Hoca: içiniz rahat eder zaten.
+[01:02:04] Hoca: Değişiyorsa okuyucunun
+[01:02:05] Hoca: bunu bilmeye hakkı vardır.
+[01:02:08] Hoca: Halkın, araştırmayı okuyanların.
+[01:02:18] Hoca: Şimdi bir 10 dakika
+[01:02:20] Hoca: ara vereceğim.
+[01:02:22] Hoca: 10 dakika aranın ardından
+[01:02:23] Hoca: bir 20 dakika, 30 dakika daha
+[01:02:26] Hoca: devam edeceğiz. Yani şuraya
+[01:02:28] Hoca: yazayım. 17 15'te buluşalım.
+[01:19:59] Hoca: Özel bilgi çıkarıldı.
+[01:23:36] Hoca: Bunun sesini nereden açılıyor?
+[01:23:39] Hoca: Üstünün yastım.
+[01:23:43] Hoca: Merhabalar.
+[01:23:52] Hoca: Şimdi şu kaldığımız yerden çok uzatmayacağım zaten devam edeceğim.
+[01:23:57] Hoca: Test of normality dediğimiz yer.
+[01:24:05] Hoca: Burada ekranda son bir şey soracağım.
+[01:24:12] Hoca: Paylaşım ekranda duruyorum.
+[01:24:13] Hoca: Ben bir arada verdirmiştim ama onu bir onaysanız.
+[01:24:16] Hoca: Tamamdır.
+[01:25:12] Hoca: Şimdiye kadar aslında biz grubun bütününe baktık.
+[01:25:17] Hoca: Bundan sonra biraz grupları karşılaştıracağız.
+[01:25:23] Hoca: Yani kentle kırı, kadınla erkeği gibi.
+[01:25:28] Hoca: Karşılaştırma yapacaksak normalliği her grupta ayrı ayrı incelememiz gerekiyor.
+[01:25:34] Hoca: Bütün grup normal dağılırken alt gruplardan biri dağılmayabilir.
+[01:25:40] Hoca: Mesela. düşünün.
+[01:25:42] Hoca: Grubun hepsi normal gözüküyor.
+[01:25:44] Hoca: Ama erkekler mesela evreni temsil etmiyor.
+[01:25:51] Hoca: SPSS'de tek bir fark var.
+[01:25:56] Hoca: Bağımlı değişkeni yine dependent list kutusunda kutusuna kuruyoruz hep.
+[01:26:04] Hoca: Grupları belirler, belirleyen değişkeni ise faktör list kutusuna koyuyoruz.
+[01:26:11] Hoca: Bu bir faktör zaten öyle düşünün Türkçe gibi.
+[01:26:14] Hoca: SPSS her grup için ayrı tablo ve ayrı kutu grafiği üretiyor.
+[01:26:20] Hoca: Örneğimiz mahalle dosyası mesela elimizde.
+[01:26:27] Hoca: Kırk mahallenin 22'si kentte 18'i kırda.
+[01:26:31] Hoca: Değişkenimiz seçime katılım oranı olsun.
+[01:26:35] Hoca: Kırk mahallelerinde çarpıklık 0.86.
+[01:26:38] Hoca: Kır mahallelerinde 1.14.
+[01:26:41] Hoca: İkisi de 1.96'nın altında.
+[01:26:44] Hoca: Grupların ikisinde de 50'den küçük olduğu için bu kez Shapiro-Wilk dediğimiz satırı okuyoruz.
+[01:26:52] Hoca: kentte P0-21. kırda P0-34.
+[01:26:57] Hoca: İkisi de 0.5'ten büyük.
+[01:26:59] Hoca: Katılım oranı her iki grupta da normal dağılıyor aslında.
+[01:27:03] Hoca: Şimdi bu açıdan baktığımızda aslında 3 ölçü.
+[01:27:20] Hoca: Ölçütler çelişirse ne olacak?
+[01:27:25] Hoca: O zaman örneklem büyüklüğüne bakmamız gerekiyor.
+[01:27:29] Hoca: Mesela sayfa 51'de bir toparlayı böyle bitirecek olursak.
+[01:27:34] Hoca: Normallik testleri örneklem büyüklüğüne çok duyarlıdır.
+[01:27:39] Hoca: Ve bu iki yönde de sorun çıkarır.
+[01:27:43] Hoca: Örneklem çok küçükse test yani mesela 50'nin altındaysa gruptaki kişi test normallikten sapmayı yakalayacak güce sahip değildir.
+[01:27:58] Hoca: P değeri 0.5'ten büyük çıkar.
+[01:28:01] Hoca: Ama bu dağılımın normal olduğunu göstermez.
+[01:28:06] Hoca: Altı ilçeyi karşılaştırıyorsanız mesela normallik testinin sorun yok demesine güvenmemeniz gerekiyor.
+[01:28:13] Hoca: Bu durumda parametrik olmayan testleri öneririz.
+[01:28:16] Hoca: Normal değil diye kabul edeceğiz aslında.
+[01:28:18] Hoca: Örneklem çok büyükse mesela 200'ün üstündeyse ters oluyor.
+[01:28:25] Hoca: Test şöyle düşünün hocam hayatta size bir şey de anlatayım.
+[01:28:32] Hoca: Görüntümü açayım.
+[01:28:34] Hoca: Şimdi evrende evrende bir şeyin sayısı büyüklüğü arttıkça
+[01:28:46] Hoca: normallik gösterme eğilimindedir evren tekrarı arttıkça.
+[01:28:53] Hoca: Yani siz mesela 60 milyon seçmen var değil mi?
+[01:28:59] Hoca: Burada 100, 50 de şüpheniz olur 100 kişi seçtin 200, 300, 500, 1000 kişiyi seçtin ya örneğin artık.
+[01:29:09] Hoca: 1000, 2000 siz testi yapmasanız da olur.
+[01:29:13] Hoca: Yapacağız da evrende her şey sayı arttıkça normallik gösterme eğilimine girer.
+[01:29:20] Hoca: Yani basitçe bir şey diyeyim.
+[01:29:22] Hoca: Mesela sokaktan ilk gördüğüm 5 kişiyi aldım dediğimde bunun 5'i de kadın olabilir, 5'i de erkek olabilir, 5'i de çocuk olabilir.
+[01:29:31] Hoca: Bilemezsiniz bak.
+[01:29:32] Hoca: Bunun olma olsası çok yüksek.
+[01:29:34] Hoca: Ama sayıyı arttırdım değil mi?
+[01:29:37] Hoca: 5000, 5 milyon, 50 milyon, 500 milyon dediğinizde ne olur?
+[01:29:43] Hoca: Kadın erkek dağılımı artık %50, %50, %50, %50 gider.
+[01:29:50] Hoca: Her şey böyledir evrende.
+[01:29:52] Hoca: Evrende normallik göstermeye başlar evren.
+[01:29:56] Hoca: Ve sınıfınızda 3 öğrenci var.
+[01:29:59] Hoca: Bu 3 öğrenciden biri 50 aldı, diğeri 100, diğeri 0 değil mi mesela?
+[01:30:03] Hoca: Ya baktınız 10 öğrenci var.
+[01:30:06] Hoca: İşte ikisi 50 aldı, ikisi 60 aldı, ikisi 65 aldı filan.
+[01:30:12] Hoca: Geriye kalan 5'i 0 aldı.
+[01:30:14] Hoca: Ama bunu şöyle düşünün.
+[01:30:16] Hoca: Aynı testi 10.000 öğrenci, 100.000 öğrenci yapıyorsunuz.
+[01:30:20] Hoca: Artık her puandan adam olur orada.
+[01:30:23] Hoca: Böyle bir benzemeye başlar.
+[01:30:26] Hoca: Evrenin yasası budur.
+[01:30:30] Hoca: Yani yağışlardan tutun, sayılardan tutun.
+[01:30:34] Hoca: Ne bilirsin?
+[01:30:35] Hoca: Sayıda veri arttıkça normallik kendiliğinden gelmeye başlar.
+[01:30:39] Hoca: Önemli olan az veride normal mi?
+[01:30:42] Hoca: Bak ona bakıyoruz biz hep şeyde de.
+[01:30:44] Hoca: Ankette filan.
+[01:30:45] Hoca: Gerçekten normal bir grup mu almışım?
+[01:30:48] Hoca: Böyle Türkçe düşünün ya.
+[01:30:50] Hoca: Bu normal bir grup mu aldım?
+[01:30:52] Hoca: Yani böyle içinde
+[01:30:53] Hoca: lan 100 kişi aldım ama
+[01:30:55] Hoca: onun 80'i 70 yaş üstünde.
+[01:30:59] Hoca: Burada bir şey olur kafanızda, şüphe olur.
+[01:31:02] Hoca: Oralarda dersiniz ki
+[01:31:04] Hoca: böyle küçük 100-200 kişi aldım,
+[01:31:06] Hoca: 300 kişi aldım, onu bile diyebiliriz.
+[01:31:08] Hoca: Burada bir tuhaflık var mı ama
+[01:31:12] Hoca: siz mesela 10.000 kişiyi aldığınızda artık
+[01:31:15] Hoca: baksanda aynı çıkacak.
+[01:31:17] Hoca: Yani normal gidip de 10.000 anormal tip bulamazsınız yani.
+[01:31:22] Hoca: Anlatmak istediğim bu.
+[01:31:24] Hoca: Bu çok zorlamanız gerekir.
+[01:31:26] Hoca: Böyle bir durum.
+[01:31:28] Hoca: O yüzden şuraya odaklanalım.
+[01:31:36] Hoca: Mesela
+[01:31:39] Hoca: toparlayacağım da
+[01:31:42] Hoca: bizim
+[01:31:43] Hoca: 1200 kişilik verimizde
+[01:31:44] Hoca: kurumlara güven histogramda
+[01:31:46] Hoca: ya da çan eğrisine oturuyor örneğin.
+[01:31:48] Hoca: Çarpıklık oranı 1.94.
+[01:31:51] Hoca: Kolmogorov-Smirnov da 0.03 görüyor. burada teste değil çarpıklığa grafiğe bakarak
+[01:31:58] Hoca: karar veririz mesela.
+[01:32:00] Hoca: Yani ihlal aşırı değilse
+[01:32:02] Hoca: pratikte önemli
+[01:32:03] Hoca: olmadığına karar verilebilir.
+[01:32:06] Hoca: ve
+[01:32:07] Hoca: şunu aklınıza kazıyın.
+[01:32:09] Hoca: İstatistiksel anlamlılık ile
+[01:32:11] Hoca: pratik anlamlılık
+[01:32:12] Hoca: aynı şey değildir.
+[01:32:14] Hoca: Bunu en son cümlede bir daha
+[01:32:16] Hoca: en son derste bir daha bakacağız
+[01:32:17] Hoca: buraya biz özellikle.
+[01:32:24] Hoca: son
+[01:32:26] Hoca: iki soruyla bitirmek istiyorum.
+[01:32:27] Hoca: Özellikle
+[01:32:30] Hoca: buraya da yazıyordum
+[01:32:32] Hoca: demin yarım kaldı.
+[01:32:33] Hoca: Şunlara
+[01:32:34] Hoca: bir iki üç dakika
+[01:32:35] Hoca: bir dakika bakıp
+[01:32:37] Hoca: cevap yazmaya çalışın.
+[01:32:38] Hoca: Ben de ona göre
+[01:32:40] Hoca: size cevap vereyim.
+[01:32:41] Hoca: Böyle bitirelim.
+[01:34:46] Hoca: Bir dönemde verdiği kanun teklif sayısı normal dağılır mı?
+[01:34:52] Hoca: Yani nasıl dağılabilir?
+[01:34:56] Hoca: Çünkü kanun teklifini belli kişiler verdiği için normal dağılmayacaktır bu anlamda.
+[01:35:06] Hoca: Kuyruk hangi yöne doğru uzar?
+[01:35:07] Hoca: Sağ çarpık olacak evet doğru.
+[01:35:10] Hoca: Katılımın en düşük olduğu mahalleye veri setinden çıkarmak hangi koşulda savunulabilir?
+[01:35:17] Hoca: Bir anlamda o dağılım normalse yani ve sonuçları değiştirmiyorsa o mahalleye çıkarabiliriz.
+[01:35:27] Hoca: Zaten bunlara şey yapabiliriz.
+[01:35:30] Hoca: Veri hatası uyuşmazlık varsa değil mi?
+[01:35:34] Hoca: Orada çok saçma sapan bir veri varsa arkadaşların dediği gibi.
+[01:35:38] Hoca: Evet şimdi buraya da yazıyorum.
+[01:35:41] Hoca: Sizden diyeceğim haftaya herkes SPSS yüklesin.
+[01:35:51] Hoca: Kendi bilgisayarına uygulama yapacağız.
+[01:35:59] Hoca: Farklı yerlerden bulabilirsiniz.
+[01:36:11] Hoca: Tekrardan dinlediğiniz, katıldığınız için teşekkür ediyorum.
+[01:36:15] Hoca: Görüşmek üzere.
+[01:36:16] Hoca: Ben gerekirse kendim de bir link atarım.
+[01:36:20] Hoca: Oradan indirirsiniz.
+[01:36:23] Hoca: Uygulamaları da atarız.

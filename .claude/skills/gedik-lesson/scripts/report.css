@@ -1,0 +1,37 @@
+@page { size: A4; margin: 18mm 16mm 18mm 16mm;
+  @bottom-center { content: "@@FOOTER@@  |  " counter(page) " / " counter(pages); font-size: 8pt; color: #777; } }
+body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 10pt; line-height: 1.45; color: #1d1d1f; }
+h1 { font-size: 20pt; margin: 0 0 4pt; color: #0b3d91; bookmark-level: 1; }
+section.lecture { page-break-before: always; }
+section.lecture:first-of-type { page-break-before: auto; }
+.cover + section.lecture { page-break-before: always; }
+h2 { font-size: 13.5pt; color: #0b3d91; border-bottom: 1.5pt solid #0b3d91; padding-bottom: 2pt; margin-top: 18pt; bookmark-level: 2; }
+h3 { font-size: 11pt; margin: 12pt 0 4pt; color: #222; bookmark-level: none; }
+.sub { color: #555; font-size: 10.5pt; margin-bottom: 10pt; }
+table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt; font-size: 9.2pt; }
+th, td { border: 0.6pt solid #b8c2d6; padding: 4pt 6pt; vertical-align: top; text-align: left; }
+th { background: #e8eef9; }
+.meta td:first-child { width: 30%; font-weight: bold; background: #f5f7fb; }
+.box { border: 1pt solid #c9a227; background: #fff8e1; padding: 7pt 10pt; margin: 8pt 0; border-radius: 3pt; }
+.exam { border: 1pt solid #2e7d32; background: #edf7ee; padding: 7pt 10pt; margin: 8pt 0; border-radius: 3pt; }
+.t { font-family: Menlo, monospace; font-size: 8.5pt; color: #0b3d91; font-weight: normal; }
+p.tr { margin: 3pt 0 5pt; text-align: justify; }
+p.st { background: #f3f3f6; padding: 2pt 5pt; border-left: 2pt solid #999; }
+b.sp { color: #6a1b9a; }
+ul { margin: 3pt 0 6pt 14pt; padding: 0; }
+li { margin: 1.5pt 0; }
+.note { color: #666; font-size: 8.8pt; }
+.pb { page-break-before: always; }
+.cover h1 { font-size: 26pt; margin-top: 40pt; }
+ol.toc li { margin: 5pt 0; font-size: 11pt; }
+ol.toc a { color: #0b3d91; text-decoration: none; }
+ol.toc a::after { content: leader('.') target-counter(attr(href), page); }
+figure.shot { margin: 8pt 0 14pt; page-break-inside: avoid; text-align: center; }
+figure.shot img { max-width: 100%; max-height: 21cm; border: 0.6pt solid #b8c2d6; }
+figure.shot figcaption { font-size: 9pt; color: #333; margin-top: 3pt; }
+.p1, .p2 { font-weight: 700; padding: 0 1.5pt; border-radius: 2pt; }
+.p1 { background: #ffe58a; }
+.p2 { background: #b9defc; }
+.people { border: 1pt solid #5a6b8c; background: #f5f7fb; padding: 7pt 10pt; margin: 8pt 0; border-radius: 3pt; }
+.people table { margin: 5pt 0 0; background: #fff; }
+.people ul { margin: 0; padding-left: 11pt; }

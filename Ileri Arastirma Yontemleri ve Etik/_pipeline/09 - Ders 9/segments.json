@@ -1,0 +1,3770 @@
+[
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1353.0,
+"end": 1360.66,
+"text": "Arkadaşlar merhabalar sesim geliyor mu?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1374.66,
+"end": 1396.0,
+"text": "Teşekkürler. Şimdi dersin geriye kalan bundan önceki kısımlarını aslında Şakir Hocam nitel boyutuyla dersi ele aldı. Nitel boyutuna baktı. Biz nitel boyutuna da bir geçiş yaptık. Anket nedir? Anketin soruları nasıl tasarlanır? Ölçek nedir? Vesaire. Böyle düşünebiliriz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1396.0,
+"end": 1405.06,
+"text": "Şimdi buradan hareketle biz de sizlerle bundan sonraki kısımda şöyle bir açayım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1408.58,
+"end": 1411.1,
+"text": "Pencereler şu olsun."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1413.7,
+"end": 1423.58,
+"text": "Sizle bir anket verisini yani nicel bir veriyi aslında nasıl analiz edeceğiz?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1424.06,
+"end": 1426.44,
+"text": "Onu analiz edeceğimiz bir paket program var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1426.6,
+"end": 1429.34,
+"text": "Onunla nasıl yola çıkacağız? Ne kullanacağız?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1429.84,
+"end": 1431.76,
+"text": "Bunları adım adım anlatacağım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1433.56,
+"end": 1439.44,
+"text": "Genel anlamda da önümüzdeki bize kalan bu 3 hafta toplam 5 saat gibi bir süreyi düşün."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1439.58,
+"end": 1441.1,
+"text": "Tek bir soruya cevap arayacağız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1441.9,
+"end": 1444.32,
+"text": "Elimizdeki veri bize ne söylüyor?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1444.92,
+"end": 1447.58,
+"text": "Ve söylediğine ne kadar güvenebiliriz?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1448.2,
+"end": 1453.98,
+"text": "Mesela bir il düşünün yaklaşık 50 bin seçmeni olsun."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1453.98,
+"end": 1455.86,
+"text": "Gerçekçi bir rakam seçmeni 50 bin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1456.5,
+"end": 1462.78,
+"text": "Son seçimde sandığa gidenlerin oranı bir önceki seçime göre 5 puan düşmüş."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1462.98,
+"end": 1466.58,
+"text": "Yani %90'dan katılım %85'e inmiş."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1467.38,
+"end": 1475.64,
+"text": "Valilik de parti il başkanlarında, yerel gazetede herkesin bir açıklaması var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1475.76,
+"end": 1477.58,
+"text": "Yani biri gençler oy vermedi diyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1478.1,
+"end": 1482.1399999999999,
+"text": "Bir diğeri seçmen kurumlara, kuruluşlara küsmüş diyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1482.34,
+"end": 1485.92,
+"text": "Bizim işimiz bu açıklamaları tartışmak değil."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1486.6,
+"end": 1488.76,
+"text": "Veriyle sınamak istiyoruz aslında burada."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1489.56,
+"end": 1497.3600000000001,
+"text": "Şimdi elimizde bu ilde örneğin 1200 seçmenle yapılmış bir anket düşünün."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1497.62,
+"end": 1500.08,
+"text": "50 bin seçmen vardı 1200 de yaptık."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1501.4,
+"end": 1509.06,
+"text": "Biz bu 5 saatte aslında geriye kalan dersimizde bu veriyi sırayla şu 5 şeye dönüştüreceğiz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1509.24,
+"end": 1510.66,
+"text": "Önce verimizi tanıyacağız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1511.12,
+"end": 1512.62,
+"text": "Buna betimsel analiz diyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1512.62,
+"end": 1515.02,
+"text": "Yani betimsel betimleyeceğiz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1515.18,
+"end": 1516.38,
+"text": "Diskriptif yapacağız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1517.18,
+"end": 1519.72,
+"text": "Sonra verinin dağılımına bakacağız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1519.94,
+"end": 1524.42,
+"text": "Bunlar normal mi, değil mi, örnekle mi, yansıtıyor mu, yansıtmıyor mu?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1526.34,
+"end": 1530.5,
+"text": "Daha sonuna da iki grubu karşılaştıracağız bunun yanında."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1531.28,
+"end": 1534.44,
+"text": "Sonra doğru da 3 veya daha fazla grubu karşılaştıracağız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1534.6,
+"end": 1539.32,
+"text": "En son saatte de iki değişkenin birlikte nasıl hareket edip etmediğine bakacağız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1541.26,
+"end": 1544.66,
+"text": "Şimdi bir uyarı ile başlamak istiyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1550.24,
+"end": 1554.96,
+"text": "SPSS dediğimiz paket programa, arkada Excel tabanlı çalışır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1556.88,
+"end": 1559.8,
+"text": "Bu önümde kullandığım eserde de ifade edilir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1560.24,
+"end": 1566.6,
+"text": "SPSS yeterince işkence ettiğinizde istediğiniz sonucu verir size."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1567.3600000000001,
+"end": 1571.98,
+"text": "Yani girdiniz, manipüle ettiğiniz, verileri girdiğiniz bunu size verir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1572.72,
+"end": 1576.94,
+"text": "Şimdi bu derslerde, geriye kalan derslerde öğreneceğimiz asır şey,"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1577.98,
+"end": 1581.96,
+"text": "o düğmelerin, tıklayacağımız şeylerin yeri değil."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1582.54,
+"end": 1589.1,
+"text": "Hangi düğmeye, hangi koşulda basacağız ve çıkan tablo neyi söylüyor, neyi söylemiyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1589.7,
+"end": 1591.42,
+"text": "Mevzu bu aslında Excel analizde."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1591.5,
+"end": 1592.6399999999999,
+"text": "Yani buna test ediyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1593.12,
+"end": 1594.5,
+"text": "Hangi testleri yapacağım?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1594.7,
+"end": 1595.94,
+"text": "Bunu bilmek gerekiyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1596.94,
+"end": 1599.0,
+"text": "Bizim, şöyle ifade edeyim,"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1599.6399999999999,
+"end": 1600.5,
+"text": "SPSS'de."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1600.72,
+"end": 1603.42,
+"text": "Bunu bilmek, bunu çok ezberlemeye gerek yok."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1603.54,
+"end": 1606.94,
+"text": "Artık elimizde bunun paket programı var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1607.08,
+"end": 1613.16,
+"text": "Bununla beraber yeterince, nasıl diyeyim, kaynak var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1613.56,
+"end": 1614.7,
+"text": "El kitaplarımız var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1614.88,
+"end": 1619.08,
+"text": "Hatta yapay zeka bunları eksiksiz bir şekilde yapabiliyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1619.24,
+"end": 1621.06,
+"text": "Ama şu konuda değil."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1621.2,
+"end": 1622.58,
+"text": "Biz veriyi, biz gireceğiz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1623.44,
+"end": 1625.3,
+"text": "Hangi testi biz yapacağız?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1625.46,
+"end": 1626.5,
+"text": "Onu oraya da sorabiliriz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1626.56,
+"end": 1627.8600000000001,
+"text": "Ve o testi nasıl yapacağız?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1628.32,
+"end": 1630.48,
+"text": "Sürekli elimizde bir kılavuz olacak zaten."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1630.98,
+"end": 1632.52,
+"text": "Ama bunlar ne anlama geliyor?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1632.6,
+"end": 1637.06,
+"text": "Bir araştırmacı olarak bizim bunları bilmemiz gerekiyor bir anlamda."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1637.06,
+"end": 1642.62,
+"text": "Şimdi, buradan hareketle de aslında şöyle diyeyim size."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1643.28,
+"end": 1649.04,
+"text": "İlk başlayacağımız yer, kitabımızın şu 22. sayfasına geleyim ben."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1649.48,
+"end": 1649.98,
+"text": "Kitabın."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1651.74,
+"end": 1654.78,
+"text": "Betimsel analizlerle başlayacağız sizinle."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1656.66,
+"end": 1657.94,
+"text": "Özür diliyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1666.16,
+"end": 1669.0,
+"text": "SPSS ile betimsel analizler yapacağız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1669.12,
+"end": 1670.96,
+"text": "Burada SPSS'in görüntüleri var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1671.1,
+"end": 1673.4,
+"text": "SPSS paket programlar var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1673.5,
+"end": 1677.24,
+"text": "Bunlar 25, 26, 27 diye çıkmış sürümleri versiyonları var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1677.24,
+"end": 1683.62,
+"text": "Ders dışı söz çıkarıldı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1683.76,
+"end": 1685.56,
+"text": "Ders dışı söz çıkarıldı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1686.1,
+"end": 1687.8600000000001,
+"text": "Ders dışı söz çıkarıldı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1688.48,
+"end": 1692.02,
+"text": "Şimdi, betimsel analizlerin hepsi tek menüde yer alır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1692.74,
+"end": 1696.26,
+"text": "Analiz, descriptive, statistics deriz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1696.46,
+"end": 1699.12,
+"text": "İlk durağımız burada bizim frekanslar."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1699.32,
+"end": 1702.0,
+"text": "Yani frekans tablosu, frequency istediğimiz yer."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1702.68,
+"end": 1706.08,
+"text": "Frekans tablosu şu soruya cevap veriyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1707.08,
+"end": 1709.94,
+"text": "Bu değişkenin her kategorisinde kaç kişi var?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1711.18,
+"end": 1713.48,
+"text": "Bu değişkenin her kategorisinde kaç kişi var?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1714.24,
+"end": 1720.84,
+"text": "Sınıflama ve sıralama ölçeğindeki değişkenler için ilk bakacağımız yer frekanslar oluyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1721.44,
+"end": 1733.8,
+"text": "Yani parti tercihi, bunlar X, Y, Z partisi, eğitim düzeyi, ilkokul, ortaokul, lise gibi, yerleşim türü, köy, mahalle, şehir, büyükşehir gibi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1734.08,
+"end": 1736.32,
+"text": "Bunlar kategorik değişkenler."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1736.98,
+"end": 1737.96,
+"text": "Örneğimiz neydi?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1738.96,
+"end": 1742.9,
+"text": "1200 seçmene son seçimde hangi partiye oy verdiğini soralım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1742.9,
+"end": 1744.1,
+"text": "Anket yaptı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1744.76,
+"end": 1748.48,
+"text": "Şimdi 408 kişi mesela diyelim ki A partisi desin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1749.2,
+"end": 1751.66,
+"text": "180 kişi ise cevap vermedi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1752.42,
+"end": 1754.76,
+"text": "Şimdi size soruyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1755.08,
+"end": 1757.6399999999999,
+"text": "A partisinin oy oranı kaçtır mesela?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1759.3,
+"end": 1764.82,
+"text": "Hatta şuraya kısaca yazmak istiyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1767.18,
+"end": 1768.88,
+"text": "Elimizdeki çete."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1768.88,
+"end": 1772.78,
+"text": "Bunun üzerinde bir dakika yakın düşünmenizi istiyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1772.9,
+"end": 1781.16,
+"text": "Buna bir bakalım yazdım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1797.68,
+"end": 1798.68,
+"text": "Şimdi... şimdi..."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1820.58,
+"end": 1830.72,
+"text": "gibi. doğru. buna yakın."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1831.56,
+"end": 1832.74,
+"text": "Şimdi şöyle düşünelim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1834.94,
+"end": 1839.96,
+"text": "SPSS bu soruyu, bu soruya iki ayrı cevap veriyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1840.92,
+"end": 1843.58,
+"text": "Ve ikisi de tabloda yan yana durur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1843.58,
+"end": 1846.74,
+"text": "Bir percent dediğimiz yüzde sütunu vardır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1846.9,
+"end": 1848.52,
+"text": "408'i 1200'e böler."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1848.62,
+"end": 1849.6,
+"text": "Sonuç yüzde 34."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1850.56,
+"end": 1855.58,
+"text": "Bir de valid percent sütunu cevap vermeyenleri paydadan çıkarır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1856.06,
+"end": 1858.96,
+"text": "Yani 408'i 1020'ye böler."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1859.06,
+"end": 1860.52,
+"text": "Yani sonuç yüzde 40 olur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1861.06,
+"end": 1864.88,
+"text": "Şimdi aradaki 6 puan bir seçimin kaderini değiştirir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1864.94,
+"end": 1866.08,
+"text": "Değil mi? buradan baktığınızdan."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1868.78,
+"end": 1877.1799999999998,
+"text": "Yani seçim dönemlerinde gazetelerde gördüğünüz kararsızlar dağıldıktan sonra ifadesi tam olarak budur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1877.74,
+"end": 1885.1799999999998,
+"text": "Kararsızlar dağılmadan önceki oran percent, dağıtıldıktan sonraki oran valid percent sütunudur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1885.6,
+"end": 1894.24,
+"text": "Yani bir anket şirketi yüzde 34 derken diğeri yüzde 40 diyorsa, önce hangi sütunu okuduklarına bakmanız gerekir orada."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1895.02,
+"end": 1897.7,
+"text": "Hangisini raporlayacağız burada?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1898.22,
+"end": 1900.04,
+"text": "Ona bakmamız gerekiyor bir anlamda."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1900.6599999999999,
+"end": 1911.3,
+"text": "O yüzden şimdi bu ekrana da birazcık dikkatlice baktığınızda, çok az küçülteyim, ikisini yan yana görmenizi istiyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1913.3200000000002,
+"end": 1918.3600000000001,
+"text": "Şimdi hangisini raporlayacağız?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1919.98,
+"end": 1920.98,
+"text": "Ne diyeceğiz düşünün."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1921.54,
+"end": 1928.72,
+"text": "Şimdi kural şu, geçerli cevaplar üzerinden konuşuyorsak valid percent kullanılır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1928.72,
+"end": 1932.04,
+"text": "Ama kayıp verinin oranı mutlaka ayrıca yazılır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1932.78,
+"end": 1935.8400000000001,
+"text": "Yüzde 15 cevapsızlık küçük bir sayı değildir çünkü."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1937.1399999999999,
+"end": 1945.5,
+"text": "Cevap vermeyenler rastgele dağılmıyorsa, örneğin belli bir partinin seçmeni tercihini gözüyorsa, yüzde 40 da yanıltıcı olabilir bu sefer."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1946.76,
+"end": 1955.48,
+"text": "Son sütün, yani kümülatif percent, yani toplamalı yüzde denir kümülatif percent, sıralı değişkenlerde işe yarar."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1955.76,
+"end": 1961.2,
+"text": "Eğitim düzeyinde lise ve altı seçmenin oranını tek bakışta bir sütun verebilir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1962.48,
+"end": 1968.26,
+"text": "Parti tercihi gibi sırası olmayan bir değişkende toplamalı yüzlerin anlamı yoktur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1969.02,
+"end": 1974.72,
+"text": "SPSS yine de hesaplar ama bunun çok bir anlamı olmaz orada."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1976.2,
+"end": 1982.7,
+"text": "Şimdi şöyle 25. sayfaya odaklanalım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1982.92,
+"end": 1984.02,
+"text": "25. sayfaya."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1988.02,
+"end": 1993.24,
+"text": "İkinci durağımız, ikinci yerimiz, descriptives denilen yer."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1993.38,
+"end": 1995.46,
+"text": "Bak, frequensis vardı ve descriptive."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1995.78,
+"end": 1997.6799999999998,
+"text": "Frekensis yaptık ve betimleyiciler."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 1998.8400000000001,
+"end": 2006.8600000000001,
+"text": "Şimdi, bu komut, buraya tıkladığınızda, aralık ve oran ölçeğindeki değişkenler içindir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2007.8200000000002,
+"end": 2008.58,
+"text": "Buradaki komut."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2009.46,
+"end": 2014.52,
+"text": "Bu kurumlara güven puanı, puan aralıklı bir şeydir yani puan."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2014.9,
+"end": 2017.5,
+"text": "Yaş örneğin, bu oranlıdır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2018.02,
+"end": 2022.1,
+"text": "Siyasal bilgi testi, siyaset bilgisi anlamında neyi biliyorsunuz?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2022.5,
+"end": 2024.9,
+"text": "Bundaki doğru sayınız, bu türdendir örneğin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2026.26,
+"end": 2032.9,
+"text": "Kurumlara güven ölçeğimiz, 100 ile, 0 ile 100 puan arasında bir değerler alıyor olsun."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2033.7,
+"end": 2035.8200000000002,
+"text": "Descriptive bize 4 sayı verir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2035.94,
+"end": 2041.96,
+"text": "Yani, ortalamayı verir, sapmayı verir, en küçük değeri verir, en büyük değeri verir örneğin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2042.6,
+"end": 2045.0,
+"text": "Diyelim ki, kurumlara güven."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2045.0,
+"end": 2050.66,
+"text": "Yani, kurum dediğimiz siyasetin kurumları, bakanlıkları olur, genel müdürlükleri olur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2050.8,
+"end": 2051.94,
+"text": "Buralara güveni düşünün."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2052.94,
+"end": 2057.2200000000003,
+"text": "Şimdi, burada ortalama, kuruma güven 51 ülkede."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2058.02,
+"end": 2058.46,
+"text": "150."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2059.32,
+"end": 2060.76,
+"text": "Standart sapması 12."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2060.94,
+"end": 2063.08,
+"text": "En küçük, en az güvenen 14 demiş."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2063.68,
+"end": 2064.96,
+"text": "Yüzlerinden 14 vermiş."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2065.06,
+"end": 2066.38,
+"text": "En büyük de 92 demiş."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2067.48,
+"end": 2071.12,
+"text": "Şimdi, ortalama tek başına eksik bir bilgi, yarım bir bilgidir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2071.7799999999997,
+"end": 2073.42,
+"text": "İki mahalle düşünün hocalarım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2073.84,
+"end": 2075.62,
+"text": "İkisinde de güven ortalaması 51."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2076.42,
+"end": 2079.62,
+"text": "Birincisinde herkes 45 ile 57 puan arasında vermiş."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2080.26,
+"end": 2083.5,
+"text": "İkincisinde seçmenin yarısı 20, yarısı 82 vermiş."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2084.58,
+"end": 2088.84,
+"text": "Ortalamalar aynı ama birinci mahalle, ılımlı ikinci mahallede kutuplaşma var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2090.64,
+"end": 2093.84,
+"text": "Kutuplaşmayı ortalama göstermez, sapma gösterir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2094.64,
+"end": 2099.7,
+"text": "Siyaset biliminde standart sapma çoğu zaman ortalamadan daha ilginç bir sayıdır mesela."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2103.02,
+"end": 2107.44,
+"text": "Şimdi, en küçük ve en büyük değere bakmak bir alışkanlığınız olmalı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2107.54,
+"end": 2111.96,
+"text": "Yaş değişkeninde en büyük değer 185 çıkıyorsa bu bir seçmen değil."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2112.1,
+"end": 2113.02,
+"text": "Mesela bir hata yapmışsınızdır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2121.02,
+"end": 2124.64,
+"text": "Bir de şunu sorayım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2124.9,
+"end": 2126.02,
+"text": "Hatta şuradan devam edelim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2126.18,
+"end": 2128.66,
+"text": "Parti tercihinin ortalaması alınır mı?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2129.2799999999997,
+"end": 2132.96,
+"text": "A partisine 1, B partisine 2, C partisine 3 kodunu verdik."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2134.16,
+"end": 2135.58,
+"text": "Sizce bu alınır mı?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2139.64,
+"end": 2141.38,
+"text": "Hatta yazıyorum şimdi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2146.18,
+"end": 2149.54,
+"text": "Burada B, S yazan hocama cevabını da vermiş olduk zaten."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2224.86,
+"end": 2227.74,
+"text": "Bak SPSS ortalama hesaplar hocam dikkat edin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2227.9,
+"end": 2230.96,
+"text": "SPSS ortalama hesaplar ve size ne der biliyor musun?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2231.04,
+"end": 2233.84,
+"text": "1.9 der ama bu sayı hiçbir şey ifade etmez."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2234.56,
+"end": 2236.7799999999997,
+"text": "Kodlar yalnızca etikettir, sınıflamadır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2236.86,
+"end": 2238.82,
+"text": "Yani 1.9 parti ne demek?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2239.94,
+"end": 2242.4,
+"text": "Çünkü ortalama ne zaman anlamlıdır?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2243.3,
+"end": 2248.54,
+"text": "Puan gibi durumlarda, yaş gibi durumlarda, uzunluk gibi durumlarda anlamlıdır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2249.2,
+"end": 2251.94,
+"text": "Çünkü onlar aralıklı ve oranlı ölçektir zaten."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2254.86,
+"end": 2261.7,
+"text": "Ekran yansıtması giderse haber verin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2261.7799999999997,
+"end": 2263.36,
+"text": "Bazen önden gidebiliyor bu."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2272.94,
+"end": 2275.4,
+"text": "Şimdi bir sonraki durağımız şu."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2275.7200000000003,
+"end": 2278.94,
+"text": "Cross tabs yani çapraz tablo demek ki."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2280.3,
+"end": 2284.6,
+"text": "İki kategorik değişkeni satır ve sütuna koyarız örneğin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2284.76,
+"end": 2286.7,
+"text": "Kategorik, sınıflamalı değişkeni."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2286.7799999999997,
+"end": 2289.2799999999997,
+"text": "İki kategorik değişkeni satır ve sütuna koyuyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2291.32,
+"end": 2293.98,
+"text": "Siyaset biliminin en çok kullandığı tablo budur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2294.12,
+"end": 2295.9,
+"text": "Eğitime göre parti terci."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2295.96,
+"end": 2298.66,
+"text": "Bak eğitim de kategorik, partiler de kategorik."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2299.34,
+"end": 2301.26,
+"text": "Cinsiyete göre sandığa gitme."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2302.12,
+"end": 2304.84,
+"text": "Yerleşim yerine göre Avrupa Birliği'ne destek."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2305.32,
+"end": 2305.86,
+"text": "Ne durumda?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2306.86,
+"end": 2310.84,
+"text": "Çapraz tabloda bütün mesele yüzdeyi hangi yönde aldığınızdır?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2312.2200000000003,
+"end": 2316.88,
+"text": "Burada mesela sales dediğimiz orada bir hücre düğmesinin altında 3 seçenek var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2317.04,
+"end": 2319.54,
+"text": "Row, column ve total denilen."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2319.92,
+"end": 2321.54,
+"text": "Aslında 3 tane seçenek var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2322.18,
+"end": 2324.96,
+"text": "Satıra eğitimi, sütuna parti tercihini koyalım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2325.06,
+"end": 2326.94,
+"text": "Satır yüzdesi size şunu söyler."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2328.14,
+"end": 2331.7799999999997,
+"text": "Üniversite mezunlarının yüzde 45'i A partisine oy vermiş."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2332.06,
+"end": 2334.08,
+"text": "Sütun yüzdesi başka bir şey söyler."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2334.24,
+"end": 2338.66,
+"text": "A partisi seçmenin yüzde 22'si üniversite mezunu."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2339.14,
+"end": 2342.0,
+"text": "Bu iki cümle aynı hücreden çıkar ama aynı şeyi söylemez."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2343.14,
+"end": 2352.64,
+"text": "Mesela il başkanı size, bir partinin il başkanı size, üniversiteler bizi destekliyor mu diye soruyorsa satır yüzdesine bakarsınız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2354.44,
+"end": 2358.8,
+"text": "Seçmenimiz kimlerden oluşuyor diye soruyorsa sütün yüzdesine bakarsınız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2360.08,
+"end": 2361.94,
+"text": "Kural kısadır, basittir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2362.7,
+"end": 2366.7200000000003,
+"text": "Yüzde açıklayan değişkenin kategorileri içinde alınır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2367.46,
+"end": 2369.92,
+"text": "Ve karşılaştırma öbür yönde yapılır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2370.9,
+"end": 2380.42,
+"text": "Eğitim parti tercihinini açıklıyorsa yüzdeyi, eğitim satırların içinde alır ve satırlar birbiriyle karşılaştırır satırları."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2381.08,
+"end": 2386.98,
+"text": "Yani özetle çapraz tablo, cross tapslar bize bir örüntüyü gösterir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2387.6400000000003,
+"end": 2390.2799999999997,
+"text": "Ama örüntünün tesadüf olup olmadığını söylemez."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2391.08,
+"end": 2396.98,
+"text": "O soruyu ki kare, kay kare dediğimiz test ki bunu en sonunda size ifade edeceğim zaten anlatacağım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2411.08,
+"end": 2416.74,
+"text": "Şimdi"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2416.74,
+"end": 2420.6,
+"text": "SPSS'te bunu nasıl buluyoruz?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2421.26,
+"end": 2425.12,
+"text": "Analiz, descriptive, frequency değişkeni, chart, stüm grafiği var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2425.2200000000003,
+"end": 2427.2799999999997,
+"text": "Percent, valise, percent gibi mesela."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2428.46,
+"end": 2430.1800000000003,
+"text": "İşte buralardan bakıyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2430.3199999999997,
+"end": 2433.2,
+"text": "Mesela buradan"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2433.2,
+"end": 2437.76,
+"text": "Birkaç tane soru hazırlamıştım size."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2438.04,
+"end": 2439.84,
+"text": "O soruları yazacağım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2439.94,
+"end": 2442.3599999999997,
+"text": "Bunun üzerinde bir 2-3 dakika düşünmenizi istiyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2443.26,
+"end": 2443.8,
+"text": "Özellikle."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2443.98,
+"end": 2445.1,
+"text": "Sadece kafa yorum yani."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2445.2,
+"end": 2445.74,
+"text": "Ne diyor bu?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2445.7799999999997,
+"end": 2446.62,
+"text": "Ne demek istiyor?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2492.66,
+"end": 2506.04,
+"text": "Bir anket şirketi A partisi için %34, bir diğeri %40 demişim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2506.04,
+"end": 2510.16,
+"text": "İkisi de aynı veri kullanmış olabilir mi?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2510.16,
+"end": 2514.16,
+"text": "Evet. kullanmış olabilir. niye?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2514.16,
+"end": 2516.54,
+"text": "Çünkü şu var değil mi?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2516.54,
+"end": 2525.54,
+"text": "Orada gerçek %'i kullandı mı, kararsızları dağıttı mı, dağıtmadı mı aynı veriyi kullanmıştır"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2525.54,
+"end": 2528.54,
+"text": "ama farklı yorumlamış olabilir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2528.54,
+"end": 2534.3199999999997,
+"text": "İki ilçede kurumlara güven ortalaması aynı ama sapmalar farklı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2534.3199999999997,
+"end": 2537.88,
+"text": "Burada birinin sapması altı, birinin standart sapması 21."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2537.88,
+"end": 2541.12,
+"text": "Hangisinde kampanya yürütmek daha zordur size neden?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2544.16,
+"end": 2559.54,
+"text": "Evet."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2559.54,
+"end": 2565.54,
+"text": "Evet. bir şey. bir şey. bir şey. bir şey. bir şey. bir şey."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2565.54,
+"end": 2566.46,
+"text": "Olan yırılma vardır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2566.46,
+"end": 2567.76,
+"text": "Homojenlik vardır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2568.76,
+"end": 2571.3599999999997,
+"text": "Yani bu homojenlikten de kastımız şu olur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2571.7200000000003,
+"end": 2574.58,
+"text": "Orada herkes birbirine benziyordur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2574.58,
+"end": 2578.1,
+"text": "Ondan dolayısıyla orada çok rahat bir seçim kampanyası yürütürsünüz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2578.1,
+"end": 2585.8599999999997,
+"text": "Ama sapmanın büyük olduğu yerde kutuplaşma uç, insanlar uç, kitleler vardır mesela."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2585.8599999999997,
+"end": 2587.8599999999997,
+"text": "Farklılaşma çok fazladır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2587.8599999999997,
+"end": 2591.58,
+"text": "Herkesin isteği, düşüncesi, beklentisi farklıdır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2591.58,
+"end": 2593.16,
+"text": "Çok zor kampanya yürütürsünüz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2593.16,
+"end": 2605.7,
+"text": "Üçüncü soru. üçüncü soru."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2605.7,
+"end": 2631.52,
+"text": "Evet."
+},
+{
+"who": "BOYUKKHAN SHUKUR",
+"start": 2622.0,
+"end": 2631.04,
+"text": "Farklı paylara dayanıyor işte. Birincide hepsi kadın, ikincide oy verenlerin tamamı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2631.52,
+"end": 2641.1,
+"text": "Kadınların yüzde 60'ı oy verdiğiyle oy verenlerin yüzde 60'ı kadın cümleleri hangi yüzdelerden çıkmış oluyor?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2641.1,
+"end": 2649.16,
+"text": "Yani farklı kütleleri, farklı toplamda farklı sayıda kişiler üzerinden konuşmuş oluyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2649.16,
+"end": 2665.94,
+"text": "İşte böyle mesela farklılıklar, bazı şeyler farklı yerden bize yansıyabilir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2665.94,
+"end": 2675.8199999999997,
+"text": "Buradan hareketle baktığımızda örneğin bizim konuşacağımız başka şeyler de var şimdi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2675.8199999999997,
+"end": 2686.52,
+"text": "Mesela normallik varsayımı, analizleri ve uç değer tespiti."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2686.52,
+"end": 2700.04,
+"text": "Şimdi kıymetli hocalarım arkadaşlar, şimdi veriyi tanıdık."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2700.04,
+"end": 2704.3,
+"text": "Bu veriye bir soru soracağız, elimizdeki verilere."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2704.3,
+"end": 2708.9,
+"text": "dağılım normal mi?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2708.9,
+"end": 2712.88,
+"text": "Bu soruyu neden soruyoruz mesela?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2712.88,
+"end": 2716.74,
+"text": "O önemli bizim için ama dağılım normal mi?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2716.8199999999997,
+"end": 2720.7200000000003,
+"text": "Benim sizden burada isteyeceğim bir şey var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2722.1800000000003,
+"end": 2723.9,
+"text": "Biz veriye bir soru soruyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2723.96,
+"end": 2725.6800000000003,
+"text": "Bir veri seti var elimizde hatta."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2725.8199999999997,
+"end": 2727.98,
+"text": "Şuraya yazıyorum, gelir de şimdi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2729.3599999999997,
+"end": 2732.44,
+"text": "Bana buradan sizden isteyeceğim bir şey var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2732.44,
+"end": 2733.3,
+"text": "Normal mi diyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2733.3,
+"end": 2736.54,
+"text": "Diyorum ki normal ne demek?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2738.84,
+"end": 2740.76,
+"text": "Norm ne demek?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2740.92,
+"end": 2743.9,
+"text": "Bunun üzerinde düşünüp yazmak isteyen de yazsın."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2744.1,
+"end": 2745.2,
+"text": "Ne geliyor aklınıza?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2745.2799999999997,
+"end": 2752.02,
+"text": "Bu kelimeyi duyduğunuzda, bu kavramı duyduğunuzda bugüne kadar çok sık kullanırsınız mesela."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2752.16,
+"end": 2753.08,
+"text": "Ne demek normal?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2792.84,
+"end": 2794.16,
+"text": "Şimdi şöyle ifade edeyim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2795.16,
+"end": 2795.42,
+"text": "Bir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2795.6,
+"end": 2798.12,
+"text": "Bu soruyu neden soruyoruz?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2799.58,
+"end": 2803.8199999999997,
+"text": "Şimdi bizim kullanacağımız bazı testler gelecek karşımıza."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2803.8199999999997,
+"end": 2810.7,
+"text": "Bu T testi örneğin ANOVA gibi böyle parametrik testler gelecek."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2812.84,
+"end": 2822.38,
+"text": "Bir de bunların normal olmayan dediğimiz değişkenler."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2822.48,
+"end": 2824.12,
+"text": "Buna da NAM parametrik diyeceğiz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2824.38,
+"end": 2827.8,
+"text": "Hatta buraya bir soru daha eklemek istiyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2828.7,
+"end": 2834.06,
+"text": "Normal sağlıklı mı oluyor alışılmış bilmiyorum ama ben size anlatacağım şimdi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2835.3,
+"end": 2841.44,
+"text": "Mesela iki kavramda bir istatistik kavramını çok duyarsınız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2841.44,
+"end": 2844.6,
+"text": "İki parametre diye bir kavram var mesela."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2845.54,
+"end": 2849.2799999999997,
+"text": "Sonra evren var bir de örneklem var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2849.8199999999997,
+"end": 2852.54,
+"text": "Bu kavramların birbirleriyle bir ilişkisi var aslında."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2853.8,
+"end": 2855.3199999999997,
+"text": "Bunların üzerinde de duracağım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2857.8199999999997,
+"end": 2887.8,
+"text": "Şimdi size şöyle bir şey anlatmak istiyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2887.8,
+"end": 2894.98,
+"text": "İstatistik parametre, evren örneklem diye bir şey düşünün."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2895.06,
+"end": 2896.3599999999997,
+"text": "Aranızda istatistikçi var mı?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2899.3,
+"end": 2901.6,
+"text": "İstatistiğe benzer çalışan oldu mu hiç ya da?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2906.2,
+"end": 2907.8,
+"text": "İstatistik mezunu işletme."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2907.8,
+"end": 2920.9,
+"text": "Şimdi bu yazmış hocam SH kısaltmasıyla sevim harca."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2922.6800000000003,
+"end": 2924.2799999999997,
+"text": "İstatistik ne? niye var?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2924.42,
+"end": 2927.6,
+"text": "Mesela istatistik bir alanı, bilimi, disiplini."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2928.8,
+"end": 2929.6400000000003,
+"text": "Hiç düşündüğünüz mü?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2929.6400000000003,
+"end": 2929.7,
+"text": "Hiç düşündüğünüz mü?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2929.7,
+"end": 2930.84,
+"text": "İstatistik."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2937.44,
+"end": 2939.88,
+"text": "Size şöyle bir şey ifade edeyim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2942.26,
+"end": 2947.0,
+"text": "Yani analiz yapmak dediğiniz onlar doğru da asıl mantığını ifade edeyim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2948.6400000000003,
+"end": 2949.04,
+"text": "Şimdi"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2949.04,
+"end": 2953.1400000000003,
+"text": "Bak bu doğru."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2953.2799999999997,
+"end": 2954.94,
+"text": "Parametreyi tahmin etmek için."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2955.6800000000003,
+"end": 2959.6800000000003,
+"text": "Burada muhtemelen mevzuya yakın bir şeyleri biliyorsunuz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2960.96,
+"end": 2961.3199999999997,
+"text": "Şimdi"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2961.3199999999997,
+"end": 2965.12,
+"text": "bir araştırma, bir şeyi merak ediyorsun."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2965.7200000000003,
+"end": 2969.24,
+"text": "Değil mi? bu ülke seçim yapacak."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2970.6,
+"end": 2971.26,
+"text": "Seçimde"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2971.26,
+"end": 2974.92,
+"text": "60 milyon seçmen var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2975.3,
+"end": 2976.96,
+"text": "60 milyon seçmen."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2981.5,
+"end": 2986.96,
+"text": "60 milyon seçmene, ülkedeki tüm seçmene evren denir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2988.94,
+"end": 2989.8199999999997,
+"text": "Evren."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2990.74,
+"end": 2999.48,
+"text": "Ve evrendeki herkesin oy verme bilgisine sahip olmak, buna parametre denir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 2999.44,
+"end": 3009.44,
+"text": "Ama ben bir araştırma yaparken bir anket yapıyorum şirket olarak düşünün."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3010.54,
+"end": 3013.34,
+"text": "Ben 60 milyona soramam o seçimin kendisi zaten."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3016.14,
+"end": 3022.62,
+"text": "Tutacağım yeterli sayıda bir örneklem bulacağım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3023.0,
+"end": 3028.68,
+"text": "Örneklem de öyle olacak ki evreni temsil edecek."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3029.02,
+"end": 3030.92,
+"text": "Yani evrene benzeyecek."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3032.22,
+"end": 3034.62,
+"text": "60 milyon orada olsun."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3034.78,
+"end": 3037.04,
+"text": "Ben de hatta 6 bin kişi almış olayım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3038.06,
+"end": 3042.68,
+"text": "60 milyonun 30 milyonu kadın 30 milyonu erkek."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3042.68,
+"end": 3046.38,
+"text": "O zaman 6 bin örneklemi nasıl seçmem lazım?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3046.84,
+"end": 3048.54,
+"text": "3 bin erkek 3 bin kadın."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3049.52,
+"end": 3065.78,
+"text": "60 milyonun mesela diyelim ki 20 milyonu 3'te 1'i 20-30 yaş arasında, 20 milyonu 30-50 yaş arasında, diğer 20 milyonu da 50 ve üstü dedim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3065.78,
+"end": 3076.04,
+"text": "O zaman örnekleme 6000'di, 2000'i 20-30, 30-50-2000, 30-50 ne seçmem lazım? 50 ve üstü mesela."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3077.16,
+"end": 3082.12,
+"text": "Bak benzetmeyi, örneklemi evrene benzer seçmem lazım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3082.86,
+"end": 3083.32,
+"text": "Tamam mı?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3084.96,
+"end": 3087.04,
+"text": "Buna normallik deniyor zaten bak."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3087.18,
+"end": 3088.42,
+"text": "Normal bu oluyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3088.72,
+"end": 3089.42,
+"text": "Normal bu."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3089.92,
+"end": 3096.06,
+"text": "Normal demek seçtiğim örneklem evrene benziyor demek."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3096.22,
+"end": 3097.0,
+"text": "Normal bu."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3098.06,
+"end": 3108.98,
+"text": "Ya gittin, bir yerde çok uç, kutuplanmış, sürekli aynı yere oy veren bir yeri seçtin, anketi orada yaptın."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3110.18,
+"end": 3112.48,
+"text": "O örneklem normal olur mu?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3112.82,
+"end": 3113.02,
+"text": "Yok."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3113.82,
+"end": 3116.04,
+"text": "Normal iyi ya da kötü demek değil işte."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3116.04,
+"end": 3121.94,
+"text": "Normal aslında içinde bulunduğu gruba benzeyen demek."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3122.16,
+"end": 3124.88,
+"text": "Normal, değer demek mesela düşünün."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3125.86,
+"end": 3129.22,
+"text": "Değerler, normları vardır diyoruz ya."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3129.88,
+"end": 3132.2,
+"text": "Bir şeyin kabul görmüş hali vardır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3133.0,
+"end": 3138.76,
+"text": "Toplumsal normlar dediğinizde toplumun böyle ekseriyetinin kabul gördüğü hali var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3140.58,
+"end": 3148.52,
+"text": "Ona toplumun genel normuna dışında davranan uç, absürt tiplere ne diyoruz biz mesela?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3148.8,
+"end": 3149.7,
+"text": "Anormal diyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3149.78,
+"end": 3151.22,
+"text": "Bu adam kötü olduğu anlamda değil."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3151.88,
+"end": 3153.68,
+"text": "Normun dışında bu kişi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3154.5,
+"end": 3155.86,
+"text": "Normalin dışında hareket."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3155.92,
+"end": 3157.84,
+"text": "Belki doğrusunu yapıyor yani bilmiyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3159.16,
+"end": 3162.64,
+"text": "Ama buradan hareketle şunu toparlayacağım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3164.78,
+"end": 3166.68,
+"text": "60 milyon seçmen evreniniz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3168.02,
+"end": 3172.22,
+"text": "60 milyon seçmenin her birinin oy kullanması bunlar parametreniz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3172.22,
+"end": 3182.3,
+"text": "6 bin aldığınız o kitle örneklem, örneklemden elde ettiğiniz veriye istatistiktedir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3183.28,
+"end": 3183.46,
+"text": "Tamam."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3184.98,
+"end": 3187.82,
+"text": "İstatistik sadece şunun için vardır bu anlamda."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3189.34,
+"end": 3194.38,
+"text": "Örneklemden yola çıkarak evrenin parametreyi tahmin etmek için."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3195.56,
+"end": 3197.6,
+"text": "Bu yüzden var istatistik bak düşünün."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3198.54,
+"end": 3200.92,
+"text": "İstatistik o yüzden nerede çalışır?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3201.42,
+"end": 3204.24,
+"text": "Örneklemde çalışır aslında bir anlamda."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3205.32,
+"end": 3206.64,
+"text": "Böyle bir bilim var yani."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3207.46,
+"end": 3221.04,
+"text": "Zamandan, mekandan, maliyetten tasarruf etmek, bunu azaltmak ve bir matematikle sizin örnek, evreni tahmin etmeliyiz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3221.08,
+"end": 3225.5,
+"text": "Zaten düşünün hocam, adam 3000 kişiyle anket yapılıyor ya."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3225.62,
+"end": 3231.16,
+"text": "3000 kişiyle anket yapıyor, bir partinin ne kadar oy alacağını artı eksi %1 ile biliyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3231.16,
+"end": 3235.08,
+"text": "Bu çok garip gelebilir, şu an basit gelebilir, basit bir şey değil."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3236.36,
+"end": 3239.3,
+"text": "Artex'i 1 ile vuruyor. Artex'i 2 ile vuruyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3240.88,
+"end": 3246.14,
+"text": "3000 kişiye sordun. Gitti şey gibi düşünmeyin yani 60 milyon insana filan bir şey sorduğu yok."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3247.24,
+"end": 3255.34,
+"text": "Doğru örneklemi seçtiğinizde, manipüle etmediğinizde bunu çok düşük aralıklara indirgeyebilirsiniz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3255.34,
+"end": 3257.16,
+"text": "Bu anlamda."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3258.52,
+"end": 3263.6,
+"text": "Şimdi buradan hareketle de şöyle diyelim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3266.36,
+"end": 3271.1,
+"text": "mesela başka bir boyutta"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3271.1,
+"end": 3273.18,
+"text": "normal dağılımı şöyle düşünebilirsiniz"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3273.18,
+"end": 3281.18,
+"text": "ayrıca seçmenlerin çoğu ortalamanın yakınında toplanıyor. Ortalamadan"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3281.18,
+"end": 3282.92,
+"text": "uzaklaştıkça kişi sayısı"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3282.92,
+"end": 3284.74,
+"text": "iki yöne eşit biçimde azalıyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3285.82,
+"end": 3287.2,
+"text": "Kurumlara güven puanı"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3287.2,
+"end": 3288.9,
+"text": "çoğu zaman böyle dağılır. Mesela"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3288.9,
+"end": 3290.6,
+"text": "hane geliri böyle dağılmaz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3291.72,
+"end": 3292.96,
+"text": "Seçmenin büyük bölümü"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3292.96,
+"end": 3294.84,
+"text": "düşük ve orta gelirde toplanır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3296.12,
+"end": 3299.18,
+"text": "Az sayıda haneyesi çok yüksek gelirdedir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3299.56,
+"end": 3302.78,
+"text": "Mesela dağılımın kuyruğu böyle sağa doğru uzanır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3303.26,
+"end": 3305.1,
+"text": "Buna sağ çarp dağılım denir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3306.14,
+"end": 3306.54,
+"text": "Gibi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3306.54,
+"end": 3310.34,
+"text": "Şimdi biz bunu 3 ölçütle inceleyeceğiz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3310.58,
+"end": 3316.04,
+"text": "1. Bunlar analiz, diskriptif, statistik ve explore örneğin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3316.78,
+"end": 3318.52,
+"text": "1. Çarpıklık kat sayısı var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3319.14,
+"end": 3320.74,
+"text": "2. Normallik testleri var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3320.86,
+"end": 3323.48,
+"text": "Kolomogrov, Simirnov ve Shaprovils gibi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3323.94,
+"end": 3326.1,
+"text": "Bir de grafiklerle bakılabilir bunlara."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3326.12,
+"end": 3343.16,
+"text": "Şimdi genel grup için normalliklere bakacak olsak mesela genel grup için normalliklere bakacak olsak bir normallik analizi yapacak olsak burada nasıl yapacağız ona bir bakalım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3350.78,
+"end": 3362.86,
+"text": "Örneğimizden hareket edeyim. Hane geliri 1200 seçmenin %20, mesela 120'si diyelim gelirini söylememiş. Elimde 1080 kişi var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3364.14,
+"end": 3373.86,
+"text": "Çarpıklık kat sayısı burada SPSS'de açtığınızda Explore çıktısındaki descriptive tablosunda skewnif satırını buluyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3375.22,
+"end": 3380.04,
+"text": "Çarpıklık 1.84 hata örneğin 0.074 gibi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3380.74,
+"end": 3381.54,
+"text": "Kural şu."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3382.36,
+"end": 3386.02,
+"text": "Çarpıklık kat sayısını kendi standart hatasına böleriz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3386.16,
+"end": 3391.82,
+"text": "Sonucun mutlak değeri 1.96'dan küçükse dağılım normal kabul edilir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3392.62,
+"end": 3396.58,
+"text": "Mesela bizim buradaki sonucu ben şuradan bir hesaplayayım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3397.02,
+"end": 3401.92,
+"text": "1.80 bölü 29.4 çıktı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3402.24,
+"end": 3403.62,
+"text": "24.9."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3404.24,
+"end": 3406.0,
+"text": "Sunurun çok üzerinde. Yani gelir"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3406.0,
+"end": 3407.56,
+"text": "normal dağılmıyor gibi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3409.0,
+"end": 3409.72,
+"text": "İkinci"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3409.72,
+"end": 3412.36,
+"text": "ölçüt. Mesela normallik"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3412.36,
+"end": 3413.08,
+"text": "testleri var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3414.34,
+"end": 3415.72,
+"text": "Buradan girdiğinizde bir"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3415.72,
+"end": 3418.12,
+"text": "Kolomogrov, Simirnov ve Shapirovix var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3419.44,
+"end": 3420.08,
+"text": "Hangisini"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3420.08,
+"end": 3422.16,
+"text": "kullanacağınızı, grup 50 kişiden fazlaysa"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3423.38,
+"end": 3425.96,
+"text": "eğer kolomogrov, Simirnov"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3425.96,
+"end": 3427.74,
+"text": "50'den düşükse Shapirovix"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3427.74,
+"end": 3429.82,
+"text": "kullanılır. Biz"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3429.82,
+"end": 3431.58,
+"text": "ne dedik? İşte 1080"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3431.58,
+"end": 3433.96,
+"text": "bildiren toplam 1200 kişi"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3433.96,
+"end": 3440.24,
+"text": "var. Kolomogrov kolomogrov simirnov kullanabiliriz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3442.84,
+"end": 3444.58,
+"text": "Burada dikkat etmeniz"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3444.58,
+"end": 3446.56,
+"text": "istediğim bir şey var"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3446.56,
+"end": 3448.58,
+"text": "aslında. Bir terslik"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3448.58,
+"end": 3452.4,
+"text": "sıfır hipotezi dediğimiz"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3452.4,
+"end": 3453.3,
+"text": "bir hipotez var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3455.3,
+"end": 3456.3,
+"text": "Veri dağılımı"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3456.3,
+"end": 3458.36,
+"text": "normaldir der. Yani önümüzdeki"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3458.36,
+"end": 3460.54,
+"text": "derslerde göstereceğim"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3460.54,
+"end": 3462.5,
+"text": "saatlerde 0.5'den küçük"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3462.5,
+"end": 3463.84,
+"text": "çıksın diye bekleyeceğiz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3463.96,
+"end": 3466.88,
+"text": "normallik testinde tam tersini isteriz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3466.98,
+"end": 3469.98,
+"text": "Yani 0.5'den büyük olmasını isteriz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3470.8,
+"end": 3477.18,
+"text": "Gelir için P değeri mesela 0.001'den küçük 0 ipotezini reddediyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3477.32,
+"end": 3479.8,
+"text": "Dağılım normal değil diyoruz gibi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3493.96,
+"end": 3498.38,
+"text": "Şu kutuyu düşünün. Kutunun içinde her şey normal gibi düşünün mesela."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3499.48,
+"end": 3507.9,
+"text": "Burayı düşündüğünüzde kutunun alt kenarı birinci çeyreği, üst kenarı üçüncü çeyreği, ortadaki çizgi ortancasını verir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3508.62,
+"end": 3511.34,
+"text": "Kutunun boyuna çeyrekler arası açıklık denir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3511.34,
+"end": 3516.34,
+"text": "Bir değerin kutudan bu açıklığı bir buçuk katının daha uzaktaydı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3525.16,
+"end": 3529.56,
+"text": "Yanındaki sayı veri dosyasındaki satır numarasıdır örneğin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3530.96,
+"end": 3533.7,
+"text": "Grafik tek başına karar vermeye yetmiyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3533.82,
+"end": 3537.56,
+"text": "Masır faydayı normalliği kim bozduğunu göstermesidir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3537.56,
+"end": 3541.04,
+"text": "Grafiği mantığı o. Kim bozmuş bak o satırda. Kimler normal değil."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3541.34,
+"end": 3545.36,
+"text": "Burada dikkat ettiğinizde şu grupları görüyor musun aşağıda uçları mesela?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3545.92,
+"end": 3547.1,
+"text": "Bunlar anormal işte bak."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3547.38,
+"end": 3548.82,
+"text": "Anormal tip dediğim bu."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3549.2,
+"end": 3550.64,
+"text": "Bunu sınavlarınızı da düşünün ya."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3552.08,
+"end": 3559.7,
+"text": "Sınava giriyorsunuz mesela geneliniz diyelim 35 ile böyle 65 arası not alıyor ama"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3559.7,
+"end": 3564.38,
+"text": "2-3 kişi 100 alıyor, 2-3 kişi işte 5 alıyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3565.18,
+"end": 3566.46,
+"text": "Bunu anormal oluyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3566.58,
+"end": 3567.94,
+"text": "Bak normalin dışında oluyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3568.04,
+"end": 3569.28,
+"text": "Aşırı uç değer oluyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3569.54,
+"end": 3570.58,
+"text": "Bunlar mesela."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3571.08,
+"end": 3575.8,
+"text": "Ya outlier deriz mesela ya da az önceki verdiğim örnekler hatta çok uçtur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3575.88,
+"end": 3579.8,
+"text": "Extreme value dediğimde aşırı uç değer mesela buradakilerde."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3580.36,
+"end": 3583.78,
+"text": "Onların kim olduğunu yakalıyor zaman şurada yaklaştırayım bak görüyorsunuz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3587.0,
+"end": 3593.5,
+"text": "Bunlar sınıfı grubu satanlar oluyor bir anlamda sınavda yani."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3596.68,
+"end": 3600.04,
+"text": "Peki bu uç değeri ne yapacağız?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3600.22,
+"end": 3601.88,
+"text": "Peki bu uç değeri ne yapacağız?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3602.16,
+"end": 3602.5,
+"text": "Mesela"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3602.5,
+"end": 3608.36,
+"text": "İlk iş veri dosyasına dönüp o satıra bakıyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3608.46,
+"end": 3610.3,
+"text": "Aylık geliri 9 milyon lira"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3610.3,
+"end": 3612.26,
+"text": "görünen seçmen büyük olasılıkta"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3612.26,
+"end": 3613.88,
+"text": "bir sıfır fazla yazmış demek"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3613.88,
+"end": 3614.72,
+"text": "mesela değil mi?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3615.58,
+"end": 3617.94,
+"text": "Kodlama hatası size düzeltilir. Yolunuza devam"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3617.94,
+"end": 3621.46,
+"text": "edersiniz. Değer gerçekse"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3621.46,
+"end": 3623.72,
+"text": "iki yolumuz var. Birincisi uç değerlerin"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3623.72,
+"end": 3625.68,
+"text": "en aşırısından"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3625.68,
+"end": 3628.02,
+"text": "başlayarak tek tek çıkarmak ve her seferinde"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3628.02,
+"end": 3629.86,
+"text": "normalde yeni hissedersiniz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3631.22,
+"end": 3634.02,
+"text": "Mesela buradaki örnek 3.1 bu yolu izliyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3634.64,
+"end": 3636.06,
+"text": "İki öğrenci çıkarılıyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3636.66,
+"end": 3639.3,
+"text": "Çarpıklık oranı 6.20'den 1.62'ye gidiyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3639.3,
+"end": 3646.38,
+"text": "İkinci yol veriye dokunmamak ve normallik gerektirmeyen parametrik olmayan testlere geçmektir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3647.04,
+"end": 3650.8,
+"text": "Onlara bir gelecek haftanın sonunda bakacağız zaten."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3660.22,
+"end": 3668.7,
+"text": "Şimdi bir uyarıda bulunmak istiyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3668.82,
+"end": 3672.56,
+"text": "Uç değeri çıkarmak teknik bir işlem gibi görünebilir size."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3672.82,
+"end": 3675.3,
+"text": "Ama aslında bir araştırma kararıdır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3675.38,
+"end": 3677.54,
+"text": "Yani mahalledeki verimize bakalım mesela."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3678.36,
+"end": 3681.2,
+"text": "40 mahalleden birinde katılım 14 puan düşmüş."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3681.28,
+"end": 3683.5,
+"text": "Ötekilerinde düşüş 3 ile 7 puan arasında."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3684.22,
+"end": 3687.4,
+"text": "Yani kutup grafiği o mahalleyi uç değer diye işaretler."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3687.82,
+"end": 3695.66,
+"text": "Onu dosyadan silersek dağılım düzelir ama bizim asıl bulmacamız o mahalle yani o mahalle."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3696.48,
+"end": 3699.94,
+"text": "Siyaset biliminde uç derler çoğu zaman hikayenin kendisidir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3700.78,
+"end": 3704.98,
+"text": "Bu yüzden kuralımız şu olsun bence."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3705.84,
+"end": 3709.28,
+"text": "Bir gözlemi çıkarıyorsanız nedenini yazmanız gerekir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3709.84,
+"end": 3717.8,
+"text": "Kaç gözlem çıkardığınızı raporlarsınız ve analiziniz o gözlemle ve o gözlem olmadan iki ayrı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3717.82,
+"end": 3719.5,
+"text": "yapar ve ikisini de ifade edersiniz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3720.64,
+"end": 3721.68,
+"text": "Sonuç değişmiyorsa da"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3721.68,
+"end": 3722.9,
+"text": "içiniz rahat eder zaten."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3723.6,
+"end": 3725.24,
+"text": "Değişiyorsa okuyucunun"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3725.24,
+"end": 3727.4,
+"text": "bunu bilmeye hakkı vardır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3727.96,
+"end": 3729.86,
+"text": "Halkın, araştırmayı okuyanların."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3738.16,
+"end": 3740.12,
+"text": "Şimdi bir 10 dakika"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3740.12,
+"end": 3741.46,
+"text": "ara vereceğim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3741.78,
+"end": 3743.28,
+"text": "10 dakika aranın ardından"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3743.28,
+"end": 3745.82,
+"text": "bir 20 dakika, 30 dakika daha"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3745.82,
+"end": 3747.9,
+"text": "devam edeceğiz. Yani şuraya"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 3747.9,
+"end": 3752.84,
+"text": "yazayım. 17 15'te buluşalım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 4799.0,
+"end": 4809.26,
+"text": "Özel bilgi çıkarıldı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 4859.0,
+"end": 4897.36,
+"text": "Özel bilgi çıkarıldı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5016.36,
+"end": 5018.72,
+"text": "Bunun sesini nereden açılıyor?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5018.9,
+"end": 5019.78,
+"text": "Üstünün yastım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5023.4,
+"end": 5024.28,
+"text": "Merhabalar."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5032.1,
+"end": 5036.2,
+"text": "Şimdi şu kaldığımız yerden çok uzatmayacağım zaten devam edeceğim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5036.92,
+"end": 5039.26,
+"text": "Test of normality dediğimiz yer."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5045.46,
+"end": 5051.4,
+"text": "Burada ekranda son bir şey soracağım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5051.52,
+"end": 5052.76,
+"text": "Paylaşım ekranda duruyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5052.86,
+"end": 5055.86,
+"text": "Ben bir arada verdirmiştim ama onu bir onaysanız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5056.0,
+"end": 5072.0,
+"text": "Tamamdır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5112.0,
+"end": 5117.0,
+"text": "Şimdiye kadar aslında biz grubun bütününe baktık."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5117.0,
+"end": 5123.0,
+"text": "Bundan sonra biraz grupları karşılaştıracağız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5123.0,
+"end": 5127.0,
+"text": "Yani kentle kırı, kadınla erkeği gibi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5128.0,
+"end": 5134.0,
+"text": "Karşılaştırma yapacaksak normalliği her grupta ayrı ayrı incelememiz gerekiyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5134.0,
+"end": 5140.0,
+"text": "Bütün grup normal dağılırken alt gruplardan biri dağılmayabilir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5140.0,
+"end": 5142.0,
+"text": "Mesela. düşünün."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5142.0,
+"end": 5144.0,
+"text": "Grubun hepsi normal gözüküyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5144.0,
+"end": 5151.0,
+"text": "Ama erkekler mesela evreni temsil etmiyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5151.0,
+"end": 5156.0,
+"text": "SPSS'de tek bir fark var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5156.0,
+"end": 5164.0,
+"text": "Bağımlı değişkeni yine dependent list kutusunda kutusuna kuruyoruz hep."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5164.0,
+"end": 5171.0,
+"text": "Grupları belirler, belirleyen değişkeni ise faktör list kutusuna koyuyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5171.0,
+"end": 5174.0,
+"text": "Bu bir faktör zaten öyle düşünün Türkçe gibi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5174.0,
+"end": 5180.0,
+"text": "SPSS her grup için ayrı tablo ve ayrı kutu grafiği üretiyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5180.0,
+"end": 5187.0,
+"text": "Örneğimiz mahalle dosyası mesela elimizde."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5187.0,
+"end": 5190.0,
+"text": "Kırk mahallenin 22'si kentte 18'i kırda."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5191.0,
+"end": 5195.0,
+"text": "Değişkenimiz seçime katılım oranı olsun."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5195.0,
+"end": 5198.0,
+"text": "Kırk mahallelerinde çarpıklık 0.86."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5198.0,
+"end": 5201.0,
+"text": "Kır mahallelerinde 1.14."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5201.0,
+"end": 5204.0,
+"text": "İkisi de 1.96'nın altında."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5204.0,
+"end": 5212.0,
+"text": "Grupların ikisinde de 50'den küçük olduğu için bu kez Şapiro-Wilk dediğimiz satırı okuyoruz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5212.0,
+"end": 5217.0,
+"text": "kentte P0-21. kırda P0-34."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5217.0,
+"end": 5219.0,
+"text": "İkisi de 0.5'ten büyük."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5219.0,
+"end": 5223.0,
+"text": "Katılım oranı her iki grupta da normal dağılıyor aslında."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5223.0,
+"end": 5240.0,
+"text": "Şimdi bu açıdan baktığımızda aslında 3 ölçü."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5240.0,
+"end": 5245.0,
+"text": "Ölçütler çelişirse ne olacak?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5245.0,
+"end": 5248.0,
+"text": "O zaman örneklem büyüklüğüne bakmamız gerekiyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5249.0,
+"end": 5253.0,
+"text": "Mesela sayfa 51'de bir toparlayı böyle bitirecek olursak."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5254.0,
+"end": 5259.0,
+"text": "Normallik testleri örneklem büyüklüğüne çok duyarlıdır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5259.0,
+"end": 5263.0,
+"text": "Ve bu iki yönde de sorun çıkarır."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5263.0,
+"end": 5278.0,
+"text": "Örneklem çok küçükse test yani mesela 50'nin altındaysa gruptaki kişi test normallikten sapmayı yakalayacak güce sahip değildir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5278.0,
+"end": 5281.0,
+"text": "P değeri 0.5'ten büyük çıkar."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5281.0,
+"end": 5285.0,
+"text": "Ama bu dağılımın normal olduğunu göstermez."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5286.0,
+"end": 5293.0,
+"text": "Altı ilçeyi karşılaştırıyorsanız mesela normallik testinin sorun yok demesine güvenmemeniz gerekiyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5293.0,
+"end": 5296.0,
+"text": "Bu durumda parametrik olmayan testleri öneririz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5296.0,
+"end": 5298.0,
+"text": "Normal değil diye kabul edeceğiz aslında."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5298.0,
+"end": 5305.0,
+"text": "Örneklem çok büyükse mesela 200'ün üstündeyse ters oluyor."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5305.0,
+"end": 5311.0,
+"text": "Test şöyle düşünün hocam hayatta size bir şey de anlatayım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5312.0,
+"end": 5314.0,
+"text": "Görüntümü açayım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5314.0,
+"end": 5325.9,
+"text": "Şimdi evrende evrende bir şeyin sayısı büyüklüğü arttıkça"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5326.0,
+"end": 5332.0,
+"text": "normallik gösterme eğilimindedir evren tekrarı arttıkça."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5333.0,
+"end": 5339.0,
+"text": "Yani siz mesela 60 milyon seçmen var değil mi?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5339.0,
+"end": 5349.0,
+"text": "Burada 100, 50 de şüpheniz olur 100 kişi seçtin 200, 300, 500, 1000 kişiyi seçtin ya örneğin artık."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5349.0,
+"end": 5353.0,
+"text": "1000, 2000 siz testi yapmasanız da olur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5353.0,
+"end": 5359.0,
+"text": "Yapacağız da evrende her şey sayı arttıkça normallik gösterme eğilimine girer."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5360.0,
+"end": 5362.0,
+"text": "Yani basitçe bir şey diyeyim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5362.0,
+"end": 5371.0,
+"text": "Mesela sokaktan ilk gördüğüm 5 kişiyi aldım dediğimde bunun 5'i de kadın olabilir, 5'i de erkek olabilir, 5'i de çocuk olabilir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5371.0,
+"end": 5372.0,
+"text": "Bilemezsiniz bak."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5372.0,
+"end": 5374.0,
+"text": "Bunun olma olsası çok yüksek."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5374.0,
+"end": 5377.0,
+"text": "Ama sayıyı arttırdım değil mi?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5377.0,
+"end": 5383.0,
+"text": "5000, 5 milyon, 50 milyon, 500 milyon dediğinizde ne olur?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5383.0,
+"end": 5390.0,
+"text": "Kadın erkek dağılımı artık %50, %50, %50, %50 gider."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5390.0,
+"end": 5392.0,
+"text": "Her şey böyledir evrende."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5392.0,
+"end": 5396.0,
+"text": "Evrende normallik göstermeye başlar evren."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5396.0,
+"end": 5399.0,
+"text": "Ve sınıfınızda 3 öğrenci var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5399.0,
+"end": 5403.0,
+"text": "Bu 3 öğrenciden biri 50 aldı, diğeri 100, diğeri 0 değil mi mesela?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5403.0,
+"end": 5406.0,
+"text": "Ya baktınız 10 öğrenci var."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5406.0,
+"end": 5412.0,
+"text": "İşte ikisi 50 aldı, ikisi 60 aldı, ikisi 65 aldı filan."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5412.0,
+"end": 5414.0,
+"text": "Geriye kalan 5'i 0 aldı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5414.0,
+"end": 5416.0,
+"text": "Ama bunu şöyle düşünün."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5416.0,
+"end": 5420.0,
+"text": "Aynı testi 10.000 öğrenci, 100.000 öğrenci yapıyorsunuz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5420.0,
+"end": 5423.0,
+"text": "Artık her puandan adam olur orada."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5423.0,
+"end": 5425.0,
+"text": "Böyle bir benzemeye başlar."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5426.0,
+"end": 5429.0,
+"text": "Evrenin yasası budur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5430.0,
+"end": 5434.0,
+"text": "Yani yağışlardan tutun, sayılardan tutun."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5434.0,
+"end": 5435.0,
+"text": "Ne bilirsin?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5435.0,
+"end": 5439.0,
+"text": "Sayıda veri arttıkça normallik kendiliğinden gelmeye başlar."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5439.0,
+"end": 5442.0,
+"text": "Önemli olan az veride normal mi?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5442.0,
+"end": 5444.0,
+"text": "Bak ona bakıyoruz biz hep şeyde de."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5444.0,
+"end": 5445.0,
+"text": "Ankette filan."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5445.0,
+"end": 5448.0,
+"text": "Gerçekten normal bir grup mu almışım?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5448.0,
+"end": 5450.0,
+"text": "Böyle Türkçe düşünün ya."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5450.0,
+"end": 5452.0,
+"text": "Bu normal bir grup mu aldım?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5452.0,
+"end": 5453.0,
+"text": "Yani böyle içinde"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5453.0,
+"end": 5455.0,
+"text": "lan 100 kişi aldım ama"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5455.0,
+"end": 5458.0,
+"text": "onun 80'i 70 yaş üstünde."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5459.0,
+"end": 5462.0,
+"text": "Burada bir şey olur kafanızda, şüphe olur."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5462.0,
+"end": 5464.0,
+"text": "Oralarda dersiniz ki"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5464.0,
+"end": 5466.0,
+"text": "böyle küçük 100-200 kişi aldım,"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5466.0,
+"end": 5468.0,
+"text": "300 kişi aldım, onu bile diyebiliriz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5468.0,
+"end": 5472.0,
+"text": "Burada bir tuhaflık var mı ama"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5472.0,
+"end": 5475.0,
+"text": "siz mesela 10.000 kişiyi aldığınızda artık"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5475.0,
+"end": 5477.0,
+"text": "baksanda aynı çıkacak."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5477.0,
+"end": 5481.0,
+"text": "Yani normal gidip de 10.000 anormal tip bulamazsınız yani."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5482.0,
+"end": 5483.0,
+"text": "Anlatmak istediğim bu."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5484.0,
+"end": 5486.0,
+"text": "Bu çok zorlamanız gerekir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5486.0,
+"end": 5487.0,
+"text": "Böyle bir durum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5488.0,
+"end": 5492.0,
+"text": "O yüzden şuraya odaklanalım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5496.0,
+"end": 5497.0,
+"text": "Mesela"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5499.0,
+"end": 5500.0,
+"text": "toparlayacağım da"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5502.0,
+"end": 5503.0,
+"text": "bizim"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5503.0,
+"end": 5504.0,
+"text": "1200 kişilik verimizde"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5504.0,
+"end": 5506.0,
+"text": "kurumlara güven manajistogramda"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5506.0,
+"end": 5508.0,
+"text": "ya da çan eğrisine oturuyor örneğin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5508.0,
+"end": 5510.0,
+"text": "Çarpıklık oranı 1.94."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5511.0,
+"end": 5518.0,
+"text": "Kolomograf-Simirnov da 0.03 görüyor. burada teste değil çarpıklığa grafiğe bakarak"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5518.0,
+"end": 5519.0,
+"text": "karar veririz mesela."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5520.0,
+"end": 5522.0,
+"text": "Yani ihlal aşırı değilse"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5522.0,
+"end": 5523.0,
+"text": "pratikte önemli"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5523.0,
+"end": 5525.0,
+"text": "olmadığına karar verilebilir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5526.0,
+"end": 5527.0,
+"text": "ve"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5527.0,
+"end": 5529.0,
+"text": "şunu aklınıza kazıyın."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5529.0,
+"end": 5531.0,
+"text": "İstatistiksel anlamlılık ile"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5531.0,
+"end": 5532.0,
+"text": "pratik anlamlılık"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5532.0,
+"end": 5533.0,
+"text": "aynı şey değildir."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5534.0,
+"end": 5536.0,
+"text": "Bunu en son cümlede bir daha"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5536.0,
+"end": 5537.0,
+"text": "en son derste bir daha bakacağız"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5537.0,
+"end": 5538.0,
+"text": "buraya biz özellikle."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5544.0,
+"end": 5546.0,
+"text": "son"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5546.0,
+"end": 5547.0,
+"text": "iki soruyla bitirmek istiyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5547.0,
+"end": 5548.0,
+"text": "Özellikle"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5550.0,
+"end": 5552.0,
+"text": "buraya da yazıyordum"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5552.0,
+"end": 5553.0,
+"text": "demin yarım kaldı."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5553.0,
+"end": 5554.0,
+"text": "Şunlara"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5554.0,
+"end": 5555.0,
+"text": "bir iki üç dakika"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5555.0,
+"end": 5556.0,
+"text": "bir dakika bakıp"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5557.0,
+"end": 5558.0,
+"text": "cevap yazmaya çalışın."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5558.0,
+"end": 5559.0,
+"text": "Ben de ona göre"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5560.0,
+"end": 5561.0,
+"text": "size cevap vereyim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5561.0,
+"end": 5562.0,
+"text": "Böyle bitirelim."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5685.98,
+"end": 5691.84,
+"text": "Bir dönemde verdiği kanun teklif sayısı normal dağılır mı?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5692.34,
+"end": 5694.22,
+"text": "Yani nasıl dağılabilir?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5696.4400000000005,
+"end": 5705.28,
+"text": "Çünkü kanun teklifini belli kişiler verdiği için normal dağılmayacaktır bu anlamda."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5705.52,
+"end": 5707.2,
+"text": "Kuyruk hangi yöne doğru uzar?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5707.2,
+"end": 5709.18,
+"text": "Sağ çarpık olacak evet doğru."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5710.18,
+"end": 5715.84,
+"text": "Katılımın en düşük olduğu mahalleye veri setinden çıkarmak hangi koşulda savunulabilir?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5717.46,
+"end": 5727.02,
+"text": "Bir anlamda o dağılım normalse yani ve sonuçları değiştirmiyorsa o mahalleye çıkarabiliriz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5727.08,
+"end": 5730.02,
+"text": "Zaten bunlara şey yapabiliriz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5730.02,
+"end": 5733.3,
+"text": "Veri hatası uyuşmazlık varsa değil mi?"
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5733.7,
+"end": 5736.7,
+"text": "Orada çok saçma sapan bir veri varsa arkadaşların dediği gibi."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5737.76,
+"end": 5740.82,
+"text": "Evet şimdi buraya da yazıyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5740.82,
+"end": 5750.82,
+"text": "Sizden diyeceğim haftaya herkes SPSS yüklesin."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5750.82,
+"end": 5759.26,
+"text": "Kendi bilgisayarına uygulama yapacağız."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5759.26,
+"end": 5769.78,
+"text": "Farklı yerlerden bulabilirsiniz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5771.0599999999995,
+"end": 5774.62,
+"text": "Tekrardan dinlediğiniz, katıldığınız için teşekkür ediyorum."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5774.74,
+"end": 5775.6,
+"text": "Görüşmek üzere."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5776.34,
+"end": 5779.6,
+"text": "Ben gerekirse kendim de bir link atarım."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5779.7,
+"end": 5780.62,
+"text": "Oradan indirirsiniz."
+},
+{
+"who": "MUSTAFA KANDIRMAZ",
+"start": 5782.76,
+"end": 5783.96,
+"text": "Uygulamaları da atarız."
+}
+]

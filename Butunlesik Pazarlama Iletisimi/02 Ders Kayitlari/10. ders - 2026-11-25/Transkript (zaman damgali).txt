@@ -1,0 +1,952 @@
+[00:01:42] Hoca: Ferit, Nurlan, Kagani, sesim geliyor mu?
+[00:02:02] Hoca: Merhabalar arkadaşlar. İyi akşamlar. Nasılsınız iyi misiniz? Değerli arkadaşlarım. İzlencemizle her hafta olduğu gibi başlayalım.
+[00:02:10] Farid Ahmadli: İyi akşamlar hocam.
+[00:02:16] Nurlan Jabbarli: Düşemelo.
+[00:02:31] Hoca: İlk beş haftamız tanışma ve benim anlatımlarımla devam etti. Çünkü bütünleşik pazarlama iletişiminin teorik kısımlarını öğrenmemiz, anlamamız gerekiyordu.
+[00:02:48] Hoca: Dersde anlatılanlarda ödevlerimizle yakın konular olduğundan dolayı sizlere de bir fikir vermesi gerekiyordu.
+[00:02:59] Hoca: Bununla dolayı ilk beş haftamız bu şekilde geçti.
+[00:03:03] Hoca: Sonrasında sekizinci hafta ara sınavımıza kadar yolumuza hep birlikte devam ettik arkadaşlarım.
+[00:03:14] Hoca: Ara sınavdan sonra yani geçtiğimiz hafta sunum serimize başladık.
+[00:03:20] Hoca: Siz değerli arkadaşlarımla sunum serimize başladık.
+[00:03:24] Hoca: İlk hafta Farid arkadaşımız, Bashir arkadaşımız ve Mehdi arkadaşımız sunumlarını yaparak, güzel sunumları yaparak derse sunum bölümümüze dokuzuncu hafta itibariyle bir başlangıç, bir açılış yaptılar.
+[00:03:44] Hoca: Hepsine tekrardan teşekkür ediyorum.
+[00:03:46] Hoca: Bugün beş arkadaşımızın sunumuyla yolumuza emin adımlarla devam ediyoruz.
+[00:03:53] Hoca: Onuncu haftadayız.
+[00:03:55] Hoca: Bu haftadan itibaren yalnızca bir ayımız, dört haftamız kalıyor.
+[00:04:01] Hoca: Bu arada ben ara sınavları indirmeye, okumaya başladım.
+[00:04:07] Hoca: Gerçekten iyi ödevler var, kötü ödevler de var, daha az iyi ödevler de var.
+[00:04:14] Hoca: Tabi ki sayı fazla olunca biraz zaman alıyor arkadaşlar ama tahminim bir hafta on gün içerisinde değerlendirmeyi tamamlamış olur o.
+[00:04:28] Hoca: Bugün Kavaniye, sosyal ticaret ve canlı yayın alışverişinin pazarlama iletişimine etkileri konu başlığında sunum yapacak.
+[00:04:43] Hoca: Elkan arkadaşım, dijitalleşme çağında kişisel satışın dönüşümü, geleneksel satıştan social selling'e konu başlığında sunumunu yapacak.
+[00:04:56] Hoca: Samir arkadaşım, pazarlama iletişiminde kültürel farklılıkların mesaj stratejilerine etkisi konu başlığında sunum yapacak.
+[00:05:06] Hoca: Bu konu başlıklarımız bugün var.
+[00:05:10] Hoca: Telman arkadaşım, kendisiniz online değil ama katılır diye düşünüyorum.
+[00:05:16] Hoca: Pazarlama iletişiminde kaynak güvenilirliğinin tüketici tutumları üzerindeki etkisi konu başlığında sunumunu yapacak.
+[00:05:23] Hoca: Ve Abdullah arkadaşım, o da online değil, onu da bekliyoruz.
+[00:05:29] Hoca: Pazarlama iletişiminde ünlü kullanımı, kaynak güvenilirliği ve marka ünlü uyumu konu başlığında sunumlarını yapacaklar değerli arkadaşlarım.
+[00:05:44] Hoca: Onlar sunumunu yapmadan önce şöyle önümüzdeki hafta yol haritamıza birazcık bakalım.
+[00:05:53] Hoca: Şimdi arkadaşlar, bazı arkadaşlarımız devamsızlıktan kaldı.
+[00:05:58] Hoca: Yani 42 kişiydik.
+[00:06:01] Hoca: 26-27 kişiye düştük.
+[00:06:04] Hoca: Devamsızlıktan kalan arkadaşlar oldu.
+[00:06:07] Hoca: Devam problemi olmayıp da ara sınava giremeyen arkadaşlarım olduğunu gördüm.
+[00:06:12] Hoca: Ödevleri indirirken ve sınavı kilitlerken.
+[00:06:17] Hoca: O arkadaşlarıma bir şekilde, telefon ve mailleri olmadığı için ben de bir şekilde uzaktan eğitim modülümüzün mesajlar bölümüne ulaştım.
+[00:06:31] Hoca: Özel bilgi çıkarıldı.
+[00:07:19] Hoca: Yani önümüzdeki hafta Medet, İsmail, Şemsettin, Ferit ile yola devam edeceğiz.
+[00:07:27] Hoca: Ondan sonraki hafta, 12. hafta Farid Gambarov, Raşit, Nicat, Emil arkadaşlarımız sunacaklar.
+[00:07:37] Hoca: 13. hafta Nihat, Vagıf, Kulam, Rafig Orujov, Ulvi arkadaşlarımız sunum yapacak.
+[00:07:44] Hoca: Ve son hafta Mehmet arkadaşımız, Ferhat, Cavit, Nurlan ve Urfan arkadaşlarımızın sunum yapmasını planlıyoruz arkadaşlar.
+[00:07:57] Hoca: Arkadaşlar, derste yapmış olduğumuz sunumlar final sınavı hükmünde.
+[00:08:03] Hoca: Yani bugün anlatacak arkadaşım, bugün final sınavına giriyormuş gibi derse katılmaları gerekiyor.
+[00:08:11] Hoca: Derse katılmaları zorunlu.
+[00:08:13] Hoca: Yani bunu normal haftalık derslerimiz gibi düşünüp de o hafta sunum yapacak arkadaşım derse katılmazsa eğer, final sınavına girmemiş sayılıyor.
+[00:08:27] Hoca: Şimdi ben girmeyeyim nasıl olsa, hani işim vardı, sonraki haftalarda anlatırım yaklaşımı olan varsa, yoksa bir şey demiyorum varsa,
+[00:08:38] Hoca: bu dersin planını bozar, doğru bir yaklaşım olmaz.
+[00:08:45] Hoca: Yani burada bazı arkadaşlarımıza yardımcı olduk ama ben bu haftalarda sunmayan herkesi son haftaya yağarsam,
+[00:08:51] Hoca: son hafta 10 kişi, öyle bir saatimiz yok.
+[00:08:55] Hoca: Ek ders yapmak zorunda kalırız.
+[00:08:58] Hoca: Bunu da istemiyoruz.
+[00:09:00] Hoca: Dersimizin belli bir plan dahilinde seyretmesini ve gitmesini istiyoruz.
+[00:09:06] Hoca: Bunu özellikle söyleyeyim.
+[00:09:08] Hoca: Gündüz hatırlatma atıyorum.
+[00:09:11] Hoca: Bunu sadece sizde değil, dersine girdiğim her sınıfta yaparım ben.
+[00:09:15] Hoca: O sabah, o akşamki dersin sunumlarıyla ilgili hatırlatma atarım.
+[00:09:20] Hoca: Derste de gördüğünüz gibi detaylı, kapsamlı bir şekilde anlatmaya, ifade etmeye çalışıyorum.
+[00:09:28] Hoca: Siz değerli arkadaşlarıma.
+[00:09:30] Hoca: Bana sorusu olan var mı derse, başlamadan önce, arkadaşlarımı anlatmadan önce sorusu olan arkadaşım varsa memnuniyetle cevaplayabilirim.
+[00:09:43] Hoca: Şu anda mesela sunum yapacak arkadaşlarımdan Kagani, Kasımov burada.
+[00:09:47] Khagani Gasimov: Bu final sınavı olarak geçiyor dedik ya yapacağımız sunumlar. İlavetemde bir sınav olacak mı yoksa yalnız bu mu?
+[00:10:01] Hoca: Yok Kagani, özür dilerim.
+[00:10:08] Hoca: Doğru telaffuz ediyor muyum?
+[00:10:10] Hoca: Ne olur beni bağışlayın.
+[00:10:11] Hoca: Eğer yanlış okuyorsam.
+[00:10:11] Khagani Gasimov: Aslında doğru sizin dilde. Zaten aynı isim.
+[00:10:16] Hoca: Hakani tamam, kusura bakma.
+[00:10:20] Hoca: Diğer arkadaşlarım da kusura bakmasın.
+[00:10:24] Hoca: Şöyle yapacağız Hakani.
+[00:10:27] Hoca: Şimdi bugün final sınavına olmuş oluyorsunuz.
+[00:10:30] Hoca: Benim elimde bir final sınavı değerlendirme formu var.
+[00:10:34] Hoca: Bunu önceki derslerde anlatmıştım ama tekrardan bugün sunum yapacak arkadaşlarım için üzerinden geçeyim.
+[00:10:39] Hoca: Burada çeşitli parametrelerde ben sizleri sunum yaparken değerlendirmiş oluyorum.
+[00:10:45] Hoca: Ve bunun üstüne şuraya bir not yazıyorum.
+[00:10:48] Hoca: Bu sizin final notunuz oluyor.
+[00:10:50] Hoca: 14 hafta bittikten sonra, şöyle ekranda da açayım.
+[00:10:55] Hoca: 14 haftamız bittikten sonra üniversitemizin uygun gördüğü tarihte final sınavı yapacağımız zaman
+[00:11:01] Hoca: tıpkı ara sınavda olduğu gibi
+[00:11:03] Hoca: bütünleşik pazarlama iletişimi doktora dersine tıklıyorsunuz.
+[00:11:08] Hoca: Final sınavına tıklıyorsunuz.
+[00:11:11] Hoca: Orada ödev yükle butonuna basıyorsunuz.
+[00:11:13] Hoca: Nasıl ara sınavda Word ödevinizi yüklediyseniz
+[00:11:16] Hoca: orada da bu derste yapmış olduğunuz sunumu yükleyip çıkıyorsunuz.
+[00:11:21] Hoca: Bu kadar.
+[00:11:22] Hoca: Aslında bugün itibariyle senin hem vizen hem finalin tamamlanmış oluyor.
+[00:11:28] Hoca: Ama bugün derste yapmış olduğun sunumu o zaman final sınavı olarak sisteme yüklemen gerekiyor.
+[00:11:34] Hoca: Bilmem anlatabildim mi?
+[00:11:37] Hoca: Hakan'i anlatabildim mi?
+[00:11:43] Khagani Gasimov: Evet oğlum doğru anladım. Sonda ama sunumu da yükleyeceğiz.
+[00:11:44] Hoca: Tamam.
+[00:11:46] Hoca: Tabi bu derste yapmış olduğunuz sunum final sınavı olarak yüklenecek şeye sisteme.
+[00:11:53] Hoca: Final günü yüklenecek.
+[00:11:55] Hoca: Hangi açılardan değerlendirme yapıyorum?
+[00:11:57] Hoca: 3 farklı kriter var.
+[00:11:59] Hoca: Bu 3 farklı kriterin bir tanesi iletişim becerisi 5 puan, bir tanesi içerik 75 puan, biri de teknik 20 puan.
+[00:12:09] Hoca: Toplam 100 puan var bu formda.
+[00:12:12] Hoca: İletişim becerisi sadece bir alt başlıktan oluşuyor.
+[00:12:16] Hoca: Bu da sunum esnasında görüntü açmak zorunlu.
+[00:12:21] Hoca: Öğrencinin kılık kıyafeti, duruşu, konuşması, anlatım tarzı sunum için uygundu.
+[00:12:26] Hoca: 5 üzerinden değerlendiriliyor.
+[00:12:28] Hoca: Buraya puanlaması yapılıyor.
+[00:12:30] Hoca: İçerik bölümümüzde 75 puan şunlardan oluşuyor.
+[00:12:34] Hoca: Amaç ve hedefleri içeren bir giriş yaptı 10 puan.
+[00:12:38] Hoca: Konuyu uygun örneklerle açıkladı 10 puan.
+[00:12:42] Hoca: Sunumda konu sıralaması ve aralardaki geçişler uygundu 10 puan.
+[00:12:46] Hoca: Sunumun konu bütünlüğü ve uyumu anlaşılırdı 10 puan.
+[00:12:49] Hoca: Sunumun uzunluğu ve zamanlaması yeterliydi 10 puan.
+[00:12:52] Hoca: Kelime seçimleri ve kullanımı doğruydu 10 puan.
+[00:12:55] Hoca: Sunum neleri bilmemiz gerektiğini anlamamıza yardımcı oldu 15 puan.
+[00:13:01] Hoca: Teknik bölüm ise 20 puandan oluşuyor.
+[00:13:04] Hoca: Görsel ve işitsel araçları iyi kullandı 5 puan.
+[00:13:07] Hoca: Sesi duyulur tonda emin ve kontrollüydü 5 puan.
+[00:13:10] Hoca: Akıcı bir şekilde yazılı metinden bağımsız olarak sunum yaptı 10 puan.
+[00:13:14] Hoca: Toplam 20 puan.
+[00:13:15] Hoca: Yani 20, 75, 5 daha totalde 100 puanı oluşturuyor.
+[00:13:21] Hoca: Bu şekilde değerlendirmiş olacağız sizleri.
+[00:13:25] Hoca: Bakın mesela şu anda sunumumuz başlıyor.
+[00:13:29] Hoca: Hakani, Elkan ve Samir arkadaşlarım burada.
+[00:13:35] Hoca: Telman arkadaşım ve Abdullah arkadaşım yok.
+[00:13:39] Hoca: Sizden ricam Telman ve Abdullah'yı tanıyan arkadaşlarımız varsa mağduriyet olmaması açısından
+[00:13:45] Hoca: onlara ulaşabilirseniz çok memnun olurum değerli arkadaşlarım.
+[00:13:51] Hoca: Hakani arkadaşımızla sunum serimize devam edelim.
+[00:13:56] Hoca: Şimdi Hakani ben paylaşım izni verdim sana.
+[00:14:00] Hoca: Videonu ve kameranı ve mikrofonunu açmanı rica ediyorum.
+[00:14:04] Khagani Gasimov: Tamamdır. Merhaba Ozan. Teşekkür ederim. Evet. Nerede Ozan? Ha evet gördüm. Tamam. Evet. Evet Ozan.
+[00:14:08] Hoca: Merhabalar, merhaba.
+[00:14:10] Hoca: Şimdi sol alt tarafta bir artı butonu çıkmış olması lazım.
+[00:14:17] Hoca: Akışın hemen yanında.
+[00:14:18] Hoca: Artıya basalım.
+[00:14:20] Hoca: Alttan ikinci sırada dosya paylaşımı var.
+[00:14:25] Hoca: Sağ üst tarafta kırmızı renkli bir artı butonu çıktı.
+[00:14:30] Hoca: Oradan pdf dosyamızı seçelim sunumumuzun.
+[00:14:34] Khagani Gasimov: Hocam ben onu paveri puğumda yapıyorum.
+[00:14:35] Hoca: Çift tıklayalım üstüne.
+[00:14:38] Hoca: Yüklendik.
+[00:14:42] Hoca: PowerPoint olarak bir yükle istersen.
+[00:14:44] Hoca: Sorun olursa pdf'e çeviririz hemen.
+[00:14:47] Hoca: PowerPoint bazen sıkıntı veriyor.
+[00:14:48] Khagani Gasimov: Tamam ozan.
+[00:14:50] Hoca: Bir PowerPoint olarak yükle.
+[00:14:50] Khagani Gasimov: Ya testemiyor yazıyor.
+[00:14:52] Hoca: Tamam.
+[00:14:53] Hoca: Senden ricam farklı kaydete basarak sunumu PowerPoint'ta aç.
+[00:14:58] Hoca: Farklı kaydete tıkla.
+[00:15:00] Khagani Gasimov: Tamam. Bir dakika.
+[00:15:00] Hoca: PDF olarak masa üstüne al.
+[00:15:03] Hoca: Tamam.
+[00:15:04] Khagani Gasimov: Hemen. Evet.
+[00:15:10] Khagani Gasimov: Haldetim ozan.
+[00:15:11] Hoca: Tamam. acele etme.
+[00:15:12] Hoca: Ben de bu arada Abdullah ile Telman'a mesaj atayım numaralarını gönderdilerse.
+[00:15:23] Hoca: Tamam. yükle lütfen.
+[00:15:24] Khagani Gasimov: Sisteme de yerleştirdim.
+[00:15:26] Khagani Gasimov: Yükledim.
+[00:15:30] Khagani Gasimov: Görünüyor mu sizi?
+[00:15:30] Hoca: Hemen bakıyorum.
+[00:15:31] Khagani Gasimov: Tamam.
+[00:15:35] Hoca: Yok.
+[00:15:35] Hoca: Üstüne bir kere tıklar mısın?
+[00:15:39] Hoca: Aynen. şimdi geldi.
+[00:15:43] Hoca: Şimdi geldi sunumun.
+[00:15:44] Khagani Gasimov: Şöyle mi görünmesi lazım?
+[00:15:46] Hoca: Efendim.
+[00:15:50] Hoca: Şu anda gayet iyi.
+[00:15:53] Khagani Gasimov: Tamam ozan.
+[00:15:55] Khagani Gasimov: Ben bunun önüne sağa sola gidebiliyor muyum?
+[00:15:57] Hoca: Tabi tabi tabi.
+[00:15:57] Khagani Gasimov: Hayır. gördüm.
+[00:15:58] Hoca: Yukarıda 1-15 yazan yer var ya.
+[00:16:01] Hoca: Aynen.
+[00:16:02] Khagani Gasimov: Evet.
+[00:16:03] Hoca: Aynen.
+[00:16:03] Khagani Gasimov: Gördüm.
+[00:16:04] Hoca: Hazır olduğunuz zaman önce kendini lütfen arkadaşlara tanıt.
+[00:16:09] Hoca: Hakani kimdir?
+[00:16:11] Khagani Gasimov: Tamam.
+[00:16:11] Hoca: Ne iş yapar?
+[00:16:12] Hoca: Nereden mezundur? nereden gelir? nereye gider?
+[00:16:15] Hoca: Ondan sonra başlayabilirsin.
+[00:16:18] Hoca: Söz sende başarılar diliyorum.
+[00:16:21] Khagani Gasimov: Tamam ozan.
+[00:16:21] Hoca: Rica ederim.
+[00:16:23] Khagani Gasimov: Teşekkür ederim.
+[00:16:24] Khagani Gasimov: Ben Khagani Gasimov.
+[00:16:26] Khagani Gasimov: Şu anda Azerbaycan Tarım Bakanlığı'nda Data Science olarak çalışıyorum.
+[00:16:32] Khagani Gasimov: Daha öncesinde tahsil hayatımda ilk önce lisansı Azerbaycan Ekonomi Üniversitesi'nde yaptım.
+[00:16:39] Khagani Gasimov: Ekonomi üzerine.
+[00:16:41] Khagani Gasimov: Daha sonra master'da İngiltere'ye gitme şansım oldu.
+[00:16:45] Khagani Gasimov: Üniversite of Sheffield'te Data Science üzere yaptım master'ı ve şu anda Doktora Gedik Üniversitesi'nde uluslararası ticamda okuyorum.
+[00:16:57] Khagani Gasimov: Sanıyorum bu kadar yeterli kendimle ilgili ilave ediyorsa yine sorabilirsiniz.
+[00:17:05] Khagani Gasimov: Tamam.
+[00:17:06] Khagani Gasimov: Benim bugün konak istediğim konu aslında sosyal ticaret ve canlı yayın alışı ile ilgili.
+[00:17:12] Khagani Gasimov: Daha spesifik olursam aslında burada reklamı yaptığımız tanıtım ne kadar önemli olduğunu ötmek istiyoruz.
+[00:17:21] Khagani Gasimov: Bir ürünü satarken veya onu diğer ticaret ulaştırmaya çalışırken
+[00:17:27] Khagani Gasimov: yaptığımız alışveriş genel olarak
+[00:17:30] Khagani Gasimov: önem mi yapılıyor, sosyal bir ürün yapılıyor vs.
+[00:17:35] Khagani Gasimov: Bunun bahsettiğimiz ne kadar önemli olduğunu vurgulamaya çalışacağım.
+[00:17:43] Khagani Gasimov: Bu sebepten de aslında bir soru ile başlamak istiyorum.
+[00:17:46] Khagani Gasimov: En son ne zaman bir reklam sayesinde bir ürün hakkında ilgilendiniz ve o ürünü
+[00:17:53] Khagani Gasimov: alma hatta onun hakkında mümayen indirim kazandınız vs. diye bir soru sormak istiyorum aslında.
+[00:18:01] Khagani Gasimov: Eğer arkadaşlara da ilgiliyse size de soruyorum o zaman aslında.
+[00:18:05] Khagani Gasimov: En son ne zaman bir reklam tanıtımda sizin çok dikkatinizi çekti mesela.
+[00:18:06] Hoca: Mesela son zamanlarda Instagram akışıma düşen bir laptop tanıtımı ilgimi çekti kurumsal bir şirket tarafından.
+[00:18:24] Hoca: Yani onu Google üzerinden onu araştırmıştım.
+[00:18:28] Khagani Gasimov: Evet çok iyi çalışıyor.
+[00:18:32] Hoca: İyi bir SEO çalışmasıyla ona ilgim olduğunu anlayıp tüm mecralardan viral bir şekilde saldırı başlattılar.
+[00:18:46] Khagani Gasimov: Biz tabi olarak Google verilen kendi datamızı bölüştüğümüz için onlar otomatik olarak bizi yönlendiriyor ve reklamlar da buna göre şekilleniyor aslında.
+[00:18:53] Hoca:  altyazı M.K.
+[00:19:00] Khagani Gasimov: Bugün de biz biraz bunun hakkında konuşmak istiyoruz.
+[00:19:02] Khagani Gasimov: Ben daha spesifik bir datayla başlamak istiyorum aslında.
+[00:19:07] Khagani Gasimov: Bu ekranda gördüğünüz şu anda McKinsey'nin bir araştırması, McKinsey şirketinin.
+[00:19:12] Khagani Gasimov: Bu arada onu bildirmek istiyorum ki aslında ben McKinsey şirketiyle direkt olarak çalışıyorum.
+[00:19:18] Khagani Gasimov: Çünkü Tarım Bakanlığı ile McKinsey şirketi arasında bir anlaşma var ve onunla anlaşma kuruluyor.
+[00:19:18] Hoca:  altyazı M.K.
+[00:19:25] Khagani Gasimov: O takımın rahim şu anda.
+[00:19:29] Khagani Gasimov: Ekranda gördüğünüz gibi 1 milyar ABD doları Çin'de canlı yayın ticaretinin 20 yılı, yalnızdaki 20 yılı üzere tahmini hacmi.
+[00:19:31] Hoca:  altyazı M.K.
+[00:19:39] Khagani Gasimov: Şimdi siz bunu tamam o zaman olan da vardı, o da ne kadar tahsil etti ama siz bunu 5-6'ın ortalamasına vurduğunuzda inanılmaz bir rakam ortaya çıkıyor.
+[00:19:43] Hoca:  altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K.
+[00:19:50] Khagani Gasimov: Birçok ülkenin daha fazla bir rakam.
+[00:19:52] Hoca:  altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K.
+[00:19:58] Khagani Gasimov: O demek ki bizim şu anda yaptığımız birçok iletişim dijital platformlar tarafından yönlendiriliyor.
+[00:20:07] Khagani Gasimov: Yalnız da iletişim değil, ne aldığımıza, ne sattığımıza, neyi seçtiğimize bile algoritmalar karar veriyor.
+[00:20:14] Khagani Gasimov: Ve bizi istedikleri istigamete, aparma lüksüne sahipler.
+[00:20:19] Khagani Gasimov: Bu yüzden de aslında bu proje bu taraftan da önemli.
+[00:20:23] Khagani Gasimov: Bizim hem sosyolojik hem psikolojik hem de ki ümumen teknolojik olarak nasıl kararlar verdiğimiz bir üsulu.
+[00:20:33] Khagani Gasimov: Ve yine gördüğünüz üzere %30 anında bu dönüşüm yakar.
+[00:20:41] Khagani Gasimov: Bu kadar bir zaman var.
+[00:20:43] Khagani Gasimov: Bunun karşılığında da rekamların %30'undan fazla tutmuş.
+[00:20:48] Khagani Gasimov: Ve bu rakamlar sayesinde en az bir ve en çok kimsenin tahmin edemediği kadar yüksek rakamlar.
+[00:20:54] Khagani Gasimov: İnsanlar da bu ürünlere kaynak uyandırmış.
+[00:21:00] Khagani Gasimov: Bu yüzden biz devamına bakalım bu işler nasıl oluyor.
+[00:21:06] Khagani Gasimov: Canlı yayın marka iletişim planlamasında neyi değiştiriyor?
+[00:21:10] Khagani Gasimov: Asas kavram çıkıyor.
+[00:21:12] Khagani Gasimov: Birincisi boşluk.
+[00:21:14] Khagani Gasimov: Boşluk ne demek?
+[00:21:16] Khagani Gasimov: Araştırmaların tohu belirliyor ki aslında tüketicilerin satın alma niyetleri farklı.
+[00:21:21] Khagani Gasimov: Yani biri ve satın alma şekilleri de farklı.
+[00:21:25] Khagani Gasimov: Biri bir ürünü başka bir formada kullanıyor.
+[00:21:28] Khagani Gasimov: Diğeri başka formada.
+[00:21:29] Khagani Gasimov: Mesela laptop üzerinden gidelim.
+[00:21:31] Khagani Gasimov: Öyle sizin belirttiğiniz örnek üzerinden.
+[00:21:33] Khagani Gasimov: Siz mesela laptopu alıyorsunuz.
+[00:21:35] Khagani Gasimov: Laptopu genel olarak kullanma şekliniz dersleri yönetmek.
+[00:21:41] Khagani Gasimov: Müeyyem pdf'le yaratıyorsunuz.
+[00:21:44] Khagani Gasimov: Siz kullandığınızda dersi kullanıyorsunuz.
+[00:21:46] Khagani Gasimov: Silabuz tn ediyorsunuz.
+[00:21:48] Khagani Gasimov: Başka biri alıyor laptopu ama o kullanıyor.
+[00:21:51] Khagani Gasimov: Oyun kurmak için.
+[00:21:52] Khagani Gasimov: Mesela laptop alıyorum.
+[00:21:54] Khagani Gasimov: Benim kullandığım laptop adeten ağır zip prosesleri üzerinde oluyor.
+[00:21:58] Khagani Gasimov: Mesela model trein ediyorum vesaire.
+[00:22:00] Khagani Gasimov: Belki bizim asliyetlerimiz, maksatlarımız farklı.
+[00:22:05] Khagani Gasimov: Ulaşmak için de bize aynı ürünü aynı formada tanıtmak.
+[00:22:08] Khagani Gasimov: O yüzden de bu pazarlama iletişiminde karşı tarafa nasıl yetiştiğin, nasıl ulaştığın.
+[00:22:17] Khagani Gasimov: İkinci konu aslında nasıl ki amacı, nasıl dediğim şey, az önce de bahsettiğim gibi karşı tarafa ben bunu nasıl sattıracağım, nasıl ileteceğim.
+[00:22:28] Khagani Gasimov: Üçüncüsü de yöntem.
+[00:22:30] Khagani Gasimov: Mesela kavramsal çalışmalar burada çok büyük önem arz ediyor.
+[00:22:33] Khagani Gasimov: Diyelim sosyal ticaret üzerinde fokuslandığız.
+[00:22:37] Khagani Gasimov: Ve bu zaman siz hemen sosyal ticaretin etkilerini ölçmelisiniz.
+[00:22:41] Khagani Gasimov: Bu etkiler nidesel veya niteliksel olabilir.
+[00:22:45] Khagani Gasimov: Mesela niye bunun üzerinde fokuslanıyorlar gibi sorulardan.
+[00:22:49] Khagani Gasimov: Niteliksel olarak veya kavramsal olarak insanların sosyolojik ve psikolojik yanaşmaları nelerdir.
+[00:22:55] Khagani Gasimov: Nöbeti sayfada biz aslında tek sesten, tek ses burada bir kavram.
+[00:22:57] Hoca:  altyazı M.K. altyazı M.K.
+[00:23:12] Khagani Gasimov: Temas noktalar yönetimine diye bir belirliyoruz.
+[00:23:24] Hoca: Hakan'i internetinde sorun var galiba. Son 30 saniyeyi anlayamadık.
+[00:23:35] Khagani Gasimov: Şimdi duyabiliyor musunuz?
+[00:23:38] Hoca: Evet son 30 saniyeyi anlayamadık. İstersen o kısmı tekrar edebilirsin.
+[00:23:44] Khagani Gasimov: Tamam hocam. Aslında son 30 saniyede bunları ümumileştiriyordum. Yani bizim genel amacımız sosyal ticaret ve reklam önemini ölçmek istiyorsak bunu iki istikamet üzerine yapabiliriz.
+[00:23:58] Khagani Gasimov: İkincisi niceliksel, yani bir ürün karşı tarafın merakını getiriyor ve hangi sorulara cevap vermeli?
+[00:24:07] Khagani Gasimov: Mesela bir insanın, bir tüketicinin hemen ürünü alması için hangi sorulara cevaplanmalı?
+[00:24:13] Khagani Gasimov: İkinci tarafı ise biçolojik ve teknoloji tarafından geliyor.
+[00:24:18] Khagani Gasimov: Bu da insanı günümüz teknolojik birleştiren önemli bir çapraz.
+[00:24:23] Khagani Gasimov: İnsan teknoloji çağından nasıl kararıyor? Nelere bakıyor? Nelere bakıyor? Nelere bu kararı benimsi?
+[00:24:30] Khagani Gasimov: Bu da diğer araştırmanın bir istikametidir.
+[00:24:34] Khagani Gasimov: Sesim geliyor değil mi hocam? Şu an iyi duyuyor.
+[00:24:37] Khagani Gasimov: Evet.
+[00:24:41] Khagani Gasimov: Hücresel virüs katıldı. O yüzden bazı sorunlar olabilir hocam. Özür dilerim sizden önceden.
+[00:24:48] Khagani Gasimov: Biz burada dört asas araştırma istikametine bakacağız.
+[00:24:51] Khagani Gasimov: Bunlar farklı yıllarda yapılmış önemli araştırmalar ve sosyal ticaretin aynı zamanda canlı yayın iletişiminin ne kadar önemli olduğunu vurgu yapıyorlar.
+[00:25:02] Khagani Gasimov: İlk olarak 1993 yılında Schulz ve diğerlerinin yaptığı bir araştırmadan bahsedeceğim.
+[00:25:06] Khagani Gasimov: Burada planlama onların asamşını diyeyim böyle farziyesi bu yöndeki planlama tüketicinin markayla temasından bahsedeceğim.
+[00:25:17] Khagani Gasimov: Yani bir tüketici markayla iyi hissederse ona ne kısmı olursa o kadar çok ihtimali olur.
+[00:25:24] Khagani Gasimov: Aslında bu bize oldukça mankaklı geliyor.
+[00:25:28] Khagani Gasimov: Verseklerinde öyle ama bu nispeten teknoloji çağının öncesinde bir yaklaşma.
+[00:25:33] Khagani Gasimov: Teknoloji çağında ürünle bir başa temaslı olmasına gerek yok.
+[00:25:39] Khagani Gasimov: Çünkü bunu daha sonralarda biz aslında kanıtlayacağız.
+[00:25:42] Khagani Gasimov: Nasıl oluyor da.
+[00:25:45] Khagani Gasimov: Duncan Moriarty ikinci bir konuya dikkat çekiyor.
+[00:25:50] Khagani Gasimov: Bu da iletişim ve ilişkisi aslında birbiriyle alakalı.
+[00:25:56] Khagani Gasimov: Şöyle ki, siz eğer karşı tarafla, yəni tüketicinizi iyi tanıyorsanız, onunla doğru iletişimi geçiyorsanız ve mesajınız direkse, bu zaman tüketicinin size yönelim yapması, size yönelmesi daha kolay olur.
+[00:26:12] Khagani Gasimov: Ve bu insanlar da bu üzere araştırma yapıb detallarını vermişler.
+[00:26:16] Khagani Gasimov: Bu arada ben kendi çalışmamda hansı ki sisteme de yükledim.
+[00:26:19] Khagani Gasimov: Bunların her birini ayrı-ayrı işlemiş durumdayım.
+[00:26:23] Khagani Gasimov: Onu da belirtmek istedim.
+[00:26:23] Khagani Gasimov: Daha detallı ve matematiksel yapıldı.
+[00:26:27] Khagani Gasimov: Bunlar arasında açıdan.
+[00:26:28] Khagani Gasimov: 2008'in hansı ki həmin əvizəsində dünya krizine de girdik.
+[00:26:34] Khagani Gasimov: Bir araştırma da Kliatchko tarafından geldi.
+[00:26:37] Khagani Gasimov: Kliatchko da der ki, paydaş, içerik, kanal ve sonu, sonu, hepsi bir arada, bir mata hizmət edən verilir.
+[00:26:47] Khagani Gasimov: Ve biz bunların hepsi aynı bir platformdan, aynı bir istikametten analiz edebilmeliyiz.
+[00:26:52] Khagani Gasimov: Bu da oldukça çok önemli bir nüans.
+[00:26:54] Khagani Gasimov: Çünki günümüz formlarında aslında birçok kategori, birçok istimetrik bir yerdə birləşdiriliyor.
+[00:27:02] Khagani Gasimov: Bunun nasıl idare edildiğini bizim bilmemiz lazım.
+[00:27:06] Khagani Gasimov: Ve bu araştırma sırf bunun üzerine alınıyor.
+[00:27:10] Khagani Gasimov: Soplan araştırmalardan biri 2016-cı yılda Batra ve Keller tarafından yapıldı.
+[00:27:18] Khagani Gasimov: Burası aslında yanaşma biraz daha farklı.
+[00:27:20] Khagani Gasimov: Araştırmalar karar yolundaki ihtiyaca görü əşkiləşdirilir.
+[00:27:23] Khagani Gasimov: Yerləşdirilər başlığını.
+[00:27:24] Hoca: Hakan'i, internette yine sıkıntı oldu.
+[00:27:44] Khagani Gasimov: O zaman bir dakika ben halledersem bunu.
+[00:27:46] Hoca: Arkadaşlar, bir fırsat bu fırsat bir öneride de bulunayım.
+[00:27:50] Hoca: Eğer sunum yapmayı düşündüğünüz yerde internet iyi çekmiyorsa ne olur o gün için iyi çeken bir yere geçmeye çalışın
+[00:27:58] Hoca: Sizin sınav puanınızı etkilemesin bu durum
+[00:28:01] Hoca: Estağfurullah, estağfurullah
+[00:28:03] Khagani Gasimov: Tamam özür dilerim. Bir dakika hallederim.
+[00:28:14] Khagani Gasimov: Genel varsayım şöyle.
+[00:28:14] Hoca: Evet, evet
+[00:28:32] Khagani Gasimov: Araslar birbirinden ayrıdır ve yolculuğun farklı araçlar kullanılmalıdır.
+[00:28:38] Khagani Gasimov: Kullanılan araçlar da tüketicinin genel bakına uygun olmalıdır.
+[00:28:43] Khagani Gasimov: Sırf bu sayede biz bir tiziden beklediğimiz gibi.
+[00:28:49] Khagani Gasimov: Yani yaptığımız asas araştırma bu yönde.
+[00:28:54] Khagani Gasimov: Diğer bir tizavir olursam hocam.
+[00:28:58] Khagani Gasimov: Sosyal tizarette bilgi ve hatası değil.
+[00:29:00] Khagani Gasimov: Bu anlamaz.
+[00:29:03] Khagani Gasimov: Demek ki dengeler değişiyor.
+[00:29:07] Khagani Gasimov: Daha öncesinde tizaret dışında belli bir satızım, belli bir
+[00:29:13] Khagani Gasimov: ürününün veya onu ileten adamın karşıma verdiği mesajdan ve bilgiden aslı olarak değişen bir şeydi.
+[00:29:20] Khagani Gasimov: Ancak şimdi satıcı değil de topluluğun psikolojisi ürünü belirliyor.
+[00:29:27] Khagani Gasimov: Ve ürünün tanıtım şeklini.
+[00:29:29] Khagani Gasimov: Önemli bir nokta.
+[00:29:35] Khagani Gasimov: Önce burada dört asas özü var.
+[00:29:37] Khagani Gasimov: Ölçün bir nokta.
+[00:29:56] Khagani Gasimov: O zaman aslında internet bende görünüyor ama sizin. Sesiniz, sesiniz kapalı.
+[00:30:16] Hoca: Bağlantı da sorunlu
+[00:30:18] Hoca: İstersen yavaş yavaş toparla
+[00:30:20] Hoca: Yok yok
+[00:30:22] Khagani Gasimov: Tamam hocam.
+[00:30:25] Khagani Gasimov: Bu, bu, bu, tamam.
+[00:30:27] Hoca: Şöyle
+[00:30:30] Khagani Gasimov: Ben, aslında ben önceden gerekli zamanı sorardım, tam bilmedim ne kadar konuşmak.
+[00:30:37] Khagani Gasimov: O yüzden biraz daha genel yaptım da ama daha spesiyonlu.
+[00:30:39] Hoca: Bunu söylediğiniz zaman da biraz üzülüyorum
+[00:30:43] Hoca: Çünkü her derste anlattığım gibi grupta hatırlatma mesajı dağıtıyorum sabahları
+[00:30:45] Khagani Gasimov: O zaman, bu kurak.
+[00:30:51] Hoca: Kaç dakika olduğunu da yazıyorum ama
+[00:30:52] Hoca: İşte bana telefon numarasını gönderen arkadaşım ama gönder telefon numaranı gönder
+[00:31:00] Hoca: Telefon numaranızı gönderin bana mailinizi gönderin diye her derste rica ediyorum gruba eklemek istiyorum
+[00:31:05] Khagani Gasimov: Tamam hocam, daha sürətli geçeyim.
+[00:31:07] Hoca: Sunum süremiz
+[00:31:16] Hoca: Sunum süremiz 10 dakika normalde ama bilmediğin için sorun yok
+[00:31:20] Hoca: Sen anlat
+[00:31:26] Khagani Gasimov: Bu arada, dört əsas ölçütə fokuslanırsınızdır.
+[00:31:29] Khagani Gasimov: Tasarımın odağı, tasarım ticaret ve sosyal ticaret de farklı.
+[00:31:34] Khagani Gasimov: E-ticaret daha...
+[00:31:41] Khagani Gasimov: ...dijiləri bir şey.
+[00:31:46] Khagani Gasimov: Sosyal ticaret ise topluluklarının dışarıdır.
+[00:31:48] Khagani Gasimov: Biri adlarında içerik o.
+[00:31:51] Khagani Gasimov: İletişim yönü de önemli.
+[00:31:52] Khagani Gasimov: Birinde satıcıdan alıcıya, diğerinde ise sok yönlü bir iletişimden bahsediyoruz.
+[00:31:57] Khagani Gasimov: Neyin? güvenin dayanağı.
+[00:31:58] Khagani Gasimov: Güvenin dayanağı, e-ticaret de genel olarak platformun kendisi.
+[00:32:02] Khagani Gasimov: Sosyal ticaret de ise topluluk ve satıcı yani komünikasyon.
+[00:32:08] Khagani Gasimov: Burada da iki taraf arasında değil, aslında dört taraf arasında bir iletişim olduğunu görüyoruz.
+[00:32:15] Khagani Gasimov: Önce marka, daha sonra yayınlarınızı izleyicili bir platform.
+[00:32:18] Khagani Gasimov: Tüketici de ona uygun ona reaksiyon verebilsin.
+[00:32:46] Khagani Gasimov: Daha sonra sosyal bulunuşluk.
+[00:32:51] Khagani Gasimov: Sosyal olarak da bu izleyici tarafında bir görüntü yaratmalı.
+[00:32:55] Khagani Gasimov: Parasosyal etkileşim izleyici yayınlarıyla tek taraflı bir yakınlık ve yayıncının ürünle uyumlu güvenirliliği adır.
+[00:33:04] Khagani Gasimov: Yani yayıncının ürünle uyumlu güvenlik yararlı ve kullanımlarla uyumlu bu ürünün de kullanılacağı ve gelecekte inkişaf ettirilebileceği konu olmalı.
+[00:33:23] Khagani Gasimov: Şöyle söyleyeyim, canlı yayın aslında bir iletişim açısına etkilenen yeni bir kanal.
+[00:33:28] Khagani Gasimov: Bu yeni bir usur, yeni bir metot.
+[00:33:32] Khagani Gasimov: Bu metodu iyi anlamımız bizim aslında e-ticarette daha ileri gitmemize yardımcı olabilir.
+[00:33:37] Khagani Gasimov: O yüzden bu konu çok önemli.
+[00:33:43] Khagani Gasimov: Burada bazı önemli detaylar var.
+[00:33:49] Khagani Gasimov: Mesela reklam hakkında biz konuk ürünün yayında sahnelenmesi gibi, sergilenmesi gibi.
+[00:33:53] Khagani Gasimov: Satışı tutundurma, yani içerik kifayet kadar merak uyandırmalı ki, yeteri kadar merak uyandırmalı ki satış devam etsin, tutundurulsun.
+[00:34:02] Khagani Gasimov: Kişisel satış, bu personalizasyon dediğimiz hisse ve ürünün kendisinin değil tüketiciye uygun tasarlanmasından bahsediliyor.
+[00:34:12] Khagani Gasimov: Halkla ilişkiler çok önemli.
+[00:34:14] Khagani Gasimov: Yayınlar daima olmalı ve tüketici tarafında bir ilişki kurulup daha çok merak uyandırmalı.
+[00:34:22] Khagani Gasimov: Aynı zamanda azdan az önemli bir metot.
+[00:34:25] Khagani Gasimov: Çünkü insan sosyal bir varlık ve bir konukluğu ve diğerinde uygun tasarlanmasında bir ürün illaki diğer tarafından da alınacaktır.
+[00:34:37] Khagani Gasimov: Günlere yayılan uygun tasarlanmasını basıyor.
+[00:34:40] Khagani Gasimov: Mesajı artık marka değil, yayıncı söylüyor.
+[00:34:58] Khagani Gasimov: Canlı yayında yayıncının rolu çok önemli.
+[00:35:00] Khagani Gasimov: Çünkü o ürünü tanıtan esas kişi ve bir noktada sima aslında bir yüz, ürünün için bir yüz rolunu oynuyor.
+[00:35:08] Khagani Gasimov: Bu yüzden de tüketicisiyle o yüz arasında bir samimiyet, aynı zamanda bir doğallık yaratılması çok önemli.
+[00:35:14] Khagani Gasimov: Aksi birçok hallarda da yayıncılar bunu göz önünde bulunduruyor.
+[00:35:22] Khagani Gasimov: Ama ölçmek kolaylaştıkça sorumluluk da artıyor.
+[00:35:26] Khagani Gasimov: Çünkü bu zaman aslında etik ve düzenleme yönünde sorunlar ortaya çıkabilir.
+[00:35:33] Khagani Gasimov: Bu sosyal bir yüzde yaratılması çok önemli ama
+[00:35:36] Khagani Gasimov: diğer sorunlar ortaya çıkabilir.
+[00:35:40] Khagani Gasimov: Bu yüzden de hatta bir de bile Ticaret Bakanlığı bu istikamette bir kılavuz görür.
+[00:36:02] Khagani Gasimov: Hocam son sayfadayım zaten. Son sayfanda bir üzerinden geçeyim. Yeterli olur bence.
+[00:36:15] Khagani Gasimov: Canlı yayınla planlamak için de sonunda bir 5 adım diye bir madde ekledim.
+[00:36:19] Khagani Gasimov: İlk önce amacı belirlemek lazım. Bizim yeni müşterimi mi arıyoruz, stokumu eritiyoruz, lansman mı yapıyoruz vs.
+[00:36:26] Khagani Gasimov: Daha sonra yayıncıyı da uyuma göre seçmek lazım.
+[00:36:31] Khagani Gasimov: Ondan sonra metni değil, tersiven.
+[00:36:34] Khagani Gasimov: Yani metni çok insanlar ürünün tanıtımına odaklanıyor. O yüzden de tersiven ve önerdi.
+[00:36:40] Khagani Gasimov: Daha sonra kıtlığı dürüst kullanacağız.
+[00:36:44] Khagani Gasimov: Ne kadar sorum var, ne kadar işe alıyoruz ve detalları iyi vermemiz lazım.
+[00:36:48] Khagani Gasimov: Daha sonunda ise başarış oluyor.
+[00:36:51] Khagani Gasimov: Yani satışın yanında iyi ve tekrar satın alma, aynı zamanda ürünün uyandırıldığı merakı da detallı formada yazmamız lazım.
+[00:36:59] Khagani Gasimov: Bu da bizim yapacağımız en iyi adımlar ki 5 adımda canlı yayını başarılı yapabiliriz.
+[00:37:08] Khagani Gasimov: Böyle hocam. Aslında bu da sondu. Teşekkür ediyorum.
+[00:37:13] Hoca: Biz teşekkür ederiz
+[00:37:14] Hoca: Ağzına sağlık Hakani
+[00:37:16] Hoca: Evet arkadaşlar
+[00:37:16] Khagani Gasimov: Özür dilerim.
+[00:37:18] Hoca: Hakani arkadaşımıza sorusu olan
+[00:37:19] Khagani Gasimov: İnternet peki.
+[00:37:21] Hoca: Sorusu olan var mı?
+[00:37:23] Hoca: Katkı sunmak isteyen var mı?
+[00:37:29] Hoca: Teşekkür ederiz ağzına sağlık
+[00:37:31] Hoca: Şimdi Hakani'den bağımsız bir iki söz söylemek istiyorum size
+[00:37:31] Khagani Gasimov: Yoksa anlayacağım.
+[00:37:36] Hoca: Müsaade ederseniz
+[00:37:38] Hoca: Bu dersle ilgili olmayan bir şey
+[00:37:40] Khagani Gasimov: Evet. merak etmeyin.
+[00:37:43] Hoca: Doğrudan sana söylemiyorum
+[00:37:43] Khagani Gasimov: Merak etmeyin.
+[00:37:45] Hoca: Beni yanlış anlama sakın
+[00:37:46] Hoca: Şimdi benim şöyle bir sorunum var
+[00:37:50] Hoca: Biz doktora seviyesindeyiz artık
+[00:37:53] Hoca: Yani buradan
+[00:37:54] Khagani Gasimov: Evet.
+[00:37:55] Hoca: Bir tez yazacağız
+[00:37:55] Khagani Gasimov: Evet.
+[00:37:57] Hoca: Yeterlilik sınavına gireceğiz
+[00:37:58] Hoca: Ve bilim doktoru ünvanı alacağız
+[00:38:00] Hoca: Bu önemli bir ünvan
+[00:38:02] Hoca: Önemli bir ünvan
+[00:38:03] Hoca: Tabii doktora dersi yüz yüze yapmayı çok isterdim
+[00:38:07] Hoca: Çok tercih ederdim yani
+[00:38:09] Hoca: Ama devletimiz teknolojinin getirdiği avantajlar
+[00:38:14] Hoca: Bize bu imkanı üniversitemiz veriyor çok şükür
+[00:38:19] Hoca: Dünya'nın neresinde olursak olalım
+[00:38:22] Hoca: Bir araya geliyoruz
+[00:38:26] Hoca: Ve ciddi bir emek var
+[00:38:29] Hoca: Ciddi bir emek veriliyor
+[00:38:31] Hoca: Şimdi her dönem oluyor ama hani bu dönem biraz yoğun hissettiğim için konuşma ihtiyacı hissettim
+[00:38:37] Hoca: Elimizden geldiği kadar bir şeyler vermeye çalışmaktayız
+[00:38:46] Hoca: Umarım faydalı olabiliyoruzdur sizlere
+[00:38:48] Hoca: Fakat
+[00:38:50] Hoca: Yani zorla dersten kalmamanız için çaba sarf etmek çok zor
+[00:38:56] Hoca: Çok zor yani
+[00:39:00] Hoca: Hani devamsızlığı olana hatırlatma mesajı at 42 tane öğrencim var sırf bu derste
+[00:39:07] Hoca: Ondan sonra
+[00:39:09] Hoca: Devamsızlığı olmayıp da sınava girmeyen arkadaşıma ayrı mesaj at
+[00:39:13] Hoca: Mağdur olmayın aman girin falan
+[00:39:16] Hoca: Süreyi uzat girdi mi girmedi mi takip et
+[00:39:19] Hoca: Sunum planla
+[00:39:21] Hoca: Bu final yerine geçiyor de
+[00:39:24] Hoca: Benim işim var ben gelmedim
+[00:39:26] Hoca: Ya arkadaşlar bu da bir iş ya
+[00:39:29] Hoca: Bu bir iş
+[00:39:34] Hoca: Ya bunu bir iş olarak görmüyorsanız
+[00:39:37] Hoca: Yani yapmayacağız o zaman yapmayacaksınız
+[00:39:40] Hoca: Ben de yapmayacağım
+[00:39:42] Hoca: Bu bir iş arkadaşlar
+[00:39:44] Hoca: Ya bu isteğe bağlı bir şey
+[00:39:46] Hoca: Yani
+[00:39:48] Hoca: Yüksek lisansa kadar anlarım
+[00:39:50] Hoca: Hani artık çağın bir gereği
+[00:39:52] Hoca: Herkes üniversite mezunu
+[00:39:53] Hoca: Ben de bir master yapayım
+[00:39:54] Hoca: Ben de bir MBA yapayım
+[00:39:55] Hoca: Tamam başım gözüm üstüne
+[00:39:58] Hoca: Ya ben akademisyen olacağım
+[00:40:00] Hoca: Diyen kişinin derse girmediği gibi
+[00:40:03] Hoca: Sınava girmemek
+[00:40:05] Hoca: Ben iş seyahatindeyim
+[00:40:06] Hoca: Ben işteyim
+[00:40:07] Hoca: Benim de var seyahatim
+[00:40:08] Hoca: Benim de var işim
+[00:40:12] Hoca: Ya şunu sevmiyorum arkadaşlar
+[00:40:13] Hoca: Yani
+[00:40:15] Hoca: Ya girmedi mi
+[00:40:18] Hoca: Girmezse girmesin
+[00:40:21] Hoca: Ver zayıf notu devam et
+[00:40:23] Hoca: Veya işte ya bugün
+[00:40:25] Hoca: İşte niye gelmedin
+[00:40:26] Hoca: Ya sorma devam et
+[00:40:30] Hoca: Ya planlama yapıyorum arkadaşlarım
+[00:40:33] Hoca: Yani sayımız fazla planlama yapıyorum
+[00:40:38] Hoca: Ya bu planlama dahilinde dersimi yürütmek istiyorum
+[00:40:40] Hoca: Yürütmek istiyorum yürütmek zorundayım
+[00:40:44] Hoca: E şimdi
+[00:40:45] Hoca: Bir iki kişi
+[00:40:46] Hoca: Bu haftadan
+[00:40:47] Hoca: Bir iki kişi bu haftadan
+[00:40:49] Hoca: Ya
+[00:40:51] Hoca: Final sınavı bu
+[00:40:55] Hoca: Buna girmek zorundayız
+[00:40:56] Hoca: Bu hani bizim
+[00:40:58] Hoca: Ya bir rapor alacağız
+[00:41:00] Hoca: Üniversiteye sunacağız
+[00:41:02] Hoca: Bugün girmediğine dair
+[00:41:04] Hoca: Bir mazeret ya da buna gireceğiz
+[00:41:09] Hoca: Girmek durumundayız yani aksi takdirde her haftadan
+[00:41:13] Hoca: Bir iki kişi
+[00:41:15] Hoca: Sona doğru eklenecek olursa
+[00:41:17] Hoca: Bura yirmi kişi olur
+[00:41:19] Hoca: Ben bunu istemiyorum
+[00:41:21] Hoca: Çok açık söyleyeyim ya
+[00:41:23] Hoca: İstemiyorum
+[00:41:25] Hoca: Ve bu saatten sonra da
+[00:41:26] Hoca: Ben artık
+[00:41:28] Hoca: İnsanlara bireysel hatırlatma
+[00:41:30] Hoca: Yapmam arkadaşlar
+[00:41:31] Hoca: Onu size söyleyeyim
+[00:41:33] Hoca: On haftadır yapıyorum
+[00:41:34] Hoca: Çünkü hiçbir şeyin değişmediğini gördüm
+[00:41:36] Hoca: Yapmayın arkadaşlar gözünüzü seveyim
+[00:41:40] Hoca: Sektörden bir hocanızım
+[00:41:41] Hoca: Sizden biriyim iş yerindeyim hala ben
+[00:41:45] Hoca: Sabah dokuzda geldim
+[00:41:46] Hoca: Hala iş yerindeyim
+[00:41:47] Hoca: Ve mutlulukla
+[00:41:49] Hoca: Bir şeyler anlatmaya çalışıyorum
+[00:41:51] Hoca: Bir şeyler öğretmeye çalışıyorum
+[00:41:53] Hoca: Naçizane
+[00:41:57] Hoca: Keyifli değil
+[00:41:58] Hoca: Bir soru soruyorsunuz
+[00:41:59] Hoca: Cevap veren yok
+[00:42:00] Hoca: Derste anlatıyorum
+[00:42:01] Hoca: Kaç slide olacak
+[00:42:02] Hoca: Kaç dakika olacak
+[00:42:03] Hoca: Ne olacak hala insanlar ya ara sınavda verdiğim ödevle aynı
+[00:42:09] Hoca: Konuda mı sunum yapacağım
+[00:42:10] Hoca: Diye soru soruyorlar
+[00:42:12] Hoca: Yapmayın arkadaşlar gözünüzü seveyim yapmayın liste bu buraya da
+[00:42:23] Hoca: Sohbet bölümüne de bakın
+[00:42:24] Hoca: Cep telefonu numaramı yazdım
+[00:42:26] Hoca: Türkiye'den ulaşacaklar için
+[00:42:28] Hoca: İletişim bilgisi çıkarıldı.
+[00:42:31] Hoca: Ulaşan arkadaşlarım bilirler
+[00:42:33] Hoca: 24 saat
+[00:42:34] Hoca: Çok hızlı şekilde dönüş yaparım
+[00:42:37] Hoca: Bunu lütfen kaydedin
+[00:42:39] Hoca: Bakın dönemin başından bu yana
+[00:42:42] Hoca: Son slide'ım hep şu şekildedir
+[00:42:43] Hoca: Bakın
+[00:42:45] Hoca: Ya her ders diyorum ya
+[00:42:47] Hoca: Arkadaşlar ne olur bana
+[00:42:48] Hoca: Kendinizi tanıtan bir mesaj atın da
+[00:42:50] Hoca: Gruba size ekleyeyim
+[00:42:54] Hoca: Buradan da
+[00:42:55] Hoca: Şu şekilde düşünüyorum
+[00:42:56] Hoca: Ve üzülüyorum
+[00:42:57] Hoca: Bu sefer de
+[00:42:58] Hoca: Ya diyorum ki
+[00:42:59] Hoca: Arkadaşlarım dersi açıyor
+[00:43:01] Hoca: Yoklamayı düzeltmek için
+[00:43:02] Hoca: Dersi açıyorlar
+[00:43:04] Hoca: Başka bir şeyle ilgileniyorlar
+[00:43:05] Hoca: Dersi dinlemiyorlar
+[00:43:06] Hoca: Dersi dinlemiyorlar diye düşünüyorum
+[00:43:07] Hoca: Ne düşünmem lazım
+[00:43:08] Hoca: Ya ders dinlense eğer
+[00:43:11] Hoca: Buraya mesaj atarsınız
+[00:43:16] Hoca: Mesaj atmadığınız için
+[00:43:17] Hoca: Sunumun kaç dakika olduğunu bilmiyorsunuz
+[00:43:20] Hoca: Benim ne kabahatim var?
+[00:43:36] Hoca: Kusura bakmayın kusura bakmayın
+[00:43:44] Hoca: Şimdi sırada
+[00:43:47] Hoca: Elkan arkadaşımız var
+[00:43:50] Hoca: Elkan
+[00:43:52] Hoca: Müsaitsen video ve mikrofonunu açarsan
+[00:43:53] Elkhan Isayev: Teşrardan iyi akşamlar hocam.
+[00:43:55] Hoca: Bir de deneme yapalım seninle
+[00:43:57] Hoca: Ben sana sunum yetkisi vereyim
+[00:43:58] Hoca: Sunum yetkisi vereyim
+[00:43:59] Hoca: İyi akşamlar iyi akşamlar elkan elkan
+[00:44:04] Hoca: Ismin nasıl telaffuz ediliyor
+[00:44:05] Hoca: Bana söyler misin?
+[00:44:07] Elkhan Isayev: Azerbaycan cası aslında Elkan ama Türk cesi, İncil cesi Elkan olarak biliniyor.
+[00:44:09] Hoca: He he elkan
+[00:44:14] Elkhan Isayev: Evet.
+[00:44:14] Hoca: Tamam tamam tamam
+[00:44:16] Hoca: Sunum yetkisi verdim
+[00:44:19] Hoca: Ben sana tarif edeyim istersen
+[00:44:21] Hoca: Sen yap
+[00:44:21] Elkhan Isayev: Tamam hocam.
+[00:44:23] Hoca: Sol alt tarafta
+[00:44:24] Hoca: Artı butonumuz var
+[00:44:25] Hoca: Eee
+[00:44:27] Elkhan Isayev: Aha.
+[00:44:28] Hoca: Alttan ikinci sırada
+[00:44:29] Hoca: Dosya paylaşımı
+[00:44:31] Elkhan Isayev: Aha.
+[00:44:32] Hoca: Sağ üst tarafta
+[00:44:33] Hoca: Kırmızı bir artı butonu var
+[00:44:37] Elkhan Isayev: Tamam.
+[00:44:38] Hoca: Oradan pdf'imizi çift tıklayalım yüklendiğini görelim
+[00:44:41] Hoca: Yüklendikten sonra da
+[00:44:42] Hoca: Üstüne bir kere tıklaman
+[00:44:43] Hoca: Yeterli olacaktır
+[00:44:45] Hoca: Üstüne bir kere dokun
+[00:44:50] Elkhan Isayev: Ha, sanırım oldu hocam.
+[00:45:04] Hoca: Aynen geldi
+[00:45:08] Elkhan Isayev: Ha, çabuk.
+[00:45:10] Elkhan Isayev: Teşekkür ederim hocam.
+[00:45:10] Hoca: Aynen geldi eee hazır olduğunda
+[00:45:13] Hoca: Arkadaşlarımıza kendini tanıtarak
+[00:45:15] Hoca: Eee başlayabilirsin söz senin başarılar diliyorum
+[00:45:21] Elkhan Isayev: Ben Elkhan Isayev.
+[00:45:25] Elkhan Isayev: Azerbaycan'da ekonomi alanında lisans yaptım.
+[00:45:30] Elkhan Isayev: Almanya'da Bonn Üniversitesi'nde yüksek lisansı ekonomi üzerinde yaptım.
+[00:45:35] Elkhan Isayev: Şimdi, denetici olarak, auditor olarak Azerbaycan'da bankaların birinde çalışıyorum.
+[00:45:42] Elkhan Isayev: Başka bir soru soru soru soru varsa buyursun.
+[00:45:44] Elkhan Isayev: Tamam hocam.
+[00:45:47] Elkhan Isayev: Şimdi sunuma gələlim.
+[00:45:52] Elkhan Isayev: Digitalləşmə çağında aslında kişisəl satışın dönüşümü ilə alaqalı, gələnəkisəl satışdan sosial satışa, sosial sellingə nasıl gəsildi?
+[00:46:05] Elkhan Isayev: Burada hancı sürək biz izlədi, o haqqında danışmaq istiyorum.
+[00:46:10] Elkhan Isayev: Burada sunumun ana fikri təşsümlə ilə söyləmək istiyorum ki, dijitalləşmə satıcıyı aslında ortadan kaldırmadı.
+[00:46:19] Elkhan Isayev: Satıcının rolünü dəyişdirdi.
+[00:46:23] Elkhan Isayev: Eskidən satıcı bilgiyi verən bir kişiydi.
+[00:46:26] Elkhan Isayev: Günümüzdə isə alıcıya dəyər qatan bir danışmana dönüşmüşdü.
+[00:46:32] Elkhan Isayev: Şimdi bu sorunda bu dönüşümün nədən olduğunu, nasıl işlediğini anlatmaya çalışacağım.
+[00:46:39] Elkhan Isayev: Öncə çalışmanın nəyə araşdırdığını bir netleşdirəlim.
+[00:46:43] Elkhan Isayev: Bu bir teorik-qavransal çalışmadır, bir literatür çalışmadır.
+[00:46:48] Elkhan Isayev: Yəni bir anket yapmadığım, hər hancı bir riyazi analiz söz konusu deyil.
+[00:46:54] Elkhan Isayev: Burada Skops, Web of Science və bazı ilgili makalələr araşdırdım və bunun üzərində bir analiz etdim.
+[00:47:01] Elkhan Isayev: Buradan bir model çıxarmaya çalışdım.
+[00:47:04] Elkhan Isayev: Və bu araşdırmanda üç soruyu yanıtlamaya çalışdım.
+[00:47:12] Elkhan Isayev: Birincisi, sosial satış.
+[00:47:14] Elkhan Isayev: Gəlinəşsəl, kişisəl satışdan, gəlçəşdən nasıl ayrılmış?
+[00:47:19] Elkhan Isayev: Yoxsa, aynı işim yapıyor?
+[00:47:21] Elkhan Isayev: Kincisi, sosial satış, satış sonuçların hancı mekanizmlərini etkiləmiş?
+[00:47:27] Elkhan Isayev: Üçüncüsü isə yapay zəkə və biraz də Azərbaycanla ilgili dayalı bir pazar, bir tabloid nasıl deyişdirdiyini öyrənməyə çalışdım.
+[00:47:38] Elkhan Isayev: Burada bir alıcı yolculuğu söz konusu.
+[00:47:46] Elkhan Isayev: Dönüşümün başlanğıc nöqtası alıcının kendisi aslında.
+[00:47:50] Elkhan Isayev: Eskidən alıcı satıcıyla konuşduğunda pazar və fiyatlar haqqında çox az şey biliyordu.
+[00:47:55] Elkhan Isayev: Günümüzdə isə, nərdə isə bu, farklı işləməkdə.
+[00:47:59] Elkhan Isayev: Böylə ki, 2024 yılında maqqənizə bir B2B alıcılarını araşdırmış və 2016-da satın alma sürəcinin ortalama 5 kanal üzərindən kullanılmasını fark etmiş.
+[00:48:14] Elkhan Isayev: Bu gün isə bu sayı aslında 10 və üzəri kanallara çıxmışdı.
+[00:48:17] Elkhan Isayev: Bu da baya bir etkilənmiş satış anlamına gəlir.
+[00:48:23] Elkhan Isayev: Bu satıcı için aslında anlamı şu, satıcının alıcıyı etkilə biləcəyi pəncərə daralıyor.
+[00:48:30] Elkhan Isayev: Resmi talib gəlməsini bəşləyən satıcı çox zaman daha ərkən bir aşamasında alıcıyla konuşur.
+[00:48:41] Elkhan Isayev: Bu anlamayı düzeltmək istiyorum ki, bu rakamlar satış məsləyinin aslında öldüyü anlamına gəlməz.
+[00:48:49] Elkhan Isayev: Alıcılar zaman yüzə görüşmə, uzaqdan görüşmə, self-service kanalları aracılığı ilə eşit bölərək bu işləvləri tamamlamış olur.
+[00:49:01] Elkhan Isayev: Yəni, cənel olarak da öyle deyə bilirim ki, insan etkileşimi kaybolmuyor aslında, yeri və işləvi değişiyor.
+[00:49:11] Elkhan Isayev: Şimdi, kişisel satışın 7 adımı və haqqında konuşmaq istiyorum ki, bu deyişim satışın klasik yapısını da etkilədi.
+[00:49:21] Elkhan Isayev: Geçen yüzyılda satış 7 adımlı bir süreç olaraq öyrənilmişdi.
+[00:49:26] Elkhan Isayev: Bura potensiyel müştəri arama, hazırlıq və ilk temas, sunum, müştəri itirazları olursa, bu itirazları qarşılama və satışı tamamlama, satış sonrası takib etmə, bu kibir süreçlər aid olurdu.
+[00:49:46] Elkhan Isayev: Amma əkranda şimdi bunların dördünü cənelleştirirək göstəriyorum ki, bu modeldə amma sürəç doğrusaldı.
+[00:49:53] Elkhan Isayev: Yəni, bir adım bitmədən iyicərinə geçilməzdi.
+[00:49:57] Elkhan Isayev: Və sürəcin motoru aslında burada tam olaraq satış temsilcisi hesab olunurdu.
+[00:50:03] Elkhan Isayev: Amma Marshall'ın çalışmasında bu adımların artıq bir doğrusal olmadığını görəbiliyoruz.
+[00:50:10] Elkhan Isayev: Yəni, modeldə üç şey bir arada müştəri veri tabanını analiz edir, ikincisi müştəri ilə bir ilişki olur satıcı arasında, üçüncü isə alıcı ilə birlişdə problemi çözülür.
+[00:50:24] Elkhan Isayev: Yəni, bunlar aslında artıq bir yer dəyiştirərək bir satış meydüveni deyil, bir ilişki bağlı quruyor satıcı ilə alıcı arasında.
+[00:50:34] Elkhan Isayev: Daha sonra satış temsilcinin rolü burada nə oluyor, gəlin isə satışdan farklı olaraq.
+[00:50:42] Elkhan Isayev: Ürətim dönümündə satıcı bir tedarikçiydi, ürünü sunardı.
+[00:50:47] Elkhan Isayev: Satış dönümündə ikrin ediciye dönüşdü.
+[00:50:50] Elkhan Isayev: Amacı satın alma kararını etkiləməkdə idi.
+[00:50:54] Elkhan Isayev: Pazarlama dönümündə bu problem çözücü oldu aslında.
+[00:50:59] Elkhan Isayev: Öncə müştərinin sorununu anlamaya çalışdı, daha sonra isə ortaklık dönümündə isə dəyər yaratmağa çalışdı.
+[00:51:08] Elkhan Isayev: Daha sonra dijitalləşməyə verilən dört yan düzəlindən konuşalım.
+[00:51:14] Elkhan Isayev: Birincisi, bilgi və seçim.
+[00:51:17] Elkhan Isayev: Bilgi artıqca seçim həm alıcı, həm satıcı için daha karmaşık halə gəlmişdir.
+[00:51:23] Elkhan Isayev: Hər dijital profilin arqasında artıq gerçək bir insan olur.
+[00:51:29] Elkhan Isayev: Bu da satış yapmaya çalışmaq üçün bir süreci daha da zorlaşdırırdı.
+[00:51:34] Elkhan Isayev: İkincisi, karar yapısı idi.
+[00:51:36] Elkhan Isayev: Günümüzdə B2B satışlarında böyük tutarlar söz konusu.
+[00:51:42] Elkhan Isayev: Bunun içində karar artıq teç birçi tarafından deyil də, bir yönetim tarafından, bir komite tarafından verilməkdədir.
+[00:51:51] Elkhan Isayev: Üçüncüsü isə bu kanallar artıq yüz-yüzəyə, uzaqdan və self-service kanallarının birinin dijəlinin yerini almadığı,
+[00:52:01] Elkhan Isayev: yəni yan yana birini çox aldığı anlamda geliyor.
+[00:52:05] Elkhan Isayev: Dördüncü isə uyum bezərsidir.
+[00:52:07] Elkhan Isayev: Artıq pandemidə 3-4-5 yıl öncə bu elin bir hızlandığı, artıq başarılı bir satış ekibi duruma görə kanal və format dəyişdirə bilən bir ekib hesab olunur.
+[00:52:21] Elkhan Isayev: Sosial satış şimdi nedir?
+[00:52:24] Elkhan Isayev: Bunun cevabını burada bulalım.
+[00:52:27] Elkhan Isayev: Bütün bu dəyişimlərə verilən bir cevabın adı, aslında bu az öncə söylədiyim dəyişimlərin, sosial satışdır.
+[00:52:34] Elkhan Isayev: Ancillai ve arkadaşları bu tanımı böyle anlatmış.
+[00:52:39] Elkhan Isayev: Sosial satış və dijital kanalları müştəri ilə anlamaq, onunla bağlantı kurmaq və satın alma yolculuğunun farklı noktalarında müştəri ilə bir etkileşmə kesilmək için kullanan bir satış yaklaşımı sayılır.
+[00:52:56] Elkhan Isayev: Burada önəmli bir vurgu da yapmaq istiyorum ki, sadəcə sosial satış, satıcının sosial mediyada paylaşım yapması deyil aslında.
+[00:53:06] Elkhan Isayev: Bu, böyle, bağlantı kurmaq, belli içerişlər kurmaq, bircə və öncə alıcı dinləniyor, sonra doğru insanlarla bağ quruyor, sonra cezəşdən işə yarayan bir şeylər paylaşmışlığın zaman etkileşimli oluyor.
+[00:53:25] Elkhan Isayev: Cezəşdən işlər və sosial satışın karşılaşdırmasına bakarsaq, burada cezəşdən işlər satış doğrusal satıcının adımları ilə idi.
+[00:53:36] Elkhan Isayev: Günümüzdə isə artıq alıcının yolculuğuna görə uyarlanır.
+[00:53:43] Elkhan Isayev: Güvən, cənişsəl satışda düzəyli yüz-yüzə görüşmələrlə oluşurdu, amma sosial satışda isə öncə dijital itibarı və üçüncü taraftarların onayı ilə oluşur.
+[00:53:54] Elkhan Isayev: Daha sonra bağlantı kurmaq, artıq ilətişim teç yönlü deyildə, iç yönlü və diyaloq odaklı oluyordu, bir-birilə, karşılıqlı oluyor.
+[00:54:06] Elkhan Isayev: Yani, daha sonra çalışmanın ana katkısasında bu sulaikta sosyal satışların sonuçları nasıl etkilediğini üzere konuşmak istiyorum ki, burada birinci alıcı bir bilgi avantaj edilecek, satıcı alıcı ile onun bağlanını görüşmadan daha önce iyi tanımlayacak.
+[00:54:28] Elkhan Isayev: İçinde erkən güven olacak, resmi görüşmədən öncə bir güvenilirlik yaranacaq, üçüncü isə bir uyana birlik davranış kanalı və iletişim durumunun pisində görə durumu alıcı istediyi zaman dəyişməsi söz konusudur.
+[00:54:45] Elkhan Isayev: Ən sonsu isə artıq günümüzdə satıcılar yapay zəka kullanır, sosyal satışı bunun vasitəsilə gerçəşiləşir.
+[00:54:56] Elkhan Isayev: Hız açısından alıcı araşdırması, bilgi sentezi, ilk misaj taslağı gibi işleri hızlandırıyor.
+[00:55:04] Elkhan Isayev: Değer açısından isə bir sorun yaratıyor ki, kişisel iləşdirilmiş içəriş birkaç saniyədə ürətəbiliyorsa, bu aslında alıcının gözündə değeri düşmüş oluyor.
+[00:55:18] Elkhan Isayev: Bir növbü Spence'nin teorisini də kanıtlamış oluyor.
+[00:55:22] Elkhan Isayev: Bu yüzden güven açısından gerçək dənəyim, canlı diyaloq daha değərli hale gəlməkdədir.
+[00:55:30] Elkhan Isayev: Bu qadar hocam, təşəkkür edərim dinlədiyiniz üçün.
+[00:55:31] Hoca: Biz teşekkür ederiz. Elkhan ağzına sağlık.
+[00:55:37] Hoca: Elkhan, arkadaşlarımın da daha net anlaması için bir soru sormak istiyorum.
+[00:55:39] Elkhan Isayev: Bu qadar hocam, təşəkkür edərim dinlədiyiniz üçün təşəkkür edərim dinlədiyiniz üçün təşəkkür edərim dinlədiyiniz üçün təşəkkür edərim dinlədiyiniz üçün təşəkkür edərim dinlədiyiniz üçün təşəkkür edərim dinlədiyiniz üçün təşəkkür edərim dinlədiyiniz üçün təşəkkür edərim dinlədiyiniz üçün təşəkkür edərim dinlədiyiniz üçün təşəkkür edərim.
+[00:55:43] Hoca: Sosyal selling yani sosyal satış ile sosyal medya pazarlaması arasındaki o ince çizgi, ince nüans, ince fark nedir?
+[00:55:54] Hoca: Her sosyal medya pazarlama faaliyeti sosyal satış olarak değerlendirilebilir mi?
+[00:56:04] Elkhan Isayev: Sonuncu sorunuz hayır hocam.
+[00:56:07] Elkhan Isayev: Çünki məsələn, Azərbaycanda sosial satış bazı sosial kanallar üzərindən oluyor ki, bu da WhatsApp üzərindən məsələ alıyor.
+[00:56:16] Elkhan Isayev: Və burada bir müştəri veri tabanı analizi yox, bir doğru direç ilətişim oluyor və bu direç ilətişim satışı oluyor. Bu da hep etkili yöntəm şəşrində olmuyor.
+[00:56:28] Elkhan Isayev: Amma bir sosial selling danışırıqsa, burada bir müştəri veri tabanı analiz olacaq, ortaya bir detaylı analiz sonuçlar çıxacaq və bu sonuçlara bir hədəf kütləsi müəyyənləşəcək və bu hədəf kütləsi bizim satıcı tarafından analiz olacaq.
+[00:56:43] Elkhan Isayev: Alıcı da öz kendi qavramında satıcıları, pazarı araşdırmaya çalışacaq və bu sosial satışı genel olaraq tamamlayacaq.
+[00:56:53] Elkhan Isayev: Amma direç satış və bir araşdırma olmadan bu sosial mediyada günümüzdə gördüyümüz bir çox satışlar da olmaqdadır.
+[00:56:56] Hoca: Teşekkürler. sağol.
+[00:57:05] Elkhan Isayev: Bən təşəkkür edirim hocam.
+[00:57:06] Hoca: Evet arkadaşlarım elkan arkadaşımıza
+[00:57:10] Hoca: sorusu olan katkı sunmak isteyen var mı?
+[00:57:12] Hoca: Dijitalleşme çağında
+[00:57:13] Elkhan Isayev: Bən təşəkkür edirim, bən alıcam. Sağ olun.
+[00:57:14] Hoca: kişisel satışın dönüşümü
+[00:57:16] Hoca: geleneksel satıştan social selling'e sosyal satışa
+[00:57:21] Hoca: konu başlığını kendisi sundu.
+[00:57:25] Hoca: Sorusu olan var mıdır?
+[00:57:28] Hoca: Helkan teşekkür ediyoruz.
+[00:57:38] Hoca: Sıra Samir'e geldi.
+[00:57:40] Hoca: Samir herhalde isim olarak en rahat edeceğim bugünkü...
+[00:57:44] Hoca: Hakan'i de gerçekten şimdi listeleri okuyorum çekiniyorum ya
+[00:57:57] Hoca: Arkadaşlarının adını acaba yanlış söyler miyim
+[00:58:00] Hoca: Ayıp olur mu falan diye
+[00:58:01] Hoca: Bir yandan da söylemeye çalışıyorum
+[00:58:03] Hoca: Samir Samir değil mi
+[00:58:06] Hoca: Tamam samir'ciğim kendini tanıtarak
+[00:58:13] Hoca: Evet, arkadaşlarımıza hazır olduğunda başlayabilirsiniz.
+[00:58:18] Hoca: Samir arkadaşımız bize Pazarlama İletişiminde Kültürel Farklılıkların Mesaj Stratejilerine Etkisi konu başlığını anlatacak arkadaşlar.
+[00:58:28] Hoca: Öncelikle tabii sunumumuzu yükleyelim Samir'le beraber.
+[00:58:32] Hoca: Diyecektim ki Samir, ekran paylaştın da bu da olur.
+[00:58:39] Hoca: Tamam oldu, sorun yok.
+[00:58:40] Hoca: Sorun yok.
+[00:58:44] Hoca: Aynen. Görünüyor. Gayet net.
+[00:58:47] Hoca: Hazır olduğunda
+[00:58:48] Hoca: kendini tanıtarak başlayabilirsin.
+[00:58:50] Hoca: Söz sende başarılar.
+[00:58:51] Samir Alizada:  altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K.
+[00:59:04] Samir Alizada: M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K. altyazı M.K.
+[00:59:10] Samir Alizada: Magister galiba yüksek lisans deniliyor.
+[00:59:14] Samir Alizada: Ona pazarlama üzerinde başladım.
+[00:59:17] Samir Alizada: Hali hazırda da pazarlama üzerinde çalışıyorum.
+[00:59:20] Samir Alizada: Şu anda GEDİK Üniversitesi'nde de gördüğünüz gibi okuyorum.
+[00:59:25] Samir Alizada: Yani doktor aklımı.
+[00:59:28] Samir Alizada: Genel olarak konuşacağım bu özü şu derste pazarlama iletişiminde kültürel farklılıkların mesaj stratejilerine olan etkisini el almaktadır.
+[00:59:37] Samir Alizada: Çünkü şu anki dönemde şirketlerin bulunduğu pazarda, aynı zamanda girmek istedikleri pazarlarda iletişim konusunda farklılıklar göstermektedir.
+[00:59:49] Samir Alizada: Mesela bazı şirketler hangi dili kendi ülkesinde kullanıyorsa aynı ülkeye de o dille giriyor.
+[00:59:56] Samir Alizada: Fakat bazı ülkelerde girdiği ülkeyi göre kullanacağı dili değiştiriyor.
+[01:00:04] Samir Alizada: Bu bizim herhalde cihazımız ana problem.
+[01:00:08] Samir Alizada: Amaç burada kültürel mesaj kararlılıklarını hangi mekanizmlerine etkilediğini anlamak.
+[01:00:14] Samir Alizada: Ve araştırmanın sonunda bu farklılıkların gerekli olup olmadığını mı?
+[01:00:19] Samir Alizada: Yani bunun yapan şirketler üzerinde olumlu bir getiri alıp almadığını mı anlamak?
+[01:00:25] Samir Alizada: Bu konu kapsamında genel bir neticeye gelmektir.
+[01:00:35] Samir Alizada: Genel olarak burada alıcı mesaj değerleri ve iletişim normlarıyla birlikte yorumlar.
+[01:00:41] Samir Alizada: Çünkü kültürel tüketiciler reklam mesajlarını yorumlama biçimlerini etkileyebilir.
+[01:00:47] Samir Alizada: Burada mesaj değerleri ve iletişim normları olarak biz dil, çekicilik, açıklık ve güven üzerinden bahsedebiliriz.
+[01:00:55] Samir Alizada: Yani o ülkeye eğer biz pazarlama iletişimi kurmak gerekirse hangi dil üzerinden iletişim kurmalıyız?
+[01:01:06] Samir Alizada: Yani aynı ülke dilinden mi veya genel, küresel ve İngiliz üzerinden mi?
+[01:01:11] Samir Alizada: Aynı zamanda çekicilik, açıklık veya doğrudan mı veya dolayıyla mı?
+[01:01:15] Samir Alizada: Yani burada bir insanlara anlatmak istediğimiz konuyu direkt mi söylememiz gerekir yoksa dolayı yola açıklamamız o ülke için o alan için daha mı uygun olur?
+[01:01:29] Samir Alizada: Bu neler oluyor?
+[01:01:30] Samir Alizada: Genel olarak ben bu konu üzerinde bir Hofstede'in ülkeler boyutları üzerinde karşılaştırmasını, aynı zamanda Hall'un iletişimde bağlamını ve Schwartz'ın değer yönelimlerini ele aldım.
+[01:01:46] Samir Alizada: Yani aslında bu konuyla ilgili olan akademik makalelerde de kendi makalemde yer verdim.
+[01:01:52] Samir Alizada: Hofstede'in kültürel boyutları yani ülkeleri boyutlar üzerinde karşılaştırarken dört ana, nasıl söyleyeyim, başlığa böler.
+[01:02:01] Samir Alizada: Bunlar güç mesafesi, bireycilik ve toplumculuk, erilik ve dişilik ve belirsizlikten kaçınma.
+[01:02:07] Samir Alizada: İlk olarak güç mesafesi toplumda statüsü ve otoriter farklılıkların ne kadar kabul edildiğini ifade eder.
+[01:02:14] Samir Alizada: Yani pazarlamada uzman veya otorite sahibi kişilerin reklamda kullanması o ülke için daha mı uygun yoksa değil mi?
+[01:02:26] Samir Alizada: Veya bireysellik veya toplumculuk o ülkeyle kurulacak iletişimde onlarda bireysel mi?
+[01:02:34] Samir Alizada: Mesela Avrupa'da yani gözlemden MİM üzerine konuşuyorum.
+[01:02:39] Samir Alizada: Şirketler esasen bireysel olarak iletişime geçiyor fakat Orta Asya ülkelerinde olan iletişimde ise daha çok aile, dost, grup gibi bir iletişim daha ön planda tutuluyor.
+[01:02:54] Samir Alizada: Bir diğer başlıklar, erilik ve belirsizlikten kaçınma.
+[01:02:58] Samir Alizada: Yani belirsiz durumlara duyulan rahatsızlık, garanti net bilgi verme ihtiyacı mı?
+[01:03:04] Samir Alizada: Yani bu hangi sorunu çözecek, ne gibi bir işe yarayacak gibi mi yoksa yok.
+[01:03:10] Samir Alizada: Bir diğer karamsal çerçeve, halın iletişimde bağlamsal düzeyi.
+[01:03:15] Samir Alizada: Hall'un iletişimde bağlam düzeyini iki dala ayırıyor.
+[01:03:20] Samir Alizada: Bu yüksek bağlamlı ve düşük bağlamlı.
+[01:03:22] Samir Alizada: Yüksek bağlamlı iletişimde mesajın ana anlamı yalnız da kelimelerle aktarılmaz.
+[01:03:29] Samir Alizada: Yani ilişkiler, orada bulunan görseller veya söylenmeyen unsurlar da burada ehemiyetli olur.
+[01:03:41] Samir Alizada: Bir diğer bağlam düzey ise düşük bağlamlı iletişim.
+[01:03:44] Samir Alizada: Burada ise mesaj daha açık, yani üstü kapalı olmadan direkt olarak verilir.
+[01:03:50] Samir Alizada: Reklamda ürün özellikleri, fiyat gibi belirgin şeyler gösterilir.
+[01:03:55] Samir Alizada: Mesela benim şu an hali hazırda çalıştığım olan şirkette otelcilik üzerinde bir pazarlama yapıyoruz.
+[01:04:02] Samir Alizada: Ve bu pazarlamayı yurt dışı olan, mesela formal bir zamanı Avrupa ülkeleri olsun, GCC pazarı yani Arap ülkeleri olsun veya Orta Asya ülkeler olsun.
+[01:04:16] Samir Alizada: Burada biz pazarlama dili olarak birbaşa direkt olarak fiyat ve özellikleri belirtmek üzere net iddia ve ne teklif ettiğimizi direkt sunaraktan bir iletişim sürdük.
+[01:04:29] Samir Alizada: Bu aslında halın düşük bağlamlı bağlam düzeyine bir nevi benziyor.
+[01:04:35] Samir Alizada: Diğer şirkasının diğer yönelimleri ise bağlılık, hiyerarşi, özellik, eşitçilik ve uyum olarak görselleştirebilir.
+[01:04:47] Samir Alizada: Özellik burada bireyin bağımsız düşünmesini ve kendi kararını vermesini, eşitçilik ise insanlar arasında eşitlik ve adı üzerinde adalet anlayışını ifade eder.
+[01:05:00] Samir Alizada: Bu üç yaklaşım aslında birbirini tamamlar.
+[01:05:05] Samir Alizada: Çünkü Ofsted'in ülkeler arasında olan boyutlar arasında yani büyük bir genel kavramda o karşılaştırma yapar.
+[01:05:14] Samir Alizada: Hal bu iletişimin üstü kapalı mı veya direkt mi olması gerektiğini yorumlar.
+[01:05:22] Samir Alizada: Şirkasının diğer yönelimleri ise bu genel bu tanımlamayı bizler için haritalandırır.
+[01:05:32] Samir Alizada: Kavramsal çerçeve yani bu konu üzerinde devam edersek standardizasyon ve uyarlamamı iki temel yaklaşım bulunmaktadır.
+[01:05:43] Samir Alizada: Mesela levit standardizasyon yani küresel pazarları birbirine yaklaştıran şirketlerin herhangi bir pazarlama dilinde
+[01:05:56] Samir Alizada: vahit bir pazarlama dilini veya mesaj metnini kullanmasını doğru olarak görüyor.
+[01:06:04] Samir Alizada: Fakat de Mooij ve Hofstede'in yaklaşımına göre ise uyarlama yani bulunduğu, girmek istediği ülkenin kültürel değerleri olsun,
+[01:06:16] Samir Alizada: onların yani neye değer verdiği veya onlar arasında iletişimde bireysel mi veya toplumsal mı iletişim kurulması gerektiğini
+[01:06:25] Samir Alizada: öne sürüyor.
+[01:06:27] Samir Alizada: Fakat iki yaklaşım arasında da biz direkt söyleyemeyiz.
+[01:06:33] Samir Alizada: Yani hangi tercik birbaşa doğru.
+[01:06:36] Samir Alizada: Aslında her birinin bulunduğu ülkeye yani girmek istediği ülkeye göre doğru olabilir yanları var.
+[01:06:43] Samir Alizada: Bütünleşik pazarlama iletişimi mesaj kararı yalnızca reklam metni değildir.
+[01:06:47] Samir Alizada: Burada yani bizim girmek istediğimiz ülke yani pazara burada kanallar da önemli veya TV mi, radyo mu veya gazete mi veya sosyal medya kanallarından site reklam mı veya sosyal medya kanallarında bulunan reklam mı?
+[01:07:06] Samir Alizada: Aynı zamanda içeriğinde bulunan görsel mi, dil mi, video mu, görsel metni mi veya görsel açıklama metni mi?
+[01:07:15] Samir Alizada: Aynı zamanda paydaşların burada yani bizim iletmek istediğimiz konuyu kime iletmek istediği, yani kim olduğu da bizim için önemli.
+[01:07:26] Samir Alizada: Seçici, anlatsal literatür incelemesi olarak da tasarım, tarama ve sınır olarak biz literatür incelemeyi üç ana dala bölebiliriz.
+[01:07:44] Samir Alizada: Araştırmada kurumsal çerçeveler, denesel çalışmalar ve eleştirisel yanlar birlikte okundu.
+[01:07:52] Samir Alizada: Aynı zamanda 10 Kasım 2026 tarihli hedefli bir web taraması, hakemli dergi makaleli ve TM kurumsal kaynaklar ele alındı.
+[01:08:03] Samir Alizada: Yani makalenin sonrasında ele aldığım bir, daha doğrusu benim değil de ele alınmış bir araştırmanın sonuçlarından da bahsedecek olacağım.
+[01:08:15] Samir Alizada: O yüzden bu ilkin bir girişti.
+[01:08:16] Samir Alizada: Bir diğer konu bireysel ve toplulukçu çekiciliktir.
+[01:08:23] Samir Alizada: Bireysel çekicilik az önce bahsettiğim gibi kişisel bir yaklaşım dili olarak kullanılarak kişinin kendini daha özgüvenli, daha uğurlu yani başarılı, daha bağımsız hissedecek bir iletişimdir.
+[01:08:39] Samir Alizada: Toplulukçu çekiciliktir ise hemin aynı pazarın aile veya grup uyumu, ilişkiler veya karşılıklı sorumluluk veya birlikte kazanma gibi değerleri olup olmamasını ele alır.
+[01:08:56] Samir Alizada: Yani toplulukçu mesajlarda ise aile ilişkiler ve grup yönü uyumu daha ön plandadır.
+[01:09:05] Samir Alizada: Uyarlama değeri olarak biz, yani az önce bahsettiğim araştırma aslında buydu.
+[01:09:13] Samir Alizada: İkna üzerinde 121 karşılaştırma ve reklam beğenisi üzerinde 116 karşılaştırma ele alınmıştır.
+[01:09:20] Samir Alizada: Ve incelenme sonucunda karşılaştırmanın ikna üzerinde 121 karşılaştırma üzerinde yapılmış analizler sonucu reklamın üzerinde yapılan uyarlamanın,
+[01:09:35] Samir Alizada: yani uğurluluk indeksi 0 tam %49, yani korrelasyon değeri 0 ve 0.49 olarak anlanılmış.
+[01:09:48] Samir Alizada: Reklam beğenisi üzerinde 116 karşılaştırma üzerinde ise 0,055 gibi bir değer bulunmuştur.
+[01:09:57] Samir Alizada: Bu da kültürel uyarlamanın olumlu ancak oldukça küçük bir etkisi olduğunu bize göstermektedir.
+[01:10:07] Samir Alizada: Araştırma sonucunda da anlamlı yani uyarlama, pazarlamada uyarlamanın anlamlı etkisini yalnızca Asya Pasifik ülkelerinde daha başarılı olduğunu anlamıştır.
+[01:10:22] Samir Alizada: Aynı zamanda 2008 sonrasındaysa herhangi bir anlamlı uyarlamanın bir etkisi bulunmamıştır.
+[01:10:31] Samir Alizada: Dijital kanallar ve kültürel farklar gözlemlenebilir.
+[01:10:36] Samir Alizada: Bu da bir diğer araştırma ile ilgili.
+[01:10:40] Samir Alizada: 15 ülke üzerinde 225 marka sayfasının yani Facebook marka, markaların Facebook sayfası üzerindeki 6.750 gönderi incelenmiştir.
+[01:10:53] Samir Alizada: Ve inceleme sonucunda ülkelerin bazılarında insanların mesela paylaşma sayısı, yorum yapma sayısı arasında farklılıklar olduğu gözlemlenmiştir.
+[01:11:09] Samir Alizada: Fakat bu da bir diğer kanıt ki toplumların onlarla kurulan iletişimde farklı davranışlar göstermektedir.
+[01:11:29] Samir Alizada: Ancak bu sonuçlar herhangi bir kesin olarak bu uyarlamanın doğru mu veya yanlış mı olduğunu ispatlayan bir bulgu değildir.
+[01:11:40] Samir Alizada: Burada ben ulusal kültür eleştirisini ele alacak, McSweeney'in, Taras'ın ve Minkov ve Hofstede'in yaklaşımını 3 ana dalda böldüm.
+[01:11:52] Samir Alizada: McSweeney, Taras ve arkadaşları 2010 yılında Hofstede'in kültürel boyutlarını kullanılan 598 araştırmayı incelemiştir.
+[01:12:03] Samir Alizada: Bu 598 çalışma üzerinde kültürel değerlerin bireysel sonuçları sınırlı olarak sonuçlanıyor.
+[01:12:19] Samir Alizada: Yani incelemede ortalama mutlak korrelasyon yani alaka değeri 0-18 olarak bulunmuştur.
+[01:12:26] Samir Alizada: Bu değer kültürel değerleri bireysel davranışlarının açıklama gücününün sınırlı olduğunu göstermektedir.
+[01:12:33] Samir Alizada: Yönetimsel çıkarımlar üzerinde, araştırmada 3 temel öneri çıkarabiliriz.
+[01:12:42] Samir Alizada: Kültürel etiketle değil, çözülecek iletişim sorusuyla başlamak daha da uygundur.
+[01:12:49] Samir Alizada: Aynı zamanda hizmet için farklı reklam mesajları hazırlanmalı.
+[01:12:55] Samir Alizada: Onların reklam platformlarında veya eğer traditional pazarlamadaysa da ona uygun bir reklam metinleri hazırlanmalı.
+[01:13:07] Samir Alizada: Ve bunlar denenmeli.
+[01:13:09] Samir Alizada: Denendikten sonra tutarlı olanların korunup devam ettirilmesi gerekir.
+[01:13:14] Samir Alizada: Ama sonuç olarak bunu söyleyebiliriz ki uyarlama aslında bir kural değildir.
+[01:13:21] Samir Alizada: Yani bütün şirketler girmek istediği pazarda direkt olarak reklam metnini veya komunikasyon dilini o ülke için uyarlamak zorunda değildir.
+[01:13:31] Samir Alizada: Bunun için testler yapılmalı.
+[01:13:34] Samir Alizada: Hangisinin eğer uygun olduğu takdirde onun korumalı ve daha da geliştirmek üzerinde devam ettirilmelidir.
+[01:13:40] Hoca: Teşekkür ederiz Samir. Ağzına sağlık.
+[01:13:43] Samir Alizada: Genel olarak makalem için teşekkürler.
+[01:13:49] Samir Alizada: Galiba bir 15 dakika gibi konuştum.
+[01:13:58] Hoca: Ben bir soru sormak istiyorum.
+[01:14:00] Samir Alizada: Buyurun hocam.
+[01:14:01] Hoca: Küresel bir markayız.
+[01:14:04] Samir Alizada: Evet.
+[01:14:04] Hoca: Farklı ülkelerde aynı reklam mesajını mı kullanmalıyız yoksa mesajlarımızı kültürlere göre uyarlamalı mıyız?
+[01:14:12] Samir Alizada: Hocam konuya aslında öyle cevap verebilirim.
+[01:14:14] Hoca: Bunu sormak istiyorum.
+[01:14:20] Samir Alizada: Bu yani pazarlama üzerinde çalıştığım için yani benim fikrim biraz farklı.
+[01:14:27] Samir Alizada: Bu ürüne göre değişir.
+[01:14:29] Samir Alizada: Eğer biz pahalı bir ürün satıyorsak ben burada ürünün dilini girmek istediğim pazara göre uyarlamam.
+[01:14:41] Samir Alizada: Yani bunu korurum.
+[01:14:43] Samir Alizada: Mesela benim şu an çalıştığım şirketlerden biri yani daha doğrusu bulunduğum şirket yaklaşık 20'ye yakın olan otelin pazarlamasını yürütüyor.
+[01:14:55] Samir Alizada: Bunlar içerisinde hem yerli oteller var, 5 yıldızlı yerli oteller, 4 yıldızlı yerli oteller.
+[01:15:00] Samir Alizada: Aynı zamanda yurt dışına franchise gibi getirilmiş oteller de var.
+[01:15:03] Samir Alizada: Bunlar içerisinde mesela Hilton'u söyleyebiliriz.
+[01:15:05] Samir Alizada: Hilton Cardinal Baku, Hilton Cardinal Nardam.
+[01:15:07] Samir Alizada: Veya dünya üzerinde çok pahalı bulunan bir otel var.
+[01:15:12] Samir Alizada: Yaklaşık dünyada galiba 4 tane.
+[01:15:15] Samir Alizada: Bunlardan biri de Şeno.
+[01:15:16] Samir Alizada: Bu Azerbaycan'ın Gebelet şehrinde bulunuyor.
+[01:15:19] Samir Alizada: Onun pazarlaması ile ben meşgulüm.
+[01:15:21] Samir Alizada: Genel olarak bu gibi pahalı otellerin insanların daha az bir kitlesi olduğu için bunun ülkeye göre pazarlama dilinin değiştirilmesi benim için uygun değil.
+[01:15:33] Samir Alizada: Çünkü bu insan bunu yurt dışında nasıl gördüyse kendi ülkesinde de zaten buna ulaşabilecek insan kitlesi az.
+[01:15:43] Samir Alizada: O yüzden aynı iletişim dilini onunla konuşmak daha doğru olur.
+[01:15:47] Samir Alizada: Kendini daha doğal yani ortamında hisseder.
+[01:15:51] Samir Alizada: Fakat küçük bir ürün üzerinde konuşursak yani direkt pazarlama konuşunca akla Coca-Cola, McDonald's geliyor ama bu doğru örnek olduğu için akla geliyor.
+[01:16:04] Samir Alizada: Coca-Cola girmek istediği ülkede oranın yani herkese ulaşabildiği için pazarlama dilinde uyumlamaya el atıyor.
+[01:16:15] Samir Alizada: Bana göre de bu doğru.
+[01:16:17] Samir Alizada: Çünkü bu sayede onlar Ramazan sofrasında en başta oluyor.
+[01:16:18] Hoca: Teşekkürler ya da gittiği ülkede işte
+[01:16:29] Hoca: Japonya'da yeşil çaylı kola
+[01:16:31] Hoca: Suudi Arabistan'da hurmalı kola
+[01:16:32] Samir Alizada: Mesela, mesela...
+[01:16:33] Hoca: Teşekkürler biraz da aslında
+[01:16:37] Hoca: Geçmişe götürdün beni çünkü
+[01:16:39] Hoca: Yıl 2016
+[01:16:41] Hoca: Sizin gibi bir doktora yapıyorum
+[01:16:43] Hoca: Yeterliliği geçtim
+[01:16:45] Hoca: Tez konusu belli oldu
+[01:16:47] Hoca: Tez hocamla
+[01:16:48] Hoca: Tez hocam da şu anda şey, Hacı Bayram Veli Üniversitesi İşletme Bölümü Başkanı Profesör Doktor Nurettin Parıltı.
+[01:16:55] Hoca: Ben genel işletme doktorası yaptım ama pazarlama çalıştım hep yüksek lisanslarda, doktorada da.
+[01:17:02] Hoca: Hocam dedim, hostede çalışalım dedim, kültür boyutları çalışalım, tüketici etnosentrizmi çalışalım.
+[01:17:09] Hoca: Ben dedim hem İstanbul'daki alışveriş merkezlerinde hem de Amsterdam'daki alışveriş merkezlerinde anket yapmak istiyorum deyince,
+[01:17:18] Hoca: Hocam direkt dedi ki, bireycilik çoğulculuk kültürel boyutunda alışveriş merkezi müşterilerinin tüketici etnosentrizmi iki nokta üst üste Türkiye, İstanbul, Hollanda, Amsterdam karşılaştırmalı çalışması diye bir başlık verdi bana.
+[01:17:37] Hoca: Ben ondan sonra oturup yazmaya başladım tabii.
+[01:17:41] Hoca: 2016 yılında gittim Hollanda'ya, önce İstanbul'daki AVM'lerde anket yaptım tüketicilere.
+[01:17:48] Hoca: Sonra da İstanbul'dan Amsterdam'a gittim
+[01:17:52] Hoca: Oradakilere yaptım ve karşılaştırdım
+[01:17:54] Hoca: Tıpkı söylediğin gibi
+[01:17:56] Hoca: Oradakiler biraz daha bireyci
+[01:17:58] Hoca: Bizim kültürümüzde biraz daha çoğulculuk ön planda
+[01:18:04] Hoca: Çok keyifli konular
+[01:18:06] Hoca: Doktora yeterlilik test savunmasında
+[01:18:10] Hoca: Test savunmasında jüri sordu
+[01:18:12] Hoca: Dediler ki
+[01:18:13] Hoca: Yani niye Hollanda
+[01:18:14] Hoca: Yani mesela niye
+[01:18:15] Hoca: Lüksemburg'la karşılaştırmıyorsun
+[01:18:18] Hoca: da Hollanda'yla karşılaştırıyorsun
+[01:18:20] Hoca: Ben de dedim ki
+[01:18:21] Hoca: Profesör Doktor Gert Hofstede Hollandalı dedim
+[01:18:25] Hoca: Onun için dedim
+[01:18:26] Hoca: Yani bu işin kitabını yazmış
+[01:18:29] Hoca: Bir insanın
+[01:18:30] Hoca: Bir hocanın ülkesinde
+[01:18:32] Hoca: Bunun nasıl olduğunu çok merak ediyorum
+[01:18:35] Hoca: Ayrıca
+[01:18:36] Hoca: Hollanda Avrupa'nın en köklü ülkelerinden birisi olduğu için
+[01:18:39] Hoca: Oranın biraz Avrupa'yı da yansıtacağını düşündüğüm için
+[01:18:44] Hoca: Peki niye Amsterdam dediler
+[01:18:47] Hoca: Dedim İstanbul
+[01:18:48] Hoca: Türkiye'nin en kozmopolit şehri
+[01:18:50] Hoca: Amsterdam da
+[01:18:51] Hoca: Hollanda'nın en kozmopolit şehri
+[01:18:53] Hoca: Hem bireycilik çoğulculuk
+[01:18:56] Hoca: Hofstede'nin kültür boyutunu inceledik
+[01:19:00] Hoca: Hem tüketici etnosentrizmi inceledik
+[01:19:02] Hoca: Hem de iki ülke karşılaştırması yaptık
+[01:19:05] Hoca: Keyifliydi gördüğünüz gibi gördüğünüz gibi
+[01:19:09] Hoca: 10 yılda geçse
+[01:19:11] Hoca: Doktora sürecinde yaşananlar
+[01:19:14] Hoca: Dersler ödevler veya tez yeterlilik
+[01:19:19] Hoca: Tez yazma süreci
+[01:19:20] Hoca: Tez savunması
+[01:19:22] Hoca: O savunmadan çıkıp
+[01:19:24] Hoca: Hocalarla birlikte yemeğe gidilmesi
+[01:19:26] Hoca: Vesaire O tez savunmasında
+[01:19:30] Hoca: Hocalara ikramda bulunulması
+[01:19:32] Hoca: Vesaire
+[01:19:33] Hoca: İş bittikten sonra
+[01:19:34] Hoca: Hocanın cübbesini giymek
+[01:19:36] Hoca: Vesaire çok güzel çok keyifli inşallah
+[01:19:40] Hoca: Sizlere de en kısa zamanda
+[01:19:42] Hoca: Nasip olur bizler de
+[01:19:45] Hoca: Öğrencilerimizin bu gururuna
+[01:19:47] Hoca: Tanık oluruz
+[01:19:49] Hoca: Seviniriz sizler için
+[01:19:51] Hoca: Çok teşekkürler samir
+[01:19:53] Hoca: Arkadaşlar
+[01:19:54] Hoca: Samire sorusu olan var mı?
+[01:19:56] Hoca: Katkı sunmak isteyen var mı?
+[01:20:01] Hoca: Tamamdır
+[01:20:04] Hoca: Önümüzdeki haftayla ilgili
+[01:20:06] Hoca: Dersin başında da ifade ettiğim gibi
+[01:20:09] Hoca: Medet arkadaşım medet Haciyev ismail Namazov şemsettin Şerefov
+[01:20:15] Hoca: Ve Farid Musayev arkadaşlarımız
+[01:20:18] Hoca: Önümüzdeki hafta sunumlarını
+[01:20:19] Hoca: Yapacaklar değerli arkadaşlarım
+[01:20:22] Hoca: Önümüzdeki haftaya kadar
+[01:20:23] Hoca: Kendinize çok iyi bakın
+[01:20:26] Hoca: Şimdilik dersi kapatıyorum
+[01:20:27] Hoca: Görüşmek üzere hoşçakalın arkadaşlarım iyi akşamlar
+[01:20:37] Hoca: İyi akşamlar
+[01:20:37] Farid Gambarov: O zaman iyi akşamlar.
+[01:20:38] Hoca: İyi akşamlar iyi akşamlar iyi akşamlar

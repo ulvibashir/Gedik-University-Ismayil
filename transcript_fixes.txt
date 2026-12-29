@@ -1,0 +1,948 @@
+# wrong > right (used by the gedik-lesson skill when it builds transcripts)
+Şirah'ın > Schramm'ın
+SHIRAM'ın > Schramm'ın
+Shira Malcan'ın > Schramm'a uzanan
+Şenin ve Weaver > Shannon ve Weaver
+Shannon Laweaver > Shannon-Weaver
+Perlo'nun > Berlo'nun
+Perlo, Receiver > Berlo, Receiver
+Berlon'un > Berlo'nun
+SMCI modeline > SMCR modeline
+Leswell > Lasswell
+Şehre Cook > Share a Coke
+mazarafını > mağaza rafını
+Dan Whedon > Dan Wieden
+Candle Jenner > Kendall Jenner
+Patisvis > Patiswiss
+Fatih Swiss > Patiswiss
+pati swiss > Patiswiss
+Stuart, olun, > Stuart Hall'un
+E-coding sürecinde > Decoding sürecinde
+Mete Han Tolon > Metehan Tolon
+Robin Blakeman > Robyn Blakeman
+törnetine > Turnitin'e
+Identicate programına > iThenticate programına
+social selimliği > social selling'e
+evum yani > eWOM yani
+şef vakti tarafından > şeffaflık ve etik açısından
+Karşı tokuma > Karşıt okuma
+dersiz lencesinde > ders izlencesinde
+Ferit Ahmetlı > Farid Ahmadli
+Omni Channel > Omnichannel
+Grünik Ve Hunt'ın > Grunig ve Hunt'ın
+Gronik Ve Hunt'ın > Grunig ve Hunt'ın
+Deft Ve Lengel'in > Daft ve Lengel'in
+Deft Ve Lenge > Daft ve Lengel'e
+Levitch İle Steiner'in > Lavidge ile Steiner'in
+Lazerfeld'in > Lazarsfeld'in
+Kets Lazer Feld'in > Katz-Lazarsfeld'in
+Eber Chrombie > Abercrombie
+Nam Versen Üniversitesinden > Northwestern Üniversitesinden
+Don Shulsun > Don Schultz'un
+You Can Still Down In The Dark > You Can Still Dunk In The Dark
+Süper Bol Kupası > Super Bowl Kupası
+Spotify Yıllık Rapid > Spotify Yıllık Wrapped
+Rapid İçeriklerini > Wrapped içeriklerini
+Nathan Apodoka'nın > Nathan Apodaca'nın
+Şiram ve Hol'ün > Schramm ve Hall'un
+Şıramın Modeline > Schramm'ın modeline
+Edward Holle Göre > Edward Hall'a göre
+Clean Dizel > Clean Diesel
+Karbon Ayak Hızını > Karbon Ayak İzini
+Karbon Ayak Hızıyla > Karbon Ayak İziyle
+Etki Yerarşisi > Etki Hiyerarşisi
+İhtiyaçlar Yerarşisi > İhtiyaçlar Hiyerarşisi
+Ramazan Pizesi > Ramazan Pidesi
+Bütün Neşik > Bütünleşik
+Bütün Neşki > Bütünleşik
+Bütün Eşik Pazarlama > Bütünleşik Pazarlama
+Bütün Letçik İletişim > Bütünleşik İletişim
+Kanat Önder > Kanaat Önder
+Test proje yazım kılavuzu > Tez-proje yazım kılavuzu
+doktora test sürecinde > doktora tez sürecinde
+Doktora Test Süreci > Doktora Tez Süreci
+ders izleneceğimizi > ders izlencemizi
+Ferit Ahmetli > Farid Ahmadli
+Şiram'ın > Schramm'ın
+şiram'ın > Schramm'ın
+Şiram 1954 > Schramm 1954
+Şiram tabi > Schramm tabi
+Don Schulz > Don Schultz
+Schulz ve arkadaşları > Schultz ve arkadaşları
+Integrate Marketing Communications > Integrated Marketing Communications
+kodlar, keller arkadaşlar > Kotler, Keller arkadaşlar
+Rice ve Trot > Ries ve Trout
+pozisyonin kavramının > positioning kavramının
+Dagmar modeli > DAGMAR modeli
+3M modeli > MMM modeli
+Praktar & Gamble > Procter & Gamble
+Fraktur & Gamble > Procter & Gamble
+şeyde Cook > Share a Coke
+kol aşıyasını > kola şişesini
+Kampan'da, Lyons'da > Cannes Lions'da
+purpose driving > purpose-driven
+Dov firması, Dov izinlerinin > Dove firması, Dove ürünlerinin
+Dov'un > Dove'un
+Sefora > Sephora
+Only Channel > Omnichannel
+VUM yani > WOM yani
+The man your man, old smell like > The Man Your Man Could Smell Like
+büyük baba markası > büyükbaba markası
+GSR firması > GSM firması
+çarpışma kestelerini > çarpışma testlerini
+bütün işik pazarlama > bütünleşik pazarlama
+Bütün eşik pazarlama > Bütünleşik pazarlama
+bütün eşik pazarlama > bütünleşik pazarlama
+bütünleşik kazarlama > bütünleşik pazarlama
+haklı iletişimler > halkla ilişkiler
+Kliashko'nun > Kliatchko'nun
+VPI modelini > BPİ modelini
+VPI açısından > BPİ açısından
+Uniclo > Uniqlo
+Life bir, hayatı > LifeWear, hayatı
+Hayalet inşa et > Hayal et, inşa et
+Legon'un > Lego'nun
+Legon bizim > Lego bizim
+Hayneken > Heineken
+Oalti > Oatly
+Lucid Press > Lucidpress
+Lucidless > Lucidpress
+Nils'in şirketi > Nielsen şirketi
+Nilsen'in > Nielsen'in
+David Aker > David Aaker
+Cape Fair'ın > Kapferer'in
+Schultz ve Kitchin > Schultz ve Kitchen
+Schuss ve Kitchen > Schultz ve Kitchen
+Neyk ve Raman'ın > Naik ve Raman'ın
+Omni channel > Omnichannel
+omni channel > omnichannel
+Kedik Üniversitesi'nin > Gedik Üniversitesi'nin
+işte intihar programları > işte intihal programları
+eczane laflarında, market laflarında > eczane raflarında, market raflarında
+raft düzeni > raf düzeni
+siyah veriler > CRM verileri
+kişisizleştirilmiş > kişiselleştirilmiş
+çarpraz kanal > çapraz kanal
+Kanal etkileşim katsaysı > Kanal etkileşim katsayısı
+en iyi Kolay'ı > en iyi kolayı
+Praktör & Gamble > Procter & Gamble
+Promo Bağlılığı > Promo Bağımlılığı
+GCPenney > J.C. Penney
+PG'nin veya GCP'nin > P&G'nin veya J.C. Penney'nin
+stakülasyon > stagflasyon
+hareket kendi gücü yükseliyor > perakende gücü yükseliyor
+hızlı bir ilme yakaladı > hızlı bir ivme yakaladı
+pazarlama bükçeleri > pazarlama bütçeleri
+uygun mütçeli > uygun bütçeli
+karamsal çerçeveye > kavramsal çerçeveye
+pazarlama kanunası > pazarlama karması
+veri malenciliği > veri madenciliği
+Walmart gibi dünya devletleri > Walmart gibi dünya devleri
+Stoker etmek için > Stok eritmek için
+OBSİ sistemimiz > OBS sistemimiz
+Ferit Gambarlı > Farid Gambarov
+Google School'a > Google Scholar'a
+Abdü İbrahim'de > Abdi İbrahim'de
+Abdullah Kayılı'ya > Abdullah Kiğılı'ya
+jiletin zamanında yaptığı > Gillette'in zamanında yaptığı
+jilet markasıyla > Gillette markasıyla
+NovaCart > Nova Kart
+Tüketici hakemiyetleri > Tüketici hakem heyetleri
+tüketici hakemiyetleri > tüketici hakem heyetleri
+e-vom olarak > eWOM olarak
+Ikea temeli üyeliğiyle > Ikea Family üyeliğiyle
+BPI araçları > BPİ araçları
+BPI süreçlerini > BPİ süreçlerini
+BPI içerisinde > BPİ içerisinde
+API'nin bütünleştirilmesine > BPİ'nin bütünleştirilmesine
+Hazarlama > Pazarlama
+hazarlama halkla > pazarlama halkla
+azarlama altta ilişkileri > azarlama halkla ilişkileri
+haklı ilişkileri stratejisinde > halkla ilişkileri stratejisinde
+pazarlama hakkıyla ilişkilerinde > pazarlama halkla ilişkilerinde
+arşiv kaybından takip > arşiv kaydından takip
+Mini kupırı > Mini Cooper'ı
+Plamayı kapma > flamayı kapma
+Kamban, Just in Time > Kanban, Just in Time
+İyi akşamlar Ozan > İyi akşamlar hocam
+omni-channel > omnichannel
+LCY2 > LC Waikiki
+LC-V2 > LC Waikiki
+Güven işe edebiliyorsunuz > Güven inşa edebiliyorsunuz
+bir bilincil alandan > bir birincil alandan
+sadaka entegrasyonunun > sadakat entegrasyonunun
+perekendeciliğin > perakendeciliğin
+trend yol gibi hepsi burada gibi > Trendyol gibi, Hepsiburada gibi
+İspanyol deve, Zara > İspanyol devi, Zara
+experience, en change > experience, exchange
+Everplace > Everyplace
+Evre Place > Everyplace
+drive tour'u > drive-through'u
+Just Beauty artık > Just Do It'i artık
+Henkem ve Murphy > Hanken ve Murphy
+çarpmaz kanal dönüşüm ulanı > çapraz kanal dönüşüm oranı
+Neik ve Raman'ın > Naik ve Raman'ın
+ortalama Roy'e çarpanın > ortalama ROI çarpanının
+Roy'nin ne olduğunu > ROI'nin ne olduğunu
+bir hammakt olarak > bir hammadde olarak
+bir dirde olarak > bir girdi olarak
+paylaş kitlemiz var > paydaş kitlemiz var
+Paylaş kitlemizi > Paydaş kitlemizi
+Üç üretimi içerik > Kullanıcı üretimi içerik
+silama sanatçılarına > sinema sanatçılarına
+open upınız, mutluluğu aç > Open Happiness, mutluluğu aç
+test the feeling > Taste the Feeling
+BPI asısına > BPİ açısından
+tüketici ayarını buluşturuyor > tüketici ayağını oluşturuyor
+Aker marka farkındalığını > Aaker marka farkındalığını
+kart dışılaştığında > karşılaştığında
+dünya devri olanlar > dünya devi olanlar
+Rakip parita > Rakip parite
+orta borlu > orta boylu
+Dov'dan bahsedebiliriz > Dove'dan bahsedebiliriz
+Dov, gerçek güzellik > Dove, Gerçek Güzellik
+Önleşik medya karmasının > Bütünleşik medya karmasının
+Ama'nın tanımına göre > AMA'nın tanımına göre
+bölgelere, biriklere > bölgelere, briklere
+balansı skor kart > balanced scorecard
+sahat satışı > saha satışı
+tutundurma kalması > tutundurma karması
+Slaytların sayıyla ilgili bir kısırma > Slaytların sayısıyla ilgili bir kısıtlama
+Praktirengable > Procter & Gamble
+Minagan var > Meenaghan var
+Lens Armstrong > Lance Armstrong
+RadioShake > RadioShack
+yerle yeksandromşu > yerle yeksan oluşu
+Şebn-i Ferah > Şebnem Ferah
+İltere'deki > İngiltere'deki
+Dünya Kuvası > Dünya Kupası
+medya verifikleri > medya brifingleri
+Light Up'da FIFA > Light Up the FIFA
+fanzone aktivasyonları > fan zone aktivasyonları
+Jilet The Best Man Can Be > Gillette The Best Men Can Be
+Burada Jilet 30 yıllık The Best Man Can Get > Burada Gillette 30 yıllık The Best a Man Can Get
+elektronik dev'i DEL'den > elektronik devi Dell'den
+yılında kuruluyor DEL > yılında kuruluyor Dell
+sipariş veriyoruz DEL'e > sipariş veriyoruz Dell'e
+Regency, güncellik > Recency, güncellik
+ROP müşteri > Rouge müşteri
+Test edilebilirlik, EMB > Test edilebilirlik, A/B
+döndü dominoz > döndü Domino's
+sonra dominoz açısından > sonra Domino's açısından
+Nilsen verilerine > Nielsen verilerine
+veri yetiğinin > veri etiğinin
+Federal Ticari Komisyonlar > Federal Ticaret Komisyonu
+tüketici hakemiyetine > tüketici hakem heyetine
+kart rezitlerinin > kartvizitlerin
+genel COBİ'ler > genel KOBİ'ler
+chat GPT, cloud, Gemini > ChatGPT, Claude, Gemini
+dünya dev bir ünilever > dünya devi bir Unilever
+Ünilever, kriz > Unilever, kriz
+sonra ünilever tıpkı > sonra Unilever tıpkı
+nakit sponsorluk değil, aynı sponsorluk > nakit sponsorluk değil, ayni sponsorluk
+paraları ya da aynı destekleri > paraları ya da ayni destekleri
+Ulbü arkadaşımız > Ulvi arkadaşımız
+Sen nasılsın Kulon > Sen nasılsın Gulam
+Skolor'a > Scholar'a
+Tornit'in > Turnitin
+Spektor 1997 > Spector 1997
+Spektor ile > Spector ile
+Spektor, A.1997 > Spector, A.1997
+Özkalp ve Krel'in > Özkalp ve Kırel'in
+açık günye > açık künye
+açık künya > açık künye
+market traflarında > market raflarında
+pazarlama hakla ilişkileri > pazarlama halkla ilişkileri
+pazarlama halkı ilişkilerinde > pazarlama halkla ilişkilerinde
+Abdurrahim Abdurrahim sayfa sayesinde giriyor mu > Abstract, abstract sayfa sayısına giriyor mu
+on serpadan biraz daha > on sayfadan biraz daha
+Blunt ve Naylor > Blum ve Naylor
+Identicate'e > iThenticate'e
+Çizerge listesi > Çizelge listesi
+Ben Ferit Ahmetli > Ben Farid Ahmadli
+Ulvi Eşrefov > Ulvi Ashrafov
+Printer Inks dergisinde > Printer's Ink dergisinde
+Warner's Save Cure > Warner's Safe Cure
+Atlantic Mostly > Atlantic Monthly
+Azal Miles'ın > Azal Airlines'ın
+Old Birds'in > Allbirds'ün
+Federal Trading Commission > Federal Trade Commission
+Amazin ve Wojnicki > Amazeen ve Wojdynski
+VP Brand Studios'unu > WP Brand Studio'sunu
+T-Brand Studios'unu > T Brand Studio'sunu
+hiçbir kategoriye uymayan yayınlandığı platforma öz olarak > hiçbir kategoriye uymayan yayınlandığı platforma özel olarak
+Schools ve arkadaşları > Schultz ve arkadaşları
+devirmen ve arkadaşları > De Veirman ve arkadaşları
+kaynak güvenirliği > kaynak güvenilirliği
+hakla ilişkiler mi > halkla ilişkiler mi
+Siteratörde > Literatürde
+İnfuzlarla etkilenen > Influencer'larla etkilenen
+İnfuzlar da var > Influencer'lar da var
+Şaton iPhone > Shot on iPhone
+Gloria Jeans > Gloria Jean's
+Yönetim kurulu üyeli yapıyorum > Yönetim kurulu üyeliği yapıyorum
+Ben Hakan Kasımov > Ben Khagani Gasimov
+Ben Elkan İsaev > Ben Elkhan Isayev
+Berit arkadaşımız, Beşir arkadaşımız > Farid arkadaşımız, Bashir arkadaşımız
+Şemsettin Şerefov > Shamsaddin Sharifov
+Medet Haciyev > Madad Hajiyev
+İsmail Namazov > İsmayıl Namazov
+Ferit Musayev > Farid Musayev
+Ferit Gambaru > Farid Gambarov
+Refik Orucu, Ul ve arkadaşlarımız > Rafig Orujov, Ulvi arkadaşlarımız
+Hazarlama İletişiminde > Pazarlama İletişiminde
+kaynak güvenliğinin tüketici > kaynak güvenilirliğinin tüketici
+Görsel ve eşitsel araçları > Görsel ve işitsel araçları
+Sunuk süremiz > Sunum süremiz
+Zanlı yayın > Canlı yayın
+zanlı yayın > canlı yayın
+Kliatsko > Kliatchko
+Parasosyal takileşim > Parasosyal etkileşim
+sosyal bulunuluk > sosyal bulunuşluk
+Hofse de Hollandalı > Hofstede Hollandalı
+Hofse'denin > Hofstede'nin
+Hofstad'in > Hofstede'in
+halon iletişimde bağlamışı ve şık varsın değer yönelimlerini > Hall'un iletişimde bağlamını ve Schwartz'ın değer yönelimlerini
+Halın iletişimde > Hall'un iletişimde
+Demoji ve Ofsted'in > de Mooij ve Hofstede'in
+Max Waney > McSweeney
+Minko Hofstede > Minkov ve Hofstede
+standartistasyon > standardizasyon
+Ankiyali və arkadaşları > Ancillai ve arkadaşları
+Ben adım İsmail Namazov > Benim adım İsmayıl Namazov
+Ferit Gambaro arkadaşım > Farid Gambarov arkadaşım
+Ferit Nursayev > Farid Musayev
+Raşit Zarbalı'ya > Rashid Zarbaliyev
+Emil Mehmetli > Emil Mammadli
+Nurlan Jabbar'la arkadaşım > Nurlan Jabbarli arkadaşım
+Ben Şemsettin Şerifov > Ben Shamsaddin Sharifov
+Ben Abdullah Balabəli > Ben Abdulla Balabayli
+Telman Kasımov > Telman Gasimov
+Delgado Ballister > Delgado-Ballester
+Delgado Balester ve Menura Alema > Delgado-Ballester ve Munuera-Alemán
+Mark Alister bunu > McAllister bunu
+Chazuri ve Holbrook > Chaudhuri ve Holbrook
+Erdem ve Sveit > Erdem ve Swait
+Forner'in çalışması > Fournier'in çalışması
+HES ve STORY'ye göre > Hess ve Story'ye göre
+Reels ise güvenli markaların > Reast ise güvenilir markaların
+Bekve Riegel'ın > Beck ve Rygl'in
+Beck ve Riegel'in sınavlandırmasına > Beck ve Rygl'in sınıflandırmasına
+Werfen ve arkadaşlarına > Verhoef ve arkadaşlarına
+Betkosya ve LİB arkadaşları > Butkouskaya, Lee ve arkadaşları
+Harmandaroğlu ve Altın Işık > Harmandaroğlu ve Altunışık
+Hamburg ve arkadaşları da bağlama > Homburg ve arkadaşları da bağlama
+Donkan'ın hatırlattığı > Duncan'ın hatırlattığı
+çok kanalı yaklaşımdan 13 kanal yaklaşıma > çok kanallı yaklaşımdan omnichannel yaklaşıma
+Only Channel yapıda > Omnichannel yapıda
+bedensellik değil, ilişki > nedensellik değil, ilişki
+Bütünleşiş Pazarlama İletişiminde Cüven > Bütünleşik Pazarlama İletişiminde Güven
+Hanta ve Oliver'a göre > Hunt'a ve Oliver'a göre
+Telman Gasımo ve > Telman Gasimov ve
+Ferit Gambaro > Farid Gambarov
+Final sınavına girmemiz sayılacaklar > Final sınavına girmemiş sayılacaklar
+Nihat Hüseyin'e, Vagıf Mustafayev, Gulam Amadov, Refik Örujov ve Ulvi Eşrefov > Nihat Huseynov, Vagif Mustafayev, Gulam Mammadov, Rafig Orujov ve Ulvi Ashrafov
+nicat arkadaşımız > Nijat arkadaşımız
+emir arkadaşımıza sorusu > Emil arkadaşımıza sorusu
+Nurlan Cappar'la arkadaşımız > Nurlan Jabbarli arkadaşımız
+Ben Nurlan Zabbarlı > Ben Nurlan Jabbarli
+İstanbul Getiş Üniversitesi > İstanbul Gedik Üniversitesi
+Yedik Üniversitesi'nde > Gedik Üniversitesi'nde
+Just to Eat söylemi > Just Do It söylemi
+eşkötüm içinde > eşgüdüm içinde
+öltülebilirlikliği > ölçülebilirliği
+United Bricks Guitars > United Breaks Guitars
+United Bricks guitars > United Breaks Guitars
+YVUM > eWOM
+Henning Trauma > Hennig-Thurau
+Simink ve arkadaşlarının > Smink ve arkadaşlarının
+Kliacco > Kliatchko
+Comis'ın durumsal > Coombs'un durumsal
+Albert Hayne > Albert Heijn
+Albert Heyn > Albert Heijn
+Albert Hane > Albert Heijn
+Odudo > Odido
+NL11.com > n11.com
+Nihat Hüseyinov > Nihat Huseynov
+Vagıf Mustafa Bey arkadaşım, Mustafa Yev arkadaşım > Vagif Mustafayev arkadaşım
+Kulam Mamado, Refika Orjuo > Gulam Mammadov, Rafig Orujov
+Kulam Mamadov > Gulam Mammadov
+Gulan Mamadov > Gulam Mammadov
+Golan Mamadolu > Gulam Mammadov
+Refik Orucov > Rafig Orujov
+Rafiq Orucov > Rafig Orujov
+Refik orucu arkadaşımız > Rafig Orujov arkadaşımız
+Nijat Alişov > Nijat Alishov
+Telman Gassumov > Telman Gasimov
+Telman Gasımov > Telman Gasimov
+Ferit Musayef > Farid Musayev
+Mahammat Hasanlı > Mahammad Hasanli
+Mahmut Hasanlı > Mahammad Hasanli
+Cavit Şamilzade > Javid Shamilzada
+Javid Şamilzade > Javid Shamilzada
+Ferhat Orucov > Farhad Orujov
+Ferhat Orucu, > Farhad Orujov,
+Urfan Albani > Urfan Alvani
+Ulvi Eşrekov > Ulvi Ashrafov
+Yerarşis Piramidini > Hiyerarşisi Piramidini
+petty and passive > Petty ve Cacioppo
+Cancel Alliance Creative > Cannes Lions Creative
+Naikland > Nikeland
+Kiliatso > Kliatchko
+Ştuls > Schultz
+Tuncan və Mariotti > Duncan və Moriarty
+Henrik və Toanur > Hennig-Thurau
+Kaplan və Haylinin > Kaplan və Haenleinin
+Mangold və Fauls > Mangold və Faulds
+Batra ve kereler > Batra ve Keller
+locking coffee > Luckin Coffee
+çağda VPN-in > çağda BPİ-nin
+Çelik Üniversitesi'nde eğitimi > Gedik Üniversitesi'nde eğitimi
+Cedik grubunda > Gedik grubunda
+Cedik Azerbaycan > Gedik Azerbaycan
+7-k Azərbaycan qrupu > Gedik Azərbaycan qrupu
+sokar şirketi > SOCAR şirketi
+sokar üzerinden bir tez > SOCAR üzerinden bir tez
+Refik Orujo gibi > Rafig Orujov gibi
+Adım Üniversitesi'nde okudum > Ada Üniversitesi'nde okudum
+Takım itali > Takım lideri
+Bu yökten sıkıntı > YÖK'ten sıkıntı
+kordolara yattıklarını > koridorlara yattıklarını
+Üniversite ben stüttü > Üniversite, enstitü
+Öniversiteye > Üniversiteye
+Sermaye bütçelibesinde > Sermaye bütçelemesinde
+bütçe sermayelemesinde > sermaye bütçelemesinde
+sermaye bütçe elemesinde > sermaye bütçelemesinde
+sermaye bütçe elemesi > sermaye bütçelemesi
+sermaye bütçemesi büyük > sermaye bütçelemesi büyük
+sermaye bütçülmesi > sermaye bütçelemesi
+muhasebe tavuk esasına > muhasebe tahakkuk esasına
+Panobilizasyon > Kanibalizasyon
+birisi tikir üretimi > birisi fikir üretimi
+Siyansı da gördüğünüz > Yansıda gördüğünüz
+en iyi imsel tahminle > iyimser tahmin
+nakit hapşığına > nakit akışına
+Çik taraflı bir sayım > Çift taraflı bir sayım
+örtülü bir teşvittir > örtülü bir teşviktir
+OCT eşittir > OCF eşittir
+ara yıllarda OJP > ara yıllarda OCF
+Çünkü OCP yalnızca > Çünkü OCF yalnızca
+İskontrol geri ödeme > İskontolu geri ödeme
+kümletif akışımız > kümülatif akışımız
+bu dorsal interpolasyon > bu doğrusal interpolasyon
+fişer oranına > Fisher oranına
+Buradaki ırere sermaye > Buradaki IRR sermaye
+Örere projenin > IRR projenin
+Örere yalnızca > IRR yalnızca
+netbook'un kütle yerini > net bugünkü değerini
+netbukunki değerlerin > net bugünkü değerlerin
+net bu mümkün değerin > net bugünkü değerin
+içkerkenin ürereye oranıyla > iç kârlılığın IRR oranıyla
+çarlılık endeksi > kârlılık endeksi
+akışının ıraresi > akışının IRR'si
+Bu durumda ırare > Bu durumda IRR
+Vak ise zaten > WACC ise zaten
+o vak var ya parantez içinde vak > o WACC var ya parantez içinde WACC
+mahvur ve mantıklıdır > makul ve mantıklıdır
+makul ve makul tıklı > makul ve mantıklı
+freddedileceksin > reddedeceksin
+Entegre test diye > Entegre tesis diye
+Rafik Orucov > Rafig Orujov
+Rafi Koruzov > Rafig Orujov
+Ferit Ahmatlı > Farid Ahmadli
+sadece 6. kriptayım > sadece 6. gruptayım
+Beni bir grupa üyeyebilir misiniz > Beni bir gruba ekleyebilir misiniz
+Ruslan adını koyadığını > Ruslan adını soyadını
+Gelecek haftan ikiler > Gelecek haftanınkiler
+Miller-Modickland > Modigliani-Miller
+CAMP'e baktığımızda > CAPM'e baktığımızda
+Üçüncü grupta Epti > Üçüncü grupta APT
+Aslında Fischer bunu > Aslında Fisher bunu
+Bornelli'nin St. Petersburg > Bernoulli'nin St. Petersburg
+Bornelin'in beklenen > Bernoulli'nin beklenen
+Aslında Burnley'e > Aslında Bernoulli
+şey ise Burnley'e > şey ise Bernoulli
+Von Neumann ve Morgensteyer'in > Von Neumann ve Morgenstern'in
+von Neumann Morgenstein'in > von Neumann Morgenstern'in
+Kahnemun ve Tverski > Kahneman ve Tversky
+Alesi ve Esberg'in > Allais ve Ellsberg'in
+arrow pret ölçüleri > Arrow-Pratt ölçüleri
+Yani arrow ve pret gibi > Yani Arrow ve Pratt gibi
+karaköy güçünde > karekök içinde
+Karaköy güçünde > Karekök içinde
+Karaköy küçüğünde > Karekök içinde
+Karakök içindeki > Karekök içindeki
+karakök içinde > karekök içinde
+jensen eşsizliği > Jensen eşitsizliği
+temet düğü politikası > temettü politikası
+iskanto oranı > iskonto oranı
+fırsat muhalittir > fırsat maliyetidir
+davranış sağlık finansmanın > davranışsal finansmanın
+yüksek sanstan > yüksek lisanstan
+cap M dediğimiz > CAPM dediğimiz
+kap kap m de diyor > CAPM de diyor
+gidiyorsun epti'ye > gidiyorsun APT'ye
+diyoruz epti'nin yapısı > diyoruz APT'nin yapısı
+burada Fischer'in ayrışması > burada Fisher'in ayrışması
+Fischer'in iki dönemli > Fisher'in iki dönemli
+Fischer'in ayrışma > Fisher'in ayrışma
+Şimdi elsberg ise > Şimdi Ellsberg ise
+Ayas ve esmerkli > Allais ve Ellsberg
+markovic size baktığımızda > Markowitz'e baktığımızda
+kahneman ve tiverski > Kahneman ve Tversky
+kümletif beklenti > kümülatif beklenti
+hem sporta talebini > hem sigorta talebini
+risk lütür > risk nötr
+ödünüşüm teorisini > ödünleşim teorisini
+schliefer ve whiskey'nin > Shleifer ve Vishny'nin
+fretman modelin > Friedman modelin
+fretman fretman için biliyorsunuz fretman iktisatçıdır > Friedman, Friedman için biliyorsunuz Friedman iktisatçıdır
+durum fiyatı yani depro > durum fiyatı yani Arrow-Debreu
+black scholes scholes merton > Black-Scholes-Merton
+normatik mi yoksa > normatif mi yoksa
+kaldıraçıyla artılaj > kaldıracıyla arbitraj
+doğrusal olmaması artıraç firmanın > doğrusal olmaması arbitraj fırsatını
+kaynakçılarını > kaynakçalarını
+Cap Classic pricing model > Capital Asset Pricing Model
+cap class ed pricing modeldə > Capital Asset Pricing Modeldə
+sermaye bağlıqlarının > sermaye varlıklarının
+Sharp-Litner-Mossin > Sharpe-Lintner-Mossin
+Markovic tarafından > Markowitz tarafından
+fama, məqbəksə > Fama-MacBeth isə
+Rol eleştirisində > Roll eleştirisinde
+rol eleştirisini > Roll eleştirisini
+rol eleştirisi aslında > Roll eleştirisi aslında
+MSI gibi > MSCI gibi
+Terban sen > Telman sen
+yapıyorsun Terban > yapıyorsun Telman
+Ozan bir soru sorabilir > Hocam bir soru sorabilir
+portfey teorisi > portföy teorisi
+teşekkür ederim, maçım > teşekkür ederim, hocam
+Merhaba Ruşa. > Merhaba Rovshan.
+modligani miller > Modigliani-Miller
+Franco Modligani > Franco Modigliani
+Modigani ve Miller > Modigliani ve Miller
+Modligane ve millerin > Modigliani ve Miller'in
+İlcisizlik önermeleri > İlgisizlik önermeleri
+ödünüşün teorisi > ödünüşüm teorisi
+ödünüşün teorisinden > ödünüşüm teorisinden
+Krauss ve Lichtenberg > Kraus ve Litzenberger
+Meers ve Majlouf > Myers ve Majluf
+Angelino Masos 1980 > DeAngelo ve Masulis 1980
+Frank ve Goel'in'e > Frank ve Goyal'a
+MERS ve MIFL'in > Myers ve Majluf'un
+Beşir Hatamo ve > Beşir Hatamov ve
+Şam Sadin prezent > Şemsettin prezent
+Yu ve El. > U ve L.
+Yonuncu yükselir > U'nunki yükselir
+kaldır açıdan faydalanılır > kaldıraçtan faydalanılır
+Fama Friends > Fama-French
+FamaFriends > Fama-French
+Famafrench > Fama-French
+Pama French > Fama-French
+Fama ve Friends > Fama ve French
+Fama ve Frenç > Fama ve French
+FOMA ve FRENZ üst faktörlü > Fama ve French üç faktörlü
+üst faktörlü ve beş faktörlü > üç faktörlü ve beş faktörlü
+ROS tarafından altıya konulan > Ross tarafından ortaya konulan
+ROS'un APD teorisine > Ross'un APT teorisine
+KPM ve APT > CAPM ve APT
+KPM ile APT > CAPM ile APT
+KPM yalnızca bir varlığın > CAPM yalnızca bir varlığın
+KPM bir varlığın > CAPM bir varlığın
+KPM teorik temeli > CAPM teorik temeli
+KPM'in açıklayamadığı > CAPM'in açıklayamadığı
+KPM modeline göre > CAPM modeline göre
+arbitraf fırsatlarının > arbitraj fırsatlarının
+arbitrar şəhətləma teorisi > arbitraj fiyatlama teorisi
+faktör olan ASML > faktör olan HML
+SMA, SCMA muhafizekar > CMA muhafazakar
+HTML faktörü > HML faktörü
+McLean ve Pontif 2016 > McLean ve Pontiff 2016
+Janssen, İkerli və Pedersen > Jensen, Kelly və Pedersen
+93 ilçəyik təfsənin > 93 ülkeyi kapsayan
+Ho, Hui və Zhang > Hou, Xue və Zhang
+Çetin ve Butırgan > Çetin ve Bıtırak
+Uslu və uzkaralar > Uslu və Uzkaralar
+TAHO için döviz > THYAO için döviz
+TUP-RES için > TUPRS için
+BIMATS için > BIMAS için
+ERAGLE için ise > EREGL için ise
+Tıpraş için petrol > Tüpraş için petrol
+rafinleri mağazı > rafineri marjı
+Rafineri mağazı > Rafineri marjı
+ASELİSAN ve AKBAN. > ASELSAN ve AKBANK.
+Asistan için büyük projeler > Aselsan için büyük projeler
+S&B piyasa getirisiyle > MKT piyasa getirisiyle
+borç ve İstanbul üzerinde > Borsa İstanbul üzerinde
+faktörsü anlatacağım > factor zoo'yu anlatacağım
+Faktorzu hisse > Factor zoo hisse
+vizes ödev olarak > vize ödevi olarak
+Var, var Ozan > Var, var hocam
+anlaşıldı Ozan > anlaşıldı hocam
+Teşekkürler Ozan > Teşekkürler hocam
+haber edin Ozan > haber edin hocam
+İnşallah Ozan > İnşallah hocam
+Hadi Şirin. Hadi Şirin değil mi > Adişirin. Adişirin değil mi
+sıralı tərzih teorisi > sıralı tercih teorisi
+MERS majluluk modeli > Myers-Majluf modeli
+finansman hiyarşisi > finansman hiyerarşisi
+Finansman hiyarşisi > Finansman hiyerarşisi
+hiss etirazının sinyal etkisi > hisse ihracının sinyal etkisi
+Mers-Majluf'un > Myers-Majluf'un
+Murs ve Majlouf'un > Myers ve Majluf'un
+Mors ve Majlouf > Myers ve Majluf
+Mars Majlöf 1984 > Myers-Majluf 1984
+2. Mors 1984. ilde > İkincisi Myers, 1984 yılında
+Mörse göre firmalar > Myers'e göre firmalar
+bilgi asimletresi > bilgi asimetrisi
+bilgi asımetisi > bilgi asimetrisi
+bilgi astimetrisi > bilgi asimetrisi
+bilgi asimmetinin > bilgi asimetrisinin
+Bilci asimetrisine > Bilgi asimetrisine
+bilci asimetrisi > bilgi asimetrisi
+Digər problemlerden biri de ahlaki teleki > Diğer problemlerden biri de ahlaki tehlike
+Ahlaki teleki diye ki > Ahlaki tehlike diyor ki
+ahlakı tehliki ortaya > ahlaki tehlike ortaya
+Modiglani ve Miller'in 1958'de > Modigliani ve Miller 1958'de
+Vercisiz ve mükemmel > Vergisiz ve mükemmel
+Aklorf'un mantığına > Akerlof'un mantığına
+Maker Web Workler'in > Baker ve Wurgler'in
+Sander ve Mersin 1999 > Shyam-Sunder ve Myers'in 1999
+Frank ve Goel 2003 > Frank ve Goyal 2003
+yerine geçen bir Kur'an değil > yerine geçen bir kuram değil
+firmanın CRSH değerinden > firmanın gerçek değerinden
+Çünkü CRSH değeri göremez > Çünkü gerçek değeri göremez
+düşüş riskli borç > düşük riskli borç
+Düşüş riskli borcun > Düşük riskli borcun
+firmanın cizli bilgisinin > firmanın gizli bilgisinin
+firmanın cizli bilgisinden > firmanın gizli bilgisinden
+hisse ihrazının yalnızca > hisse ihracının yalnızca
+bilan çölücülendirme planları > bilanço güçlendirme planları
+sarmaya güzellendirme > sermaye güçlendirme
+sarmaya güçlendirmesinin > sermaye güçlendirmesinin
+Schleyfer ve Vichy'e göre > Shleifer ve Vishny'ye göre
+Kararlı ise başka insanlar alır > Kararları ise başka insanlar alır
+aileler ve iş grupları konum eder > aileler ve iş grupları kontrol eder
+Bu slide'da asıl ve vekil > Bu slide'da asil ve vekil
+Asıl, yani ortak, işi > Asil, yani ortak, işi
+ikincisinin amacı aynı değil > ikisinin amacı aynı değil
+Buna bilgi asimetrit diyoruz > Buna bilgi asimetrisi diyoruz
+aflaki tihlike olur > ahlaki tehlike olur
+söz verdiği cabayı > söz verdiği çabayı
+Bu ilik için bir maliyeti var > Bu ilişkinin bir maliyeti var
+Demirs'in Nirvana hatası > Demsetz'in Nirvana hatası
+Borç artık öz selmeyin maliyeti düşer > Borç arttıkça özsermayenin maliyeti düşer
+Modern bazı sınırları var > Modelin bazı sınırları var
+Karadaki gerçek payından > Kardaki gerçek payından
+Şimdi sözü fayda veriyorum > Şimdi sözü Farid'e veriyorum
+nakit sok ama iyi yatırım > nakit çok ama iyi yatırım
+Bağlanma maliyetini vekil ödür > Bağlanma maliyetini vekil ödüyor
+Vergi sonrası faaliyet karından yarızamalarını > Vergi sonrası faaliyet karından yatırım harcamalarını
+dış denetimlerine kasmış olur > dış denetimden kaçmış olur
+çıkart satışmasının doğrudan > çıkar çatışmasının doğrudan
+En güçlü çözüm olarak bors gösteriliyor > En güçlü çözüm olarak borç gösteriliyor
+Şirket borslanıyor, bu para > Şirket borçlanıyor, bu para
+çok daha güçlü bir tahtüt > çok daha güçlü bir taahhüt
+kaldıraslı satın alma > kaldıraçlı satın alma
+büyük ölçüde borsla satın alınır > büyük ölçüde borçla satın alınır
+Küslü olduğu ülkelerde ise daha fazla temetli ediyorlar > Güçlü olduğu ülkelerde ise daha fazla temettü ödüyorlar
+daha az temetli ödediği > daha az temettü ödediği
+Yani HIPA ülkede de destekleniyor > Yani hipotez Türkiye'de de destekleniyor
+Boş bir çözüm ama iflas riskini > Borç bir çözüm ama iflas riskini
+Ve boş bu sorunun hafifletirken > Ve borç bu sorunu hafifletirken
+Dördüncü şirkileşme ise > Dördüncüsü kökleşme ise
+Jensen ve Rubuk'a göre > Jensen ve Ruback'a göre
+küçük ortak için izlemek bağlıdır > küçük ortak için izlemek pahalıdır
+Mesela yurt oğlunun verilerine göre > Mesela Yurtoğlu'nun verilerine göre
+gücünün azalığın aleyhine > gücünü azınlığın aleyhine
+Boş aldıktan sonra ortaklarla alacakların > Borç aldıktan sonra ortaklarla alacaklıların
+Alacaklı en fazla boş tutarı olan D'yi alır > Alacaklı en fazla borç tutarı olan D'yi alır
+Risk borçta varken aksine > Riskli borç varken aksine
+hiç yapılmayan çarlı yatırımlar > hiç yapılmayan karlı yatırımlar
+Şirket 2024'te, 2014, 2025'te 5.8 milyar > Şirket 2024'te 14, 2025'te 5.8 milyar
+ortak ağacalakla çatışmasını > ortak-alacaklı çatışmasını
+temsil maniyyatları kaçınılmazdır > temsil maliyetleri kaçınılmazdır
+toplam maniyyatını en aza indirən dencedir > toplam maliyetini en aza indiren dengedir
+Janssen ve McKlin'in 1976 > Jensen ve Meckling'in 1976
+Jensen ve Maclean'in 1976 > Jensen ve Meckling'in 1976
+Koç ve Bancı Holdingleri > Koç ve Sabancı Holdingleri
+Coach Holding > Koç Holding
+Code Holding > Koç Holding
+Sabanzı Ailesinin > Sabancı Ailesinin
+Kanza, Çankaya, Dinsin 2021 > Kanca, Çankaya ve Dinç'in 2021
+İkincisi teşvik liyeti > İkincisi teşvik maliyeti
+kurumsal yönetim uyum raporlarını kap üzerinden > kurumsal yönetim uyum raporlarını KAP üzerinden
+tebdi politikası teorilerini > temettü politikası teorilerini
+Nica Talışo > Nijat Alishov
+Miller və Modigliani, Lindlər > Miller ve Modigliani, Lintner
+bilgi asimetlisi > bilgi asimetrisi
+SBK yani sermaye piyasası kurulları > SPK yani Sermaye Piyasası Kurulu
+TÜÇ Havayolları > Türk Hava Yolları
+Bu eldeçi kuş teorimi ve Gordon ve Nikne > Bu eldeki kuş teorisi Gordon ve Lintner
+örtüş tam dağıtım > örtük tam dağıtım
+Modigliani ve Mille makalesinin > Modigliani ve Miller makalesinin
+Codes Holding'den > Koç Holding'den
+Lindner'in teorisi > Lintner'ın teorisi
+Ama Lindner buna > Ama Lintner buna
+Lindner modelinin > Lintner modelinin
+Lindner fiili davranışı > Lintner fiili davranışı
+Lindner'in yumuşatma bulgusu > Lintner'ın yumuşatma bulgusu
+Ve Brev ve diğerleri > Ve Brav ve diğerleri
+Adoğlu'nun 2000. > Adaoglu'nun 2000.
+litme yumuşatma modelinin > Lintner yumuşatma modelinin
+linklerin yumuşatılmış modeline > Lintner'ın yumuşatma modeline
+yumuşatılmış tavuk değil > yumuşatılmış taahhüt değil
+Sinyal teorisi miller ve mobilyanın > Sinyal teorisi Miller ve Modigliani'nin
+kinal teorisi bulğularına > sinyal teorisi bulgularına
+Petit ile iki tane alim var, Aharoni ve Sivari > Pettit ile iki tane alim var, Aharony ve Swary
+Michael, Taylor ve Womack > Michaely, Thaler ve Womack
+Ben Arti, Michael Taylor demektud değişikliklerinin > Benartzi, Michaely, Thaler temettü değişikliklerinin
+hisse başında 364 TL ürk temet döneldi > hisse başına 3,64 TL brüt temettü önerildi
+Jason ve MacLengen'in > Jensen ve Meckling'in
+serbest nakit atışları > serbest nakit akışları
+Bu fikirde it'sir brokaldir > Bu fikir de Easterbrook'a aittir
+Rozev'in içeriden > Rozeff içeriden
+Lafortevi arkadaşları > La Porta ve arkadaşları
+Fakio, Lang və Yong > Faccio, Lang ve Young
+Türk Telekom ve Otaşı > Türk Telekom ve OTAŞ'ı
+O taş kredilerini > OTAŞ kredilerini
+Miller ve Modiglian'in > Miller ve Modigliani'nin
+İkinci de, linter görüşmelerine > İkinci de, Lintner görüşmelere
+Miller ve Modigliano referans > Miller ve Modigliani referans
+Bilgisizlik doğru referans noktası > İlgisizlik doğru referans noktası
+MMA, Türk Telekom, LinkedIn'e > MM'ye, Türk Telekom, Lintner'a
+birbirine rapi olmaktan > birbirine rakip olmaktan
+fiyat tevkilerini > fiyat tepkilerini
+Evgeni Fama'nın > Eugene Fama'nın
+Stinglitz'in maliyat paradoksunu > Stiglitz'in maliyet paradoksunu
+Grossman ve Stinglis > Grossman ve Stiglitz
+Stinglis paradoksu > Stiglitz paradoksu
+Ve Stinglis > Ve Stiglitz
+ve Stinglis > ve Stiglitz
+Grossmanistiklis'in perspektifinden > Grossman-Stiglitz'in perspektifinden
+Robert Schiller'in > Robert Shiller'ın
+Ancak Schiller ABD > Ancak Shiller ABD
+Schiller'a göre bu aşırı > Shiller'a göre bu aşırı
+Fama ve Şiller 2013 > Fama ve Shiller 2013
+Şiller'in oynaklık > Shiller'ın oynaklık
+şirilerin aşırı oynaklık > Shiller'ın aşırı oynaklık
+Şiray penceresindeki mi bakarsak > Shiller penceresinden bakarsak
+doğrudan şiler tipi varyant sınır > doğrudan Shiller tipi varyans sınır
+güncel baka analiziyle > güncel vaka analiziyle
+Orta hipotez sorunu > Ortak hipotez sorunu
+önce kapim gibi > önce CAPM gibi
+zahif formda > zayıf formda
+Zahif formun > Zayıf formun
+Bitman'ın ortaya koyduğu > Titman'ın ortaya koyduğu
+etkinliğe ayrıkı değildir > etkinliğe aykırı değildir
+Etkinliğe ayrıkı olan > Etkinliğe aykırı olan
+Flavin ve Clydon > Flavin ve Kleidon
+Külük ve Kandır'ın > Küdük ve Kandır'ın
+Ors İstanbul'daki bedelli > Borsa İstanbul'daki bedelli
+benzer gibi 2024 yılında > Benzeghiba 2024 yılında
+Fiyat temettiği oranı > Fiyat temettü oranı
+düzensiz temetli ödemeleri > düzensiz temettü ödemeleri
+devre kestiği sistemi > devre kesici sistemi
+törnetinden de geçireceğim > Turnitin'den de geçireceğim
+15 sayfı falan > 15 sayfa falan
+Siz şimdi doktor öğrenirsiniz. > Siz şimdi doktora öğrencisisiniz.
+en azın Skopusta'ya da > en azından Scopus'ta ya da
+onlara diknota. > onlara dipnot
+Hatıracaksınız. > atacaksınız.
+İpnot olarak mı > Dipnot olarak mı
+Eks süre alacaksınız > Ek süre alacaksınız
+O ocağınız yapar. > O hocanız yapar.
+Yani o ocağınız yapabilir. > Yani o hocanız yapabilir.
+müyterimdekini diyorum > midtermdekini diyorum
+Vizedeki noktanızı. > Vizedeki notunuzu.
+OBS'ye gedik eduteri. > OBS, gedik.edu.tr.
+Yani plensip olarak > Yani prensip olarak
+Bana kızın erin umurumda değil. > Bana kızın, umurumda değil.
+Roğşan Şirinli > Rovshan Shirinli
+Bugün Vagıf, Abdullah, Roğşan. > Bugün Vagif, Abdullah, Rovshan.
+Zayspace > SciSpace
+zayspace > SciSpace
+zay space değil > SciSpace değil
+research rapidin > ResearchRabbit'in
+Glass Sailing > Glass Ceiling
+Hot Cuisine > Haute Cuisine
+hot kuzin > haute cuisine
+hi kuzin böyle > haute cuisine böyle
+doyu numarası > DOI numarası
+Doyu numarası > DOI numarası
+doyu numaraları > DOI numaraları
+bu grigos denen > bu Garrigós denen
+2001'de Kotel > 2001'de Cotter
+Bu Kotel'i > Bu Cotter'ı
+Kotel'i seçtim > Cotter'ı seçtim
+Kotel şunlara > Cotter şunlara
+notebook elelem > NotebookLM
+Bozici Üniversitesi > Boğaziçi Üniversitesi
+Peyami Sefa > Peyami Safa
+Ökronomi insanlık > Gastronomi insanlık
+literatür tanıması > literatür taraması
+literatür tanımasının > literatür taramasının
+literatür karıması > literatür taraması
+İnşaat muhaseresi > İnşaat muhasebesi
+chat TPT > ChatGPT
+chat bit pdf > chat with pdf
+minzik yüzlerdi > bin sekiz yüzlerdi
+kláðu biljör mislis > Claude'u bilir misiniz
+cloud'un opus > Claude'un Opus
+cloud'a yazdırmadım > Claude'a yazdırmadım
+cloud'un düzeltmişi > Claude'un düzeltmişi
+cloud'ı kullanabilirsiniz > Claude'ı kullanabilirsiniz
+Popper diyor ki, yanlışlanabilirdik ya > Popper diyor ki, yanlışlanabilirlik ya
+popelci bir şekilde > Popper'ci bir şekilde
+Jordana Bruna > Giordano Bruno
+August Compton ödünç > Auguste Comte'tan ödünç
+Gökhalpte bir hayli > Gökalp de bir hayli
+iddiat ve terakki > İttihat ve Terakki
+İddiat ve terakki > İttihat ve Terakki
+iddiat içerisinde > ittihat içerisinde
+Suntuzu'dan > Sun Tzu'dan
+seteris, paribüs > ceteris paribus
+Lawrence Neumann > Lawrence Neuman
+Neumann iyi kitaptır > Neuman iyi kitaptır
+Neumann'ın kitabı > Neuman'ın kitabı
+mağara miktosunu > mağara mitosunu
+mağaranın tapısının > mağaranın kapısının
+ağaranın dışına çıkacağım > mağaranın dışına çıkacağım
+yorum sayıcılık > yorumsayıcılık
+alternatif poedik malay neler > alternatif paradigmalar neler
+literatür duyması > literatür taraması
+mehter maaşı > mehter marşı
+Mehter maaşları > Mehter marşları
+bin yıllık bir maaş yok > bin yıllık bir marş yok
+Ceddin Deden Neslin Baban maaşını > Ceddin Deden Neslin Baban marşını
+Arif Nihat Asyalı tarafından > Arif Nihat Asya tarafından
+insan karnatlarında > insan kaynaklarında
+sosyal bilincilerin > sosyal bilimcilerin
+Volkman varmış > Walkman varmış
+Volkman'in kablolarıymış > Walkman'in kablolarıymış
+bu piramitlerden, pigmalardan birine > bu paradigmalardan birine
+bilimsel şüphecilerimizi kaybetmeyeceğiz > bilimsel şüpheciliğimizi kaybetmeyeceğiz
+Dilseğimizle bakıyoruz > Dirseğimizle bakıyoruz
+bir telafi dayisi yapmak > bir telafi dersi yapmak
+Pozenality diye > Positionality diye
+Hotelings'in 1929'da > Hotelling'in 1929'da
+Anthony Dums > Anthony Downs
+onan formu > onam formu
+onan formuna > onam formuna
+onan formunda > onam formunda
+Onama formu, onay formu > Onam formu, onay formu
+mevcut kuran ve kavramları > mevcut kuram ve kavramları
+Arpa Birliği projeleri > Avrupa Birliği projeleri
+Nezile'nin yargılandığı > Nazilerin yargılandığı
+doktorlarına boğuşluyuz > doktorlarına borçluyuz
+bir daha yayınlanmasın diye > bir daha yaşanmasın diye
+Asla zarar ver. > Asla zarar verme.
+Ama tırnağa kaldırsın > Ama tırnağı kaldırırsın
+odak kurup bilgilendirmeyle > odak grup, bilgilendirmeyle
+Hem meyan ediyoruz > Hem beyan ediyoruz
+bir büyük elçilik fonundan sunlandıysanız > bir büyükelçilik fonundan fonlandıysanız
+Şakir Dinşahin > Şakir Dinçşahin
+siyaset bimci > siyaset bilimci
+diş macunu filması > diş macunu firması
+malı melilerle uğraşmıyoruz > -malı -melilerle uğraşmıyoruz
+Macaristan'ın öneğinde > Macaristan örneğinde
+Kaçlarımızı kaldırmayacağız > Kaşlarımızı kaldırmayacağız
+Waltman'dan ya da > Walkman'den ya da
+Sosyal Anistesi'nin > Sosyal Bilimler Enstitüsü'nün
+lisans üste eğitim enstitüsünde > Lisansüstü Eğitim Enstitüsünde
+Doktor o tezlerinde > Doktora tezlerinde
+ağacılar mı doğru > A'cılar mı doğru
+Seyman'ın sanki > Sevim Hanım sanki
+Örnekten anlatmadım ama > Örneklem anlatmadım ama
+haftanın konurmasına > haftanın konusuna
+kullarından bir tanesini size anlatmaya > konularından bir tanesini size anlatmaya
+Sahran Erdem > Tarhan Erdem
+kotolu > kotalı
+Kotolu > Kotalı
+Dastrofeminizm > Gastrofeminizm
+Michel Zabot > Michelle Szabo
+Amerika Öleşik > Amerika Birleşik
+rastsal > rassal
+Galup'un > Gallup'un
+hınıyamamıştı > kınayamamıştı
+rassal veplerine > hazretlerine
+Murat Onarı'nın > Burak Onaran'ın
+Slight'i görüyoruz > Slaytı görüyoruz
+badaliyonun öbür yüzü > madalyonun öbür yüzü
+İlaset bilimi > Siyaset bilimi
+zikertli sıralama > Likert, sıralama
+dereceleme likertibi > dereceleme Likert tipi
+ki kare gibi men mit no yu gibi > ki-kare gibi, Mann-Whitney U gibi
+Markütör listeyi > Anketör listeyi
+aynı katilimi > aynı kategori mi
+Forma selden özele > Form genelden özele
+bilişsel görüşmez denir > bilişsel görüşme denir
+Sağ testi yani pilot > Saha testi yani pilot
+güçlü bir sıralama kuvvetine > güçlü bir savunma kuvvetine
+kişinin yaşadığı çevrede ve içine daha çok > kişinin yaşadığı çevrede ve işinde daha çok
+İkili soru yüze verir > İkili soru yüzde verir
+sıralama sosudur > sıralama sorusudur
+take home example'un İngilizcesi > take-home exam'in İngilizcesi
+katsa yaptı > CAATSA yaptı
+Katsa yaptı > CAATSA yaptı
+Philips Converse > Philip Converse
+İdoloji konusunda > İdeoloji konusunda
+Yanıklanan yanlış mı > Yanıtlayan yanlış mı
+insanların verdikleri yanık da > insanların verdikleri yanıt da
+tutarlı yanıklar geliyormuş > tutarlı yanıtlar geliyormuş
+Uğur Mumcu yalnız söylüyor > Uğur Mumcu yanlış söylüyor
+Tahveye, kolaya dayanıyorlar > Kahveye, kolaya dayanıyorlar
+İstiklal maaşı > İstiklal Marşı
+Türkçe öğretmenleri kapınıza kaka kaka > Türkçe öğretmenleri kafanıza kaka kaka
+Ükümetin İstanbul Sözleşmesi > Hükümetin İstanbul Sözleşmesi
+Silibus > Syllabus
+silibus > syllabus
+Çarpım tatlısı > Çarpım tablosu
+altlık yere yedinmeydi > altı kere yedi neydi
+Ahmet Yüce Kök > Ahmet Yücekök
+faaliyet rıfıkatı inçan kayası > Falih Rıfkı Atay'ın Çankaya'sı
+faaliyet rıfıkatı > Falih Rıfkı Atay
+Faaliyet rıfıkatı > Falih Rıfkı Atay
+faaliyet rıfıkı > Falih Rıfkı
+Park diski yakarsın > Hard diski yakarsın
+haftiski zorluyor > hard diski zorluyor
+veri toplumu açısından > veri toplama açısından
+onunla en fikir olmadığını > onunla hemfikir olmadığını
+onaylama iyilemi > onaylama eğilimi
+Düşman ya tavır > Düşmanca tavır
+uzun kuldu giyin > uzun kollu giyin
+İzmayın, ödev yazmayın > Yazmayın, ödev yazmayın
+haftada kaç kere dönüyorsunuz > haftada kaç kere dövüyorsunuz
+Kolomogrov, Simirnov > Kolmogorov-Smirnov
+Kolomograf-Simirnov > Kolmogorov-Smirnov
+Kolomogrov > Kolmogorov
+Simirnov > Smirnov
+Shapirovix > Shapiro-Wilk
+Shaprovils > Shapiro-Wilk
+Şapiro-Wilk > Shapiro-Wilk
+güven manajistogramda > güven histogramda
+sağ çarp dağılım > sağa çarpık dağılım
+skewnif satırını > skewness satırını
+frequensis vardı > frequencies vardı
+Frekensis yaptık > Frequencies yaptık
+cross tapslar > cross tabs'lar
+ki kare, kay kare dediğimiz > ki-kare dediğimiz
+NAM parametrik > nonparametrik
+Artex'i 1 ile vuruyor. Artex'i 2 ile vuruyor > Artı eksi 1 ile vuruyor. Artı eksi 2 ile vuruyor
+Az sayıda haneyesi > Az sayıda hane ise
+Masır faydayı normalliği > Asıl faydası normalliği
+Sunurun çok üzerinde > Sınırın çok üzerinde
+küçük 0 ipotezini > küçük, sıfır hipotezini
+Siyaset biliminde uç derler > Siyaset biliminde uç değerler
+sevim harca > Sevim Harja
+sales dediğimiz orada bir hücre > cells dediğimiz orada bir hücre
+Fox grup diyoruz > Focus grup diyoruz
+Alemi köylerine > Alevi köylerine
+Antip'teydik > Antep'teydik
+Laski'ye falan > Lazkiye falan
+Kamuşlu'ya gidemedim > Kamışlı'ya gidemedim
+bir maksistin maksadı > bir Marksistin maksadı
+Suriyelinin Dürcüsü > Suriyelinin Dürzisi
+Tırmızı elma > Kırmızı elma
+kırkı türler > karikatürler

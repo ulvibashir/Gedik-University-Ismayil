@@ -1,0 +1,727 @@
+[00:20:14] Hoca: Merhaba arkadaşlar sesim geliyor mu?
+[00:20:31] Hoca: Sesimi alabiliyor musunuz?
+[00:21:00] Hoca: Arkadaşlar sesim geliyor mu?
+[00:21:11] Hoca: Teşekkür ederim.
+[00:21:11] Ömer Firat Sayil: Teşekkürler.
+[00:21:25] Hoca: Bir iki dakika daha bekleyelim.
+[00:21:30] Hoca: Birkaç eksik var arkadaşlarımızda.
+[00:21:32] Hoca: Ondan sonra şey yaparız.
+[00:23:55] Hoca: Şimdi ekran paylaşımı görebildiniz mi ? Tamamdır.
+[00:24:12] Sevi̇m Harja: Görünüyor hocam.
+[00:24:14] Hoca: Slaytı görüyoruz herhalde.
+[00:24:30] Hoca: Şimdi tekrar merhaba.
+[00:24:37] Hoca: Bugün anket tasarımının
+[00:24:40] Hoca: aslında en küçük birimini
+[00:24:43] Hoca: en küçük birimini konuşacağız.
+[00:24:46] Hoca: Soruyu.
+[00:24:47] Hoca: Bir tane soru örneğin. Bir soru
+[00:24:49] Hoca: üzerinden.
+[00:24:52] Hoca: Anket formunun içindeki
+[00:24:55] Hoca: tek bir maddeyi
+[00:24:57] Hoca: diyebiliriz mi? Soruya
+[00:24:58] Hoca: akademik çalışmalarda ya da
+[00:25:01] Hoca: bir şeyi ölçüyorsanız aslında soru
+[00:25:03] Hoca: denmez. Soru eğitim
+[00:25:05] Hoca: hayatımızdan hatırladığımız
+[00:25:08] Hoca: bir şey bizim.
+[00:25:11] Hoca: Ankette, ölçekte bunlara
+[00:25:13] Hoca: madde diyoruz. Bugüne kadar bu derste mesela örnekle mi
+[00:25:19] Hoca: konuştunuz? Yani kime soracağız? Ölçme düzeylerini
+[00:25:26] Hoca: konuştuk beraber. Yani elde edeceğimiz sayının bir sayı
+[00:25:32] Hoca: olduğunu ya da nasıl bir sayı olduğunu, analiz yöntemleri
+[00:25:38] Hoca: Yani o sayılarla ne yapacağız gibi. Bunların hepsi tek bir varsayıma dayanıyor. Sorunun doğru sorulmuş olması.
+[00:25:50] Hoca: Sorunun doğru sorulmuş olması.
+[00:25:56] Hoca: Ciddi manada çok önemli.
+[00:25:58] Hoca: Soruyu yanlış sorduğunuzda analizinizi yanlış yapabilirsiniz.
+[00:26:03] Hoca: Artık her şey sona doğru.
+[00:26:05] Hoca: Böyle klişe bir laf vardır ya aslında.
+[00:26:08] Hoca: Bir düğmeyi yanlış iliklediğinizde hepsi yanlış gider gibi.
+[00:26:15] Hoca: Gerçekten öyle olur.
+[00:26:17] Hoca: Araştırmalarda da.
+[00:26:19] Hoca: Şimdi soru yanlış sorulmuşsa.
+[00:26:24] Hoca: Yani kişi soruyu bizim kastettiğimizden başka türlü anlamışsa.
+[00:26:31] Hoca: Ya da soru onu belli bir yanıta doğru yönlendirmişse.
+[00:26:37] Hoca: 1200 kişilik kusursuz bir örneklemde bile.
+[00:26:42] Hoca: Örneğin SPSS'teki en gelişmiş regresyon modeli de.
+[00:26:49] Hoca: Yanlış sayıyı biraz güzelleştirmekten başka bir şey yapmaz.
+[00:27:00] Hoca: Bu anlamda topladığınız bütün veriler bir nevi çöpe gider.
+[00:27:06] Hoca: ve istatistik bunu da düzeltemez.
+[00:27:11] Hoca: Biraz güzelleştirir sadece.
+[00:27:13] Hoca: Bugün üç şey yapacağız sizinle bu açıdan baktığımızda.
+[00:27:18] Hoca: Önce soru ve yanıt kavramlarını tanımlayacağız, kuracağız.
+[00:27:25] Hoca: Yani bir soru sorduğumuzda aslında ne yaptığımızı ve karşımızdaki kişinin yanıt verirken kafasında neler olduğunu konuşacağız.
+[00:27:37] Hoca: Bir anlamda.
+[00:27:38] Hoca: Bir anlamda soru biçimlerini teker teker göreceğiz ama açık uçlu sorular, ikili, çoktan seçmeli, sıklık, çok seçenekli, likert dediğimiz bu anket soruları gibi.
+[00:27:56] Hoca: Her biçim için gerçek anketlerden alınmış örnekler sunmaya çalışacağım size.
+[00:28:15] Hoca: Ben her biçime başka alanlardan da örnekler ekleyeceğim olabildiğince siyaset, bilim, psikoloji, işletme, sağlık gibi.
+[00:28:25] Hoca: En sonunda da formun bir soru, anket formunun bütününü yani soruların nasıl sıralanacağını, hangi yöntemle uygulanacağını ve sahaya inmeden önce nasıl test edileceğini konuşacağız.
+[00:28:40] Hoca: Özellikle teziniz bu alanlardan olanlar kendi anket maddelerini aklında tutabilir, tutsun ders boyunca o maddeleri bugün öğreneceğimiz ölçütlerle anlattıklarımızda sınayabilirsiniz.
+[00:29:08] Hoca: Soru nedir özellikle?
+[00:29:11] Hoca: Bir anlamda görüştüğümüz kişilerden almayı umduğumuz bilgiye dair bir talep, bir istek soru.
+[00:29:24] Hoca: Yani soru bir bilgi isteği.
+[00:29:27] Hoca: Karşımızdaki kişide olduğunu düşündüğümüz bir bilgiyi bize vermesini istiyoruz.
+[00:29:34] Hoca: Çok basit görünüyor ama ikinci cümle aslında meselenin özünü bize ifade ediyor.
+[00:29:43] Hoca: Sorularımızı sorarken yaptığımız hatalar yanıtları da hatalı kılıyor.
+[00:29:49] Hoca: Veriyi artık kirletiyor bir anlamda.
+[00:29:52] Hoca: Bunun anlamı şu, yanıltıcı, yanlış, yanıtlayıcı ya da soruyu cevaplayan yanlış yanıt vermiyor hiçbir zaman.
+[00:30:05] Hoca: Biz yanlış soruyoruz soruyu.
+[00:30:09] Hoca: Yani veri topladıktan sonra insanlar tutarsız yanıt vermiş demek çoğu zaman araştırmacının kendi hatasını örtbas etmesi ya da cevaplayıcıya, katılımcıya yüklemesidir.
+[00:30:22] Hoca: Bu yüzden, bu yüzden bir soruyu yazmadan önce özellikle kendimize şu dört soruyu sormamız gerekiyor.
+[00:30:37] Hoca: Birincisi neden bu soruyu soruyoruz?
+[00:30:42] Hoca: Yani bu sorunun araştırma sorumuzla bağı ne?
+[00:30:46] Hoca: Bu madde olmazsa araştırmanın hangi bulgusu eksik kalır, neresi eksik kalır?
+[00:30:53] Hoca: Bağı kuramıyorsanız o madde gereksizdir aslında.
+[00:30:56] Hoca: O formunuzu uzatır sadece elinizdeki.
+[00:31:00] Hoca: İkincisi, tam olarak neyi ölçmek istiyoruz?
+[00:31:07] Hoca: Yani sorduğumuz şey bir davranış mı, bir tutum mu, bir bilgi mi, bir olgu mu, bir fenomen mi?
+[00:31:17] Hoca: Üçüncüsü, bu konuyu ölçmenin en iyi yolu bu mu?
+[00:31:22] Hoca: Yani aynı şeyi başka bir biçimde, mesela açık uçlu yerine sıklık sorusuyla sorsak, daha iyi veri alır mıyız?
+[00:31:35] Hoca: Dördüncüsü, en çok atlanan şey de bu.
+[00:31:39] Hoca: Veriyi nasıl analiz edeceğiz?
+[00:31:41] Hoca: Yani bu maddelerden çıkacak sayıyla hangi tabloyu, hangi testi yapacağım?
+[00:31:47] Hoca: Bir madde yazarken analiz planı değilse, mesela analiz planı özellikle belli değilse o madde büyük olasılıkla gereksizdir.
+[00:32:01] Hoca: Görürsünüz zaten bunu sonrasında, çıkarır atarsınız genelde bu maddeleri bir anlamda.
+[00:32:16] Hoca: Ve
+[00:32:23] Hoca: Veriyi baştan nasıl analiz edeceğimizi iyi kurgulamazsak,
+[00:32:37] Hoca: bazen yanlış istatistik ya da analiz yaptığımızda onu doğru yaptığımızı da zannederiz ki mesela bu en tehlikeli durumlardan biri olarak karşımıza çıkar.
+[00:32:50] Hoca: Mesela bazı şeyler somut bir örnek vereyim, eğitim bilimleri diyelim ki öğretmenler yapay zeka araçlarını kullanıyor mu diye sormak istiyoruz.
+[00:33:05] Hoca: Birincisi, birinci soru, neden sorusu aslında?
+[00:33:12] Hoca: Hizmet içi eğitim ihtiyacını belirlemek için.
+[00:33:16] Hoca: Birinci soru, neyi ölçüyoruz?
+[00:33:18] Hoca: Kullanım sıklığını mı?
+[00:33:19] Hoca: Yani haftada kaç kez?
+[00:33:21] Hoca: Kullanım amacını mı?
+[00:33:23] Hoca: Yani ders hazırlığı mı?
+[00:33:25] Hoca: Ölçme mi?
+[00:33:26] Hoca: Yoksa yapay zekaya tutu mu?
+[00:33:29] Hoca: Yani olumlu mu bakıyor?
+[00:33:31] Hoca: Olumsuz mu? bunu mu? soruyoruz.
+[00:33:34] Hoca: Bunlar üç ayrı şeydir arkadaşlar ve üç ayrı soru gerektirir.
+[00:33:40] Hoca: Tek soruya sıkıştırırsanız hiçbir şeyi ölçememiş olursunuz.
+[00:33:48] Hoca: Dördüncü soru nasıl analiz edeceğiz dedik.
+[00:33:50] Hoca: Mesela branşa göre mi karşılaştırırsak sıklık sorusunun sıralı bir ölçekte olması gerekir.
+[00:33:56] Hoca: Yani hiç ayda bir haftada bir her gün gibi o zaman örneğin ki-kare gibi, Mann-Whitney U gibi testler yaparız.
+[00:34:05] Hoca: Başka bir işletme örneği olsun mesela.
+[00:34:08] Hoca: Bir mağaza zincirinin çalışan memnuniyetini ölçmek istiyor mağaza zinciri.
+[00:34:20] Hoca: Mesela asıl merak edilen şey memnuniyet değil soruları sorduk.
+[00:34:25] Hoca: Çalışanların işten ayrılıp ayrılmayacağını mı merak ediyoruz?
+[00:34:29] Hoca: Yani işten ayrılma niyeti oluyor bu bir anlamda.
+[00:34:34] Hoca: Ya da diyelim ki memnuniyet onun yordayıcısı yani onu açıklayan önümüzdeki 12 ay içinde bir şirketten bu şirketten ayrılmayı ciddi olarak düşünüyorum gibi maddeler ekleniyor.
+[00:34:50] Hoca: Bu soruları sormadan form yazıldıysa asıl değişken aslında formda olmayacaktı özeti bu.
+[00:34:59] Hoca: Şimdi benzer bir şekilde şöyle bir örnekle dediğim yanıt ne peki?
+[00:35:08] Hoca: Yani soruyu soruyoruz.
+[00:35:09] Hoca: Yani diğer taraf sorduk soruyu madalyonun öbür yüzü yanıt nedir?
+[00:35:15] Hoca: Yani basit bir tanım ilkiyle.
+[00:35:19] Hoca: Bir bilgi talebine karşı verilen cevap.
+[00:35:25] Hoca: Diğeri daha şey şöyle yavaş yavaş da tane tane ifade edeyim.
+[00:35:31] Hoca: Doğru ya da yanlış yorumlanan bir bilgi talebinin talebine karşı düşünülmüş, düzeltilmiş ve bir dizi yanıt seçeneğine göre biçimlendirilmiş bir yanıt aslında.
+[00:35:50] Hoca: Dikkat ederseniz şöyle ifade edeyim.
+[00:35:55] Hoca: Dört ayrı eylemden bahsettik.
+[00:35:58] Hoca: Mesela dördü de bir zihinsel adıma bir zihinsel sürece karşılık geliyor aslında.
+[00:36:05] Hoca: Birincisi yorumlama.
+[00:36:10] Hoca: Kişi soruyu önce anlar ve yanlış anlar.
+[00:36:15] Hoca: İkincisi düşünme.
+[00:36:16] Hoca: Belleğinden bir bilgiyi, uzun süreli belleğinden bir bilgiyi çağırır, hatırlar.
+[00:36:22] Hoca: Üçüncüsü düzeltme.
+[00:36:24] Hoca: Hatırladığı şeyi olduğu gibi söylemez.
+[00:36:26] Hoca: Çoğu zaman mesela toplumca beğenilen bir ölçüte bir düzenleme yaparak onu düzeltir.
+[00:36:36] Hoca: Son olarak dördüncüsü ise biçimlendirme.
+[00:36:39] Hoca: Bizim verdiğimiz seçeneklerden birine doğru sıkışacak cevap.
+[00:36:44] Hoca: Yani yanıt kişinin kafasındaki gerçek değer değildir.
+[00:36:51] Hoca: Dört süzgeçten geçmiş halidir.
+[00:36:55] Hoca: Çünkü cevabı uzun.
+[00:36:57] Hoca: Mesela biz açık uçlu istemişizdir.
+[00:37:00] Hoca: Evet, hayır demişizdir.
+[00:37:02] Hoca: Ya da katılıyorum, katılmıyorum, kararsızım gibi.
+[00:37:05] Hoca: Böyle bir bizim verdiğimiz seçeneklerden birine sıkıştırır yanıtını zihin.
+[00:37:10] Hoca: Ve bu az önce bahsettiğim o dört süzgeçten geçirir.
+[00:37:17] Hoca: Buna literatürde alan yazında yanıt süreci modeli de denir.
+[00:37:21] Hoca: Yani dört adımı.
+[00:37:23] Hoca: Anlama, geri çağırma, yargılama ve raporlama diye adlandırılır.
+[00:37:28] Hoca: Bugün göreceğimiz her hata bu dört adımdan birine denk geliyor aslında.
+[00:37:33] Hoca: Belirsiz soru, anlama adımında.
+[00:37:36] Hoca: Uzun zaman, mesela uzun zaman penceresi geri çağırma adımında.
+[00:37:46] Hoca: Utanç verici konuyu yargılama adımında.
+[00:37:49] Hoca: Kötü seçenek listesi raporlama adımında hata üretir.
+[00:37:54] Hoca: Dört adımı tek bir örnek üzerinde gösterelim.
+[00:37:58] Hoca: Mesela sağlık alanından bir örnek hazırlamıştım ben size.
+[00:38:03] Hoca: Haftada kaç gün en az otuz dakika yürüyorsunuz?
+[00:38:09] Hoca: Şimdi anlama adımı, yürümeye işe gidip gelirken yürümek dahil mi?
+[00:38:15] Hoca: Kimi dahil eder, kimi etmez.
+[00:38:17] Hoca: Aynı davranışa iki farklı yanıt verir.
+[00:38:21] Hoca: Geri çağırma adımı, geçen haftayı mı düşünecek?
+[00:38:24] Hoca: Yoksa tipik bir haftayı mı?
+[00:38:26] Hoca: Geçen haftaysa eğer, geçen hafta örneğin hatta hastaysa yanıt düşük çıkar.
+[00:38:31] Hoca: Yargılama adımı doktor haftada beş gün yürümesini söylemiş ama kişi üç gün yürüyor, iki gün yürüyor.
+[00:38:40] Hoca: Dört dedi cevap verdi.
+[00:38:43] Hoca: Yani yanıtı beğenilen yöne doğru çekiyor bir anlamda.
+[00:38:47] Hoca: Raporlama adımı ise seçenekler, sıfır, bir, iki, üç, beş gibi böyle örneğin.
+[00:38:54] Hoca: Altı, yedi gibi.
+[00:38:55] Hoca: Mesela dört günü üç, beş kutusuna koyar.
+[00:39:00] Hoca: Dört günün bilgisi kaybolabilir böyle.
+[00:39:02] Hoca: Dört gün önemlidir yani üç mü beş mi?
+[00:39:06] Hoca: Bir masum, masum soru.
+[00:39:10] Hoca: Dört ayrı hata kaynağı var bakın.
+[00:39:13] Hoca: İkinci örnek, yargılama adımının en bilinen halinden vereyim.
+[00:39:19] Hoca: Nereden olsun bu mesela?
+[00:39:23] Hoca: Siyaset bilimi örneği olsun bizim alana yakın.
+[00:39:26] Hoca: Son seçimde oy kullandınız mı?
+[00:39:31] Hoca: Türkiye'de ve pek çok aslında ülkede anketlerde beyan edilen katılım evet oy kullandı mı oluyor mesela?
+[00:39:41] Hoca: Gerçek katılım beş ila yedi puanın üzerinde çıkıyor.
+[00:39:46] Hoca: Yani bu son seçimde yüzde seksen katılmışsa siz anket yaptığınızda yüzde seksen yedi çıkıyor.
+[00:39:53] Hoca: Neden?
+[00:39:54] Hoca: Çünkü oy vermeyeni toplumcu hoş karşılamayız.
+[00:39:57] Hoca: Bizde mesela oy vermemenin aslında bir yasal yaptırımı var gibi gibi gibi.
+[00:40:03] Hoca: Bunlardan dolayı doğru cevap vermiyor kişi aslında.
+[00:40:07] Hoca: Yani toplumca beğenilen yanıtı vermeye yönelik hareket ediyor.
+[00:40:11] Hoca: Bu psikolojik bir süreç yani insan bunu yapar.
+[00:40:16] Hoca: Şimdi buradan hareketle de mesela bir soru biçimlerine bakalım.
+[00:40:22] Hoca: Yani soru biçimleri genel anlamda iki büyük aileye ayrılıyor böyle açık uçlu sorular, kapalı uçlu sorular.
+[00:40:32] Hoca: O da basit ikili, çoktan seçmeli, frekanslıklı, çok seçenekli, derecelendirme dediğim Likert, sıralama soruları.
+[00:40:41] Hoca: Şimdi açık uçlu sorular seçenek vermediğimiz, kişinin kendi sözcükleriyle yanıtladığı sorular, kapalı uçlularsa bizim seçenek verdiğimiz evet gibi, çoktan seçmeli birden fazla seçenek olan sorular var.
+[00:41:00] Hoca: Frekans soruları var az önce dediğim kaç kez diye sordunuz bir şey, kaç kez yaparsın bir davranışın sıklığını veriyor.
+[00:41:07] Hoca: Çok seçenekli sorular var, kişinin mesela uygun olanından birden fazlasını işaretler, böyle sorular var.
+[00:41:15] Hoca: Bir de dereceleme Likert tipi dediğimiz aslında katılıyorum, katılmıyorum, kararsızım gibi olanlar var mesela.
+[00:41:21] Hoca: Her birine aynı düzende bakacağız şimdi aslında.
+[00:41:27] Hoca: Ne zaman kullanılır, nasıl kodlanır, yani yanıt veri dosyasına hangi sayıyla girer bu SPSS'te, hangi analize izin verir, nerede sorun çıkarır bu tip sorular.
+[00:41:42] Hoca: Şunu baştan ifade edeyim, çünkü dersin ana cümlesi, ana mottosu bu.
+[00:41:50] Hoca: Biçim seçimi istatistik seçimidir, soru biçimi seçimi.
+[00:41:55] Hoca: Yani hangi soru biçimini seçtiyseniz o soruya çıkacak sayıyla oradan elde edeceğiniz veriyle ne yapabileceğiniz baştan bellidir aslında.
+[00:42:05] Hoca: İkili soru size yüzde verir.
+[00:42:07] Hoca: Ne? Evet, hayır gibi.
+[00:42:09] Hoca: Yüzde otuz evet dedi, yüzde kırk hayır, başka bir şey vermez sizi.
+[00:42:13] Hoca: Çoktan seçmeli soru frekans tablosu iki kare gibi sonuçlar verir.
+[00:42:18] Hoca: Mesela sıklık sorusu sordunuz, sıralama.
+[00:42:21] Hoca: Şimdi dediniz ki haftada kaç gün yürüyorsun, bir gün, iki gün, üç gün, bunları sadece beş gün yürüyenlere, dört gün yürüyenlere de sıralarsınız.
+[00:42:30] Hoca: Likert maddeleri bir araya geldiğinde ise ölçek puanı ve ortalamalar hesaplayabilirsiniz gibi gibi.
+[00:42:42] Hoca: Şimdi buradan hareketle tekrardan açık uçlu soru aslında görüşülen kişiye herhangi bir seçenek sunmadan soru sormaktır.
+[00:42:56] Hoca: Yanıt serbest çağrışımla gelir psikolojik olarak.
+[00:43:00] Hoca: Yani kişi aklına ne geliyorsa onu söyler ya da yazar.
+[00:43:03] Hoca: Ne zaman kullanırız?
+[00:43:05] Hoca: İki durumda aslında.
+[00:43:07] Hoca: Birincisi gelebilecek yanıtları öngöremediğimizde bunu kullanırız.
+[00:43:11] Hoca: Yani henüz seçenek listesi kadar o konuyu da bilmiyoruz biz.
+[00:43:15] Hoca: Bir seçeneği biz sunamıyoruz sunamadığımızda.
+[00:43:18] Hoca: İkincisi ise kişiye soruyu istediği gibi yanıtlama rahatlığı vermek istediğimizde olur bu.
+[00:43:25] Hoca: Kendi sözcüklerini, o kelimeleri duymak istediğim hiçbir sınır koymayız.
+[00:43:31] Hoca: Bunun üç bedeli var ama.
+[00:43:33] Hoca: Mesela yanıtlaması uzun ve yorucudur.
+[00:43:36] Hoca: Kişi düşünmek ve yazmak zorundadır.
+[00:43:39] Hoca: Çevrim içi anketlerde açık uçlu soru gören kişilerin önemli bir bölümü o soruyu boş bırakır geçer mesela.
+[00:43:48] Hoca: Kodlama süreci zor ve hataya çok açıktır, çok subjektiftir.
+[00:43:52] Hoca: Burada kodlamadan kastettiğimiz ne?
+[00:43:55] Hoca: 500 kişinin yazdığı serbest cümleleri birinin oturup kategorize edip kodlayıp temalara, alt temalara ayırması gerekir.
+[00:44:05] Hoca: Mesela birden fazla kişiye kodlatmanız gerekir ki bunun şeyini görmek isteyesiniz.
+[00:44:13] Hoca: Tutarlılığını.
+[00:44:15] Hoca: Üçüncüsü istatistiksel analiz çok sınırlı veri sunar size.
+[00:44:21] Hoca: Yani bir sayı yok kodlamadan önce elinizde.
+[00:44:25] Hoca: Sonra elinizde bazı frekanslar elde etmiş olursunuz.
+[00:44:28] Hoca: Ama açık uçlu sorunun vazgeçilmez bir yeri vardır.
+[00:44:33] Hoca: O da mesela pilot aşamada yani formun deneme uygulamasında özellikle kapalı soru sormak yerine onun kapalı bir soruyu seçenek yazmadan önce aynı soruyu 30 kişiye açık uçlu sorarsanız seçenek listeniz çıkmış olur, hazırlanmış olur bir anlamda ya da size bir fikir vermiş olur.
+[00:44:58] Hoca: Mesela eğitimden bir örnekle.
+[00:45:00] Hoca: Derslerinizde en çok zorlandığınız konu nedir?
+[00:45:02] Hoca: Öğretmenlerden 400 yanıt geliyor sınıf yönetimi, disiplin, öğrencinin ilgisizliği, kalabalık sınıf gibi.
+[00:45:20] Hoca: Şimdi kodlayıcı soruyor sınıf yönetimi ile disiplin aynı kategori mi, öğrencilerin ilgisizliği, sınıf yönetimi, motivasyon mu?
+[00:45:29] Hoca: Mesela gibi kodlama sorunu dediğim şey bir anlamda tam olarak bu.
+[00:45:35] Hoca: Mesela hatta psikolojiden bir örnek diyeyim.
+[00:45:41] Hoca: Terapi sonrası memnuniyet anketi yapmış olalım örneğin.
+[00:45:46] Hoca: Burada size en çok ne yardımcı oldu diye sorsak, açık uçlu doğru bir seçim olmuş oluyor aslında.
+[00:45:58] Hoca: Çünkü beklenmedik yanıtlar gelir.
+[00:46:01] Hoca: Bir danışan bekleme odasındaki sessizlik diye bir cevap verebilir mesela size.
+[00:46:08] Hoca: Böyle bir seçenek hiçbir kapalı soruda listede olmazdı.
+[00:46:15] Hoca: Bunu açık uçlu ile elde edersiniz örneğin gibi.
+[00:46:22] Hoca: Mesela örnekler var burada yine vereceğim.
+[00:46:27] Hoca: Bu slide'a baktığınızda özellikle
+[00:46:33] Hoca: Mesela bu gerçek bir siyaset bilimi anketinden slide'daki örnek.
+[00:46:38] Hoca: Koronavirüs döneminden. soru şu.
+[00:46:42] Hoca: Son günlerde düşündüğünüzde ülkemizdeki politikacılardan hangisi koronavirüs ile mücadelede en başarılıdır?
+[00:46:52] Hoca: Üstteki biçim tamamen açık uçlu.
+[00:46:55] Hoca: Anketör yanıtı olduğu gibi yazıyor.
+[00:46:58] Hoca: Alttaki biçim ise melez ve çok öğretici aslında.
+[00:47:01] Hoca: Soru yine açık uçlu soruluyor.
+[00:47:04] Hoca: Anketöre seçenekleri okumayın deniyor.
+[00:47:07] Hoca: Ama anketörün elinde bir kodlama listesi var.
+[00:47:10] Hoca: Mesela bir Recep Tayyip Erdoğan, iki Fahrettin Koca, üç Kemal Kılıçdaroğlu ve böyle devam ediyor.
+[00:47:17] Hoca: Kişinin söylediği ad listedeyse anketör o kodu işaretliyor.
+[00:47:21] Hoca: Listede yoksa
+[00:47:23] Hoca: mesela 90 kodunu yani diğeri işaretleyip adı yazıyor.
+[00:47:28] Hoca: Kim kişi bilmiyorsa ya da cevap vermiyorsa 99 kodu geriliyor mesela.
+[00:47:34] Hoca: Şimdi bu tekniğe alan mesela bu tekniğe alanı kodlama denir bir anlamda.
+[00:47:43] Hoca: Yani yanıt sahada anket sırasında kodlanmış oluyor.
+[00:47:52] Hoca: Bunun bize üç getirisi var.
+[00:47:56] Hoca: Birincisi yanıtlayıcı seçeneklerle yönlendirilmiyor.
+[00:48:00] Hoca: Çünkü liste duymuyor.
+[00:48:02] Hoca: İkincisi veri yine de kapalı biçimde.
+[00:48:05] Hoca: Yani sayı olarak geliyor.
+[00:48:07] Hoca: Sonradan 500 cümle kodlamak gerekmiyor.
+[00:48:11] Hoca: Üçüncüsü ise 90 diğer kodu sayesinde öngörülemeyen yanıtlar aslında bize gelmiş oluyor ve kaybolmuyor.
+[00:48:21] Hoca: Listede olmayan bir ad söylenirse yazılıyor ve analizde yeni bir kategori açılabiliyor bir anlamda.
+[00:48:30] Hoca: Mesela burada okumayın uyarısına dikkat edin.
+[00:48:34] Hoca: Seçenekler okunsaydı bu bir çoktan seçmeli soru olurdu.
+[00:48:38] Hoca: Ve listede ilk sırada okunan ad daha çok seçilirdi.
+[00:48:43] Hoca: Buna sıra etkisi diyebiliyoruz diyoruz.
+[00:48:46] Hoca: Yani seçeneklerin sırasının yanıtı etkilemesi bir anlamda.
+[00:48:50] Hoca: Sözlü okunan listelerde son söylenen ad akılda kalır ve avantajlıdır bir anlamda da.
+[00:49:00] Hoca: Görsel listelerde ise ilki avantajlıdır.
+[00:49:05] Hoca: 99 kodu da önemli.
+[00:49:07] Hoca: Bilmiyor, cevap yok, ayrı bir koddur ve analizde eksik veri olarak tanımlanır.
+[00:49:12] Hoca: Yani SPSS'de 99'u missing value dediğimiz bir şeyle işaretliyoruz.
+[00:49:19] Hoca: Ortalamaya, yüzdeye girmiyor bunlar.
+[00:49:22] Hoca: Bu sıfır ya da orta değer gibi kodlayan öğrenci bir anlamda bütün sonuçları bozuyor.
+[00:49:29] Hoca: Mesela aynı teknik başka alanlarda da kullanılabilir.
+[00:49:33] Hoca: Nereden?
+[00:49:34] Hoca: Mesela işletmeden diyeyim.
+[00:49:36] Hoca: Örneğin
+[00:49:39] Hoca: işletmeden alışverişte en çok hangi markayı tercih edersiniz?
+[00:49:46] Hoca: İlk anketler bu tarz bir anketlerdir bu arada dünyada uygulanan böyle alışveriş ve reklam için.
+[00:49:56] Hoca: Anketör listeyi okumaz.
+[00:49:58] Hoca: 12 marki madde var mesela diyelim ki elinde.
+[00:50:02] Hoca: Onu kodlar 90 diğer 99 bilmiyor gibi.
+[00:50:07] Hoca: Burada ölçülen şey markayı kendiliğinden hatırlamaktır.
+[00:50:11] Hoca: Listeyi okusaydınız eğer bu çoktan seçmeliğe döner zaten.
+[00:50:15] Hoca: Biz o markayı tanımayı ölçerdik.
+[00:50:21] Hoca: Farklı.
+[00:50:22] Hoca: Hatırlanan marka tanınan markadan çok daha güçlü bir konumda olur gözümüzde reklamlarda.
+[00:50:28] Hoca: Reklam araştırmalarının temel ölçüsü de bu ayrımdır.
+[00:50:34] Hoca: Mesela bir diğeri yedide kapalı uçlu sorularımız.
+[00:50:42] Hoca: Şimdi kapalı uçlu sorular görüşülen kişiyi belli bir belirli ve sınırlı seçenekler sunduğumuz aralarından birini seçmesini istediğimiz soru biçimidir.
+[00:50:56] Hoca: Yani seçenekleri biz yazarız.
+[00:51:00] Hoca: Kodlaması kolaydır.
+[00:51:01] Hoca: Yanıt doğrudan sayı olarak gelir.
+[00:51:02] Hoca: Kodlayıcı ekstradan gerekmez.
+[00:51:03] Hoca: İstatistiksel açıdan analizi güçlü olur.
+[00:51:17] Hoca: Analiz daha yüksek detaylı analizleri elde edebiliriz.
+[00:51:20] Hoca: Frekans yüzde ortalama test gibi mesela.
+[00:51:25] Hoca: Bizim aklımıza gelmeyen bir yanıt varsa kişi onu vermez ama tabi.
+[00:51:29] Hoca: Ya da en yakın seçeneği işaretler ya da boş bırakır.
+[00:51:34] Hoca: Bir de
+[00:51:39] Hoca: Aslında cevap vermekten kaçınan böyle kaytarmak isteyen o yanıtlayıcının
+[00:51:49] Hoca: işini kolaylaştırmış olur bir anlamda.
+[00:51:53] Hoca: Bu
+[00:51:55] Hoca: durum yüz yüze anketlerde çok ciddi bir soruna yol açıyor.
+[00:52:00] Hoca: Anketör aslında soruyu sormadan da uygun görünen bir seçeneği kendisi işaretleyebiliyor.
+[00:52:07] Hoca: Bu yüzden saha araştırmalarında anketlerin bir bölümü rastgele seçilip yanıtlayıcı telefonla aranır mesela.
+[00:52:15] Hoca: Size bu soru soruldu mu diye denetlenir.
+[00:52:22] Hoca: Öngörülemeyen seçenek sorunun aslında böyle iki çözümü çaresi vardır.
+[00:52:29] Hoca: Birincisi pilotta açık uçlu soru sormak.
+[00:52:33] Hoca: Az önce ifade ettiğim gibi.
+[00:52:35] Hoca: İkincisi her listeye diğer belirtiniz seçeneği eklemek.
+[00:52:41] Hoca: Mesela sigarayı bırakmada soruyu nereden soru sigarayı bırakma.
+[00:52:48] Hoca: Şöyle bir soru sigarayı bırakmanızda en etkili olan neydi?
+[00:52:54] Hoca: Seçenekler örneğin doktor tavsiyesi, ailemin baskısı, fiyat, zamlar, sağlık sorunu.
+[00:53:04] Hoca: Pilotta çocuğum doğdu, yeni doğdu, çocuğum koktuğumu söyledi.
+[00:53:11] Hoca: Yanıtı yüksek çıkınca liste değişir işte burada.
+[00:53:17] Hoca: Mesela bu seçeneği de eklersiniz.
+[00:53:20] Hoca: Bundan dolayı gibi.
+[00:53:21] Hoca: Gibi. gibi. gibi. gibi.
+[00:53:25] Hoca: bir ara uyarısı verdi onu uzatmak istiyorum arkadaşlar
+[00:53:50] Hoca: kapanmasın tamam
+[00:54:20] Hoca: şimdi mesela basit ikili sorular var bu basit ikili soru iki seçenekli bir anlamda
+[00:54:32] Hoca: bir var yok katılıyorum katılmıyorum mesela ekranda gördüğünüz akışın 4 adım görüşülen kişi iki seçenekten birini seçiyor yanıt verirken eğilimini net bir şekilde belirlemek zorunda yani biraz diyemiyor örneğin bu süreçte örneğin çok zengin bazı veriler kaybolabiliyor çok değerli veriler özetle ikili sorunun gücü netliktedir ama bir bedeli de var bilgisayabilir.
+[00:55:00] Hoca: ama bir bedeli de var bilgiyi kaybedersiniz böyle zengin bilgiyi gerçek aradığınız bilgileri kaybedersiniz.
+[00:55:09] Hoca: bir diğeri mesela burada basit ikili sorularda örneklerle de gidelim.
+[00:55:21] Hoca: burada Şakir hocam notları da var arkadaşlarım.
+[00:55:24] Hoca: burada şakir hocam notları da var arkadaşlarım.
+[00:55:34] Hoca: mesela iki gerçek örnek.
+[00:55:40] Hoca: ilki adalet sistemi ile ilgili tüm adalet sistemleri hata yapar.
+[00:55:48] Hoca: fakat sizce bunlar için de şimdi okuyacaklarımdan hangisi daha kötüdür?
+[00:55:54] Hoca: bir, masum bir insanı mahkum etmek.
+[00:55:59] Hoca: iki, suçlu bir insanı salıvermek.
+[00:56:02] Hoca: buna zorlanmış seçim sorusu denir arkadaşlar.
+[00:56:06] Hoca: iki seçenek de kötüdür aslında.
+[00:56:08] Hoca: kişi kendisinin daha kötü olduğunu söylemek zorundadır.
+[00:56:13] Hoca: kasıtlı olarak
+[00:56:18] Hoca: orta nokta yok.
+[00:56:19] Hoca: çünkü ölçmek istediğimiz şey
+[00:56:21] Hoca: iki değer arasındaki öncelik.
+[00:56:23] Hoca: yani ikisi de
+[00:56:25] Hoca: kötü demek bilgi vermez bize.
+[00:56:27] Hoca: hangisinin daha kötü olduğu
+[00:56:31] Hoca: bilgi verir aslında.
+[00:56:33] Hoca: ama 98 seçemiyor
+[00:56:36] Hoca: ve 99 bilmiyor kodları var anketlerde.
+[00:56:40] Hoca: anketör bunu okumuyor.
+[00:56:42] Hoca: yani teklif etmiyor.
+[00:56:43] Hoca: ama kişi ısrarla seçemiyorsa
+[00:56:46] Hoca: işaretliyor.
+[00:56:47] Hoca: zorlamanın sınırı bu.
+[00:56:51] Hoca: ikinci örnek
+[00:56:53] Hoca: genelleştirilmiş güven sorusu.
+[00:56:56] Hoca: sizce genelde insanların çoğunluğuna güvenilebilir mi?
+[00:56:59] Hoca: yoksa başkaları ilişki kurarken
+[00:57:01] Hoca: ve iş yaparken
+[00:57:02] Hoca: çok dikkatli olmak mı gerekir?
+[00:57:05] Hoca: bir, insanın çoğunluğuna güvenilebilir.
+[00:57:07] Hoca: iki, çok dikkatli olmak gerekir.
+[00:57:10] Hoca: bu dünya değerler araştırmasının
+[00:57:12] Hoca: en çok kullanılan maddesidir
+[00:57:14] Hoca: ve 50 yıldır tam bu biçimde soruluyor.
+[00:57:17] Hoca: ikili soruluyor.
+[00:57:20] Hoca: neden değiştirmiyorlar diye düşünürseniz
+[00:57:23] Hoca: çünkü ülkeler arası ve yıllar arası karşılaştırma için biçimin sabit kalması gerekiyor.
+[00:57:28] Hoca: biçim değişirse önceki yılların verisiyle karşılaştıramaz olursunuz artık.
+[00:57:34] Hoca: Türkiye'de güvenilebilir diyenlerin oranı
+[00:57:37] Hoca: %10 ila 15 dolayında
+[00:57:40] Hoca: İskandinav ülkelerinde %60 ila 70.
+[00:57:44] Hoca: ikili sorunun değeri de burada görülür.
+[00:57:47] Hoca: tek bir oran
+[00:57:48] Hoca: 50 yıl
+[00:57:49] Hoca: 100'den fazla ülke
+[00:57:51] Hoca: tek bir grafik.
+[00:57:54] Hoca: her iki örnekte
+[00:57:56] Hoca: eksi 1 ve eksi 2 kodlarına
+[00:57:59] Hoca: şurada yazan dikkat edin
+[00:58:01] Hoca: fikri yok
+[00:58:02] Hoca: ve cevap yok
+[00:58:04] Hoca: eksik kodlarla ayrılmış durumda.
+[00:58:07] Hoca: analizde bunlar eksik değer olarak tanımlanır.
+[00:58:10] Hoca: yani %10 hesaplanırken
+[00:58:13] Hoca: paydaya alınmıyor aslında
+[00:58:14] Hoca: ya da ayrı bir kategori olarak raporlanıyor.
+[00:58:17] Hoca: iki örnek
+[00:58:19] Hoca: daha vermek istiyorum size.
+[00:58:21] Hoca: bir örnek ya da
+[00:58:23] Hoca: mesela işletmede zorlanmış seçim
+[00:58:26] Hoca: işletmede kullanılıyor.
+[00:58:29] Hoca: zam mı istersiniz
+[00:58:30] Hoca: yoksa daha esnek çalışma saatleri mi?
+[00:58:33] Hoca: ikisi de işi
+[00:58:34] Hoca: mesela iyi şeyler
+[00:58:36] Hoca: soru önceliği ölçmüş oluyor
+[00:58:38] Hoca: burada bir anlamda.
+[00:58:40] Hoca: ikisini ayrı ayrı
+[00:58:42] Hoca: 1-5 ölçeği dediğimiz
+[00:58:45] Hoca: ölçeğinde sorsaydık
+[00:58:47] Hoca: herkes ikisine de 5 verdi
+[00:58:49] Hoca: ve hiçbir şey öğrenemezdiniz
+[00:58:51] Hoca: bir anlamda.
+[00:58:56] Hoca: çoktan seçmeli sorular
+[00:58:57] Hoca: en sık karşılaştığınız
+[00:58:59] Hoca: eğitim hayatındaki sorular da
+[00:59:00] Hoca: bu tip sorulardı.
+[00:59:02] Hoca: çoktan seçmeli soruda görüşülen kişiye
+[00:59:06] Hoca: bir dizi seçenek veriliyor.
+[00:59:07] Hoca: bu seçeneklerden birini seçmesi isteniyor bir anlamda
+[00:59:12] Hoca: adı üstünde zaten.
+[00:59:14] Hoca: eee
+[00:59:20] Hoca: mesela bu
+[00:59:24] Hoca: slide'da da gördüğünüz 2 uyarı var.
+[00:59:25] Hoca: 2 uyarı var
+[00:59:26] Hoca: bu 2 uyarı
+[00:59:27] Hoca: hata
+[00:59:28] Hoca: aslında hayati uyarılar.
+[00:59:30] Hoca: eee seçeneklerin kesişmemesi dışarıda
+[00:59:35] Hoca: seçenek kalmaması gerekiyor.
+[00:59:37] Hoca: teknik adlarıyla söyleyeyim size
+[00:59:39] Hoca: seçenekler karşılıklı dışlayıcı olmalı dışlayıcı olmalı
+[00:59:43] Hoca: yani bir kişi
+[00:59:44] Hoca: yalnız bir seçeneğe uymalı
+[00:59:45] Hoca: ve kapsayıcı kapsayıcı olmalı ayrıca ııı
+[00:59:58] Hoca: nasıl ifade edeyim
+[01:00:00] Hoca: herkes için en az
+[01:00:04] Hoca: bir seçenek bulunmalı
+[01:00:06] Hoca: bir anlamda.
+[01:00:09] Hoca: kesişen seçenek örneği hepimizin
+[01:00:13] Hoca: gördüğü yaş aralıkları
+[01:00:14] Hoca: bir anda 20-30-30-40
+[01:00:16] Hoca: tam 30 yaşındaki kişi
+[01:00:19] Hoca: bunlara zaten düşmeyiz artık
+[01:00:22] Hoca: eee ya da
+[01:00:24] Hoca: kapsayıcı olmama özelliği
+[01:00:26] Hoca: hangi partiye oy verirdiniz listesinde
+[01:00:28] Hoca: oy vermeyen kişi için seçenek yok
+[01:00:30] Hoca: listede olmayan bir partiye
+[01:00:33] Hoca: oy veren için bir seçenek yok
+[01:00:34] Hoca: ki bu hataları yapmamamız gerekiyor.
+[01:00:37] Hoca: eee
+[01:00:41] Hoca: çoktan seçmeli soruların örneklerini görüyorsunuz.
+[01:00:45] Hoca: bildiğiniz örnekler zaten.
+[01:00:47] Hoca: yani kendi yatağım var mı?
+[01:00:49] Hoca: evet kendi yatağım var.
+[01:00:50] Hoca: hayır yatağım paylaşıyorum.
+[01:00:51] Hoca: hayır yatağım yok gibi.
+[01:00:54] Hoca: bu şekilde örnekler.
+[01:00:56] Hoca: eee mesela
+[01:00:59] Hoca: tuvalet sorusuna bakın ilk soruya.
+[01:01:01] Hoca: hiç yok.
+[01:01:03] Hoca: bir, iki, ikiden fazla.
+[01:01:05] Hoca: hem kapsayıcı
+[01:01:06] Hoca: çünkü sıfır dahil
+[01:01:07] Hoca: hem ayrık.
+[01:01:08] Hoca: çünkü hiç bir
+[01:01:09] Hoca: hiç bir sayı iki kutuya uymaz.
+[01:01:12] Hoca: ikiden fazla açık uçlu
+[01:01:14] Hoca: bir son kategoridir.
+[01:01:15] Hoca: yani üstten sınırlanmamış.
+[01:01:18] Hoca: eğer ortalama tuvalet sayısını hesaplamak isteseydiniz
+[01:01:22] Hoca: tam sayı sormalıydınız.
+[01:01:24] Hoca: ama burada amaç betimleme
+[01:01:26] Hoca: bir yoksunluk eşiği belirlemek.
+[01:01:28] Hoca: bir yokluk eşiği belirlemek.
+[01:01:31] Hoca: bu olduğu için de amacınız
+[01:01:33] Hoca: kategorik biçim yeterli oluyor.
+[01:01:34] Hoca: yani analiz planı
+[01:01:37] Hoca: ve biçimi belirlemiş oluyor.
+[01:01:42] Hoca: mesela
+[01:01:45] Hoca: üçüncü soru aslında
+[01:01:46] Hoca: en
+[01:01:47] Hoca: bize öğretici olanı
+[01:01:49] Hoca: iki ayrı duruma
+[01:01:50] Hoca: bölünmüş dikkat ediyorsanız
+[01:01:53] Hoca: yatağı paylaşmak ile
+[01:01:54] Hoca: yatağa hiç olmamak
+[01:01:55] Hoca: aynı yoksunluk
+[01:01:56] Hoca: düzeyi değil çünkü.
+[01:01:58] Hoca: seçenekleri yazarken
+[01:01:59] Hoca: hayırın kaç türü olduğunu bile
+[01:02:01] Hoca: düşünmüş mesela burada.
+[01:02:08] Hoca: frekans sıklık soruları var.
+[01:02:11] Hoca: bu sorular
+[01:02:13] Hoca: herhangi bir davranışın
+[01:02:15] Hoca: ne sıklıkta
+[01:02:16] Hoca: kaç kez yapıldığını
+[01:02:17] Hoca: ölçmeyi amaçlıyor.
+[01:02:19] Hoca: mesela haftanın kaç günü çalışıyorsun.
+[01:02:23] Hoca: seçenekler haftanın her günü
+[01:02:24] Hoca: cumartesi hariç haftanın her günü
+[01:02:26] Hoca: haftada altı gün
+[01:02:27] Hoca: haftada bir gün
+[01:02:28] Hoca: yalnızca hafta sonu
+[01:02:30] Hoca: belli olmuyor diğer gibi.
+[01:02:32] Hoca: seçeneklere dikkat ettiğinizde
+[01:02:33] Hoca: bunlardan
+[01:02:35] Hoca: aslında bunlar birbirinden
+[01:02:36] Hoca: yalnızca sayıya değil
+[01:02:39] Hoca: mesela böyle sayıca da değil
+[01:02:41] Hoca: örüntü olarak da ayrılıyor.
+[01:02:43] Hoca: haftada altı gün ile
+[01:02:44] Hoca: cumartesi hariç her gün
+[01:02:46] Hoca: sayı olarak aynı
+[01:02:47] Hoca: ama farklı bir yaşam biçimini
+[01:02:50] Hoca: ifade ediyor.
+[01:02:52] Hoca: araştırmacı burada bilinçli olarak
+[01:02:53] Hoca: örüntüyü yani
+[01:02:54] Hoca: hangi günlerin çalışıldığını seçmiş.
+[01:02:57] Hoca: çünkü araştırma sorusu çocuk işçiliğinin
+[01:03:03] Hoca: okulla çakışması dikkat ediyorsanız sıklık sorularında
+[01:03:09] Hoca: iki tasarım aslında
+[01:03:10] Hoca: kararı vardır.
+[01:03:11] Hoca: iki ayrı tasarım
+[01:03:12] Hoca: kararı vardır.
+[01:03:14] Hoca: özel mi sayısal mı olacak?
+[01:03:16] Hoca: nadiren bazen sık sık her zaman
+[01:03:19] Hoca: sözel kategorilerdir.
+[01:03:20] Hoca: kişiden kişiye değişir.
+[01:03:22] Hoca: bir öğretmen için sık sık
+[01:03:23] Hoca: haftada üç kez
+[01:03:24] Hoca: öteki için
+[01:03:25] Hoca: ayda bir demektir.
+[01:03:27] Hoca: yani aynı sözcük
+[01:03:28] Hoca: iki kişi de
+[01:03:29] Hoca: farklı sayıya karşılık
+[01:03:30] Hoca: gelir arkadaşlar. bu ve bu
+[01:03:33] Hoca: ölçme hatasına neden olabilir.
+[01:03:36] Hoca: sayısal olarak verirseniz
+[01:03:37] Hoca: yani
+[01:03:38] Hoca: ayda bir iki kez
+[01:03:39] Hoca: haftada bir haftada
+[01:03:40] Hoca: bir kaç kez
+[01:03:42] Hoca: her gün derseniz
+[01:03:43] Hoca: bu belirsizlik ortadan
+[01:03:44] Hoca: kalkmış olur.
+[01:03:49] Hoca: çok seçenekli sorular var.
+[01:03:54] Hoca: şurada gördüğünüz gibi
+[01:03:56] Hoca: çoktan seçmeliden farklı bunlar. mesela bu örnekte gördüğünüz gibi
+[01:04:07] Hoca: komşu olarak istemezdiniz listesi var.
+[01:04:12] Hoca: aslında
+[01:04:13] Hoca: uyuşturucu madde kullananlar
+[01:04:14] Hoca: başka ırk veya renkten insanlar
+[01:04:16] Hoca: AIDS hastalığı olanlar
+[01:04:18] Hoca: işte göçmenler eşcinseller
+[01:04:20] Hoca: başka bir dinden olanlar
+[01:04:21] Hoca: çok içki içenler
+[01:04:22] Hoca: nikahsız
+[01:04:23] Hoca: beraber yaşayan çiftler
+[01:04:24] Hoca: sizinkinden
+[01:04:25] Hoca: farklı bir dil konuşanlar.
+[01:04:27] Hoca: bu da yine
+[01:04:28] Hoca: World Value Survey
+[01:04:29] Hoca: Dünya Değerleri Araştırması'nın
+[01:04:31] Hoca: sosyal mesafe ölçüsüdür. yani kişinin hangi gruplara
+[01:04:36] Hoca: ne kadar uzak durduğunu
+[01:04:37] Hoca: ortaya koymaya çalışıyor.
+[01:04:39] Hoca: her satır ayrı kodlanmış her satır
+[01:04:43] Hoca: bir komşu olarak
+[01:04:44] Hoca: istemem iki komşu olabilir olabilir diye. eee
+[01:04:53] Hoca: çok
+[01:04:54] Hoca: burada da çoktan
+[01:04:55] Hoca: çok seçenek işaretleyebilirsiniz yani
+[01:04:58] Hoca: bunun hepsini de işaretleyebilirsiniz
+[01:04:59] Hoca: birinde
+[01:05:00] Hoca: ikisini de örneğin.
+[01:05:01] Hoca: en sık kullanılan
+[01:05:04] Hoca: eee soru biçimlerinden derecelendirme
+[01:05:08] Hoca: likert tipi ölçek var.
+[01:05:11] Hoca: Mesela 1932'de likert
+[01:05:15] Hoca: adamın adı bir anlamda
+[01:05:16] Hoca: arkadaşlar
+[01:05:17] Hoca: bir saniye alacağım
+[01:05:18] Hoca: bir telefona bakacağım.
+[01:05:19] Hoca: bir saniye alacağım.
+[01:05:21] Hoca: çok güzel.
+[01:05:22] Hoca: bir saniye alacağım.
+[01:05:57] Hoca: Sesim geliyor değil mi? Tamamdır. Şimdi en çok kullanılan, Likert bir adamın adı bu arada. 1932'de şöyle bir şey öneriyor.
+[01:06:22] Hoca: Bir görüşü oku, kişiden bu görüşe ne ölçüde katıldığını 1-5 ya da 1-7 ölçeğinde belirtmesini istiyor. Bugün tutum ölçümünün standardı budur mesela. Şu slide'a baktığınızda da 3 tasarım sorusunu sıralıyor bir anlamda.
+[01:06:43] Hoca: Ölçek kaç puandan oluşacak? Orta nokta olacak mı? Ara noktalara ad verilecek mi? Her birinin istatistiksel bir bedeli, bir karşılığı vardır.
+[01:06:55] Hoca: Tek tek ifade edeyim size. Birinci soru kaç nokta? 3 nokta ölçek. Katılıyorum, kararsızım, katılmıyorum. Herkesi iki kutuya sıkıştırır bir anlamda.
+[01:07:06] Hoca: Standart sapma yani yayılım, değişim küçülür. Yayılmayan değişkenle korelasyon da çok kurulamaz. Çünkü korelasyon iki değişkenin birlikte değişmesi ve değişmeyen şey birlikte de değişemez bu anlamda.
+[01:07:22] Hoca: 7 nokta ince ayırır ama 7'den sonra yani 9 ya da 11 nokta güvenirlik kazancı olarak güvenirliği artırır. Kişi noktaları ayırt edemez olur bu anlamda.
+[01:07:37] Hoca: Pratik kural burada aslında tutum için 5 ya da 7 nokta, bir şeyi puanlamak için 0-10 arası.
+[01:07:46] Hoca: İkinci soru orta nokta. Tek sayılı ölçeklerde yani 5 ve 7'de orta nokta vardır. Kararsızım ya da ne katılıyorum ne katılmıyorum.
+[01:07:58] Hoca: Orta nokta varsa yanıtların %15-25'i oraya yığılıyor genelde bu bilinen araştırmalarda.
+[01:08:10] Hoca: Bunların bir bölümü gerçekten kararsız bir bölümü de düşünmek istemiyor istemeyenler aslında.
+[01:08:16] Hoca: Gerçek kararsızlık olanaklıysa orta nokta korunur aslında bir anlamda.
+[01:08:24] Hoca: Zorla taraf tutturmak istiyorsanız 4 ya da 6 noktalı ölçek kullanırsınız.
+[01:08:30] Hoca: Üçüncü soru etiket. Yani bir anlamda her noktaya ad verilirse yani bir hiç katılmıyorum, iki katılıyorum, üç kararsızım, dört katılıyorum, beş tamamen katılıyorum diye yazılırsa güvenirlik artar ve eşit aralık kabulü güçlenir.
+[01:08:46] Hoca: Yalnız uçlar etiketliyse sadece yani yalnız bir ve beş yazılıysa aradaki noktaları herkes kendince yorumlar bir anlamda.
+[01:08:58] Hoca: Örnek likertler var burada zaten sisteme de yükledi Şakir Hocam gördüğünüz gibi örnek likert sorular var.
+[01:09:15] Hoca: Sıralama sorularımız var. Aslında az önce dediğim gibi şöyle sorular soruyorduk.
+[01:09:22] Hoca: Bir anlamda bir dizi seçenek veriyoruz ve görüşülen kişiden bu seçenekleri sıralaması istiyoruz.
+[01:09:32] Hoca: Yani birinci, ikinci, üçüncü diye önem sırasına koymasını istiyoruz.
+[01:09:37] Hoca: En büyük avantajı aslında derecelendirme sorularından farklı olarak bize görüşülen kişinin tercih sıralamasını da getiriyor.
+[01:09:47] Hoca: Kaldı ki örnekle vereyim şurada gördüğünüz gibi.
+[01:09:51] Hoca: Bu örnekte biraz daha net anlaşılacak bir durum.
+[01:09:55] Hoca: Mesela Inglehart'ın postmateryalizm endeksi.
+[01:10:01] Hoca: Siyaset biliminde en çok kullanılan sıralama sorusudur bu.
+[01:10:04] Hoca: Soru önümüzdeki 10 yıl içinde ülkemizin hedeflerinin neler olması gerektiği tartışma konusu olmaktadır.
+[01:10:13] Hoca: Aşağıda değişik insanların öncelik verdiği bazı hedefler sıralanmaktadır.
+[01:10:20] Hoca: Bunlar için size göre en başta gelen hedef hangisi olmalıdır?
+[01:10:25] Hoca: Dört hedef var.
+[01:10:26] Hoca: Yüksek bir ekonomik kalkınma hızı, ülkenin güçlü bir savunma kuvvetine sahip olması, kişinin yaşadığı çevrede ve işinde daha çok söz hakkına sahip olması, işinde şehirlerin ve köylerin güzelleştirilmesi.
+[01:10:41] Hoca: Önce en önemlisi soruluyor.
+[01:10:43] Hoca: Sonra ikinci soru da peki bundan sonra ikinci en önemlisi deniyor.
+[01:10:47] Hoca: Dört seçenekten yalnız ilk ikisi.
+[01:10:50] Hoca: Az önce söylediğim az seçenek yalnız ilk ikisi ilkesi gibi bir anlamda.
+[01:10:56] Hoca: Bu tarz sorduğumuz sorular.
+[01:11:11] Hoca: Mesela burada yine örnek sıralama soruları var.
+[01:11:19] Hoca: Ve burada bir soru formu tasarımımız.
+[01:11:24] Hoca: Biraz bundan bahsedip formu nasıl bir hale getirip ona göre yavaş yavaş toparlayacağız.
+[01:11:31] Hoca: Şimdi tek sorudan formun tamamına geçiyoruz.
+[01:11:36] Hoca: Bütün bir anket formunu tasarlıyoruz.
+[01:11:40] Hoca: Dört ilke var.
+[01:11:42] Hoca: Kısa, nesnel, basit, amaca uygun.
+[01:11:45] Hoca: Kısa dediğim 20 kelime, 3 virgül.
+[01:11:48] Hoca: Bu kural sezgisel değildir, ölçülmüştür arkadaşlar.
+[01:11:52] Hoca: Soru kökü uzadıkça yanıtsızlık artar ve orta nokta yığılmasına neden olur.
+[01:11:57] Hoca: Yani kararsızıma kaçış artar.
+[01:12:00] Hoca: Nesnel olması yönlendirmeden kaçırmak, ülkeyi kötü yöneten hükümetin politikalarını onaylıyor musunuz gibi soru olmaz.
+[01:12:10] Hoca: Kişiye onaylama şansı bırakmamışsınız mesela.
+[01:12:14] Hoca: Basit, teknik jargon ve terim içeren sorulardan kaçırmak gerekir.
+[01:12:19] Hoca: Ve amaca uygun olması da soru amaçladığı şeyi sormalı.
+[01:12:24] Hoca: Geçen ay kaç kitap okudunuz sorusu okuma alışkanlığı değil, hatırlama kapasitesini, beğenilme çabasını ölçer.
+[01:12:32] Hoca: Çünkü kişi hatırlayamaz ve çok okur görünmek isteyebilir.
+[01:12:37] Hoca: Forma bütün olarak bakınca bu aslında dört ilke daha eklenir.
+[01:12:44] Hoca: Birincisi bu ilkesi dediğimiz ilke var.
+[01:12:48] Hoca: Form genelden özele, kolaydan zora, nötrden hassasa gider.
+[01:12:52] Hoca: Demografik sorular yani yaş, cinsiyet, gelir, eğitim, forma...
+[01:12:57] Hoca: Formun başına değil sona konur, buna dikkat edin bir de.
+[01:13:01] Hoca: Başta sorulunca kişi sorgulanıyor gibi hisseder kendini, formu bırakır.
+[01:13:07] Hoca: İkincisi sıra etkisine neden olur.
+[01:13:10] Hoca: Önceki soru sonrakini etkiler.
+[01:13:13] Hoca: Klasik bir örnek vereyim size.
+[01:13:14] Hoca: Hayatınızdan ne kadar memnunsunuz soru sorusu.
+[01:13:18] Hoca: Evliliğinizden ne kadar memnunsunuz sorusundan önce sorulursa iki yanıt arasındaki korelasyon düşük.
+[01:13:25] Hoca: Sonra sorulursa yüksek çıkar.
+[01:13:27] Hoca: Çünkü evlilik sorusu önce gelince kişi genel memnuniyeti, evliliği düşünerek yanıtlar.
+[01:13:33] Hoca: Kural, genel soru önce, özel soru sonra hocalarım.
+[01:13:38] Hoca: Üçüncüsü tek madde, tek yargı.
+[01:13:41] Hoca: Yönetim ve öğretmenlerle iletişimden memnun musunuz?
+[01:13:44] Hoca: İki sorudur.
+[01:13:46] Hoca: Yani birinden memnun, ötekinden değilse kişi ne yazacak örneği?
+[01:13:50] Hoca: Farklı veri toplama yöntemlerimiz var.
+[01:13:58] Hoca: Bunları biliyorsunuz yüzde telefon, internetlerinden kağıtla.
+[01:14:03] Hoca: Mesela anketör müdahalesi, görüşülenle temas, mahremiyet, temsiliyet, maliyet.
+[01:14:11] Hoca: Ama önemli olan şu, yöntem soru biçimini bilirler.
+[01:14:15] Hoca: Yüzde anket kart.
+[01:14:17] Hoca: Ankette kart gösterilir.
+[01:14:18] Hoca: Uzun listeler ve sıralama soruları mümkündür.
+[01:14:21] Hoca: Anketör anlaşılmayan soruyu çıkarır.
+[01:14:24] Hoca: Ya da açıklar.
+[01:14:26] Hoca: Yani sondalar diyoruz buna.
+[01:14:28] Hoca: Ama anketör etkisi ve sosyal beğenirlik en yüksektir.
+[01:14:32] Hoca: Yani çünkü karşısında bir insan var ve ona oy vermedim demek zor oluyor.
+[01:14:38] Hoca: Telefonda kart yoktur mesela.
+[01:14:40] Hoca: Nokta sayısı az tutulur.
+[01:14:42] Hoca: Liste kısa olur.
+[01:14:43] Hoca: Sıralama neredeyse imkansızdır.
+[01:14:45] Hoca: Ama hızlı ve ucuzdur.
+[01:14:48] Hoca: İnternette mahremiyet en yüksektir.
+[01:14:50] Hoca: Hassas sorular daha dürüst yanıtlanır.
+[01:14:53] Hoca: Seçenek sırası otomatik karıştırılır.
+[01:14:56] Hoca: Mesela atlama mantığı kendiliğinden çalışır.
+[01:15:00] Hoca: Ama temsiliyet en düşüktür.
+[01:15:02] Hoca: Çünkü katılım kendiliğindendir.
+[01:15:04] Hoca: Yani bağlantıyı gören ve ilgilenen doldurur.
+[01:15:08] Hoca: Örneklem genç ve kentli olur genelde.
+[01:15:12] Hoca: Kağıt form, sınıf ve kurum uygulamalarında hala en yaygın yöntemdir kağıtlar.
+[01:15:19] Hoca: Anketör etkisi yoktur ama atlama mantığı yoktur.
+[01:15:23] Hoca: Eksik yanıt denetim yoktur.
+[01:15:25] Hoca: Kişi evet ise devam edin yönergesini görmeyebilir mesela.
+[01:15:29] Hoca: Gibi.
+[01:15:36] Hoca: Soru hazırladık.
+[01:15:38] Hoca: Bu formların test edilmesi var.
+[01:15:40] Hoca: Bir de yani uygulaması var.
+[01:15:41] Hoca: Nasıl uyguluyoruz bunları?
+[01:15:46] Hoca: Hiçbir form ilk yazıldığı haliyle sahaya çıkmaz.
+[01:15:50] Hoca: Yani odak grup toplantıları derinlemesine görüşmeler, saha testi ya da pilot çalışması bu slide'da gördüğünüz 3 test aracımız var.
+[01:16:01] Hoca: Odak grup formdan önce yapılır.
+[01:16:04] Hoca: Hedef kitleden böyle 6-8 kişiyle konu konuşulur.
+[01:16:08] Hoca: İnsanların bu konuyu hangi sözcüklerle anlattığı öğrenilir.
+[01:16:12] Hoca: Kapalı sorulara yazılacak seçenekler buradan doğar.
+[01:16:16] Hoca: Derinlemesine görüşme formla birlikte yapılır ve slide'daki bu 3 teknik kullanılır gördüğünüz.
+[01:16:23] Hoca: Yüksek sesle düşünme, uyarı, takip soruları, soruyu tekrarlama gibi.
+[01:16:31] Hoca: Yüksek sesle düşünme aslında kişi soruyu okurken ne anladığını, ne düşündüğünü sesle anlatır.
+[01:16:38] Hoca: Siz de dinlersiniz.
+[01:16:40] Hoca: Uyarı takip sorularında kişi yanıt verdikten sonra siz sorarsınız.
+[01:16:45] Hoca: Bu soruda sık derken ne düşündünüz mesela gibi.
+[01:16:49] Hoca: Haftada kaç kez demek istediniz gibi sorular sorulur böyle burada.
+[01:16:56] Hoca: Soruyu tekrarlama kişiden soruyu kendi sözcükleriyle yeniden söylemesini istersiniz.
+[01:17:02] Hoca: Belirsizlik orada ortaya çıkar mesela.
+[01:17:05] Hoca: Çünkü kişi soruyu sizin kastettiğinizden farklı söyler.
+[01:17:10] Hoca: Bu 3 tekniğin bütününe bilişsel görüşme denir bir anlamda.
+[01:17:15] Hoca: 5-10 kişiyle yapılır derinlemesine görüşmelerde.
+[01:17:19] Hoca: Saha testi yani pilot 20-30 kişi gerçek koşullarda gerçek formla.
+[01:17:28] Hoca: 4 şeye bakılır.
+[01:17:30] Hoca: Süre form kaç dakika sürüyor?
+[01:17:33] Hoca: 15 dakikaya aşıyorsa bırakma oranı yükselir.
+[01:17:37] Hoca: İkincisi boş bırakılan maddeler hangi madde çok boş kalmış o maddeye madde ya da ya anlaşılmıyor ya da rahatsız ediyordur.
+[01:17:45] Hoca: Üçüncüsü her maddenin dağılımı herkesin aynı yanıtı verdiği madde bilgi taşımaz ve atılır.
+[01:17:54] Hoca: Çünkü yayılımı olmayan, değişkenlik göstermeyen şey hiçbir şey ayırt edemez arkadaşlar.
+[01:18:01] Hoca: Dördüncüsü bir başkası maddeler arası korelasyon.
+[01:18:05] Hoca: Yani aynı kavramı ölçmesi gereken maddeler birlikte hareket ediyor mu gibi gibi.
+[01:18:17] Hoca: Toparlayayım ben.
+[01:18:20] Hoca: Soru bir bilgi talebidir.
+[01:18:24] Hoca: Ve hatası bizimdir.
+[01:18:26] Hoca: Yanıtlayıcı yanlış yanıt vermez.
+[01:18:28] Hoca: Bunu unutmuyoruz.
+[01:18:30] Hoca: Biz yanlış sormuşuzdur.
+[01:18:32] Hoca: Yanıt 4 adından geçer.
+[01:18:36] Hoca: Anlama, hatırlama, düzeltme ve biçimlendirme.
+[01:18:40] Hoca: Her adım hata üretebilir.
+[01:18:43] Hoca: Soru biçimi istatistik biçimidir.
+[01:18:46] Hoca: İkili soru yüzde verir, çoktan seçmeli, frekans iki kare verir, sıklık sorusu sıralı ölçek verir gibi gibi.
+[01:18:57] Hoca: Form kısa, nesnel, basit amacı uygun olması, genelden özele akması, hassas soruyu sona koymamız, demografik soruları en sona koymamız gerekir.
+[01:19:09] Hoca: Uygulama yöntemi, soru biçimini belirler ve hiçbir form test edilmeden sahaya çıkmaz.
+[01:19:19] Hoca: Önce bilişsel görüşme, sonra pilot yapmamız gerekir hocalarım.
+[01:19:27] Hoca: Bugünlük bu kadar.
+[01:19:28] Hoca: Haftaya somut örnekleriyle devam edeceğiz.
+[01:19:36] Hoca: Sesim geliyormuş, yanlışlıkla şeye bastım şimdi.
+[01:19:41] Hoca: Tamam, haftaya görüşmek üzere ve geçen haftada Şakir Hoca araya girdiği için devam etmedik bu kısımdan ama
+[01:19:47] Hoca: Şunu yapacağız, gruba örnekler atacağım.
+[01:19:53] Hoca: Örneklerin üzerinden WhatsApp grubunda böyle güzel, eğlenceli bir şeyler cevaplayıp bunlara bakmaya çalışalım.
+[01:20:00] Hoca: Yanlış sorular atayım, bir soru atarım.
+[01:20:03] Hoca: O sorunun düzenli halini siz böyle telefondan belki uygulamalı bir şeyler yapar, düzeltmeye çalışırız.
+[01:20:09] Hoca: Güzel olur diye düşünüyorum.
+[01:20:18] Hoca: Görüşmek üzere, Allah'a emanet olun.
+[01:20:20] Sevi̇m Harja: Teşekkür ederiz hocam.
+[01:20:24] Ömür Şeker: İyi günler.

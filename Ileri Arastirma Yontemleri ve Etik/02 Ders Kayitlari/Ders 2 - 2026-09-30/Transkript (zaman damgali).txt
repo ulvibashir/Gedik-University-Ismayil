@@ -1,0 +1,1678 @@
+[00:13:25] Hoca: Merhaba, merhaba, hoş geldiniz.
+[00:13:38] Kenan Eren: Merhaba Jean.
+[00:13:48] Hoca: Selamlar, şahane. Bu hafta tutturduk.
+[00:13:49] Lamia Azizova: Merhaba, hocam. Merhaba arkadaşlar.
+[00:13:52] Ömer Firat Sayil: Merhaba hocam.
+[00:13:55] Hoca: Merhaba, hepiniz hoş geldiniz.
+[00:14:12] Hoca: Selamım, selam.
+[00:14:12] Lamia Azizova: Hacan bana ses gelmiyor.
+[00:14:17] Hoca: Sadece size mi gelmiyor, diğerleri duyuyor mu beni?
+[00:14:20] Ömer Firat Sayil: Ben duyuyorum hocam.
+[00:14:24] Hoca: Lami Hanım, çıkıp bir daha gire.
+[00:14:31] Hoca: Başka yöntem bilmiyorum.
+[00:15:13] Hoca: Bu dönem araştırma yöntemleri dersinde birlikte olacağız.
+[00:15:28] Hoca: Araştırma yöntemleri ve etik tam adıyla.
+[00:15:31] Hoca: birkaç haftadır diyeceğim ama aslında geçen hafta ilk haftaydı.
+[00:15:38] Hoca: Bir önceki haftada lisansla ders başladığı için sanki burada da başlamış gibi ders yapmaya çalıştım.
+[00:15:45] Hoca: Ama olmadı tabii ki çünkü malum.
+[00:15:50] Hoca: Bu haftadan itibaren belki bugün iki konu bir arada yaparız.
+[00:15:56] Hoca: Düzenli bir şekilde devam edeceğiz.
+[00:15:58] Hoca: Konularımızı konuşacağız. tartışacağız.
+[00:16:02] Hoca: Siz ne kadar burada olursanız o kadar bu iş keyifli olur, düzenli olur.
+[00:16:08] Hoca: Ben de siz de eğer bir karşılıklı interaksiyon olursa o kadar fayda almamız mümkün oluyor.
+[00:16:18] Hoca: Yoksa işte birinin kendi kendine konuştuğu bir ders o kadar verimli olmuyor.
+[00:16:23] Hoca: Biliyorum bazı arkadaşlar çalışıyorlarmış.
+[00:16:25] Hoca: Onlar gelemeyeceklerini yazdılar.
+[00:16:27] Hoca: Tamam.
+[00:16:28] Hoca: Yani benim karşımda muhatap alacağım kadar.
+[00:16:30] Hoca: Yeterli sayıda öğrenci olduğu vakit sorun yok.
+[00:16:35] Hoca: Şu anda bakıyorum 47 öğrenci var.
+[00:16:39] Hoca: Yeterli.
+[00:16:40] Hoca: Ama diğerleri yani mecburiyetten dolayı dersli olan, sınavda olan, iş yerinde olan vesaire
+[00:16:49] Hoca: bu arkadaşlar daha sonra dinleyebilirler.
+[00:16:53] Hoca: Onu çok mesele etmem.
+[00:16:58] Hoca: Sınıftaki mevcut sayısı belli bir seviyenin altına indiği vakit ancak
+[00:17:02] Hoca: tekrardan sorun çıkartabilirim.
+[00:17:04] Hoca: Dersin belki neler içerdiğinden biraz bahsetmek öncesinde iyi olabilir mi?
+[00:17:18] Hoca: Olabilir.
+[00:17:19] Hoca: Bakın önümde açık olması da ben bir şey yapıyorum.
+[00:17:27] Hoca: Her ne kadar önümde açık olması da ben size anlatayım nelerden bahsedeceğimizi, neler yapacağımız bu dönem.
+[00:17:54] Hoca: İlk bir iki hafta biraz felsefe konuşuruz.
+[00:17:56] Hoca: Bilim nedir, bilgi nedir, bilmemizin kaynakları nelerdir, biraz varlık felsefesi, bilgi felsefesi gibi konulardan bahsediyor olacağız.
+[00:18:07] Hoca: Ondan sonra işte gerçeklik nedir, bilimsel bilgi nedir diye konuştuktan sonra bu iki haftamızı alıyor.
+[00:18:17] Hoca: Belki bu hafta iki konuyu bir arada yaparım ve böylelikle geçen haftanın da telafisi yapılmış olur.
+[00:18:23] Hoca: Ondan sonraki haftalarda grup kuruyorsunuz galiba WhatsApp grubu, o zaman ben de yazayım numaramı.
+[00:18:32] Hoca: Kim kuruyor bu grubu?
+[00:18:49] Hoca: Grup kuran bir ses versin ben kuruyorum diye.
+[00:19:10] Hoca: Kimse kurmuyor mu?
+[00:19:16] Tahir Huseynzade: Galiba herkese öylesini ağızda numarasını önce.
+[00:19:21] Yakup Kal: Ben kurabilirim hocam, sıkıntı yok. Tamam hocam. Geri dönük alabiliyorum hocam, sıkıntı olmuyor.
+[00:19:22] Hoca: Tamam sen kur abi.
+[00:19:25] Hoca: Hazır numaralar orada var.
+[00:19:27] Hoca: Onları alabiliyor musun?
+[00:19:32] Hoca: Tamam peki, anlaştık.
+[00:19:35] Hoca: İlk iki hafta bilim ve varlık felsefesi gerçeklik üzerine konuştuktan sonra
+[00:19:40] Hoca: araştırma sorusu nasıl sorulur?
+[00:19:45] Hoca: Bunun üzerine konuşacağız.
+[00:19:46] Hoca: Tabii ki bir soru sorabilmek için öncesinde o sorunun cevabının nerede olduğunu bilmek gerekir.
+[00:19:52] Hoca: Bunun için de döneceğiz, bakacağız.
+[00:19:54] Hoca: Araştırma sorusu nasıl sorulur sorusundan önce.
+[00:20:00] Hoca: Literatür taraması nasıl yapılır?
+[00:20:04] Hoca: Teori, tarihsel gelişim, daha önceki çalışmalar nereden bulunur?
+[00:20:10] Hoca: Bunun üzerine konuşacağız.
+[00:20:12] Hoca: Sonra araştırma sorusundan bahsedeceğiz.
+[00:20:15] Hoca: Devamında etik konulardan bahsedeceğiz.
+[00:20:18] Hoca: Hangi aşamalarda?
+[00:20:19] Hoca: İşte bir araştırmaya başlamadan önce araştırma sırasında ve sonrasında
+[00:20:23] Hoca: yani yazım aşamasında, raporlama aşamasında
+[00:20:26] Hoca: nasıl etik kurallarla bağlıyız?
+[00:20:31] Hoca: Bunlara nasıl riayet ederiz, etmek zorundayız?
+[00:20:34] Hoca: Bunlardan bahsedeceğiz.
+[00:20:35] Hoca: Sonrasında da iki grubumuz var.
+[00:20:38] Hoca: Bir, veri toplama teknikleri.
+[00:20:41] Hoca: İki, veri analiz teknikleri.
+[00:20:45] Hoca: Veri toplama teknikleri dediğimizde bir yüz yüze mülakatlarla nasıl toplarız?
+[00:20:50] Hoca: Odak grup üzerinden nasıl toplarız?
+[00:20:53] Hoca: Ve sonrasında anketler üzerinden nasıl toplarız?
+[00:20:57] Hoca: Tabii bu mülakatlarda, odak gruplarda ve anketlerde ne yapıyoruz?
+[00:21:01] Hoca: Soru soruyoruz.
+[00:21:03] Hoca: Soru sormayı öğrenmemiz gerekir en başta.
+[00:21:06] Hoca: Deyip insanlar nasıl yanıt verir?
+[00:21:09] Hoca: Soru nasıl sorulur diye bir oturum yapacağız.
+[00:21:13] Hoca: Ondan sonra bu konulara geçeceğiz.
+[00:21:16] Hoca: Diyelim ki soruları sorduk.
+[00:21:19] Hoca: Yüz yüze sorduk.
+[00:21:20] Hoca: Anket olarak sorduk.
+[00:21:22] Hoca: Efendim ve söyleyeyim, odak gruplarda sorduk.
+[00:21:24] Hoca: Sonra bunları nasıl analiz ederiz?
+[00:21:27] Hoca: Diyip bir de analiz meselesine geçeceğiz.
+[00:21:30] Hoca: Tabii sadece soru sorarak veri toplamıyoruz.
+[00:21:33] Hoca: Bunun dışında mevcut metinler var.
+[00:21:35] Hoca: Siyaset bilimciler için parti manifestoları var.
+[00:21:40] Hoca: Seçim bildirgeleri var.
+[00:21:42] Hoca: Hukukçular için daha önce alınmış kararlar var.
+[00:21:45] Hoca: Yüksek mahkeme kararları var.
+[00:21:48] Hoca: Yargıtay kararları, Sayıştay, Danıştay kararları vs.
+[00:21:52] Hoca: Mevcut tutanakları var.
+[00:21:54] Hoca: Yahut da gazeteler var.
+[00:21:55] Hoca: Genel olarak hepimiz için, tüm sosyal bilimler için gazeteler, sosyal medya, medya genel olarak veri toplayabileceğimiz alanlardan bir tanesi.
+[00:22:04] Hoca: Buralardan metin topladığımızda, söylem topladığımızda, fotoğraf ve karikatür topladığımızda bunları nasıl analiz ederiz?
+[00:22:14] Hoca: Bunu da konuşacağız.
+[00:22:16] Hoca: Bir taraftan veri toplamayı, yani bunlara nasıl ulaşırız?
+[00:22:21] Hoca: Onu ele alacağız.
+[00:22:23] Hoca: Ondan sonra da işte semiotik, yani gösterge bilim, fotoğraf, karikatür, afiş, simge, sembol nasıl yorumlanır?
+[00:22:32] Hoca: Bunu anlatacağım.
+[00:22:34] Hoca: Sonra ne bileyim, söylem, nutuk, söylev, her neyse.
+[00:22:39] Hoca: Bunlar nasıl yorumlanır?
+[00:22:41] Hoca: Ya da yazılı metinler, metin analizi nasıl yapılır?
+[00:22:44] Hoca: Bunun üzerinde de duracağız.
+[00:22:45] Hoca: Dönemin sonuna doğru bize Mustafa Kandırmaz Hoca katılacak.
+[00:22:50] Hoca: Ben işin istatistik kısmını anlatırken sıkılıyorum.
+[00:22:54] Hoca: Mustafa çok iyi iş yapıyor o konuda.
+[00:22:57] Hoca: Bize katılacak ve işte
+[00:23:03] Hoca: anketten topladığımız verileri, hem soru sorarken hem de sonrasında nasıl analiz ederiz?
+[00:23:09] Hoca: Buna dair sayısal çalışmaları nasıl yapacağımıza dair bize iki ya da üç oturumluk bazen daha fazla bir şey yapıyor.
+[00:23:22] Hoca: dersin ikinci kısmını anlatıyor.
+[00:23:27] Hoca: Vize sınavı ya da final sınavı gibi sorunlarımız yok.
+[00:23:32] Hoca: Bunun yerine ödevlerimiz var.
+[00:23:35] Hoca: Vize dönemi neden gelen ama çok öncesinden verdiğim bir vize ödevi olur.
+[00:23:42] Hoca: bazen soru olarak bazen ödev olarak veriyorum ve bunların cevaplarını uzaktan eğitim sistemi üzerinden topluyorum.
+[00:23:50] Hoca: Yine aynı şekilde final sınavını da ödev olarak yapıyorum.
+[00:23:55] Hoca: Genelde etik kurul başvuru formunu doldurmanızı sanki bir teze, bir projeye başlıyor olmuşçasına
+[00:24:04] Hoca: bu formu doldurup kurula bir başvuru göndermek üzere gerekli hazırlığı yapmanızı istiyorum.
+[00:24:15] Hoca: final sınavı olarak da şimdiye kadar öyle oldu, değişiklik olacağını zannetmiyorum.
+[00:24:20] Hoca: Bu etik kurul başvuru formunu ödev olarak alıyorum.
+[00:24:24] Hoca: Dediğim gibi bunların hepsini de online sistem üzerinden toplayacağım, online sistem üzerinden puanlayacağım.
+[00:24:30] Hoca: Herhangi bir şekilde okula gelmenize, benimle doğrudan fiziksel olarak temas kurmanıza, beni görmenize gerek kalmayacak.
+[00:24:36] Hoca: Sadece dediğim gibi dersleri gelin, dinleyin.
+[00:24:41] Hoca: Benim burada kendi kendime anlatmadığımdan emin olun, ondan çok sıkılıyorum.
+[00:24:49] Hoca: Sorusu olan var mı?
+[00:24:52] Hoca: Hocam sınav nasıl bulacak diye sormayın.
+[00:25:04] Hoca: Bir WhatsApp grubu kurulduğumda da, bu derste anlattığım slide'ları, ekmek materyalleri, ödevleri sisteme yüklerim ama bu WhatsApp grubu üzerinden de gönderirim.
+[00:25:17] Hoca: Onun için bir şekilde bu gruba üye olun.
+[00:25:21] Hoca: Grupta yazılan sorulara cevap veriyorum.
+[00:25:24] Hoca: Hemen her zaman cevap veriyorum.
+[00:25:26] Hoca: Ama gördüğüm vakit cevap veriyorum.
+[00:25:30] Hoca: Arkadaşlarımız sorularını bazen makul olmayan saatlerde yazıyorlar.
+[00:25:36] Hoca: Özellikle sınav öncesinde gece yarıları gruba atılan sorular oluyor.
+[00:25:43] Hoca: Bunu engelleyebiliriz ama bir başka yöntem engellemek yerine sessize almak.
+[00:25:50] Hoca: Hani sizi uyandırmayacak, rahatsız etmeyecek bir şekilde sessize alın bu grubu.
+[00:25:55] Hoca: Ben öyle yapıyorum.
+[00:25:57] Hoca: Gördüğüm vakitte cevap yazıyorum.
+[00:26:00] Hoca: Öyle gece bir, iki falan o saatlerde de soru sorana.
+[00:26:05] Hoca: Eğer ayaktaysam ya da bir nedenle uyandıysam kalkıyorum.
+[00:26:09] Hoca: İşte cevabı yazıyorum, geçiyorum.
+[00:26:12] Hoca: O saatte kimseyi uyandırmış olmak istemeyiz.
+[00:26:15] Hoca: Onun için muhakkak bu grubu sessize alın.
+[00:26:19] Hoca: Dediğim gibi final ya da sınav ya da ödev öncesi dönemlerde sabahlayabiliyorsunuz ve o dönemlerde canhıraş sürekli sorular gelebiliyor.
+[00:26:31] Hoca: Neyse yani bir önceki verilen cevapları da soruları da takip ederseniz aynı soruyu 10 kere cevaplamak zorunda kalmayız.
+[00:26:40] Hoca: Sorular tekrar edince bazen ben bile cevaplamıyorum arkadaşlarınız.
+[00:26:44] Hoca: Bak onun cevabı verildi demek durumunda kalıyorlar.
+[00:26:49] Hoca: Soru soracaksınız.
+[00:26:50] Hoca: Grubu da takip etmekte fayda var.
+[00:26:52] Hoca: Ne kadar büyük bir grup olacağız emin değilim ama 250 kişiye kadar çıktı bu gruptaki öğrenci sayısı.
+[00:26:59] Hoca: Bu sene o kadar olduğunu zannetmiyorum.
+[00:27:02] Hoca: Üstesinden gelemeyeceğimiz bir durum yok diye düşünüyorum.
+[00:27:08] Hoca: Tekrar soruyorum sorusu olan verme dersle ilgili içerikle ilgili.
+[00:27:15] Nihad Abdullayev: Sınav hangi aylarda oluyor?
+[00:27:28] Hoca: Yani sınavı verebilmem için benim belirli sayıda konuyu bitirmiş olmam lazım.
+[00:27:35] Hoca: Onun için final dönemi diye bir şey var.
+[00:27:37] Nihad Abdullayev: Yani final, final, final diye sınavlar oluyor mu?
+[00:27:44] Hoca: O bütün üniversitede aynı.
+[00:27:45] Nihad Abdullayev: Tamam, anladım hocam. Teşekkürler.
+[00:27:46] Hoca: Ben onu geçemiyorum.
+[00:27:48] Hoca: Ondan önce de vermem ondan sonra da vermem.
+[00:27:50] Hoca: Final döneminin en son günü yapıyorum genelde ödev teslim tarihini.
+[00:27:57] Hoca: Hızlıca da okumaya gayret ediyoruz.
+[00:28:00] Hoca: Ondan daha fazla bir şey vermem mümkün değil.
+[00:28:03] Hoca: Vizelerde de en az 5-6 hafta ders anlatmam lazım ki bir ödev verebileyim size.
+[00:28:11] Hoca: Tüm derslerde öyle sınav haftası diye bir şey var.
+[00:28:14] Hoca: 7. 8. hafta.
+[00:28:16] Hoca: Ben o hafta bir şey yapmayacağım.
+[00:28:18] Hoca: Yani o hafta sınav vermeyeceğim size.
+[00:28:20] Hoca: Ya onun bir hafta öncesinde veririm.
+[00:28:22] Hoca: Ya onun bir hafta sonrasında veririm.
+[00:28:25] Hoca: Çünkü o hafta bir şekilde yoğun oluyorsunuz.
+[00:28:29] Hoca: Ama dersimi işlemeye devam ederim onu söyleyeyim.
+[00:28:31] Hoca: Sınav var ben ders işlemiyorum gibi bir şey yok.
+[00:28:33] Hoca: Var mı başka?
+[00:28:45] Hoca: Yok.
+[00:28:46] Hoca: O zaman başlıyoruz.
+[00:28:48] Hoca: Hazır mıyız?
+[00:28:52] Hoca: Şimdi ilk soracağımız soru şu.
+[00:28:56] Hoca: Bu derste. nereden biliyorsun?
+[00:29:01] Hoca: Nereden biliyorsun?
+[00:29:02] Hoca: Mesela adını nereden biliyorsun?
+[00:29:03] Hoca: Ya da bildiğini iddia ettiğin şeyleri hakikaten nereden biliyorsun?
+[00:29:07] Hoca: Bilgimizin kaynakları genelde bir kendi kendimiz gördük.
+[00:29:15] Hoca: Yani kendi deneyimizi tecrübe ettik.
+[00:29:17] Hoca: Oradan biliyoruz.
+[00:29:18] Hoca: Yani başkasının söylemesine gerek yok.
+[00:29:21] Hoca: Ben kendim biliyorum bunu.
+[00:29:22] Hoca: Dediğimiz şeyler var.
+[00:29:24] Hoca: Birazdan geleceğiz.
+[00:29:26] Hoca: Bunlara işte kişisel deneyimler, gözlemler demişiz.
+[00:29:29] Hoca: İkincisi gelenekler. nereden biliyorsun?
+[00:29:32] Hoca: Çünkü yani geçmişten beri bu iş böyle yapılıyor.
+[00:29:36] Hoca: Eskiden beri böyle yapılıyor.
+[00:29:37] Hoca: Atalarımız, dedelerimiz, töremiz böyle söylüyor falan diyorlar ya.
+[00:29:41] Hoca: İşte gelenekler bir başka bilme kaynağı.
+[00:29:44] Hoca: Senin yapmana gerek yok.
+[00:29:45] Hoca: Her şeyi deneme yanılmayla öğrenmeye gerek yok.
+[00:29:48] Hoca: Zaten senden önce denemişler, yanılmışlar ve bir sonuç çıkartmışlar.
+[00:29:51] Hoca: Sonuç çıkartmışlar o zaman.
+[00:29:52] Hoca: Ulan.
+[00:29:54] Hoca: Üçüncüsü birbirlerine soruyoruz.
+[00:29:55] Hoca: Otorite dediğimiz insanlar var.
+[00:29:58] Hoca: Değil mi?
+[00:30:02] Hoca: Geleceğiz.
+[00:30:04] Hoca: Ve dördüncüsü bilmenin bir başka kaynağı bilim, bilimsel bilgi.
+[00:30:11] Hoca: Ve bugün bu bilmenin, bilginin bu dört kaynağı üzerine konuşacağız, tartışacağız ve birazcık da bu arkadaşlarımızı sorgulayacağız.
+[00:30:23] Hoca: Birinciyle başlayalım. birinciyle başlayalım. nereden biliyorsun?
+[00:30:26] Hoca: Çünkü kendi gözlerimle gördüm.
+[00:30:29] Hoca: Kendim tecrübe ettim dediğimiz şeyler var.
+[00:30:32] Hoca: Doğru doğru.
+[00:30:34] Hoca: Yani kendi kendine deneyerek öğrenebilirsin bir şeyi ama burada izafiyet dediğimiz bir mesele var.
+[00:30:42] Hoca: Görecelilik.
+[00:30:43] Hoca: İnsandan insana değişiyor o işler.
+[00:30:46] Hoca: Bugün hava nasıldı mesela?
+[00:30:49] Hoca: Bence sıcaktı.
+[00:30:50] Hoca: Ben talledim mesela.
+[00:30:51] Hoca: Eve geldim, kravatı çıkarttım, bunu almışım falan.
+[00:30:55] Hoca: Yok hocam serindi, üşüdük.
+[00:30:58] Hoca: Diyende çıkar mı?
+[00:30:59] Hoca: Çıkar.
+[00:31:01] Hoca: İşte burada şey devreye giriyorum.
+[00:31:04] Hoca: Kime göre?
+[00:31:06] Hoca: Neye göre?
+[00:31:08] Hoca: Bir izafiyet söz konusu.
+[00:31:09] Hoca: Hatta biz kendimiz bile aynı şeye bazen sıcak bazen soğuk diyebiliriz.
+[00:31:18] Hoca: Bilmiyorum, evde bebek çocuk olan var mı?
+[00:31:20] Hoca: Onlar bilirler.
+[00:31:22] Hoca: Bebeği yıkamak istediğinizde bir ılık su hazırlarsınız, sıcak su ama bebeği ne haşlamak ne de üşütmek istersiniz.
+[00:31:31] Hoca: Onu neyle test edersiniz?
+[00:31:33] Hoca: Sıcak mı, soğuk mu olduğunu?
+[00:31:38] Hoca: Var mı söyleyecek mi?
+[00:31:39] Hoca: Sevim Hanım söylüyor ama duymuyoruz.
+[00:31:42] Ugurcan Alper Aşan: Dirseğimizle bakıyoruz hocam.
+[00:31:44] Hoca: Sizin ses buraya gelmiyor.
+[00:31:45] Hoca: Bilgisayarınızda sorun var.
+[00:31:48] Hoca: Bak bravo.
+[00:31:50] Hoca: Niye elinle bakmıyorsun?
+[00:31:54] Ugurcan Alper Aşan: Özellikle ben aç olduğum için hocam elim sıcak, ışık zaten.
+[00:31:59] Ugurcan Alper Aşan: Oradaki deri daha basın.
+[00:32:00] Hoca: Yaşa.
+[00:32:01] Hoca: Elin sıcağı da alışık, soğuğa da alışık aslında.
+[00:32:04] Hoca: Onun için elimiz kolay kolay sıcağı soğuğa tepki vermiyor.
+[00:32:05] Ugurcan Alper Aşan: Evet.
+[00:32:08] Hoca: Çok sıcak olmadığı, çok soğuk olmadığı sürece ama o çocuğu haşlar ya da çocuğu üşütür.
+[00:32:15] Hoca: Ama dirseğin o kadar alışık değil sıcağı, soğuğa onun için daha tepki veriyorsun.
+[00:32:20] Hoca: Hem sıcağı da soğuğa da dirseğinle hala tepki verebiliyorsun.
+[00:32:25] Hoca: Onun için dirseğimizle test ediyoruz.
+[00:32:26] Hoca: Bebeği sıcak suya ya da soğuk suya sokmadan önce.
+[00:32:30] Hoca: Neyi anlatmaya çalışıyorum?
+[00:32:32] Hoca: Yani kişiden kişiye değişiyor.
+[00:32:33] Hoca: Ama bizim de dokunma duyumuz, elimizi mi derseğimizi mi dokundurduğumuza göre farklı algılar ve neticeler verebiliyor mu?
+[00:32:45] Hoca: O için hem bir kişiden kişiye değişme söz konusu, görelilik söz konusu.
+[00:32:57] Hoca: Bir de şu var, hafızayı beşer, neyle malumdur, nisyanda malumdur falan gibi bir laf var.
+[00:33:05] Hoca: Yani ne demek bu?
+[00:33:07] Hoca: Birisi söylesin.
+[00:33:11] Hoca: Hafızamız iyi bir kayıt cihazı değil.
+[00:33:15] Hoca: Aynı olayı gören, kendi gözleriyle gören, üç kişiye soruyorsun.
+[00:33:22] Hoca: Bu üçünün de gözü önünde olmuş bu olay.
+[00:33:26] Hoca: Üçü de ayrı hikayeler anlatıyorlar.
+[00:33:30] Hoca: Yalan mı söylüyorlar?
+[00:33:33] Hoca: Yalan söylemiyorlar. yalan söylemiyorlar. gördüklerini anlatıyorlar.
+[00:33:39] Hoca: Gördüklerini sandıkları şeyi anlatıyorlar.
+[00:33:44] Hoca: Çünkü herkes bir farklı görüyor, iki farklı hatırlıyor.
+[00:33:50] Hoca: Hele üzerinden zaman geçtiyse daha da bir farklı hatırlıyoruz.
+[00:33:57] Hoca: Beşiktaş'ta bir çocukcağız polisin dur iktidarına cevap vermiyor.
+[00:34:07] Hoca: Koşmaya devam ediyor ve çocuğu vuruyorlar.
+[00:34:09] Hoca: Hatırlıyor musunuz bu olayı?
+[00:34:10] Hoca: Bilmiyorum.
+[00:34:14] Hoca: Görgü tanıkları vardı.
+[00:34:17] Hoca: Çocuğun böyle kılıksız olduğu, terörist olduğu falan gibi şeyler söylediler.
+[00:34:20] Hoca: Yok yok abi kulaklık varmış.
+[00:34:22] Hoca: Walkman varmış.
+[00:34:25] Hoca: Benzer bir olay Londra metrosunda yaşandı.
+[00:34:28] Hoca: Londra metrosunda da yine kulaklı olan birini polisler vurdu.
+[00:34:33] Hoca: Onlar da, o da dur iktidarına cevap vermediği için vurdular çocuğu.
+[00:34:38] Hoca: Ve görgü tanıkları BBC'de ben kendimi izledim.
+[00:34:41] Hoca: Hatırlıyorum çok iyi.
+[00:34:45] Hoca: Muhtemelen yanlış hatırlıyorum.
+[00:34:48] Hoca: Eksik hatırlıyorum.
+[00:34:49] Hoca: Diyorlardı ki, üzerinden kordonlar çıkıyordu, intihar bombacısı gibi bir şeydi falan.
+[00:34:55] Hoca: Yok abi adam, o kordonlar falan dedikleri, kablolar dedikleri şey, Walkman'in kablolarıymış.
+[00:35:04] Hoca: O da öyle.
+[00:35:05] Hoca: Neyse, yani olmayan bir şeyi olmuş gibi zihnimiz bize gösterebilir.
+[00:35:13] Hoca: Ve biz bunu böyle anlatabiliriz.
+[00:35:14] Hoca: Ve yalan söylediğimizden değil, böyle gördüğümüzden, böyle gördüğümüzü sandığımızdan anlatabiliriz.
+[00:35:20] Hoca: İkincisi, üzerinden zaman geçtiyse, bu lanet olası, hafıza dediğimiz şey, rütüşler yapıyor.
+[00:35:31] Hoca: Düzeltiyor.
+[00:35:34] Hoca: Anlatırken daha güzel hale gelmesini sağlıyor.
+[00:35:37] Hoca: Böyle eklemeler yapıyorsun, süslemeler yapıyorsun.
+[00:35:41] Hoca: Ve keyifli bir hikaye anlatıyorsun arkadaşlarına.
+[00:35:44] Hoca: Sonra bakıyorsun, hakikaten öyle mi? Oldu diye birkaç kişiyle konuştuğunda olmamış.
+[00:35:51] Hoca: Uzun lafın kısası, bunu hatıralarda çok yaşarız.
+[00:35:54] Hoca: İşte bilmem ne döneminde, Ahmet bilmem ne paşa böyle anlatıyor, bilmem kim paşa böyle anlatıyor, bilmem kim böyle anlatıyor.
+[00:36:02] Hoca: Üçü de ayrı hikaye gelmişler.
+[00:36:04] Hoca: Niye öyle yazıyorlar? Yalancı uverişler.
+[00:36:06] Hoca: Değil abi.
+[00:36:08] Hoca: Değiştirmiş zihin, zihin işlemeye devam ediyor bir olayı.
+[00:36:12] Hoca: Hafıza dediğimiz şey, sıkıntılı bir şey.
+[00:36:14] Hoca: Bırak, hafıza hani zamana dayalı ve zamanla yıpranan bir şey diye düşünebiliriz.
+[00:36:22] Hoca: Zamanla yıpranmayan dokunma duymuz, görme duymuz, bunlar da aslında defosu olan, arızası olan duyular ve algılar yaratıyor bizde.
+[00:36:36] Hoca: Onun için kişisel deneyimlere ve gözlemlere dayanarak, ben biliyorum çünkü gözlerini de gördüm diyebiliyor muyuz deriz de her zaman doğru çıkmayabiliriz.
+[00:36:50] Hoca: Onun için bilgimizin birinci kaynağının canına okumuş oluruz.
+[00:36:57] Hoca: Bilgimizin ikinci kaynağı, ben her şeyi nasıl kendi başıma deneyimleyeyim, göreyim, edeyim mümkün mü bu?
+[00:37:05] Hoca: Test et, onayla.
+[00:37:07] Hoca: Atalarımız, babalarımız, nenelerimiz falan yani bunu denemişler, daha önce test etmişler, onaylamışlar ya da onaylamamışlar.
+[00:37:15] Hoca: Bizden öncekilerin deneyimleri var.
+[00:37:18] Hoca: Bu deneyimlerinden faydalanmak lazım.
+[00:37:21] Hoca: Hakikaten de halk psikolojisi dediğimiz, evrimsel psikoloji dediğimiz bir şey var mı?
+[00:37:26] Hoca: Koca karı ilacı diyoruz değil mi?
+[00:37:32] Hoca: Abi bir şey yarıyor falan.
+[00:37:33] Hoca: Niye yarıyor?
+[00:37:34] Hoca: Koca karı ilacı yarıyor abi işte.
+[00:37:36] Hoca: Eskilerin bir bildiği var falan.
+[00:37:38] Hoca: Eski topraklar falan diyoruz.
+[00:37:40] Hoca: Eski alışkanlıklar var.
+[00:37:44] Hoca: Peki, bunlar hakikaten her zaman bize gerçeği yalnızca, gerçeği söylüyorlar mı?
+[00:37:55] Hoca: Hakikaten de emin değiliz.
+[00:37:58] Hoca: Neden emin değiliz?
+[00:38:00] Hoca: Emin değiliz.
+[00:38:00] Hoca: Çünkü yani bu bazen böyle de çıkıyor ne bileyim işte yanığın üzerine diş macunu sürerler falan.
+[00:38:10] Hoca: Aman yapmayın falan doktorlar can hıraş uğraşıyorlar.
+[00:38:14] Hoca: Sıkın öyle bir şey yapmayın.
+[00:38:15] Hoca: Bir şey aramadığı gibi daha beter ediyor falan.
+[00:38:19] Hoca: İkincisi, yani doğru çıkmayabileceği gibi gelenek dediğimiz,
+[00:38:25] Hoca: istediğiniz şey ne kadar gelenek?
+[00:38:28] Hoca: Mesela mehter maaşları.
+[00:38:32] Hoca: Ne kadar eskidir?
+[00:38:33] Hoca: Var mı mehter marşı bilen zaman?
+[00:38:41] Ugurcan Alper Aşan: Ocakları davet edildikten sonra yazılmış, şu anda dinlediğimiz meteller diyebiliyorum.
+[00:38:46] Hoca: Yani ne kadar sonra?
+[00:38:47] Mehdi Javadzade: Bin yıl vardır hocam ya.
+[00:38:49] Ugurcan Alper Aşan: Yani günümüzden herhalde bir 150 yıl önce yazılmış.
+[00:38:54] Hoca: Bin yıl.
+[00:38:56] Hoca: Bin yıl diyen arkadaşımızı tepkik ediyoruz.
+[00:38:58] Hoca: Bize iyi bir örnek verdiği için.
+[00:39:00] Mehdi Javadzade: O benim.
+[00:39:02] Hoca: Şok abi, bin yıllık bir marş yok elimizde.
+[00:39:06] Hoca: Diğer arkadaş doğru olana daha çok yaklaştı.
+[00:39:10] Hoca: Kimdi bilmiyorum.
+[00:39:11] Hoca: Ama yüzey yıllık maaşımız da yok.
+[00:39:16] Hoca: Mehter marşları, Balkan savaşları sırasında yazıldı.
+[00:39:17] Mehdi Javadzade: Fatih Sultan Mehmet'in editlerini yapıyorlar da ben o zamandan zannediyom var. Fetih 1453'den var videolar.
+[00:39:19] Hoca: Yeniçeri ocağı kapatıldığı zaman mehteran bölüğü de kapatılıyor ve elimizde hiçbir nota yok.
+[00:39:43] Hoca: Yani neye benzediğine dair bir bilgi yok.
+[00:39:46] Hoca: Mehter marşlarının.
+[00:39:48] Hoca: Balkan savaşların da askerin motive etmesi ve coşkuya getirmesi için böyle maaşlar besteleme ihtiyacı.
+[00:39:56] Hoca: Enver Paşa tarafından talimat veriliyor.
+[00:39:56] Aydin Allahverdiyev: -Hocam, Mert Paşa tarafından yazılmıştı.
+[00:40:03] Hoca: Enver Paşa bestekar değil.
+[00:40:07] Hoca: Ama talimatı o veriyor.
+[00:40:08] Hoca: Ne zaman? işte 1912-1913.
+[00:40:13] Hoca: İşte Ceddin Deden Neslin Baban marşını yazan kişi 1950'lerde Eyüp'te ölüyor.
+[00:40:18] Hoca: Yani o kadar yakın dönemin insanları bunlar.
+[00:40:22] Hoca: Ya da bazı mehter maaşları çok iyi bilinenlerden bazıları Arif Nihat Asya tarafından yazılmış şiirler maaşları.
+[00:40:31] Hoca: Yani böyle bin yıllık, beş yüz yıllık falan bir geçmişi yok bu maaşların.
+[00:40:36] Hoca: Neyi anlatmaya çalışıyorum?
+[00:40:37] Hoca: Ha gelenek dedik ya, yüzlerce yıldır, binlerce yıldır falan.
+[00:40:42] Hoca: Yok abi, gelenek dediğin şey icat edilmiş bir şey olabilir.
+[00:40:46] Hoca: Ve yakın bir dönemde icat etmiş olabiliriz.
+[00:40:51] Hoca: Ne yapıyorlar?
+[00:40:52] Hoca: Birinci geleneksel bilmem ne festivali diyorlar değil mi?
+[00:40:58] Hoca: Tutarsa geleneksel olur.
+[00:40:59] Hoca: O inşallah maşallah.
+[00:41:01] Hoca: Birinci yaptık.
+[00:41:03] Hoca: İkinci, üçüncü, beşinci.
+[00:41:05] Hoca: Yüz beşinci olduğunda tamam geleneksel olduğuna ikna oluruz.
+[00:41:09] Hoca: Anlatabiliyor muyum?
+[00:41:14] Hoca: Gelenek dediğimiz şey hakikaten gelenek olmayabilir.
+[00:41:18] Hoca: Yüzlerce, binlerce yıllık bir birikime, mirasa, töreye, örte, adete dayanmayabilir.
+[00:41:26] Hoca: Ha dayansa bile doğru çıkmayabilir.
+[00:41:34] Hoca: O bakımdan gelenek üzerinden bildiğimiz şeyleri de ne yapmamız lazım?
+[00:41:41] Hoca: Sorulamamız lazım. nereden biliyorsun?
+[00:41:43] Hoca: Çünkü töremiz böyle.
+[00:41:44] Hoca: Abi belki töre yanlış diyebilir miyiz?
+[00:41:49] Hoca: Demeliyiz.
+[00:41:58] Hoca: Bir üçüncü bilginin bir başka kaynağı, birbirlere soruyoruz.
+[00:42:05] Hoca: Konunun uzmanına danıştık ve dediler ki, işte İsviçreli bilim adamlarının yaptığı deneyler sonucunda diye reklamlar vardı.
+[00:42:13] Hoca: Hala var mı öyle reklamlar bilmiyorum ama.
+[00:42:17] Hoca: İsviçreli bilim adamlarının hakikaten haberi var mı o deneylerden emin değiliz.
+[00:42:24] Hoca: Ama bir bilene sormak iyi bir fikir olabiliriz.
+[00:42:28] Hoca: Çünkü modern zamanlarda iş bölümü dediğim modernizmin en yaygın, en geçerli tariflerinden bir tanesi herkesin her şeyi bilmemesi.
+[00:42:39] Hoca: Modernizm öncesi dönemde işte adam papaz aynı zamanda, ilahiyatçı aynı zamanda, felsefeci aynı zamanda, bilim adamı aynı zamanda.
+[00:42:47] Hoca: Pastör aynı zamanda bilmem ne falan aşıyı da buldu, onu da buldu, onu da buldu falan.
+[00:42:52] Hoca: Bir ayrım henüz yok.
+[00:42:56] Hoca: Ama modernizmle birlikte, aydınlanmayla birlikte herkes kendi işini yapıyor.
+[00:43:02] Hoca: Hatta işte din, bilim ve felsefe ayrıldığı gibi bilim içerisinde de, kardeşim neyin uzmanısın sen?
+[00:43:15] Hoca: Cerrahi mi, kardiyoloji mi, pediatri mi, uzmanlıklar ortaya çıkıyor.
+[00:43:20] Hoca: Bir iş bölümü ortaya çıkıyor.
+[00:43:23] Hoca: Ve biz de o konuda uzman olan insanlara güveniyoruz.
+[00:43:29] Hoca: Onların söylediğini doğru olarak ya da bilgi olarak.
+[00:43:34] Hoca: Nereden biliyorsun?
+[00:43:35] Hoca: Çünkü işte konunun uzmanı böyle söyledi diyoruz ama buradaki sorunsalımız şu.
+[00:43:42] Hoca: Peki otorite dediğimiz adam yanlış yaparsa?
+[00:43:48] Hoca: Nasıl yanlış yaparsa?
+[00:43:50] Hoca: Birincisi abi, bir insan otorite olduğu için kendi alanı bile olsa, kendi alanında söylediği her şey doğru mu?
+[00:44:00] Hoca: Olmayabilir.
+[00:44:03] Hoca: Yani, ben kendimden biliyorum yani.
+[00:44:09] Hoca: Siyaset alanında benim söyleyeceğim her şeyi doğru kabul etmeyin arkadaşlar.
+[00:44:14] Hoca: Hiç kimsenin kabul etmiyor.
+[00:44:17] Hoca: Bu sosyoloji içinde, ne bileyim diğer sosyal, hatta sosyal olmayan asosyal bölümler içinde geçerli.
+[00:44:24] Hoca: Uzmanı olduğumuz alanlarda bile her zaman bir acaba koyuyoruz yani.
+[00:44:33] Hoca: Bir otorite olsan da ya da herkes seni işte saygıyla karşılaysa da falan.
+[00:44:38] Hoca: Dur bakayım, bir araştırayım diyen hoca en makbul hocadır aslında.
+[00:44:45] Hoca: Ama şimdi otorite olduğu alandaki şeyi sorguluyoruz.
+[00:44:50] Hoca: Bir de bu arkadaşların çok kötü bir huyu var.
+[00:44:54] Hoca: Bir alanda otoritesin diye Allah'ın cezası her alanda niye konuşuyorsun?
+[00:45:01] Hoca: Başka alanlarda, uzman olmadığın alanlarda, bir alanda uzmansın diye, onun dışındaki alanlarda konuştuğu vakit söylediklerimi doğru mu kabul edeceğiz?
+[00:45:12] Hoca: Sayın Celal Şengör mesela.
+[00:45:15] Hoca: İlber Ortaylı öldü, ölünün arkasından atıp tutmuyoruz.
+[00:45:20] Hoca: Ama Celal Şengör'ü tanıyorsanız, söyleyin bizim hoca senin arkandan atıp tutuyor diye belki dava eder beni.
+[00:45:29] Hoca: Adam jeolat diyor değil mi?
+[00:45:31] Hoca: Jeoloji uzmanı.
+[00:45:32] Hoca: Tarih konuşuyor, felsefe konuşuyor, ilahiyat konuşuyor, onu konuşuyor, bunu konuşuyor.
+[00:45:38] Hoca: Yani jeoloji konusunda otorite olması, diğer tüm konularda otorite olduğu, o konuda en doğru bilgiye sahip olduğu anlamına geliyor.
+[00:45:51] Hoca: Onun için tüm diğer alanlarda söylediklerini doğru mu kabul edeceğiz?
+[00:45:57] Hoca: Yani jeoloji konusunda da kusura bakma.
+[00:46:00] Hoca: Bak, Üşümez Soy, az daha üşütüp söylüyordum.
+[00:46:04] Hoca: Üşümez Soy başka şey söylüyor, öbürleri başka şey söylüyor.
+[00:46:08] Hoca: Deprem olacak mı, olmayacak mı, büyük deprem var mı, yok mu falan.
+[00:46:11] Hoca: O konuda bile otoriteler değil mi?
+[00:46:14] Hoca: Farklı şeyler söylüyor.
+[00:46:15] Hoca: Üstelik bu sosyal bilim değil.
+[00:46:17] Hoca: Yani sosyal bilimlerde biz birbirimizin karşıtı şeyleri, biraz da ideolojik olarak galiba, söylemeye alışığız.
+[00:46:25] Hoca: Ama hani daha böyle doğa bilimlerinde farklı şeylerin söylenmesi yadırgatıcı mı?
+[00:46:32] Hoca: Evet, öyle.
+[00:46:33] Hoca: Ama söylüyorlar mı, söylüyorlar mı?
+[00:46:35] Hoca: Çünkü nereden biliyorsun, otoriteler öyle diyor.
+[00:46:38] Hoca: Eee, diyoruz.
+[00:46:42] Hoca: Peki, ne yapacağız?
+[00:46:45] Hoca: Herkesten şüphe edeceğiz.
+[00:46:47] Hoca: Bu dersin şeyi o.
+[00:46:50] Hoca: Kendi deneyimlerimiz.
+[00:46:52] Hoca: Sıcak mı, soğuk mu?
+[00:46:54] Hoca: Elini mi soktun?
+[00:46:56] Hoca: Ya da bu biber acı mı, tatlı mı?
+[00:47:00] Hoca: Görelisin, onu söyle, ona göre söyle.
+[00:47:04] Hoca: Çünkü eğer Urfalıysan, bu biber senin için tatlı.
+[00:47:10] Hoca: Karadenizliysen bu biber senin için acı.
+[00:47:14] Hoca: Görelilik.
+[00:47:15] Hoca: Kendi deneyimlerim, Allah'ım güvenemem yani.
+[00:47:20] Hoca: Elimle baktım ama bana sıcak geldi.
+[00:47:22] Hoca: Bana sıcak geldi.
+[00:47:26] Hoca: Başkalarının deneyimi, kendine güvenmiyorsun.
+[00:47:28] Hoca: Başkalarına nasıl güveneceksin?
+[00:47:32] Hoca: Peki, bu verilere nasıl erişiyoruz?
+[00:47:35] Hoca: Kaynaklarımız ne kadar güvenilir?
+[00:47:39] Hoca: Bize anlatılanlar ne kadar gerçeği yansıtıyor?
+[00:47:42] Hoca: Ceddin deden, neslin babam, din senelik baş değilmiş.
+[00:47:45] Hoca: Hadi bakalım.
+[00:47:46] Hoca: 500 sene bile değilmiş.
+[00:47:49] Hoca: Zorlasak 100 sene ancak ediyor.
+[00:47:51] Hoca: Dur bakayım, 1912, 2012 ya.
+[00:47:54] Hoca: Üst seneyi geçmiş.
+[00:47:55] Hoca: Hadi kurtar birinizi.
+[00:47:58] Hoca: Ve, genelliklere dayanabileceğimiz bir dönemde mi yaşıyoruz?
+[00:48:05] Hoca: Atadan, babadan gördüğümüz şey böyle.
+[00:48:07] Hoca: Şimdi bunu yapmaya devam edeceğiz.
+[00:48:10] Hoca: Diyebilir miyiz? hıh.
+[00:48:12] Hoca: Ömer bir şey mi diyeceksin?
+[00:48:16] Ömer Firat Sayil: Genel anlamda bilimsel şüpheciliğimizi kaybetmeyeceğiz.
+[00:48:20] Ömer Firat Sayil: Onu anlıyorum o zaman.
+[00:48:21] Ömer Firat Sayil: Anlıyorum hocam.
+[00:48:23] Hoca: Evet, ben de lafı oraya getirecektim.
+[00:48:27] Hoca: HBB otoriteler, her haltı bilen otoriteler,
+[00:48:32] Hoca: kim adına, kimin ağzından, kimin için konuşuyorlar,
+[00:48:36] Hoca: bu Devlet Bahçeli gibi okunması gereken bir kısımdı.
+[00:48:41] Hoca: O bakımdan otoritelere de güvenemiyoruz.
+[00:48:44] Hoca: E ne yapacağız abi o zaman?
+[00:48:46] Hoca: Ne olacak bu iş?
+[00:48:47] Hoca: Nedir bizim halimiz?
+[00:48:49] Hoca: Ne yapmalı?
+[00:48:52] Hoca: O zaman Ömer'in söylediği gibi.
+[00:48:53] Hoca: O zaman Ömer'in söylediği gibi diyoruz ki, hiç bilimsel olanla bilimsel olmayan bir olur mu?
+[00:49:01] Hoca: Bilimsel olana itibar edeceğiz en azından bu derste.
+[00:49:06] Hoca: Her zaman bunu yapmak zorunda değilsiniz.
+[00:49:09] Hoca: Bu derste ve üniversitedeki çalışmalarınızda bunu yapmanız gerekiyor.
+[00:49:17] Hoca: Ben bazen bilimsel olmayanı da tercih edebiliyorum kişisel hayatımda.
+[00:49:21] Hoca: Kimi bağlar? beni bağlar. sana ne? tamam mı?
+[00:49:23] Hoca: Ama üniversitede yapacağımız çalışmalar da deneye dayalı, gözleme dayalı.
+[00:49:34] Hoca: Gözlem dediğimizde, deney dediğimizde bu şey değil.
+[00:49:36] Hoca: O çocuğa hazırladığımız suya elimizi batırmak gibi değil.
+[00:49:39] Hoca: Yani ona termometre sokacaksın.
+[00:49:41] Hoca: Şu kadar derece diyeceksin, çocuk üşümez diyeceksin.
+[00:49:45] Hoca: Ölçüm yapacaksın.
+[00:49:46] Hoca: Yani gözlem dediğimizde aslında kastımız ölç.
+[00:49:52] Hoca: Kişiden kişiye değişmeyecek bir gözlem yap.
+[00:49:57] Hoca: Bak burada kesin dedim ama sosyal bilimlerde kesinlik olmadığına bu dersin çok değil, birazdan belki ya da gelecek hafta çok kesin olmadığına dair ya da
+[00:50:09] Hoca: epey şey söyleyeceğiz.
+[00:50:10] Hoca: Ama diyelim ki bilimsellik biraz da kesinlik iddiasında bulunur.
+[00:50:17] Hoca: Ama daha ziyade mantıksallık burada esastır.
+[00:50:22] Hoca: Bilimsel dediğimiz zaman deneye, gözleme dayalı, eleştiriye açık, ampirik, hatta biraz da pimpirik bir bilgiden bahsediyoruz.
+[00:50:34] Hoca: Yanlışlanabilir.
+[00:50:35] Hoca: Aha bu ne demek?
+[00:50:36] Hoca: Bunu dönüp dönüp anlatacağım size.
+[00:50:38] Hoca: Belki bugün, belki gelecek hafta.
+[00:50:41] Hoca: Geleneklere değil, gözleme, ölçüme, deneye, ispata dayalı bir bilgiden bahsedeceğiz.
+[00:50:50] Hoca: Kanıtlanabilir olandan bahsedeceğiz.
+[00:50:54] Hoca: Hocam yanlışlanabiliyorsa nasıl kesin oluyor, yanlışlanabilirlik ne demek?
+[00:51:00] Hoca: Aklınıza geldi mi bu soru?
+[00:51:09] Hoca: Bilimsel bilginin en temel özelliklerinden bir tanesi yanlışlanabilir olması.
+[00:51:20] Hoca: Gözlem yapıyorsun, sıcak mı, soğuk mu?
+[00:51:23] Hoca: Sıcaktır diyorsun, ölçüyorsun, soğuk çıktı.
+[00:51:25] Hoca: Aa yanlışlayabiliyorsun.
+[00:51:29] Hoca: Doğru ya da yanlış diyebiliyorsun.
+[00:51:34] Hoca: Ölçebildin, gözlemleyebildin, deneyebildin.
+[00:51:43] Hoca: Yanlışlanamayacak bir bilgi söyleyin bana.
+[00:51:55] Hoca: Doğrudur ya da yanlıştır diyemeyeceğimiz için.
+[00:51:57] Mehdi Javadzade: Türk parası TL'dir. Böyle bir fakt gibi bir şey. Daha Wikipedia bilgileri yani. 2x2, 4'tür yani o hesap. Ben öyle düşünüyorum.
+[00:52:02] Hoca: Yok, öyle değil.
+[00:52:10] Ugurcan Alper Aşan: Hocam, göreceği de bir şey olması lazım.
+[00:52:12] Hoca: Ağabey buna yanlışlarsın ya da doğrularsın yani.
+[00:52:27] Hoca: Peki, çok dini meselelere girmek istememeye rağmen söyleyeyim.
+[00:52:27] Mehdi Javadzade: Ama ona da yanlış deyip çığır açanlar vardır. 2x2, 4'tür ama 5 deyip de bir şey yaparlar yani. Dinde öyledir yani.
+[00:52:31] Hoca: Mesela Allah'ın varlığı ve birliği.
+[00:52:33] Hoca: Buna doğru ya da yanlış demezsin.
+[00:52:35] Hoca: Buna iman edersin.
+[00:52:37] Hoca: Yok yok, girme oralara, girme oralara.
+[00:52:49] Hoca: 2 çarpı 2, 4 abi.
+[00:52:51] Hoca: O doğrulaşsın bak.
+[00:52:53] Hoca: Böyle alırsın 2 tane kalem.
+[00:52:56] Hoca: 2 tane kalem daha alırsın.
+[00:52:59] Hoca: 2 kalem, 2 kalem.
+[00:53:00] Hoca: Çarptık, bak 4 yaptık.
+[00:53:02] Hoca: Tamam mı? 4.
+[00:53:03] Hoca: Ha bu kalemler aynı değil diyorsun.
+[00:53:05] Hoca: Olsun. o dört.
+[00:53:09] Hoca: Bak, doğruladık şu anda.
+[00:53:12] Hoca: Ama bazı şeyleri doğrulayamazsın ya da yanlışlayamazsın.
+[00:53:17] Hoca: Tamam mı?
+[00:53:17] Hoca: Onlara iman edersin.
+[00:53:19] Hoca: Tamam mı?
+[00:53:20] Hoca: O bizim işimiz değil.
+[00:53:23] Hoca: Tamam mı?
+[00:53:26] Hoca: Meleklerin cinsiyeti üzerine bilimsel çalışma yapılmaz.
+[00:53:33] Hoca: Hiçbir inanışta yapılmaz.
+[00:53:36] Hoca: Ah! onlar inanıyorlar. inanıyorlar.
+[00:53:40] Hoca: İnanç meselesi bu.
+[00:53:42] Hoca: İnanç meselesi. tamam mı?
+[00:53:44] Hoca: O inanma meselesi.
+[00:53:46] Hoca: Bu doğrudur ya da yanlıştır diyemeyeceğin bir şey.
+[00:53:49] Hoca: Doğrudur ya da yanlıştır diyemeyeceğin için de bilimin konusu değil.
+[00:53:54] Hoca: Tamam mı?
+[00:53:55] Hoca: Bilimde biz doğrudur ya da yanlıştır diyebileceğimiz şeyleri çalışıyoruz.
+[00:54:01] Hoca: Anladın mı Mehdi?
+[00:54:02] Hoca: Herkes anladı mı bilmiyorum.
+[00:54:09] Hoca: Yani bu yanlış anlaşılmasın sonra.
+[00:54:13] Hoca: İtirası olan var mı?
+[00:54:16] Hoca: Tamam.
+[00:54:18] Hoca: Şimdi bilimsel bilgi şöyle bir döngümüz var.
+[00:54:25] Hoca: Dedik ya gözleme dayanıyordur.
+[00:54:28] Hoca: Gözlüyorsun, gözlüyorsun, ne yapıyorsun?
+[00:54:29] Hoca: Gözlüyorsun ve diyorsun ki galiba böyle olursa böyle oluyor.
+[00:54:34] Hoca: Buna ne diyoruz?
+[00:54:35] Hoca: Buna hipotez diyoruz.
+[00:54:36] Hoca: Yani bir tahminde bulunuyorsun.
+[00:54:39] Hoca: Bak gözlemden hipoteze, tahmine gittin.
+[00:54:43] Hoca: Sonra ya bu tahminli olmaz.
+[00:54:45] Hoca: Hadi deneyelim. tamam mı?
+[00:54:47] Hoca: Bir işte düzenek kuruyorsun.
+[00:54:49] Hoca: Böyle olunca böyle oluyor mu?
+[00:54:51] Hoca: Hadi tekrar edelim.
+[00:54:52] Hoca: Hadi bir daha yapalım falan.
+[00:54:54] Hoca: En sonunda eğer tutarlı çıkarsa, her seferinde aynı şey oluyorsa, bunu tutarlılık testini defalarca geçebiliyor ise bir teoriye dönüşüyor.
+[00:55:08] Hoca: Kurama dönüşüyor.
+[00:55:10] Hoca: Demek ki teori neymiş?
+[00:55:14] Hoca: Teori doğruluğu onlarca, yüzlerce, binlerce kez test edilip onaylanmış olan, bilimsel gözlemlerden çıkartılmış olan sonuçlarmış.
+[00:55:30] Hoca: Hani teori için şey diyorlar ya, o teori en iyi sebeb kesin değil falan.
+[00:55:34] Hoca: Hayır hayır.
+[00:55:35] Hoca: Teori, diya ile kesin bir şeydir.
+[00:55:39] Hoca: Teori dediğimiz şey, gözlemlediğimiz, test ettiğimiz, bir daha gözlemlediğimiz, bir daha test ettiğimiz, defalarca test ettikten sonra tutarlı olarak bir neden sonuç ilişkisi ortaya konulduğu vakit diyoruz ki bu teori ortaya çıktı.
+[00:56:02] Hoca: Teori onun için doğrulanması gereken bir şey değil.
+[00:56:06] Emil Mammadli: Hocam ama yine de mesela teorilerin de ne zamansa yanlışlanma ihtimali yine de kalıyor değil mi? Yani o bir defa olup gidecek bir şey değil.
+[00:56:08] Hoca: Yüzlerce, bindence kez doğruluğu kanatlanmış olan bir şeydir, onu da söyleyelim.
+[00:56:15] Hoca: Peki, her seferinde...
+[00:56:16] Hoca: Yani, henüz yasa değiller onu söylüyorsa.
+[00:56:30] Emil Mammadli: Aynen.
+[00:56:31] Hoca: Ama teori yanlışlama ihtimalimiz senin ya da benim, ben söyleyeyim, yok.
+[00:56:36] Emil Mammadli: E tabi ki.
+[00:56:37] Hoca: Bir teorinin devrilmesi demek, yıkılması demek, devrimsel bir dönüşüm yaşıyoruz demek.
+[00:56:52] Emil Mammadli: Aynen öyle.
+[00:56:53] Hoca: Ne mesela, şu bir teori midir?
+[00:56:58] Hoca: Bir zamanların biliminin teorisidir.
+[00:57:00] Hoca: Nedir o?
+[00:57:02] Hoca: Evrenin merkezinde dünya var ve güneş ve tüm diğer gezegenler dünyanın çevresinde dönüyorlar.
+[00:57:06] Emil Mammadli: Aynen işte ben de onu örnek etmek istedim.
+[00:57:10] Hoca: Tamam, bu aslında doğruluğu defalarca gözlemlenmiş bir teori değil.
+[00:57:18] Hoca: Çünkü doğruluğunu bunu test etmemişlerdi.
+[00:57:22] Hoca: Bunu Aristo ortaya atmıştı.
+[00:57:25] Hoca: Milattan önce, bilmem kaç yılında.
+[00:57:29] Hoca: Dedik ya, dinle bilim ayrılmamıştı bir dönem.
+[00:57:32] Hoca: O dinle bilimin el ele gittiği dönemde kilise babaları Aristo'nun yazdıklarını okudular, ettiler.
+[00:57:37] Hoca: Ve dediler ki,
+[00:57:39] Hoca: Aristo bunu böyle söylüyorsa,
+[00:57:41] Hoca: yani, o günün bilimi bunu söylüyorsa,
+[00:57:46] Hoca: kesin İncil'de de bu vardır.
+[00:57:50] Hoca: Ve bunu dinselleştirdiler.
+[00:57:53] Hoca: Yani, aslında,
+[00:57:56] Hoca: bilimsel olan bir şeyi
+[00:57:57] Hoca: dine taşıdılar.
+[00:58:00] Hoca: Bilimsel olan şey neydi?
+[00:58:03] Hoca: Yanlışlanabilir bir şeydi, değil mi?
+[00:58:06] Hoca: Dinsel olan ne?
+[00:58:08] Hoca: Yanlışlayamaz. iman edersin. tamam mı?
+[00:58:12] Hoca: E, Kopernik çıktı.
+[00:58:14] Hoca: İşte, Giordano Bruno çıktı.
+[00:58:16] Hoca: Galilei Galileo çıktı.
+[00:58:17] Hoca: Abiler dediler, bak, dünya dönüyor.
+[00:58:20] Hoca: Ve tüm diğer gezegenlerle birlikte,
+[00:58:24] Hoca: güneşin etrafında dönüyor.
+[00:58:26] Hoca: Şimdi, Galileo ve arkadaşları,
+[00:58:28] Hoca: ya da Kopernik ve arkadaşları,
+[00:58:30] Hoca: aslında,
+[00:58:31] Hoca: bilimsel bir yaklaşımı,
+[00:58:34] Hoca: yaklaşıma meydan okuyorlar, değil mi?
+[00:58:39] Hoca: Olması gereken o.
+[00:58:41] Hoca: ama kilise babaları,
+[00:58:44] Hoca: Aristo'nun,
+[00:58:46] Hoca: o dönemin bilimsel argümanlarını,
+[00:58:51] Hoca: dinin içine sokmaları neticesinde,
+[00:58:53] Hoca: ya da dinselleştirmeleri neticesinde,
+[00:58:55] Hoca: Galileo ve arkadaşları,
+[00:58:57] Hoca: dini sorguluyor konumuna düştüler.
+[00:59:00] Hoca: bunun dinle alakası yok.
+[00:59:03] Hoca: Niye dinin içine soktun ki sen bunu?
+[00:59:07] Hoca: E, ne oldu sonra?
+[00:59:09] Hoca: Değişti.
+[00:59:10] Hoca: Aaa, dinimizi hakaret ediyor.
+[00:59:12] Hoca: Yok, abi, dinini hakaret ediyor.
+[00:59:13] Hoca: Bak, gözlemledi ve
+[00:59:15] Hoca: o güne kadar,
+[00:59:16] Hoca: doğru kabul ettiğim bir şeyin,
+[00:59:17] Hoca: doğru olmadığını gösterdi.
+[00:59:21] Hoca: Oysa, senin İncil'inde de aslında bu yok.
+[00:59:24] Hoca: Sen niye bunu İncil'e sokuyorsun,
+[00:59:25] Hoca: ya da İncil'de bunu bulmaya çalışıyorsun?
+[00:59:28] Hoca: Tamam mı?
+[00:59:29] Hoca: Bu, büyük devrimsel bir dönüşümdür bu aya.
+[00:59:32] Hoca: Tamam mı?
+[00:59:33] Hoca: Yani, bir zamanın biliminin,
+[00:59:36] Hoca: yıkılıp,
+[00:59:37] Hoca: yeni bir bilimin tesis edilmesi,
+[00:59:39] Hoca: devrimsel bir, bilim devrimidir, değilim.
+[00:59:44] Hoca: kolay kolay olmaz.
+[00:59:50] Hoca: Bizim de boyumuzun bir hayli ötesindedir.
+[00:59:54] Hoca: Ama biz şu anda,
+[00:59:57] Hoca: işte mikroskoplarla, teleskoplarla,
+[01:00:00] Hoca: onlarla, bunlarla bulunmuş olan şeylerin
+[01:00:02] Hoca: doğruluğundan şüphe etmiyoruz.
+[01:00:08] Hoca: Etsek bile etmiyoruz.
+[01:00:10] Hoca: Mesela,
+[01:00:11] Hoca: Plüton gezegen mi değil mi falan?
+[01:00:13] Hoca: Öyle şeyler tartışılıyor.
+[01:00:15] Hoca: Tamam.
+[01:00:16] Hoca: Ama Plüton'un varlığını sorgulamıyoruz.
+[01:00:19] Hoca: Orada duruyoruz. gözlüyoruz. var.
+[01:00:22] Hoca: Bunun içinde mi, dışında mı?
+[01:00:24] Hoca: Güneş sisteminin içinde mi, dışında mı?
+[01:00:26] Hoca: Çok kenarında kalıyor falan.
+[01:00:28] Hoca: Neyse yani,
+[01:00:28] Hoca: böyle bir tartışma götürülüyor.
+[01:00:30] Hoca: ama yani, ne diyelim,
+[01:00:35] Hoca: normal bilim dediğimiz şey,
+[01:00:37] Hoca: bizim şu anda yaptığımız,
+[01:00:39] Hoca: var olan bilimi devirmek üzerine inşa edilmiyor.
+[01:00:44] Farid Ahmadli: Hocam bir soru sorabilir miyim?
+[01:00:45] Hoca: Kime göre?
+[01:00:46] Hoca: Buğuna göre geleceğiz bunlara.
+[01:00:49] Hoca: Sor.
+[01:00:50] Farid Ahmadli: O zaman bir teori aksiyoma dönüşebilir mi?
+[01:00:53] Farid Ahmadli: Öyle diyebilir miyiz?
+[01:00:55] Hoca: Teori aksiyomdan fazlasıdır.
+[01:01:00] Hoca: yasa değildir sadece.
+[01:01:01] Farid Ahmadli: Yani birkaç şey...
+[01:01:03] Hoca: Yasa ne, yasa ne?
+[01:01:04] Hoca: Bak yasa ne?
+[01:01:05] Hoca: Yasa bu.
+[01:01:07] Hoca: Düşüyor. gerçekimi kanun. kanun bu. tamam mı? gerçekimi düşer.
+[01:01:14] Hoca: Teori ne teorisi?
+[01:01:15] Hoca: İşte,
+[01:01:16] Hoca: E eşitir mc kare.
+[01:01:19] Hoca: O,
+[01:01:19] Hoca: teori değil mi?
+[01:01:21] Hoca: Görelilik teorisi.
+[01:01:22] Hoca: Ama onu da değilleyemiyorsun.
+[01:01:26] Hoca: Ortadan kaldıramazsın. kolay kolay.
+[01:01:31] Hoca: Bir ihtimal var mı kaldırman için?
+[01:01:33] Hoca: Varsa.
+[01:01:33] Hoca: Ama hadi bakalım kaldırsın.
+[01:01:38] Hoca: Çünkü,
+[01:01:39] Hoca: çok kere test edilip onaylanmış bir şey o.
+[01:01:44] Hoca: Yeni bir şey değil.
+[01:01:47] Hoca: Deney her seferinde yapmak şart mı?
+[01:01:49] Hoca: Özellikle sosyal dinler.
+[01:01:51] Hoca: Yapmamız şart değil.
+[01:01:52] Hoca: Üstelik kolay da değil,
+[01:01:54] Hoca: doğru da değil.
+[01:01:56] Hoca: Mesela gözlüyoruz.
+[01:01:57] Hoca: Toplumda sorunlar görüyoruz.
+[01:01:59] Hoca: Meseleler görüyoruz. işletmede, şirkette,
+[01:02:01] Hoca: işte insan kaynaklarında,
+[01:02:03] Hoca: her neyse.
+[01:02:05] Hoca: Bunun için ama bizden önce
+[01:02:07] Hoca: insanların yaptığı gözlemler,
+[01:02:10] Hoca: yani sosyal bilimcilerin yaptığı gözlemler
+[01:02:12] Hoca: oluşturdukları teoriler var,
+[01:02:15] Hoca: kuramlar var. biz gözlemlerimizi
+[01:02:18] Hoca: kuramlara dayanarak diyoruz ki,
+[01:02:21] Hoca: buna dayanarak söylüyorum.
+[01:02:23] Hoca: Yani neye dayanarak söylüyorsun?
+[01:02:25] Hoca: Şimdiye kadar yapılmış bütün çalışmaların
+[01:02:27] Hoca: ortaya çıkarttığı,
+[01:02:29] Hoca: neden sonuç ilişkisine dayanarak diyoruz ki,
+[01:02:32] Hoca: şöyle olursa şöyle olursun.
+[01:02:35] Hoca: Tahminle bulmuyorsun.
+[01:02:36] Hoca: Yani bir çıkarım ya da hipotez inşa ediyoruz.
+[01:02:40] Hoca: Bu da bilinmedi, bu da bilinmez.
+[01:02:42] Hoca: Deney var mı burada?
+[01:02:43] Hoca: Yok.
+[01:02:45] Hoca: Deneyi kim yaptı?
+[01:02:46] Hoca: Deneyi o kuralı oluşturan insanlar zaten
+[01:02:48] Hoca: bilimsel gelenek değilim.
+[01:02:51] Hoca: Zaten seneler içerisinde test edilmiş,
+[01:02:53] Hoca: onaylanmış, test edilmiş,
+[01:02:55] Hoca: onaylanmış bir yığın,
+[01:02:56] Hoca: bir kütle,
+[01:02:58] Hoca: bir şey oluşmuş,
+[01:03:01] Hoca: heybetli bir bilgi birikimi oluşmuş.
+[01:03:04] Hoca: Ona sırtını dayıyorsun ve diyorsun ki,
+[01:03:06] Hoca: ona dayanarak sallıyorsun.
+[01:03:08] Hoca: Böyle olursa böyle olur.
+[01:03:11] Hoca: Sen mi yaptın?
+[01:03:12] Hoca: Deneyi yok ama yapıldı.
+[01:03:13] Hoca: Kaç kere denendi?
+[01:03:15] Hoca: Kuram dediğimiz,
+[01:03:16] Hoca: teori dediğimiz şey bu.
+[01:03:18] Hoca: Ve gözlemlerimizi kurama dayandırarak
+[01:03:20] Hoca: bir neticeye ya da çıkarma,
+[01:03:22] Hoca: ya da tahmine ya da hipoteze
+[01:03:23] Hoca: evirebilir miyiz?
+[01:03:25] Hoca: Evet, yapabilir miyiz?
+[01:03:28] Hoca: Genelde ödevlerinizde sizin yaptığınız projelerinizde
+[01:03:31] Hoca: aslında bu oluyor.
+[01:03:35] Hoca: Ne yapıyoruz?
+[01:03:37] Hoca: Bilimsel bilgi dediğimizde
+[01:03:39] Hoca: yaptığımız şeyin bir mantıksallık oluşturuyoruz aslında.
+[01:03:48] Hoca: Genelleme yapmaya çalışıyoruz.
+[01:03:50] Hoca: Neye dayanarak?
+[01:03:51] Hoca: Evet, gözleme vesaire ama niye yapıyoruz?
+[01:03:54] Hoca: Hayat zor çünkü.
+[01:03:56] Hoca: Hayat zor.
+[01:03:57] Hoca: Hayatı kolaylaştırmak için
+[01:03:59] Hoca: belirsizliği,
+[01:04:01] Hoca: hayatımızda çok belirsizlik var.
+[01:04:03] Hoca: Neyin, nasıl, ne zaman olacağı,
+[01:04:04] Hoca: başımıza ne geleceği falan belli değil ya.
+[01:04:07] Hoca: İşte o belirsizliği azaltmaya çalışıyoruz.
+[01:04:10] Hoca: Bunun için de bir nedensenlikler
+[01:04:12] Hoca: ağı oluşturmaya çalışıyoruz.
+[01:04:14] Hoca: Ya da öyle bir nedensenlikler
+[01:04:16] Hoca: ağı olduğu varsayımına dayanıyoruz ki
+[01:04:18] Hoca: içimiz bir ölçüde rahatlasın.
+[01:04:20] Hoca: Böyle yaparsan böyle olur.
+[01:04:21] Hoca: Derslerinde çalışırsan başarılı olursun.
+[01:04:23] Hoca: Yok abi, o her zaman öyle olmuyor yani.
+[01:04:26] Hoca: Çalıştığın halde başarılı olmayabilirsin.
+[01:04:28] Hoca: Ama çalışmazsan başarılı olma ihtimalin yok.
+[01:04:32] Hoca: Neyse.
+[01:04:33] Hoca: Yani tek bir nedensellik de yok.
+[01:04:35] Hoca: Bunu da söyleyeyim.
+[01:04:37] Hoca: Bu nedenselliği nasıl izah edebiliriz?
+[01:04:41] Hoca: Bilimsel nedensellik genellenebilir olmalı.
+[01:04:46] Hoca: Yani ıslandım çünkü dışarıda yağmur yağıyordu.
+[01:04:49] Hoca: Özellikle dün mesela değil mi?
+[01:04:51] Hoca: Baya yağmur yağıyordu.
+[01:04:52] Hoca: Niye ıslandık?
+[01:04:54] Hoca: Çünkü şemsiyemiz yoktu.
+[01:04:59] Hoca: Yeni başladı yağışlar.
+[01:05:00] Hoca: Şimdi bu ilişki ne kadar genellenebilir?
+[01:05:05] Hoca: Her yerde, her şekilde yağmur yağdığında ıslanıyor muyum?
+[01:05:10] Hoca: İçeride değilsen ıslanırsın.
+[01:05:12] Hoca: Şemsiyem yoksa ıslanırsın.
+[01:05:15] Hoca: Bak şimdi
+[01:05:16] Hoca: bir tek sen mi ıslanırsın?
+[01:05:19] Hoca: Yok. herkes ıslanır.
+[01:05:21] Hoca: Özneden, kişiden, mekandan, zamandan
+[01:05:25] Hoca: arındırdığımız halde
+[01:05:29] Hoca: bir genelleme yapma gayreti içerisinde olmanız gerekiyor.
+[01:05:35] Hoca: Herkes yağmur yağdığında ıslanır.
+[01:05:39] Hoca: Herkes her yerde yağmur yağdığında ıslanır.
+[01:05:45] Hoca: Herkes her yerde, her zaman
+[01:05:46] Hoca: ha bak bak daha da genel oldu, daha güzel oldu.
+[01:05:50] Hoca: Islanır.
+[01:05:52] Hoca: Tabii ki ne diyeceğiz?
+[01:05:53] Hoca: Sonuna ceteris paribus, tüm diğer koşullar eşit ediyoruz.
+[01:05:57] Hoca: bir ağacın altında değilsen, bilmem ne, değilsen şöyle, değilsen böyle, değilsen vesaire vesaire.
+[01:06:06] Hoca: Ve yapmaya çalıştığımız şey
+[01:06:07] Hoca: böyle bir genelleme.
+[01:06:11] Hoca: Kuram meselesine dayanamadım.
+[01:06:14] Hoca: Önceki slide'lar da anlattım.
+[01:06:17] Hoca: Burada geriye ne bırakmışız?
+[01:06:20] Hoca: Bakalım şöyle bir slide'ımıza.
+[01:06:22] Hoca: Kuram demişiz yani teori.
+[01:06:25] Hoca: Böyle olumsuz bir anlamda
+[01:06:27] Hoca: kullandığı o genelde.
+[01:06:29] Hoca: Deniyor ki,
+[01:06:30] Hoca: abi çok teorik konuşuyor adam, bir halt anlamadım falan.
+[01:06:34] Hoca: Ya da koskoca
+[01:06:36] Hoca: İlber Ortaylı,
+[01:06:38] Hoca: Allah rahmet eylesin,
+[01:06:41] Hoca: diyor ki,
+[01:06:43] Hoca: evrim teorisi o daha
+[01:06:44] Hoca: teori ispat edilmedi diyor.
+[01:06:51] Hoca: Hocam sen geçen seneki grip virüsünün bu seneki grip virüsüyle aynı olduğunu mu düşünüyorsun?
+[01:06:59] Hoca: Değil değil mi?
+[01:07:00] Hoca: Grip ışısı çıkmadı henüz.
+[01:07:02] Hoca: Diyorlar mı? diyorlar.
+[01:07:04] Hoca: Ne oluyor o grip virüsüne?
+[01:07:06] Hoca: Ya da COVID ne oldu?
+[01:07:09] Hoca: COVID gelişti değil mi?
+[01:07:12] Hoca: Mutasyona uğradı diye bir laf duydunuz mu?
+[01:07:15] Hoca: Mutasyon ne?
+[01:07:18] Hoca: Evrim değişiyor.
+[01:07:21] Tahir Huseynzade: Zamanla şekil değişmiş.
+[01:07:21] Hoca: Değişiyor. değişiyor. evrim geçiriyor.
+[01:07:25] Hoca: Yani maymundan geldin gelmedin.
+[01:07:27] Hoca: Başka bir hikaye.
+[01:07:29] Hoca: Neyse zaten evrim teorisi de maymundan geldik demiyor.
+[01:07:32] Hoca: Ama evrim teorisi
+[01:07:35] Hoca: yani ispat edilmemiş bir şey değil.
+[01:07:39] Hoca: İspat edilmiş bir şey.
+[01:07:40] Hoca: Kimseye söylemeyin. tamam mı?
+[01:07:43] Hoca: Onlarca, yüzlerce, binlerce ispat edilmiş evrimsel biyoloji diye bir şey var.
+[01:07:48] Hoca: Yani virüsler, mikroplar evrim geçiriyorlar.
+[01:07:50] Hoca: Her sene geçiriyorlar bu lanet odası şeyler.
+[01:07:53] Hoca: Tamam mı? onun için
+[01:07:54] Hoca: aşısını, ilacını yapamıyoruz.
+[01:07:57] Hoca: Tamam mı?
+[01:07:58] Hoca: Bunlar hep teori.
+[01:07:59] Hoca: Hayat böyle değil.
+[01:08:00] Hoca: Gerçek değil. bunlar teori. yok bak.
+[01:08:03] Hoca: Teori o değil.
+[01:08:04] Hoca: Kuramlar
+[01:08:05] Hoca: belirli bir konuda
+[01:08:07] Hoca: birbiriyle ilişki
+[01:08:09] Hoca: bir dizi önerme bütünü.
+[01:08:12] Hoca: Tamam mı?
+[01:08:13] Hoca: O konuda sorduğumuz soruların hepsinin
+[01:08:15] Hoca: yanıtlarının hepsinin bir bütünü.
+[01:08:17] Hoca: Yani
+[01:08:18] Hoca: bunların çoğu test edilmiş.
+[01:08:20] Hoca: Bir kısmı gelecekte test edilebilir.
+[01:08:23] Hoca: Ama kuram şimdiye kadar test edip onayladığımız şeylerden ortaya çıkarttığımız bir sonuç
+[01:08:36] Hoca: diyelim.
+[01:08:41] Hoca: Ve evet yani kuramlar değişebilir mi? kuramı hafif hafif değiştiririz. kürt diye
+[01:08:51] Hoca: kolay kolay devrilmez
+[01:08:53] Hoca: kolektif bir çaba
+[01:08:54] Hoca: sonucunda kuramlar onlar da evrilebilirler, değişebilirler, zenginleşebilirler ve nadiren ölürler. tamam.
+[01:09:06] Hoca: O şu da doğru.
+[01:09:08] Hoca: Bu şey değil.
+[01:09:11] Hoca: İman edebileceğiniz
+[01:09:12] Hoca: bir şey değil.
+[01:09:13] Hoca: Değişir mi? değişir abi. değişir. değişmez deme. onu kilise babaları yaptılar.
+[01:09:20] Hoca: Aristo'nun kuramlarını
+[01:09:22] Hoca: din haline getirdiler.
+[01:09:25] Hoca: O da değişti.
+[01:09:26] Hoca: Geçmiş olsun. hatta
+[01:09:27] Hoca: devril diye yok oldu.
+[01:09:29] Hoca: Öldüler.
+[01:09:29] Hoca: böyle bir şey demedim.
+[01:09:42] Hoca: Öyle bir şey demedim.
+[01:09:44] Hoca: Dedim ki bilimde bilimde yanlışlanabilirler dedim. bilimsel olmayan bilgilerde yanlışlanabilirlik yoktur
+[01:09:58] Hoca: demedim.
+[01:10:04] Hoca: Tehlikeli bunlar ama
+[01:10:05] Hoca: söyleyeyim ben size
+[01:10:06] Hoca: bak şimdi.
+[01:10:07] Hoca: Benim bir öğrencim
+[01:10:08] Hoca: vardı. doktora öğrencim.
+[01:10:11] Hoca: Bu geldi şey dedi bir sözlü sınavda. hocam domuz eti sağlığa zararlıdır islam'a göre dedi.
+[01:10:21] Hoca: Biz de güldük dedik ki islam öyle demiyor. üstelik bu bizim işimiz değil. islam'ın ney deyip demediği.
+[01:10:31] Hoca: Nasıl yani dedi. dedi ki bak islam domuz etini yasaklıyor.
+[01:10:39] Hoca: Bunun sağlıklı mı sağlıksız mı olduğunu belirlemiyor.
+[01:10:47] Hoca: Sen şimdi bilimsel çalışmalara göre ki 50 tane bilimsel çalışma saydı domuz eti sağlıksız diye. biz de dedik ki dana eti de sağlıksız.
+[01:10:57] Hoca: Kuyun eti de sağlıksız. çok yemeyen gut olursun.
+[01:11:02] Hoca: Ve eğer sana sağlıklı derlerse domuz eti yiyecek misin? yemeyeceksin. niye yemeyeceksin? çünkü senin inancına göre bu yasak. sağlıklı olsun, sağlıksız olsun.
+[01:11:16] Hoca: Tamam mı? bu senin imanınla ilgili. sen bunu sağlıklı olduğu için yemeyeceksin. sağlıksız olduğu için yemiyor değilsin. dinin sana bunu yasakladığı için yemiyorsun. nokta.
+[01:11:30] Hoca: Tamam mı? bilimden şey getirme. şahit getirme. tamam mı? bilimi şahit tutarsan bilim nankör bir şahittir. bugün sağlıksız dediğine yarın sağlıklı der.
+[01:11:44] Hoca: Dinine zarar veririz. anlatabiliyor muyum?
+[01:11:49] Hoca: Uzun uzun
+[01:11:50] Hoca: kenan bir şey
+[01:11:51] Hoca: mi söyleyecek?
+[01:11:51] Hoca: tamam.
+[01:11:57] Kenan Eren: Adoks yok ama saat 17.30'da bizim servis çıkıyor da, işyeri servisi büyük ihtimalle çoğu arkadaşın da çıkıyordur.
+[01:12:05] Kenan Eren: Ben herkesi konuşamadığı yönünden bir konuşayım dedim.
+[01:12:08] Hoca: peki.
+[01:12:09] Kenan Eren: Şöyle, sohbet de iyi gidiyor, bölmek istemedim ama bu saatleri erken çekmemiz durumunuz var mı?
+[01:12:18] Kenan Eren: Siz müsait oluyor musunuz o saat diliminde?
+[01:12:21] Hoca: Kaçtan?
+[01:12:22] Hoca: Şimdi dörde bile zor yetişiyorlar.
+[01:12:23] Hoca: Bugün kaç kişi mesaj attı o 16-15'te yapalım diye.
+[01:12:27] Kenan Eren: Bir de çoğu kişi çalışıyor o anlamda söyledim.
+[01:12:27] Hoca: Onun için 16-15'e aldım.
+[01:12:30] Hoca: Ben müsaitim.
+[01:12:30] Hoca: Saat birden sonra müsaitim.
+[01:12:32] Hoca: Birde başlayabilirim mesela.
+[01:12:34] Hoca: Ama sınıf müsait.
+[01:12:37] Hoca: Arkadaşlarınız müsait.
+[01:12:42] Kenan Eren: Peki.
+[01:12:43] Mehdi Javadzade: O sizin söylediğinizin aksiyonunda bir örnek var.
+[01:12:44] Kenan Eren: Tamam, teşekkür ederim. Sağ olun.
+[01:12:45] Hoca: Tamam. peki.
+[01:12:49] Hoca: Ben ne diyordum?
+[01:12:57] Mehdi Javadzade: Mesela Araplar kumar oynuyor ama kumarda maksat şu, herkes ortaya bir para bırakıyor ve kim yenilirse o parayı alıp fakirlere veriyorlar.
+[01:12:58] Hoca: yahu tamam da iyi bir şey kötü bir şey.
+[01:13:07] Mehdi Javadzade: Ama o da yasak. Yani iyi bir şey olması da yasaklanınca yasaklanıyor yani onun örneği var.
+[01:13:14] Hoca: Bu bak
+[01:13:14] Hoca: bu iyi olduğuna kötü olduğuna
+[01:13:17] Hoca: iman edersin. inanırsın.
+[01:13:19] Hoca: Biz bilimde bununla ilgilenmiyoruz.
+[01:13:22] Hoca: o değişmez bir şey.
+[01:13:25] Hoca: O imanla ilgili bir şey.
+[01:13:28] Hoca: Burada test edilen test edildikçe onaylanan yanlışlanan değişen düzeltilen doğrulanan bir
+[01:13:38] Hoca: bilgi birikiminden bahsediyoruz.
+[01:13:42] Hoca: Dindeki bilgi değişmez.
+[01:13:43] Mehdi Javadzade: Evet.
+[01:13:45] Hoca: Nokta. buradaki değişir.
+[01:13:50] Hoca: Nasıl değişir?
+[01:13:51] Hoca: İki yöntemi var.
+[01:13:55] Hoca: Bir Popper'in anlattığı yanlışlanabilirlik üzerinden gideceğiz.
+[01:14:00] Hoca: Bu hafta bir giriş yapayım.
+[01:14:02] Hoca: İkincisi de kuhn'un modeli. gelecek haftaya bırakacağım galiba.
+[01:14:08] Hoca: Popper diyor ki
+[01:14:09] Hoca: bilimin ilerlemesi birliklerimizi doğrulayarak değil yanlışları ayıklayarak olur.
+[01:14:16] Hoca: Bu ne demek?
+[01:14:18] Hoca: Diyor ki bir siyah
+[01:14:20] Hoca: kuğu modeli var
+[01:14:22] Hoca: bu arkadaşın örneği var.
+[01:14:24] Hoca: Bütün kuğular beyazdır.
+[01:14:29] Hoca: Tamam peki bilim adamının görevi diyor siyah kuğuyu aramak diyor.
+[01:14:37] Hoca: Şimdi gidiyorsun bu kuğu beyaz
+[01:14:40] Hoca: bu da beyaz
+[01:14:43] Hoca: bu bilim değil diyor.
+[01:14:45] Hoca: Bilim yapmak için
+[01:14:46] Hoca: beyaz değil galiba
+[01:14:49] Hoca: diye sor. aa
+[01:14:51] Hoca: bu da beyaz çıktı
+[01:14:51] Hoca: Allah kaydetsin.
+[01:14:52] Hoca: Beyaz değil galiba.
+[01:14:53] Hoca: Ah
+[01:14:54] Hoca: bu da beyaz çıktı.
+[01:14:55] Hoca: Beyaz değil galiba.
+[01:14:57] Hoca: Yanlışlamaya çalışarak ilerletirsin.
+[01:14:59] Hoca: En sonunda bir tane
+[01:15:00] Hoca: ah beyaz değil galiba.
+[01:15:02] Hoca: Ah evet siyah çıktı.
+[01:15:04] Hoca: Demek ki bütün
+[01:15:05] Hoca: kuğular beyaz değilmiş dersin. ve bilimde ilerleme böylelikle yanlışlayarak olur diyor. test ederken amacımız doğrulamak değil. test ederken amacımız
+[01:15:17] Hoca: yanlışlamak olmalıdır diyor popper abimiz. ve yanlışlanmıyorsa geçici olarak kabul ederiz. yanlışlama maksadıyla test etmeye
+[01:15:31] Hoca: ve onaylanınca üzülmeye devam ederiz. çünkü maksadımız yanlış deyip düzeltmek.
+[01:15:41] Hoca: Ve en sonunda
+[01:15:42] Hoca: yanlışlayamadığımız bir bilgi kütlesine ulaşıp ha bak artık yanlışlayamıyoruz. hakikati bulduk diyebilmek. o aşamaya gelmek.
+[01:15:55] Hoca: Savaş. çünkü her seferinde bir boşluğu dolduruyoruz. ya da doldurma amacımız var.
+[01:16:11] Hoca: Belki biraz da gelecek hafta dediğim gibi kuhn'dan bahsedeceğiz. thomas Kuhn popper'den farklı bir yaklaşımla bilimsel ilerleme öyle değil.
+[01:16:25] Hoca: Başka türlü oluyor diye
+[01:16:27] Hoca: başka bir hikaye
+[01:16:28] Hoca: anlatıyor. ben Popper'ci değilim. ben Kuhn'cuyum.
+[01:16:32] Hoca: Popper'i iyi bilmemiz
+[01:16:36] Hoca: gerekiyor. yanlışlanabilirlik popper'ci olsanız da olmasanız da bilimsel bilginin en temel özelliği.
+[01:16:48] Hoca: Bitti mi?
+[01:16:51] Hoca: Evet. bu haftaki slide'larım bu kadar.
+[01:16:58] Hoca: Aslında bunlar geçen haftanın konusuydu.
+[01:17:03] Hoca: Bir sonraki
+[01:17:04] Hoca: yani bu haftanın
+[01:17:05] Hoca: gerçek konusuyla devam edeyim. nasıl? yoruldunuz.
+[01:17:14] Tahir Huseynzade: Sıkıntı yok.
+[01:17:14] Hoca: Seyman Bey
+[01:17:15] Hoca: sizin ses gelmiyor.
+[01:17:17] Hoca: Sizin mikrofonu bozuk. siz yazın.
+[01:17:21] Hoca: Sizin sesin
+[01:17:21] Tahir Huseynzade: Benim sesim geliyor mu hocam?
+[01:17:23] Hoca: geliyor maalesef.
+[01:17:25] Tahir Huseynzade: Maalesef.
+[01:17:26] Hoca: Söyle Tahir.
+[01:17:30] Tahir Huseynzade: Yok sordunuz da yani kendi adıma söylüyorum. Benim için sıkıntı yok.
+[01:17:34] Tahir Huseynzade: Eğer arkadaşlar için dolu kesse yani geride kalmayalım diye diyorum.
+[01:17:42] Hoca: Devam edelim.
+[01:17:45] Hoca: Sağ ol.
+[01:17:49] Hoca: Mükle, mükle, mükle.
+[01:18:20] Hoca: Özel bilgi çıkarıldı.
+[01:18:46] Hoca: Bu haftanın konusu zannediyorum daha kısa ve hızlı bir şekilde anlatabilirim.
+[01:19:01] Hoca: Bir önceki hafta ya da bir az önce bilgi ne?
+[01:19:07] Hoca: Bunu anlattık peki gerçeklik ne?
+[01:19:10] Hoca: Biraz da bunun üzerine duralım ve paradigmalar, paradigmalarda Thomas Kuhn yani Popper ve Kuhn var dedik.
+[01:19:21] Hoca: Paradigma da Kuhn'un bir bilgi felsefesine, bilim felsefesine katkısı.
+[01:19:32] Hoca: Neler anlatacağım şimdi.
+[01:19:34] Hoca: İşte gerçeklik nedir?
+[01:19:37] Hoca: Sosyal bilimlerde farklı gerçeklik anlayışları var.
+[01:19:41] Hoca: Farklı yaklaşımlar var.
+[01:19:43] Hoca: Pozitivizm, postpozitivizm vesaire yorumsayıcılık.
+[01:19:50] Hoca: Bilmenin tarihinden bahsedeceğiz.
+[01:19:52] Hoca: Antik dönemlerden günümüze nasıl gelişmiş, değişmiş, neyi nasıl bildiğimiz.
+[01:19:58] Hoca: Ve bilimde ilerleme nasıl oluyor?
+[01:20:01] Hoca: Az önce bitirdiğimiz dersin bir devamı niteliğinde Popper ve Kuhn'u böyle bir çarpıştıracağız.
+[01:20:09] Hoca: Birbirleriyle konuşturacağız. ilk soru. gerçeklik nedir?
+[01:20:14] Hoca: Nedir abi gerçeklik?
+[01:20:15] Hoca: What is Matrix diyoruz?
+[01:20:17] Hoca: Matrix filmini izlediniz mi bilmiyorum.
+[01:20:20] Hoca: İzlemediyseniz izleyin.
+[01:20:22] Hoca: Ben çok severim.
+[01:20:23] Hoca: Burada gerçeklik dediğimiz şey var olmakla ilgili bir şey.
+[01:20:34] Hoca: Ve biz bu varoluşsal soruları, ontolojik soruları ekonomi bakanının deyimiyle,
+[01:20:41] Hoca: yani bir zamanların nebati vardı, nebati bilmem ne neydi soyarak ancak.
+[01:20:50] Hoca: Epistemolojik, ontolojik diye böyle ekonomi politikasını anlatıp kullandığı iki kavram vardı.
+[01:20:56] Hoca: İşte o iki kavramdan bahsediyoruz aslında.
+[01:20:58] Hoca: Bir tanesi, ontoloji.
+[01:21:00] Hoca: Yani ben neyim?
+[01:21:02] Hoca: Ben kimim? burasının neresi?
+[01:21:05] Hoca: Hayatın anlamı ne?
+[01:21:10] Hoca: Geldik gidiyoruz azizim.
+[01:21:12] Hoca: Ne olacak hakimiz falan.
+[01:21:14] Hoca: İşte dünya dünya, yalan dünya falan.
+[01:21:18] Hoca: Varlık gerçek mi?
+[01:21:20] Hoca: Eğer gerçekse nereden bileceğiz?
+[01:21:24] Hoca: değil mi?
+[01:21:25] Hoca: Ve bununla ilgili bir bilgi ürettiğimizde de ona da epistemoloji, bilgi felsefesi, bilgi bilimi diyoruz.
+[01:21:37] Hoca: Az önceki ben kimim burası, neresi?
+[01:21:40] Hoca: Ontoloji ile, varlıkla ilgiliydi.
+[01:21:43] Hoca: Şimdi de bunun bilgisi ile ilgili, epistemoloji ile ilgili.
+[01:21:50] Hoca: Nereden biliyoruz?
+[01:21:52] Hoca: Çünkü yani aklım var, aklımı kullandım ve bu sonuca vardım diyebilirsin.
+[01:21:58] Hoca: Filozoflar öyle söylüyor.
+[01:22:00] Hoca: Okudum, ettim, bu sonuca vardım.
+[01:22:02] Hoca: Bilim adamları böyle diyor.
+[01:22:03] Hoca: Ya da peygamberler böyle diyor.
+[01:22:05] Hoca: Kutsal kitapta böyle yazıyor.
+[01:22:06] Hoca: Vahiy gelmiş. değil mi?
+[01:22:08] Hoca: Akılla, vahiy ile bilimle bilgiye ulaşmak, farklı türlerdeki bilgiye ulaşmak mümkün.
+[01:22:18] Hoca: Ama bizim odağımızda olan şey bilimsel bilgi.
+[01:22:24] Hoca: Bilimin amacı evrenin kurallarını keşfeden kuramlarla hayatımızdaki belirsizliği azaltmak, bunu da daha önce söylemiştim.
+[01:22:48] Hoca: Ve sosyal bilimlerde neyi nasıl bildiğimiz ya da gerçekliğe nasıl yaklaştığımız hem ideolojimize göre,
+[01:23:01] Hoca: bilimde de ideoloji var mı?
+[01:23:03] Hoca: Maalesef bahiş.
+[01:23:04] Hoca: Hem de dönemden döneme değişiyor.
+[01:23:08] Hoca: Nasıl değişiyor?
+[01:23:09] Hoca: Sosyal bilimlerde yaklaşımlara bakalım o zaman.
+[01:23:12] Hoca: Şimdi pozitivizm diye bir şey var.
+[01:23:14] Hoca: Pozitivizm, özellikle sosyal bilimlerde bir toplumu tıpkı tabiatı çalıştığımız gibi,
+[01:23:27] Hoca: doğa bilimlerinde olduğu gibi neden sonuç ilişkileri içerisinde?
+[01:23:32] Hoca: Ah! Ne demek hocam neden sonuç ilişkisi?
+[01:23:34] Hoca: Efendim suyu işte bilmem ne kadar ısıtırsan,
+[01:23:38] Hoca: işte bilmem ne basıncı altında, deniz basıncı ve deniz seviyesinde
+[01:23:42] Hoca: şu kadar basınç altında 100 santigrat derecede kaynar diyor ya.
+[01:23:49] Hoca: Eee toplumlar içinde böyle kurallar icat edebiliriz ya da keşfedebiliriz.
+[01:23:56] Hoca: Pozitivizm bu.
+[01:23:58] Hoca: Neden sonuç ilişkileri?
+[01:23:59] Hoca: Böyle böyle olursa böyle böyle olur.
+[01:24:07] Hoca: post pozitivizm diyor ki,
+[01:24:09] Hoca: bak kardeşim neticede işin içinde insan var.
+[01:24:14] Hoca: Böyle doğada olduğu kadar,
+[01:24:17] Hoca: altını ısıttın, 100 dereceye bilmem ne kaynadı,
+[01:24:21] Hoca: yok öyle bir şey olmuyor.
+[01:24:25] Hoca: kesin konuşma. kesin konuşma.
+[01:24:28] Hoca: Kesin konuşma ama böyle böyle olursa böyle böyle olma ihtimali artar mı?
+[01:24:35] Hoca: Artar. ah!
+[01:24:37] Hoca: Neden bahsedebilirsin diyor.
+[01:24:38] Hoca: Olasılıktan bahsedebilirsin diyor.
+[01:24:42] Hoca: İhtimalden bahsedersin diyor.
+[01:24:44] Hoca: İhtimal artar diyor.
+[01:24:46] Hoca: Böyle böyle olursa böyle böyle olma ihtimali artar.
+[01:24:49] Hoca: He bak bu ne?
+[01:24:50] Hoca: Bu post pozitivizm.
+[01:24:52] Hoca: Çünkü pozitivizmi biz denedik.
+[01:24:54] Hoca: Denedik ve ağzımız burnumuz kırıldı.
+[01:24:57] Hoca: Böyle böyle olursa böyle böyle olur.
+[01:25:01] Hoca: Üzerinden gittik. öyle çıkmadı.
+[01:25:05] Hoca: Öyle çıkmadı ama çıkma ihtimali yüksekti.
+[01:25:09] Hoca: Dediğimizde post pozitivizme geçiyoruz.
+[01:25:15] Hoca: Bir sonraki yorumsayıcılık.
+[01:25:18] Hoca: Hatta
+[01:25:20] Hoca: Post modernizm diyebilir miyiz?
+[01:25:24] Hoca: Birazdan bunları detaylı anlatacağım.
+[01:25:26] Hoca: Ama şimdi şöyle üzerinden geçiyorum.
+[01:25:29] Hoca: Burada da diyoruz ki
+[01:25:33] Hoca: böyle böyle olursa böyle böyle olur.
+[01:25:36] Hoca: Hatta ihtimal artar.
+[01:25:39] Hoca: Dur dur dur dur.
+[01:25:41] Hoca: O iş öyle değil.
+[01:25:44] Hoca: Sen şimdi bu hangi zamanda?
+[01:25:48] Hoca: Hangi ülkede? hangi coğrafyada? hangi insanlarla?
+[01:25:51] Hoca: Hangi toplum kesimliğiyle?
+[01:25:55] Hoca: Bağlama göre yani kontekste.
+[01:25:58] Hoca: Tarih. nerede? nasıl? kim? tamam mı?
+[01:26:03] Hoca: Buna göre değişirdi.
+[01:26:04] Hoca: Senin Orta Doğu'da doğru dediğin Avrupa'da doğru çıkmıyor.
+[01:26:06] Hoca: Avrupa'da doğru dediğin işte Orta Asya'da doğru çıkmıyor.
+[01:26:11] Hoca: Bölgeden bölgeye, coğrafyadan coğrafyaya, insandan insana.
+[01:26:16] Hoca: Aynı toplum içerisinde de sınıflar var, sınıflar.
+[01:26:19] Hoca: Kimse duymasın. tamam mı?
+[01:26:20] Hoca: Alt sınıf var, o sınıf var, orta sınıf var.
+[01:26:23] Hoca: Bak bunların alışkanlıkları farklı, ihtiyaçları farklı, bendikleri tepki farklı, tutmaz.
+[01:26:31] Hoca: Ne yapacaksın? yorumlayacaksın.
+[01:26:33] Hoca: Alacaksın veriyi diyeceksin ki bak bu tarihte şöyle şöyle koşullar var, şu ekonomik koşullar var, şu toplum kesiminin şu alışkanlığı var, burada böyle bir şey olabilir.
+[01:26:43] Hoca: Post pozitivizmin de ötesinde bir izahat ihtiyacı duyuyor sosyal bilimci, yorumsayıcılıkta.
+[01:26:54] Hoca: Hele hele beşeri bilimlerde iyice esnekleşiyor işte.
+[01:26:58] Hoca: O neden sonuç vesaire onlar çok dikkate alınmayan kavramına vermeye geliyor.
+[01:27:08] Hoca: Yani pozitivizmde nesnel bir gerçeklik, test edilir, onaylanır, deney gibi falan böyle deney tüpleri yapacağız mümkün olsa.
+[01:27:23] Hoca: Ama post pozitivistler diyor ki bak nesnel bir gerçek var ama diyor, dur dur dur dur dur dur.
+[01:27:29] Hoca: Bunu böyle deney tüpüne sıkıştıramazsın ki azizim diyor.
+[01:27:34] Hoca: Yakalaması öyle kolay değil diyor.
+[01:27:37] Hoca: Doğa yasaları gibi netice vermez olasılığa dayalı yasalar var bu.
+[01:27:42] Hoca: İhtimalden bahsedersin git başımdan diyor.
+[01:27:46] Hoca: Yorum sayıcılık da diyor ki doğaları gereğiyle gereği birbiriyle bağlantılı hem nesnel hem öznel bir toplumsal gerçek var diyor.
+[01:27:57] Hoca: İnsan dediğin şey senin o işin nesnelliğini bozuyor, cıbıtıyor.
+[01:28:06] Hoca: Çünkü insan ne yapacağı belli olmayan bir yaratık.
+[01:28:11] Hoca: Böyle de yapabilir.
+[01:28:14] Hoca: Bak orada işin içine öznellik giriyor.
+[01:28:18] Hoca: İnsan öznelliğinden ayrı tutamazsın diyor gerçekliği.
+[01:28:24] Hoca: İnsan öznelliğinden ayrı tutamadığın için de hangi tarihte, hangi coğrafyada, hangi zamanda, hangi mekanda, hangi sınıfta bağlamına, ortamına göre açıklaman ve izah etmen gerekiyor.
+[01:28:41] Hoca: Hümanistik daha doğrusu Humanities dedikleri bir başka alan var.
+[01:28:47] Hoca: Onlar da insan odaklı, doğrudan doğruya empatiye dayanan bir şekilde bilgiyi yorumluyorlar.
+[01:28:55] Hoca: Yani kendini o insanların yerine koyuyorsun araştırmacı olarak ve onların gözünden hikayelerini anlatıyorsun.
+[01:29:05] Hoca: Bu da bilimsel mi? Bilimsel abi.
+[01:29:08] Hoca: Mesela benim yarın öbür gün Şubat ayında yaptığım Şam saha çalışmasının notları çıkacak bir antropoloji dergisinde.
+[01:29:20] Hoca: Ramazan ayıydı ben Şam'a gittiğimde. Ramazan sofralarında devlet nasıl tesis ediliyor diye bir yazı yazdım.
+[01:29:30] Hoca: İşte bir taraftan Şıkıl Mahşi tarifi verirken, öbür taraftan sofraya kimler oturuyor, kimler kalkıyor, sofra adabı bilmem ne.
+[01:29:41] Hoca: Bunun devlet tesisindeki karşılığı gibi bir kendi gördüğümü hissettiğimi anlattım.
+[01:29:50] Hoca: Öznel ve tamamıyla empatiye dayalı kendini onların yerine, onların hissettiklerini hissederek sofrayı nasıl paylaşıyorlarsa, ülkeyi de öyle paylaşabilirler.
+[01:30:03] Hoca: Ya da sofrayı kimlerle paylaşmıyorlarsa, reddediyorsa paylaşmayı, onlarla da sofrayı paylaşmayı reddedebilirler.
+[01:30:12] Hoca: Bak burada başka bir anayasa var, dediğim bir yazı.
+[01:30:16] Hoca: Bayinizden ilgili şeyle, ısrarla isteyiniz falan diyormuşum.
+[01:30:21] Hoca: Bayilerde satılıyor.
+[01:30:24] Hoca: Çıkınca ben size gönderirim.
+[01:30:26] Hoca: Ve zaman içerisinde bilimsel bilgiyi, bilgiyi nasıl ürettiğimiz ve gerçekliği nasıl algıladığımız değişiyor.
+[01:30:43] Hoca: Gidiyoruz mesela, bak bu bayağı bir eurocentrik bu arada, Avrupa merkezli bir anlatım.
+[01:30:48] Hoca: Çünkü Sokrates'ten eski Yunan'dan falan başlıyor.
+[01:30:51] Hoca: Niye Farabi'den başlamıyor, niye Sun Tzu'dan başlamıyor demeyin bana.
+[01:30:57] Hoca: Çünkü ben de böyle bir eğitim aldım.
+[01:30:59] Hoca: Ben de bu eğitimin neticesinde size, bana yansımış olan bilim anlayışını anlatıyorum.
+[01:31:09] Hoca: Ben de üretilmiş bir şeyim.
+[01:31:11] Hoca: Ya da benim bilim anlayışım da üretilmiş bir şey aslında.
+[01:31:13] Hoca: Bana üretilmiş bir şey.
+[01:31:15] Hoca: Her neyse. eski Yunan'da,
+[01:31:18] Hoca: Sofistler diyorlar ki, gerçeklik yok öyle bir şey.
+[01:31:22] Hoca: Kime göre, neye göre deyip, hakikati yüme götürüyorlar.
+[01:31:29] Hoca: Çok şey, yani kafası çalışan adamlardır bu Sofistler.
+[01:31:33] Hoca: Meraklısına Eflatun'un diyaloglarını, Sofistlerle olan diyaloglarını şiddetle tavsiye ederiz.
+[01:31:43] Hoca: Sokrat diyor ki, var öyle bir gerçeklik ama o gerçeklik, hakikat, çok uzakta öyle bir yer var, o yerlerde mutluluk var kıvamında anlatıyor.
+[01:31:57] Hoca: Herkes mağaranın içerisindeyiz.
+[01:31:59] Hoca: Herkes mağaradakiler bu bilgiye, bu gerçeklik bilgisine erişemez diyor.
+[01:32:09] Hoca: Eflatun'u okuyan var mı aramızda ya da mağara mitosunu bilen aramızda?
+[01:32:14] Hoca: Anlatsam bunu.
+[01:32:16] Hoca: Diyor ki, insanlık bir mağaranın içerisinde yüzleri duvara dönük olarak, Sevim Hanım buyurun bakalım sesiniz gelecek mi?
+[01:32:38] Hoca: Yine gelmedi, evet.
+[01:32:45] Hoca: Şaşırdık mı şaşırmadık.
+[01:32:47] Hoca: Ama Sevim Hanım biliyormuş mağara mitosunu, bunu anlıyoruz.
+[01:32:51] Hoca: Bilmiyormuş.
+[01:32:53] Hoca: Özel bilgi çıkarıldı.
+[01:32:59] Hoca: Yok. neyse.
+[01:33:01] Hoca: Sessiz sinema oynuyoruz.
+[01:33:03] Hoca: Şimdi diyor ki Sokrat, insanlık diyor, yüzleri duvara dönük, arkalarında mağaranın girişi, mağaranın kapısının önünden geçen nesneleri gören, seyreden, duvardaki yansımalarını seyreden insanlar gibi.
+[01:33:28] Hoca: Aslında hakikate ya da gerçekliğe hakim değillerdir.
+[01:33:33] Hoca: Onun ancak mağara duvarına yansıyan gölgelerini görürler.
+[01:33:41] Hoca: Mağaranın oradan bir tane şey geçiyor.
+[01:33:45] Hoca: Diyelim ki zürafa geçiyor.
+[01:33:47] Hoca: Onun gölgesi duvara yansıyor, mağaranın duvarına.
+[01:33:51] Hoca: Ve insanlar diyor ki, ah zürafa.
+[01:33:54] Hoca: İşte çiçek geçiyor, çiçek geçmez ama elinde çiçekle birisi geçiyor.
+[01:33:59] Hoca: Çiçek diyorlar. neyse.
+[01:34:02] Hoca: Ve aslında ne çiçeği, ne zürafayı gerçekten görmüş değiller.
+[01:34:09] Hoca: Sadece gölgelerini görüyorlar.
+[01:34:11] Hoca: İçlerinden bir tanesi bir gün diyor ki, arkadaşlar diyor.
+[01:34:16] Hoca: Benim canıma tak etti.
+[01:34:18] Hoca: Ben kalkıyorum, gidiyorum, mağaranın dışına çıkacağım.
+[01:34:22] Hoca: Diyorlar ki yapma etme falan.
+[01:34:24] Hoca: Delirdim mi oğlum?
+[01:34:26] Hoca: Kuruyor zincirlerini. kafasını çeviriyor.
+[01:34:30] Hoca: Dışarı doğru yürüyecek.
+[01:34:32] Hoca: Dışarıdan ışık geliyor gözlerine.
+[01:34:35] Hoca: Bir anda geçici olarak hiçbir şey göremiyorum.
+[01:34:39] Hoca: Paranlıktan aydınlığa geçer.
+[01:34:41] Hoca: Göremezsiniz ya bir anda.
+[01:34:43] Hoca: Işığı açtığınızda falan oluyor.
+[01:34:46] Hoca: Öyle oluyor.
+[01:34:47] Hoca: Ve diyor ki diğerleri, bak gördün mü kör oldun gerizekalı.
+[01:34:51] Hoca: Sonra gözleri alışıyor.
+[01:34:54] Hoca: Yok yok görüyorum.
+[01:34:55] Hoca: Ben çıkıyorum dışarıda.
+[01:34:57] Hoca: Dışarı çıkıyor.
+[01:34:58] Hoca: Az önce bahsettiğimiz o zürafayı, atı, deveyi, eşeği, çiçeği, böceği.
+[01:35:04] Hoca: Dışarıda görüyor ve diyor ki, içeride gördükleri bunların gerçek değil.
+[01:35:09] Hoca: Asıl gerçek dışarıda.
+[01:35:11] Hoca: Gideyim mi arkadaşlarımı anlatayım.
+[01:35:13] Hoca: İçeri giriyor.
+[01:35:14] Hoca: İşte girerken yine gözlerinin karanlığa alışma süreci var.
+[01:35:22] Hoca: Elle tutunarak giriyor içeri.
+[01:35:24] Hoca: Ve diyor ki, burada gördüğünüz hiçbir şey gerçek değil.
+[01:35:27] Hoca: Hepsi aslında dışarıda.
+[01:35:29] Hoca: Arkadaşlar dedi ki, iyice eğdin kafayı, otur oturduğun yerde.
+[01:35:33] Hoca: Neyse.
+[01:35:34] Hoca: Eflatun diyor ki, işte o zincirlerini kırıp mağaranın dışına çıkan kişi bir filozoftur.
+[01:35:39] Hoca: Ve toplumları yönetmesi gereken kişidir.
+[01:35:42] Hoca: İdealar dünyasında, yani mağaranın dışında neyin var olduğuna, yani gerçeklere dair fikri olan kişi, işte o kişidir.
+[01:35:54] Hoca: Neyse.
+[01:35:55] Hoca: Bu mağarayı mesela Matrix'e benzetebilirsiniz.
+[01:36:00] Hoca: Ya da izlediyseniz, ya da neydi?
+[01:36:03] Hoca: Truman Show diye bir film vardı.
+[01:36:06] Hoca: Yani Truman Show'da mağarada yaşıyor adamcılar.
+[01:36:10] Hoca: Truman.
+[01:36:11] Hoca: Ya da Matrix'te aslında hepsi bir mağarada yaşıyorlar.
+[01:36:15] Hoca: Yani mağaranın dışına çıkarsan ne olur?
+[01:36:18] Hoca: Mağaranın dışına çıktığını zannedersin.
+[01:36:20] Hoca: Ama mağaranın dışında aslında yeni bir mağaraya, daha büyük, daha genişçe bir mağaraya da girmiş olabilir misin?
+[01:36:28] Hoca: Olabilirsin.
+[01:36:29] Hoca: Burada ne diyoruz?
+[01:36:31] Hoca: Matrix Revolutions, mağaradan çıkış.
+[01:36:35] Hoca: Matrix Reloaded, tekrardan yükleniyor Matrix.
+[01:36:39] Hoca: Bu da mağaradan çıktın, yeni bir mağaraya girdin, yeni sürümdesin.
+[01:36:44] Hoca: Neyse.
+[01:36:45] Hoca: İşte eski Yunan, gerçeklikle böyle bir sorgulama ya da gerçekliği algılama gayreti kaygısı içerisindeydi.
+[01:36:57] Hoca: Skolastik dönem dediğimiz orta çağ dönemi, kilise babaları az önce yeterince saydırmıştım onlara.
+[01:37:03] Hoca: Ama şimdi biraz daha saydırayım.
+[01:37:05] Hoca: Gerçeklik var ama diyorlar.
+[01:37:08] Hoca: Bunu sadece vahiy ile, tebliğ ile, kutsal kitapla bilebiliriz.
+[01:37:13] Hoca: Gerçeği sadece kutsal kitapta ve yorumlarında arıyorlar.
+[01:37:18] Hoca: İlahi olanı değil, bütün gerçekliği ilahi kitapta arıyorlar.
+[01:37:27] Hoca: Bulamayabilirsin.
+[01:37:29] Hoca: Ya da bütün gerçekliği oraya sokmaya çalışırsın falan filan.
+[01:37:33] Hoca: Aristo'nun evren anlayışını bu sefer şeye sokmaları gibi.
+[01:37:38] Hoca: Adını söyleyeyim.
+[01:37:40] Hoca: İncil'in bir parçası haline yorumu haline getirmeleri gibi bir durumla karşılaşabilirsin.
+[01:37:47] Hoca: Dönüm noktası ne?
+[01:37:49] Hoca: Dönüm noktası renesans, reform ve hatta aydınlanma.
+[01:37:53] Hoca: Fransız dediğim. modernizm. modernizm. modernizm.
+[01:37:59] Hoca: Bu, daha ziyade, katolik kilisesinin gücünün kırılması ile ilgili bir durum.
+[01:38:16] Hoca: onların mağarasından çıkış.
+[01:38:23] Hoca: Katolik kilisesinin inşa ettiği Matrix'ten çıkış.
+[01:38:27] Hoca: Ama başka bir Matrix bu da.
+[01:38:29] Hoca: Başka bir mağara.
+[01:38:31] Hoca: Bu dönemde, çok büyük abilerimiz var, amcalarımız var.
+[01:38:37] Hoca: Descartes, Saint-Simon, Auguste Comte, Durkheim gibi.
+[01:38:46] Hoca: Doğa bilimleri gibi anlayabiliriz, izah edebiliriz.
+[01:38:50] Hoca: Test edip onaylayabiliriz.
+[01:38:52] Hoca: Bak böyle böyle olursa böyle böyle olur.
+[01:38:54] Hoca: Diyen insanlar ortaya çıkıyorlar.
+[01:38:56] Hoca: Bunlar gayet pozitivist, deneyici toplumu bir tabiat gibi düşünüyorlar.
+[01:39:08] Hoca: Ve deneyle, gözlemle, ölçümle, akıl yürütme yoluyla gerçekliğin tamamıyla keşfedilebileceği yanılgısına kapılıyorlar.
+[01:39:23] Hoca: Kesinlik iddiası var çünkü bunlar.
+[01:39:28] Hoca: Nedensellik.
+[01:39:30] Hoca: A ise B.
+[01:39:32] Hoca: A, B bir yere gelirse de C.
+[01:39:35] Hoca: A, B, C bir yere gelirse de D falan diye.
+[01:39:38] Hoca: Böyle kesin evrensel toplum kuralları ya da sosyoloji.
+[01:39:45] Hoca: Bak sosyoloji ne demek?
+[01:39:47] Hoca: Toplum bilimi.
+[01:39:50] Hoca: Durkheim'in falan tesis etmeye çalıştığı şey toplumu bilim gibi incelemenin mümkün olduğu iddiasındadır.
+[01:40:03] Hoca: Evrenin her yerinde geçerli kurallar var.
+[01:40:06] Hoca: Toplumda da geçerli kurallar.
+[01:40:08] Hoca: Bilin miyiz?
+[01:40:09] Hoca: Neyse, bize de bunun yansıması var.
+[01:40:10] Hoca: Bize yansımaları kimler?
+[01:40:12] Hoca: Aşağıda görüyorsunuz mesela.
+[01:40:15] Hoca: Ziya Gökalp.
+[01:40:17] Hoca: Türk sosyolojinin kurusu var.
+[01:40:19] Hoca: Gayet pozitivisttir.
+[01:40:20] Hoca: Hayatta en hakiki mürşit ilimdir.
+[01:40:26] Hoca: Bu o dönemin pozitivizminin bir yansıması.
+[01:40:30] Hoca: Gökalp gibi anlayış.
+[01:40:32] Hoca: Ya da ne bileyim işte Abdullah Cevdet.
+[01:40:35] Hoca: Ve veteriner olması lazım Abdullah Bey'in.
+[01:40:39] Hoca: Ahmet Rıza.
+[01:40:41] Hoca: Müthiş pozitivist bir insanlar.
+[01:40:42] Hoca: Bunlar İttihat ve Terakki'nin Türk milliyetçiliğinin kurucuları aynı zamanda ve İttihat ve Terakki'nin fikir babaları.
+[01:40:51] Hoca: Ve ideologları.
+[01:40:52] Hoca: İttihat ve Terakki adı üstünde.
+[01:40:55] Hoca: İttihat ve Terakki.
+[01:40:57] Hoca: Terakki.
+[01:40:58] Hoca: Terakki ne demek?
+[01:40:59] Hoca: İlerleme.
+[01:41:00] Hoca: Nasıl bir ilerleme?
+[01:41:01] Hoca: Bilimsel bir ilerleme.
+[01:41:03] Hoca: Terakki.
+[01:41:06] Hoca: Ne içerisinde?
+[01:41:07] Hoca: Bir nizam içerisinde ilerleme.
+[01:41:10] Hoca: O nizam nasıl bir nizam?
+[01:41:12] Hoca: Birlik, beraberlik içinde olduğumuz, ittihat içerisinde olduğumuz bir ilerleme.
+[01:41:18] Hoca: Bu söylediğim kavramlar, kullandığım kavramlar Auguste Comte'tan ödünç alınmış kavramlardır bu arada.
+[01:41:27] Hoca: Gökalp de bir hayli tekrar eder bu kavramları.
+[01:41:31] Hoca: Sonra Atatürk döneminde de, Cumhuriyet'in erken döneminde de bunların
+[01:41:38] Hoca: yinelendiğini ve tekrar edildiğini görürüz.
+[01:41:45] Hoca: Ama özellikle ne diyelim?
+[01:41:49] Hoca: İkinci Dünya Savaşı sonrasında kendini hissettiren bir yaklaşımdır, bilimsel yaklaşımdır.
+[01:41:59] Hoca: Postpozitivizm.
+[01:42:01] Hoca: Bir gerçeklik var ama bu gerçekliği bilmek, tamamen bilmek mümkün değil.
+[01:42:07] Hoca: Ne kadar bilirsin?
+[01:42:09] Hoca: Abi, o belirsiz.
+[01:42:11] Hoca: Bilirsin ama ihtimale dayalı olarak, olasılığa dayalı olarak ifade edebilirsin.
+[01:42:17] Hoca: Çünkü toplumsal kanunlar kesin olmaz.
+[01:42:23] Hoca: Böyleyse böyle, şöyleyse şöyle, toplumlar için bunu söyleyemezsin.
+[01:42:29] Hoca: Ancak neyden bahsedersin?
+[01:42:30] Hoca: Olasılık.
+[01:42:32] Hoca: Olasılıksaldır, kesin değildir.
+[01:42:36] Hoca: İhtimallerden bahsedersin.
+[01:42:39] Hoca: Böyle böyle olursa, böyle böyle olma ihtimali yüksektir ya da düşüktür gibi çıkarımlar yapabilirsin.
+[01:42:49] Hoca: 1980'ler, özellikle Sovyetler Birliği'nin yıkılmasından sonra, bak, siyasetle de el ele gidiyor bu işler.
+[01:42:58] Hoca: Görüyorsunuz değil mi?
+[01:42:59] Hoca: Fransız ihtilali, Türk milliyetçiliği, Cumhuriyet'in kurulması, dünyada da öyle yani.
+[01:43:06] Hoca: İşte renesans, reform, Fransız ihtilali, aydınlanma, onların getirdiği bir bilim var.
+[01:43:14] Hoca: Sonra ikinci dünya savaşı, krize giriyor insanlar, nerede yanlış yaptık falan diye.
+[01:43:19] Hoca: Post-pozitizm.
+[01:43:21] Hoca: Sonra ne kırılıyor?
+[01:43:25] Hoca: Yıkılıyor, Sovyetler Birliği, komünizm yıkılıyor.
+[01:43:29] Hoca: Ve komünizmin yıkılmasından sonra, özellikle 1989'dan sonra, benim üniversite okuduğum yıllar, bu yıllar,
+[01:43:36] Hoca: ve hayatımızın karakter hocalarımız bizim post-modernizm.
+[01:43:39] Hoca: Çünkü çok anlayabileceğimiz bir şey değildi ilk ortaya çıktığımda.
+[01:43:42] Hoca: Şimdi anladığım kanaatindeyim ama emin değiliz.
+[01:43:46] Hoca: Size anlatabiliyor muyum?
+[01:43:49] Hoca: Diyorlar ki yani, abi bir saniye, tek bir gerçeklik yok galiba.
+[01:43:55] Hoca: Evet, sosyal bilimlerdi.
+[01:43:59] Hoca: Ve buna akılla, bilimle ulaşabileceğimiz varsayımı da, kusura bakma.
+[01:44:06] Hoca: Yok abi, yemezler.
+[01:44:09] Hoca: Bilim siyasetli şimdi.
+[01:44:11] Hoca: Hiç de değil.
+[01:44:12] Hoca: Bak, deminden beri bak.
+[01:44:15] Hoca: Fransız ihtilali, aydınlanma diyorsun, pozitivizm diyorsun.
+[01:44:18] Hoca: İkinci Dünya Savaşı, bilmem ne diyorsun, post-pozitivizm diyorsun.
+[01:44:21] Hoca: Sovyetlerin yıkılması...
+[01:44:23] Hoca: Bak, şeyle, siyasi olaylarla, dünyadaki siyasi gelişmelerle, ideolojik gelişmelerle birlikte el ele gidiyor bilimsel gelişme.
+[01:44:32] Hoca: Bilim, siyasetleşme, ben emin değiliz.
+[01:44:37] Hoca: Bir ilerleme mitosu var.
+[01:44:40] Hoca: Yani işte sürekli bilim ilerliyor, hayatımız iyileşiyor.
+[01:44:48] Hoca: Yani şimdi sen çamaşır makinesi, bulaşık makinesi, hayatını hakikaten ilerlemiş hissediyor musun bunlar olunca?
+[01:45:00] Hoca: Bilmem, yani...
+[01:45:03] Hoca: Çamaşır makinesi, bulaşık makinesi...
+[01:45:05] Hoca: Hocam, yorulmuyoruz işte.
+[01:45:06] Hoca: Bak, şimdi dereye gidiyorlarmış kadınlar, külle yıkıyorlarmış falan.
+[01:45:11] Hoca: E şimdi ne yapıyorlar?
+[01:45:13] Hoca: Sabahtan akşama kadar ofiste, şu anda sizlerin bir kısmının olduğu gibi bilgisayar karşısında pinetliyorlar ve sonra boyun fıdığı alıyorlar.
+[01:45:23] Hoca: Belki dere kenarında çamaşır yıkan, daha sağlıklı bilmiyoruz yani.
+[01:45:29] Hoca: Ve işte ne bileyim yani, saçma sapan onları almak için para kazanman gerekiyor.
+[01:45:36] Hoca: O parayı kazanmak için saçma sapan işlerde de çalışmasın.
+[01:45:40] Hoca: İlerlebilir miyim?
+[01:45:41] Hoca: Neyse, mesela postmodernizm bunu da sordular.
+[01:45:44] Hoca: çok başlıklı tıraş makinesi var.
+[01:45:50] Hoca: Evet, fazla tıraş ciddi bozuyor yani, uzat sıkıldım neyse.
+[01:45:55] Hoca: Benim de kesmem lazım bugün son, yarın tıraşı gidiyorum.
+[01:46:01] Hoca: Determinizm yerine, yani belirleyicilik yerine, bu olursa bu olur yerine olasılıkçı bir yaklaşım.
+[01:46:08] Hoca: Hatta, hatta yine benim üniversite yıllarımı kabusa çeviren ve hayatın anlamını hepimizin sorgulamasına sebep olan kaosçular çıkmıştım.
+[01:46:18] Hoca: Mesela şans teorisi, kaosçular, kuantum, kuantumcular falan.
+[01:46:25] Hoca: Ben epey bir bilim felsefesi oturumuna gitmiştim.
+[01:46:28] Hoca: Bir de halk anlamamıştım.
+[01:46:30] Hoca: Ne diyor lan bu kaosçular falan diye.
+[01:46:33] Hoca: Hala da anlamış değilim.
+[01:46:34] Hoca: Ama evrenin nedensel kanunlarını keşfetmek mümkün mü?
+[01:46:39] Hoca: Bu o kadar da düzenli bir şey değil.
+[01:46:42] Hoca: Kaotik bir şey diyor bu arkadaşlar.
+[01:46:44] Hoca: Farklı kişiler, farklı toplumlar için farklı gerçeklikler var.
+[01:46:49] Hoca: Ölçüm. neyle ölçüyorsun? gözlem araçları.
+[01:46:55] Hoca: Bunlar da aslında mükemmel araçlar değiller.
+[01:47:00] Hoca: Her ölçtüğünde benim böyle tübitakçı bir arkadaşım vardı.
+[01:47:04] Hoca: Dedi ki o yemek yapmak gibi bir şeydir, deney yapmak.
+[01:47:09] Hoca: Eee dedim, hani her seferinde ölçeye göre koyuyorsun ya, yemek yapıyorsun.
+[01:47:14] Hoca: Şu kadar tuz, şu kadar bilmem ne, şu kadar biber.
+[01:47:17] Hoca: Kimisi lezzetli oluyor, kimisi lezzetli olmuyor.
+[01:47:20] Hoca: Ulan aynı malzemeyi koydum diyorsun.
+[01:47:22] Hoca: Deneydi öyleydi. bazen tutmuyorlar.
+[01:47:26] Hoca: Elinin ayarı yok bazen öğrencilerin.
+[01:47:28] Hoca: Tutturamıyorlar.
+[01:47:29] Hoca: Oysa hepsi aynı şeyi koyuyor.
+[01:47:32] Hoca: Onun için özlem ve gözlem, özlem diyorum.
+[01:47:35] Hoca: Ölçüm ve gözlem araçlarımız mükemmel mi?
+[01:47:39] Hoca: Ve her seferinde aynı neticeyi mi veriyorlar?
+[01:47:43] Hoca: Yani o da biraz görevi.
+[01:47:46] Hoca: Deneyde elinin ayarı olmak gibi bir şey, elinin tadı olmak gibi bir şey olur mu?
+[01:47:54] Hoca: Neyse, benim arkadaşım, dediğim gibi tübitakçı arkadaşım bunun olduğunu iddia ediyor.
+[01:48:00] Hoca: Ve aynı şeyi koyuyorlar, karşında ikisi de aynı şeyi koyuyor.
+[01:48:04] Hoca: Bir şey tutturuyor, deneyi öbürü tutturamıyorum.
+[01:48:07] Hoca: Aşçılık gibi bu diyor.
+[01:48:13] Hoca: Ve döndük geldik.
+[01:48:15] Hoca: Bir önceki oturumda ya da geçen hafta dersini anlatırken bugün Popper'le Kuhn arasında bir ayrım var demiştik.
+[01:48:25] Hoca: Bilimsel bilgi nasıl ilerler?
+[01:48:27] Hoca: Yani ne olacak abi?
+[01:48:29] Hoca: Bilimi de sordular hale getirdin hocam bize ama ne olacak?
+[01:48:33] Hoca: Biz bilgiyi nasıl bulacağız?
+[01:48:35] Hoca: Nasıl ilerleteceğiz? nereye gidecek?
+[01:48:37] Hoca: Bu iş nasıl gidecek?
+[01:48:38] Hoca: Biz ne yapacağız?
+[01:48:39] Hoca: diye sorduğunuzda Popper diyor ki, yanlışlanabilirlik ya sizin.
+[01:48:44] Hoca: Kuramları her seferinde.
+[01:48:46] Hoca: Az önce anlattığım gibi yani siyah kuğuyu arayacaksın diyor.
+[01:48:51] Hoca: Meydan ol.
+[01:48:52] Hoca: Her kuğu beyazdır.
+[01:48:54] Hoca: Aa ben de bir tane daha beyaz buldum.
+[01:48:56] Hoca: Tamam da bu bilim olmaz diyor.
+[01:48:57] Hoca: Sen siyah kuğuyu ara.
+[01:48:59] Hoca: Bulamadığın sürece aramaya da devam et.
+[01:49:03] Hoca: Bir süre sonra belki vazgeçer miyiz bilmiyorum ama.
+[01:49:06] Hoca: Yanlışlayarak yanlışlayarak en doğru olanı en sonunda bulacağız diyor.
+[01:49:12] Hoca: Bunun için de tümden gelin.
+[01:49:14] Hoca: Yani bütün kuğular beyazdan başlıyorsun.
+[01:49:16] Hoca: Bütün kuğular beyaz tüm.
+[01:49:19] Hoca: Buradan yola çıkıyorsun.
+[01:49:21] Hoca: Ve buna meydan okuyorsun her seferinde.
+[01:49:23] Hoca: Ama dediğim gibi ben diğer amcaya daha kendimi yakın hissederim.
+[01:49:30] Hoca: Thomas Kuhn diyor ki sosyal bilimler bir konuda farklı açıklamalar getiriyordu.
+[01:49:42] Hoca: Tek bir açıklamaya bağlı kalmıyordu.
+[01:49:46] Hoca: Bir anda aynı anda aynı konuya açıklama getirmeye çalışan farklı yaklaşımlar.
+[01:49:52] Hoca: Farklı perspektifler. farklı deneyler.
+[01:49:54] Hoca: Farklı neyse işte.
+[01:49:58] Hoca: Anlayışlar bir arada durabiliyorlar.
+[01:50:01] Hoca: Bir tanesinin varlığı öbürünü ortadan kaldırmıyor diyor.
+[01:50:04] Hoca: Yani teori dedik ya.
+[01:50:07] Hoca: Bak şimdi sosyal bilimlerde.
+[01:50:08] Hoca: Liberal teori diye bir şey var mı?
+[01:50:10] Hoca: Var.
+[01:50:11] Hoca: Marxist teori diye bir şey var mı?
+[01:50:14] Hoca: O da var.
+[01:50:15] Hoca: Farklı şeyleri açıklıyorlar.
+[01:50:17] Hoca: Ve liberal teorinin varlığı.
+[01:50:20] Hoca: Marxist teoriyi ortadan kaldırmıyor.
+[01:50:24] Hoca: Farklı şeyleri açıklıyorlar.
+[01:50:25] Hoca: Aynı anda var olabiliyorlar mı?
+[01:50:28] Hoca: Var olabiliyorlar. birbirlerini sevmeselerdi.
+[01:50:30] Hoca: Hani o Kopernik'in dünya dönüyor.
+[01:50:34] Hoca: Bilmem ne falan.
+[01:50:35] Hoca: Galilei Galileo.
+[01:50:37] Hoca: Galilei çıktığında bütün hepsini deviriyor değil mi?
+[01:50:40] Hoca: Yani dünyanın merkezi, evrenin merkezi dünya değildir dediğinde her şey silinip atılıyor.
+[01:50:46] Hoca: Ama liberaller, Marxistlerin tam tersini söylediğinde Marxizm yıkılmıyor.
+[01:50:53] Hoca: Hatta Sovyetler yıkıldı.
+[01:50:55] Hoca: Marxist teori yıkılmadı.
+[01:50:56] Hoca: Çünkü açıklayıcı gücü, izah edici gücü, kapasitesi hala orta duruyor.
+[01:51:03] Hoca: Sınıflar hala duruyor.
+[01:51:05] Hoca: Bunu söyleyerek devrim yapmak zorunda değilsin.
+[01:51:09] Hoca: Ama orada bir izah edici kapasite, bilimsel kapasite hala duruyor.
+[01:51:17] Hoca: Aynısını doğa bilimlerine uygulayalım diyor.
+[01:51:20] Hoca: Yani bir zamanların pozitivistlerinin yaptığını, doğa bilimlerine, sosyal bilimlerine taşıma işini.
+[01:51:27] Hoca: Bunun tam tersi, sosyal bilimlerde böyle bir çeşitlilik var.
+[01:51:32] Hoca: Biz bunu doğa bilimlerine taşıyabilir miyiz diye bir fikir ortaya atıyor.
+[01:51:38] Hoca: Ve bunu paradigma kavramı üzerinden yapabiliriz.
+[01:51:41] Hoca: Paradigma ne? paradigma şu.
+[01:51:44] Hoca: Teoriye benzer ama teori değil.
+[01:51:51] Hoca: Teorinin belki bir alt aşaması değil.
+[01:51:56] Hoca: Paradigma liberal düşünceye göre ya da liberal anlayışa göre değil.
+[01:52:05] Hoca: Bilim adamlarının yapıt edip sosyal bilimcilerin biriktirdikleri, üst üste koydukları bir kule.
+[01:52:14] Hoca: Marxist paradigma, Marxist sosyal bilimcilerin test edip, onaylayıp, sınıf çalışmaları yaparak, yaparak, yaparak, yaparak biriktirdikleri bir set, bir kule.
+[01:52:27] Hoca: Bir kule, öbür kulenin, bir kulenin var ve öbür kulenin ortadan kalkması gerektirmiyor.
+[01:52:33] Hoca: Ve diyor ki, eğer sosyal bilim yapıyorsan bu paradigmalardan bir tanesine sırtını daya.
+[01:52:42] Hoca: Çünkü orada senelerdir insanlar düşünerek, tartışarak,
+[01:52:50] Hoca: Dider ve Marxist dışında ne bileyim, politik psikoloji diye bir şey var.
+[01:52:54] Hoca: Bilmem neci yaklaşım diye bir şey var.
+[01:52:57] Hoca: Böyle insanların biriktirdikleri bir bilgi birikimi var.
+[01:53:01] Hoca: Sırtını buna daya.
+[01:53:03] Hoca: Devlerin omuzlarında yükseleceksin kardeşim diyor.
+[01:53:06] Hoca: Çünkü orada dev gibi bir külliyat var.
+[01:53:10] Hoca: Sen sıfırdan başlamaya gerek yok, sırtını oraya daya.
+[01:53:13] Hoca: Tamam mı?
+[01:53:14] Hoca: Teori olmasa da paradigma'ya daya.
+[01:53:16] Hoca: Onun üzerinden devam et.
+[01:53:18] Hoca: İşte buna olağan bilim, normal bilim diyor.
+[01:53:23] Hoca: Normal bilimde biz artistlik yapmayız.
+[01:53:28] Hoca: Kuhn öyle diyor.
+[01:53:30] Hoca: Yani siyah kuğuyu aramayız.
+[01:53:34] Hoca: Beyaz kuğu diyenlerin paradigmasına katılırız.
+[01:53:39] Hoca: Ve sırtımızı onların yaptığı çalışmaya dayarız.
+[01:53:42] Hoca: Ve biz de gider bir başka beyaz kuğu buluruz.
+[01:53:44] Hoca: Ama bu beyaz kuğu Orta Doğu'da bulunmuş beyaz kuğudur.
+[01:53:48] Hoca: Bu beyaz kuğu Afrika'da bulunmuş bir beyaz kuğudur.
+[01:53:50] Hoca: Avustralya'da bulunmuş beyaz kuğudur.
+[01:53:52] Hoca: Farklı zamanlardan, farklı mekanlardan beyaz kuğular getirdi.
+[01:53:57] Hoca: Buradakiler de beyaz kuğudur.
+[01:53:58] Hoca: Buradakiler de beyaz gördün mü diye.
+[01:54:00] Hoca: Tamam mı?
+[01:54:02] Hoca: Bunu yaparken de bir sırtımızı paradigma'ya, bir bilgi birikimine, bizden önce yapılmış çalışmaların tamamı değil de anlamlı tutarlı bir bütün oluşturan kısmına dayanırız.
+[01:54:19] Hoca: Devrimsel bilim diyor bir de, o paradigmanın yıkılması, paradigmanın devrilmesi, yeni bir paradigma ortaya çıktı falan dedikleri durumlar var.
+[01:54:36] Hoca: Yeni paradigma, eski paradigmaları kaldırmıyor ama bir paradigma neyi yıkılması demek?
+[01:54:40] Hoca: Büyük bir olay demek, onu da söyleyelim.
+[01:54:42] Hoca: Dediğim gibi, yani Sovyetlerin dağılması mesela, Marksist paradigmayı ortadan kaldırmadı.
+[01:54:48] Hoca: Kolay kolay kalkmıyor.
+[01:54:51] Hoca: Kuhn'un şeyi şu, işte önce bir normal bilim ortaya çıkıyor, olağan bilim, bir paradigmayı kabul ediyoruz.
+[01:55:00] Hoca: Sonra bir kriz ortaya çıkıyor, dünya dönüyor galiba falan.
+[01:55:04] Hoca: Ama bu eski paradigmeye göre yanlış falan diyorsun, işte burada bilimsel devrim oluyor, yeni bir paradigma ortaya çıkıyor, yeni sorular ortaya çıkıyor.
+[01:55:13] Hoca: Ve yeni sorular, yeni krizler, yeni paradigmalar vesaire şeklinde bir bilimsel ilerleme olur diyor.
+[01:55:21] Hoca: Ama alternatif paradigmalar hayatımızda var mı Kuhn'a göre?
+[01:55:26] Hoca: Var.
+[01:55:30] Hoca: Modernleşme teorisi diye bir teorik var.
+[01:55:32] Hoca: Mesela ya da ne bileyim, işte demokrasiler birbiriyle savaşmaz diyen bir yaklaşım var.
+[01:55:39] Hoca: Liberal yaklaşım, uluslararası ilişkiler.
+[01:55:43] Hoca: Realist yaklaşım, uluslararası ilişkiler.
+[01:55:45] Hoca: Siz kendi alanlarınızda düşünün.
+[01:55:47] Hoca: Böyle hukukçuların ne diyorlar?
+[01:55:50] Hoca: Doktrin dedikleri, siyaset bilimcilerin, uluslararası ilişkilerin teori dedikleri.
+[01:55:57] Hoca: Aslında paradigma haline gelmiş olan bilgi birikimleri var.
+[01:56:04] Hoca: Ve biz çalışmalarımızı yaparken Kuhn'a göre doğru.
+[01:56:08] Hoca: Bence de öyle.
+[01:56:09] Hoca: Buna dönüyoruz. evet.
+[01:56:12] Hoca: Bu haftanın telafi dersiydi.
+[01:56:14] Hoca: Geçen haftanın. ne anlattık?
+[01:56:16] Hoca: Dedik ki, gerçeklik meselesinden bahsettik.
+[01:56:20] Hoca: "What is matrix ulan?" dedik.
+[01:56:22] Hoca: Komiser Shakespeare'den alıntı yapalım.
+[01:56:26] Hoca: Müspet, yani pozitivist bir sosyal bilim mümkün mü sorusuna cevap verdik.
+[01:56:30] Hoca: Ve nein nicht cevabını verdik.
+[01:56:32] Hoca: Buna mümkün değil dedik.
+[01:56:36] Hoca: Ve her dönemin kendi bilimi var.
+[01:56:40] Hoca: Ve o dönemin siyasetiyle bir aile alakalı ama kimseye çattırmayın dedik.
+[01:56:47] Hoca: Pozitivizm, postpozitivizm, postmodernizm bunun siyasi bir boyutu da vardır ama biz gene de bilimsel kalalım dedik.
+[01:56:56] Hoca: Ve nasıl ilerliyoruz sorusuna da şüphe ile mi, yani siyah kuğu var mı, siyah kuğu getirin bana diyerek Popper'ci bir şekilde mi?
+[01:57:08] Hoca: Yoksa, ya şimdiye kadar bütün kuğular beyazdır denmiş.
+[01:57:13] Hoca: Ben de bir beyaz kuğu bulayım ama farklı görelerden bulayım.
+[01:57:17] Hoca: Güvenerek mi?
+[01:57:19] Hoca: Bizden öncekilerin yaptığı çalışmalara sırtımızı dayanarak mı?
+[01:57:23] Hoca: Bir tanesi Kuhn, bir tanesi Popper.
+[01:57:28] Hoca: Böylelikle gerçeklik meselesini de anlatmış olduk.
+[01:57:36] Hoca: Gelecek haftaya bir telafi dersi yapmak zorunda kalmadık.
+[01:57:43] Hoca: Gelecek hafta ne yapacağım peki?
+[01:57:44] Hoca: Onunla bitireyim. gelecek hafta, diyeceğim ki,
+[01:57:51] Hoca: siz de bir çalışma yapacaksınız.
+[01:57:54] Hoca: Bir proje yazacaksınız,
+[01:57:56] Hoca: ödev yazacaksınız, tez yazacaksınız,
+[01:57:59] Hoca: yüksek lisans, doktoral neyse.
+[01:58:03] Hoca: İlk yapmanız gereken iş nedir?
+[01:58:08] Hoca: Nedir?
+[01:58:12] Hoca: Sizden önce bu konuda neler yazılmış ona bakmaktır.
+[01:58:19] Hoca: Meydan mı okuyacaksın,
+[01:58:20] Hoca: sırtın mı dayayacaksın,
+[01:58:21] Hoca: bu başka bir mesele.
+[01:58:23] Hoca: Ama
+[01:58:26] Hoca: ilk yapacağın şey,
+[01:58:27] Hoca: literatür taraması,
+[01:58:28] Hoca: gece haftanın konusu.
+[01:58:30] Hoca: Bizden önce bu konuda,
+[01:58:32] Hoca: kim, ne çalışmış, ne bulmuş,
+[01:58:35] Hoca: nasıl bir birikim ortaya çıkmış,
+[01:58:38] Hoca: alternatif paradigmalar neler?
+[01:58:41] Hoca: Ben bunlardan bir tanesine dahil olsam hangisine dahil olurum?
+[01:58:45] Hoca: Çalışma hangisine uyar?
+[01:58:47] Hoca: İşte bu soruyu soracağız önümüzdeki
+[01:58:51] Hoca: hafta literatür taraması dersinde.
+[01:58:54] Hoca: Bugünlük benim anlatacaklarım bu kadar.
+[01:58:56] Hoca: Sorusu olan var mı?
+[01:58:57] Hoca: Anladınız mı?
+[01:59:00] Tahir Huseynzade: Hocam benim bir sorum alacaktı.
+[01:59:04] Hoca: Sor Tahir.
+[01:59:06] Tahir Huseynzade: Şimdi literatür araştırması dediniz. Bunu yapmamızı istediğiniz hususi bir yer var mı? Yoksa öylece internetten araştırabiliyor muyuz?
+[01:59:14] Hoca: Anlatmadım daha, anlatmadım.
+[01:59:18] Tahir Huseynzade: Tamam.
+[01:59:18] Hoca: Gelecek haftanın konusu azizim,
+[01:59:20] Hoca: literatür tarama gelecek haftanın konusu.
+[01:59:23] Hoca: Daha anlatmadım.
+[01:59:24] Tahir Huseynzade: Tamam.
+[01:59:25] Hoca: Nerede bulacağınızı da söylemedim.
+[01:59:27] Ömer Firat Sayil: Hocam bir şey söyleyebilir miyim?
+[01:59:28] Tahir Huseynzade: Tamam.
+[01:59:33] Hoca: Yes sir, sor bakalım.
+[01:59:35] Ömer Firat Sayil: Hocam şimdi bu paradigmalardan birine sırtımızı yaslamak ve bilimsel araştırma için faydası olacağını söylediniz.
+[01:59:47] Hoca: Hatta şart oldu mu?
+[01:59:51] Ömer Firat Sayil: Ama bilimsel şart dediniz.
+[01:59:55] Ömer Firat Sayil: Bilimsel ya da akademik algılamamız için her zaman hani siyah koyu arıyoruz ya ya da öyle mi?
+[02:00:04] Hoca: O Popper'a göre.
+[02:00:06] Hoca: Popper'a göre.
+[02:00:06] Ömer Firat Sayil: İşte burada biraz daha o dili oturturken hani bu bir paradigmaya sırtımızı verdiğimiz zaman bu biraz daha propagandaya kaçmaz mı dil olarak?
+[02:00:07] Hoca: Popper'a göre.
+[02:00:17] Hoca: Kaçmaz. kaçmaz.
+[02:00:21] Hoca: Yani benim verdiğim liberal ve marxist örneklerinden bunu söylüyorsun ama.
+[02:00:25] Ömer Firat Sayil: Evet.
+[02:00:25] Hoca: Mesela insan kaynakları diye bir branş var değil mi şeyde?
+[02:00:31] Hoca: O branş değil, o paradigma.
+[02:00:34] Hoca: Tamam mı?
+[02:00:36] Hoca: Üretim, işte pazarlama.
+[02:00:39] Hoca: Pazarlamanın içerisinde farklı birikimler var.
+[02:00:43] Hoca: Bunlar eskiden yoktu, bunlar yeni çıkmış paradigma var.
+[02:00:47] Hoca: Bunlardan bir tanesine dayayacaksın sırtını.
+[02:00:51] Hoca: Bunun propagandasını yapmayacaksın ama onların metotlarıyla, onların yöntemleriyle, onların argümanlarıyla yola çıkacaksın.
+[02:00:55] Ömer Firat Sayil: Yine bir siyah kuyu arayacağız gibi olacak ama değil mi?
+[02:00:58] Hoca: Belki, onların argümanlarını bir küçük de olsa düzeltme yapacaksın.
+[02:01:04] Hoca: Ya da ekleme yapacaksın.
+[02:01:09] Ömer Firat Sayil: Gözümüz böyle bir arayacak siyah kuyu.
+[02:01:11] Ömer Firat Sayil: Öyle mi?
+[02:01:14] Hoca: Şimdi bütün kuğular beyazdır diye bir genelleme varsa,
+[02:01:20] Hoca: siyah kuğuyu bulacak kişi biz miyiz emin değil mi?
+[02:01:28] Hoca: Nobel ödülünü kazanıyorsun o zaman.
+[02:01:33] Hoca: Aratabildim mi?
+[02:01:37] Hoca: Dedim ki, bütün kuğular beyazdır gibi bir genelleme varsa,
+[02:01:44] Hoca: ve sen siyah kuğuyu bulursan,
+[02:01:47] Hoca: Nobel bilim ödülünü kazanırsın dedim.
+[02:01:50] Hoca: Tamam mı?
+[02:01:54] Hoca: Yani ara istiyorsan da,
+[02:01:55] Ömer Firat Sayil: Ömrümde Ebu Aç.
+[02:02:00] Hoca: Tamam mı?
+[02:02:02] Hoca: Nobel'lik bir durumumuz yok abi, tamam mı?
+[02:02:05] Hoca: Proje yazacaksın, yüksek lisans tezi alıp mezun olacaksın, benim anladığım kadarıyla.
+[02:02:11] Hoca: Yok ben Nobel kazanırım dersen,
+[02:02:15] Hoca: ya hakikaten bir dehasındır,
+[02:02:22] Hoca: ya da gerçeklikle bağım kopmuştur.
+[02:02:29] Hoca: Onun için yapmayın abi,
+[02:02:32] Hoca: siyah kuğuyu arıyorum diye yola çıkmayın bence.
+[02:02:36] Hoca: Anlatabildim mi?
+[02:02:42] Hoca: Anlaştık değil mi?
+[02:02:44] Hoca: Yani, siyah kuğul bulunmaz demiyorum, bulunur.
+[02:02:48] Hoca: Hatta bulursan da Nobel bilim ödülü alırsın.
+[02:02:53] Hoca: Ama yapma abi.
+[02:02:59] Hoca: Bence yapma. bence yapma. tamam. anlaştık mı?
+[02:03:05] Hoca: Aynen.
+[02:03:07] Hoca: Daha güvenli bir yol.
+[02:03:09] Hoca: Yani, bütün kuğular beyazdı.
+[02:03:11] Hoca: Benim kuğum da beyaz.
+[02:03:12] Hoca: Ama kırık beyaz falan.
+[02:03:17] Hoca: Çünkü burada güneş şöyle şöyle yapmış bunları gibi bir şey söylersen,
+[02:03:22] Hoca: mesela o daha yutulabilir bir şey.
+[02:03:25] Ömer Firat Sayil: Evet.
+[02:03:28] Hoca: Anlatabildim mi?
+[02:03:30] Hoca: Neyse, yani bu felsefi bir giriş yaptık.
+[02:03:34] Hoca: Umarım gözünüz korkmamıştır.
+[02:03:37] Hoca: Anlattığım şeyi anlamakta zorluk yaşamıyorsunuz değil mi?
+[02:03:40] Hoca: Orada falan bir sıkıntı yaşamıyorsunuz umarım.
+[02:03:45] Hoca: Ben böyle biraz makara yapar gibi dalgacı anlatırım.
+[02:03:51] Hoca: Dinlemesi kolaydır, anladım zannedersiniz.
+[02:03:54] Hoca: Ama dersin sonunda ne anlattı lan bu adam?
+[02:03:57] Hoca: Şimdi olabilirsiniz.
+[02:03:59] Hoca: Onun için göndereceğim materyallere bakın.
+[02:04:06] Hoca: okumalarla ilgili bir şeyler göndereceğim şimdi size.
+[02:04:10] Hoca: Bir WhatsApp grubu oluşturduk mu bilmiyorum.
+[02:04:13] Hoca: Oradan da paylaşırım.
+[02:04:16] Tahir Huseynzade: Hocam oluşturuldu WhatsApp grubu.
+[02:04:17] Hoca: Yani işte mesela herhangi bir araştırma yöntemi kitabı alsanız.
+[02:04:22] Hoca: Bak döndüm arkanı.
+[02:04:28] Hoca: Mesela şunların hepsi araştırma yöntemi kitapları.
+[02:04:32] Hoca: Devrildi, sorun yok.
+[02:04:34] Hoca: Sen doktor öğrencisiysen şunu okumalısın.
+[02:04:37] Hoca: Toplumsal araştırma yöntemi.
+[02:04:41] Hoca: Lawrence Neuman'ın kitabı.
+[02:04:45] Hoca: Mesela cilt bir.
+[02:04:47] Hoca: Açalım birinci haftanın konusunu iniştir.
+[02:04:55] Hoca: Evet.
+[02:04:57] Hoca: Araştırma nasıl yaparız?
+[02:05:01] Hoca: Toplumsal araştırmanın alternatifleri.
+[02:05:04] Hoca: İdeolojilere dayalı fikirler.
+[02:05:06] Hoca: Medyaya dayalı bilgi.
+[02:05:08] Hoca: Bak bilgi anlatıyorum.
+[02:05:10] Hoca: Uzmanlığa dayalı bilgi.
+[02:05:13] Hoca: Araştırmanın farkı. bilimsel yaklaşım.
+[02:05:17] Hoca: Sahte bilim, çöp bilim, bilim camiası, normlar, yöntem tutun.
+[02:05:23] Hoca: Yani benim anlattığım herhangi bir araştırma yöntemleri kitabı açarsanız ilk haftada genelde buna denk gelirsiniz.
+[02:05:31] Hoca: İkinci, üçüncü haftada araştırma sorusu nasıl sorulur?
+[02:05:36] Hoca: Literatür nasıl taranır?
+[02:05:38] Hoca: Sorularıyla karşılaşırsınız.
+[02:05:40] Hoca: Yani herhangi bir araştırma yöntemleri kitabı alıp okumaya başlamanız yeterli olur.
+[02:05:46] Hoca: Benim söylediğim konuyu
+[02:05:50] Hoca: Google'lasanız da olur.
+[02:05:51] Hoca: Yine öyle kaynaklar bulursunuz.
+[02:05:53] Hoca: Youtube'dan videolar da bulursunuz.
+[02:05:56] Hoca: Olhakkak devamını getirin.
+[02:05:58] Hoca: Ben de bir şeyler göndereceğim size.
+[02:06:01] Hoca: Uzaktan eğitim sistemine de ekleyeceğim.
+[02:06:06] Rovshan Shirinli: O zaman şu kitabı yeniden tutabilir misiniz?
+[02:06:08] Hoca: Var mı başka sorusu olay?
+[02:06:12] Hoca: Tutayım abi.
+[02:06:15] Hoca: Lawrence Neuman.
+[02:06:20] Hoca: Sosyal, sosyal, yok siyasal kitabı.
+[02:06:32] Hoca: Alana göre değişir.
+[02:06:33] Hoca: Ben size syllabus'ı göndereyim.
+[02:06:35] Hoca: Bu dersin ders planını göndereyim.
+[02:06:37] Hoca: Okuma listesi var onun içerisinde.
+[02:06:45] Hoca: Neuman iyi kitaptır.
+[02:06:46] Tahir Huseynzade: Evet hocam, çok sağ olun.
+[02:06:47] Hoca: İki cilttir ama iyi kitaptır.
+[02:06:50] Hoca: Şiddetle tavsiye edilir.
+[02:06:52] Hoca: Doktor öğrenciler için zorunlu diyelim Neuman'ın kitabı.
+[02:06:56] Hoca: Bu sefer gerçekten kapatıyorum.
+[02:06:58] Hoca: Var mı başka sorusu?
+[02:07:02] Hoca: Azerbaycan'dan katılanlar Türkçe mi anlıyorsunuz değil mi?
+[02:07:05] Rafig Orujov: Evet, Ozan.
+[02:07:07] Tahir Huseynzade: Evet hocam, sıkıntı yok.
+[02:07:09] Hoca: Türkiye'den katılanlar Türkçe mi?
+[02:07:16] Hoca: Haydi görüşürüz. İyi akşamlar.
